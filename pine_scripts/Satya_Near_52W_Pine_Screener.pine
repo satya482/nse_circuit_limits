@@ -1,0 +1,48 @@
+//@version=6
+// Warning: I am not a SEBI registered investment advisor. Educational and
+// informational purposes only; this does not constitute investment advice.
+// Consult a SEBI registered investment advisor before investing.
+// Investments in securities markets are subject to market risks.
+//
+// Usage: Save and favorite this indicator, select it in Pine Screener,
+// choose an NSE equity watchlist, select 1D, and filter Qualified = 1.
+// Uses the developing daily candle, including today's high in the rolling high.
+// Rescan to refresh results. No bar-close confirmation or previous-bar offset.
+// Market cap uses latest reported quarterly shares times current INR close.
+// Missing financial data fails qualification. No float or minimum-price gate.
+// Pine Screener's 500-bar history can cause EMA seed differences vs full charts.
+indicator("Satya Near 52W Pine Screener", shorttitle="Near52W Scan", overlay=false, precision=2)
+
+highLength = input.int(260, "52-week high lookback (daily bars)", minval=2, maxval=500)
+maxDistance = input.float(40.0, "Maximum distance below high (%)", minval=0.0, maxval=100.0, step=0.5)
+emaLength = input.int(200, "EMA length", minval=1, maxval=500)
+adrLength = input.int(20, "ADR averaging period", minval=1, maxval=500)
+minAdr = input.float(2.5, "ADR must be above (%)", minval=0.0, step=0.1)
+minMcap = input.float(1000.0, "Minimum market cap (INR crore)", minval=0.0, step=100.0)
+maxMcap = input.float(500000.0, "Maximum market cap (INR crore)", minval=0.0, step=1000.0)
+
+// Direct daily series avoid unnecessary security requests and timeframe mixing.
+isDaily = timeframe.isdaily and timeframe.multiplier == 1
+isNseInrStock = syminfo.prefix == "NSE" and syminfo.currency == "INR" and syminfo.type == "stock"
+historyReady = bar_index + 1 >= math.max(highLength, math.max(emaLength, adrLength))
+rollingHigh = ta.highest(high, highLength)
+emaValue = ta.ema(close, emaLength)
+distancePct = rollingHigh > 0 ? (close - rollingHigh) / rollingHigh * 100.0 : na
+dailyRangePct = close > 0 ? (high - low) / close * 100.0 : na
+adrPct = ta.sma(dailyRangePct, adrLength)
+shares = request.financial(syminfo.tickerid, "TOTAL_SHARES_OUTSTANDING", "FQ", ignore_invalid_symbol=true)
+mcapCr = shares > 0 and close > 0 ? shares * close / 10000000.0 : na
+aboveEmaPct = emaValue > 0 ? (close - emaValue) / emaValue * 100.0 : na
+
+pricePass = not na(distancePct) and distancePct >= -maxDistance and distancePct <= 0 and close > emaValue
+adrPass = not na(adrPct) and adrPct > minAdr
+mcapPass = not na(mcapCr) and mcapCr >= minMcap and mcapCr <= maxMcap
+qualified = isDaily and isNseInrStock and historyReady and pricePass and adrPass and mcapPass
+
+// Keep the five requested columns first for Pine Screener's default columns.
+plot(qualified ? 1 : 0, "Qualified", color=qualified ? color.lime : color.gray)
+plot(isDaily and historyReady ? distancePct : na, "Distance from 52W high (%)", color=color.blue)
+plot(isDaily ? adrPct : na, "ADR (%)", color=color.orange)
+plot(isNseInrStock ? mcapCr : na, "Market cap (INR crore)", color=color.purple)
+plot(isDaily ? aboveEmaPct : na, "Close vs EMA (%)", color=color.aqua)
+alertcondition(qualified, "Near 52W Qualified", "Near 52W price, EMA, ADR and market-cap filters pass on {{ticker}}.")
