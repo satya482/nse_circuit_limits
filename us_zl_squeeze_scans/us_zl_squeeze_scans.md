@@ -1,6 +1,6 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
-# US ZL Squeeze Scan — 2026-11-27
-*Generated 2026-11-27 15:55 IST*
+# US ZL Squeeze Scan — 2026-11-30
+*Generated 2026-11-30 15:55 IST*
 
 ### Scan definition
 | Filter | Value |
@@ -18,18 +18,11 @@
 
 ---
 
-**8 stocks: ZLEMA25 Rising + Squeeze ON**
+**1 stocks: ZLEMA25 Rising + Squeeze ON**
 
 | Symbol | Close | Day Chg | Rel Vol | Sqz Days | ZL Days | ZL Chg% | RS_EMA9 | RS_EMA21 | Weekly-RS_EMA9 |
 |--------|------:|--------:|--------:|---------:|--------:|--------:|:-------:|:--------:|:--------------:|
-| [COMP](https://www.tradingview.com/chart/?symbol=COMP) | 10.61 | +7.72% | 1.6x | 7d | 0d | +7.7% | ✓ | ✓ | ✓ |
-| [CTRI](https://www.tradingview.com/chart/?symbol=CTRI) | 21.79 | +4.41% | 2.9x | 3d | 0d | +4.4% | ✓ | ✓ | ✓ |
-| [M](https://www.tradingview.com/chart/?symbol=M) | 24.12 | -1.47% | 1.6x | 14d | 1d | +4.7% | ✓ | ✓ | ✓ |
-| [NAVN](https://www.tradingview.com/chart/?symbol=NAVN) | 27.11 | +2.61% | 1.9x | 11d | 2d | +12.1% | ✓ | ✓ | ✓ |
-| [OCTV](https://www.tradingview.com/chart/?symbol=OCTV) | 22.55 | +1.17% | 1.9x | 11d | 2d | +11.4% | ✓ | ✓ | ✓ |
-| [EROK](https://www.tradingview.com/chart/?symbol=EROK) | 21.42 | +3.38% | 6.6x | 6d | 2d | +8.7% | ✓ | ✓ | ✓ |
-| [TRVI](https://www.tradingview.com/chart/?symbol=TRVI) | 14.80 | -3.52% | 1.5x | 3d | 2d | +10.9% | ✓ | ✓ | ✓ |
-| [CURB](https://www.tradingview.com/chart/?symbol=CURB) | 29.33 | +0.55% | 1.6x | 2d | 2d | +3.0% | ✓ | ✓ | ✓ |
+| [GHRS](https://www.tradingview.com/chart/?symbol=GHRS) | 20.49 | +9.87% | 2.0x | 1d | 2d | +16.0% | ✓ | ✓ | — |
 ---
 
 *⚠️ Disclaimer: I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.*
