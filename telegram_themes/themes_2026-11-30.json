@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-30",
+  "generated": "2026-11-30 16:10 IST",
+  "reports": [
+    {
+      "date": "2026-11-30",
+      "source": "20261130_1719.pdf",
+      "themes": [
+        "EAF Steel Adoption",
+        "Graphite Electrode Demand",
+        "Needle Coke Supply Constraints",
+        "European Steel Decarbonization",
+        "Global Scrap Tightness",
+        "Chinese Steel Supply Discipline",
+        "Capacity Rationalization"
+      ],
+      "companies": [
+        {
+          "symbol": "GRIL",
+          "name": "Graphite India Limited",
+          "sentiment": "bullish",
+          "nse_code": "GRAPHITE",
+          "res_conf": 0.97,
+          "res_method": "name_exact"
+        },
+        {
+          "symbol": "HEG",
+          "name": "Hindustan Everest Graphite",
+          "sentiment": "bullish",
+          "nse_code": "HEG",
+          "res_conf": 1.0,
+          "res_method": "exact"
+        },
+        {
+          "symbol": "GRAFTECH",
+          "name": "GrafTech International",
+          "sentiment": "neutral",
+          "nse_code": null,
+          "res_conf": 0.0,
+          "res_method": "unresolved"
+        },
+        {
+          "symbol": "RESONAC",
+          "name": "Resonac Holdings",
+          "sentiment": "neutral",
+          "nse_code": null,
+          "res_conf": 0.0,
+          "res_method": "unresolved"
+        },
+        {
+          "symbol": "TOKAICB",
+          "name": "Tokai Carbon",
+          "sentiment": "neutral",
+          "nse_code": null,
+          "res_conf": 0.0,
+          "res_method": "unresolved"
+        }
+      ],
+      "key_points": [
+        "Global ex-China graphite electrode demand projected to grow significantly through CY30, driven by EAF adoption reaching 40% of steel production",
+        "Needle coke remains critical bottleneck at ~750kt ex-China capacity with 35% share of GE production cost",
+        "Indian GE producers expanding capacity at USD 2,247-4,869/t capex versus USD 10,000-12,000/t global average",
+        "GRIL expanding 98kt to 123kt capacity; HEG adding 15kt over 36 months with debottlenecking benefits",
+        "EU blast furnace fleet entering managed sunset with fixed retirement dates through CY35, structurally supporting EAF demand",
+        "Global scrap supply projected to lag demand growth of 3.3% CAGR through CY30, favoring organized recyclers",
+        "CBAM cost of EUR 222/t for Indian HRC exporters creates competitive advantage for low-carbon EAF producers",
+        "GE prices normalized from CY17-18 peak of USD 15,000/t but remain elevated versus pre-CY16 levels",
+        "GRIL valued at target price Rs 700 based on FY28E EV/EBITDA of 12.0x; currently trading at 10.4x FY27E",
+        "150kt recent GE capacity cuts globally (Graftech, GRIL, Tokai, Resonac) signal supply discipline"
+      ],
+      "catalysts": [
+        "EAF capacity additions reaching 110mt in next 3-5 years",
+        "GRIL commissioning 13kt of 25kt expansion within 12 months via debottlenecking",
+        "EU blast furnace retirements accelerating through CY30-35",
+        "Needle coke pricing dynamics and supply availability",
+        "Global steel demand trajectory and scrap market tightness",
+        "CBAM implementation impact on Indian steel exports",
+        "Chinese anti-involution discipline maintenance"
+      ],
+      "time_horizon": "2Y+",
+      "conviction": "High",
+      "summary": "The graphite electrode sector is entering a structural bull cycle driven by accelerating EAF adoption globally, with ex-China capacity expected to grow at 3-4% CAGR through CY30. Indian producers GRIL and HEG are expanding at significantly lower capex intensity while benefiting from needle coke supply constraints and global capacity discipline. EU decarbonization policy, CBAM carbon costs, and structural scrap tightness create multi-year tailwinds for profitability normalization above pre-CY16 levels.",
+      "connection_narrative": "The graphite electrode industry stands at an inflection point driven by three converging structural forces reshaping global steelmaking. First, environmental policy is forcing an unprecedented shift from coal-based blast furnaces to electric arc furnaces across developed markets, particularly in Europe where fixed retirement dates through the mid-2030s are mandated by carbon transition frameworks. The EU's CBAM mechanism imposing EUR 222 per ton carbon costs on imported steel is accelerating this transition while simultaneously disadvantaging high-carbon producers and rewarding EAF-based steelmakers. Second, global EAF capacity is projected to add 110 million tons over the next 3-5 years with ex-China EAF steel production expected to reach 40 percent of total output by CY30, up from 29 percent currently, underpinning steady demand growth for ultra-high-power graphite electrodes. Third, the global scrap market is entering structural tightness with demand growth projected at 3.3 percent CAGR through CY30 while scrap supply lags significantly, particularly impacting countries like India and Turkey as major developed producers shift to domestic scrap retention for decarbonization goals. Additionally, needle coke capacity outside China remains constrained at approximately 750 kilotone, representing the critical bottleneck since it accounts for 35 percent of graphite electrode production costs, and Chinese needle coke pricing dynamics serve as an effective global pricing proxy. The sector's recent discipline is evidenced by 150 kilotone of capacity cuts globally by producers including Graftech, GRIL, Tokai Carbon, and Resonac, maintaining moderate market concentration with an HHI of 2,300. Graphite India Limited is expanding capacity from 98 kilotone to 123 kilotone with 13 kilotone commissioning within 12 months through debottlenecking measures, while maintaining capex intensity of just USD 2,247 per ton compared to the global average of USD 10,000-12,000 per ton, translating into significantly superior returns on invested capital. HEG is adding 15 kilotone with 3 kilotone scheduled over the coming 12 months, with both Indian producers positioned to capture outsized margin expansion as global GE realizations firm from current normalized levels toward the USD 11,000-12,000 per ton range. The combination of EAF adoption acceleration, needle coke supply constraints, European blast furnace sunset, and Indian capex efficiency creates a multi-year structural bull case. The most critical catalyst to monitor is the actual pace of EU blast furnace retirements and whether carbon policy remains resilient against dilution, as this directly determines the trajectory of EAF capacity additions and graphite electrode demand. The key risk remains China's continued discipline on steel production and exports, since any reversal of anti-involution policies could flood global markets with both steel and electrodes despite tight upstream needle coke availability, compressing spreads and delaying the sector's re-rating thesis despite strong balance sheet resilience."
+    }
+  ]
+}
