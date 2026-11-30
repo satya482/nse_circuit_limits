@@ -1,9 +1,9 @@
 {
-  "discovered_at": "2026-11-27T10:05:10.700913+00:00",
-  "groups_updated": "2026-11-26",
-  "price_date": "2026-11-27",
-  "eligible": 1478,
-  "ready": 333,
+  "discovered_at": "2026-11-30T10:05:13.291451+00:00",
+  "groups_updated": "2026-11-30",
+  "price_date": "2026-11-30",
+  "eligible": 1485,
+  "ready": 337,
   "pending": [
     {
       "symbol": "3BBLACKBIO",
@@ -88,6 +88,11 @@
     {
       "symbol": "ACI",
       "name": "Archean Chemical Industries Ltd.",
+      "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
+      "symbol": "ACMESOLAR",
+      "name": "ACME Solar Holdings Ltd.",
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
@@ -561,11 +566,6 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
-      "symbol": "AYMSYNTEX",
-      "name": "AYM Syntex Limited",
-      "reason": "No suitable peer group (minimum 3 members)"
-    },
-    {
       "symbol": "BAFNAPH",
       "name": "Bafna Pharmaceuticals Limited",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -766,6 +766,11 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
+      "symbol": "BHARATWIRE",
+      "name": "Bharat Wire Ropes Ltd.",
+      "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
       "symbol": "BHARTIHEXA",
       "name": "Bharti Hexacom Limited",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -868,7 +873,7 @@
     {
       "symbol": "BONDADA",
       "name": "Bondada Engineering Limited",
-      "reason": "No suitable peer group (minimum 3 members)"
+      "reason": "Insufficient price history (minimum 30 trading bars)"
     },
     {
       "symbol": "BONFIG",
@@ -923,6 +928,11 @@
     {
       "symbol": "BUILDPRO",
       "name": "Shankara Buildpro Limited",
+      "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
+      "symbol": "BUTTERFLY",
+      "name": "Butterfly Gandhimathi Appliances Limited",
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
@@ -1183,7 +1193,7 @@
     {
       "symbol": "CRYSTALCP",
       "name": "Crystal Crop Protection Limited",
-      "reason": "Awaiting company description"
+      "reason": "Insufficient price history (minimum 30 trading bars)"
     },
     {
       "symbol": "CUB",
@@ -1323,7 +1333,7 @@
     {
       "symbol": "DHANUKA",
       "name": "Dhanuka Agritech Limited",
-      "reason": "No suitable peer group (minimum 3 members)"
+      "reason": "Peer group needs 3 members with usable price history"
     },
     {
       "symbol": "DHOOTTRANS",
@@ -1681,11 +1691,6 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
-      "symbol": "FILATEX",
-      "name": "Filatex India Ltd",
-      "reason": "No suitable peer group (minimum 3 members)"
-    },
-    {
       "symbol": "FINCABLES",
       "name": "Finolex Cables Limited",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -1708,11 +1713,6 @@
     {
       "symbol": "FISCHER",
       "name": "Fischer Medical Ventures Ltd",
-      "reason": "Awaiting company description"
-    },
-    {
-      "symbol": "FIVESTAR",
-      "name": "Five-Star Business Finance Limited",
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
@@ -2038,7 +2038,7 @@
     {
       "symbol": "GSPCROP",
       "name": "GSP Crop Science Limited",
-      "reason": "No suitable peer group (minimum 3 members)"
+      "reason": "Peer group needs 3 members with usable price history"
     },
     {
       "symbol": "GSPLTRANS",
@@ -2069,11 +2069,6 @@
       "symbol": "HAPPSTMNDS",
       "name": "Happiest Minds Technologies Ltd.",
       "reason": "No suitable peer group (minimum 3 members)"
-    },
-    {
-      "symbol": "HARIOMPIPE",
-      "name": "Hariom Pipe Industries Ltd.",
-      "reason": "Awaiting weekly group assignment"
     },
     {
       "symbol": "HARSHA",
@@ -2467,7 +2462,7 @@
     },
     {
       "symbol": "INTERARCH",
-      "name": "Interarch Building Solutions Ltd",
+      "name": "INTERARCH BLDNG SOLTN LTD",
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
@@ -2516,6 +2511,11 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
+      "symbol": "ITI",
+      "name": "ITI Limited",
+      "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
       "symbol": "IVALUE",
       "name": "Ivalue Infosolutions Limited",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -2528,6 +2528,11 @@
     {
       "symbol": "IZMO",
       "name": "IZMO Limited",
+      "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
+      "symbol": "J&KBANK",
+      "name": "Jammu & Kashmir Bank Ltd.",
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
@@ -2633,6 +2638,11 @@
     {
       "symbol": "JMFINANCIL",
       "name": "JM Financial Limited",
+      "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
+      "symbol": "JNPR",
+      "name": "Juniper Green Energy Limited",
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
@@ -2858,6 +2868,11 @@
     {
       "symbol": "KOLTEPATIL",
       "name": "Kolte-Patil Developers Limited",
+      "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "name": "Kotak Mahindra Bank Limited",
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
@@ -3121,6 +3136,11 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
+      "symbol": "MAHACOAL",
+      "name": "Mahanadi Coalfields Limited",
+      "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
       "symbol": "MAHASTEEL",
       "name": "Mahamaya Steel Industries Ltd.",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -3361,6 +3381,11 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
+      "symbol": "MONTECARLO",
+      "name": "Monte Carlo Fashions Ltd.",
+      "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
       "symbol": "MOREPENLAB",
       "name": "Morepen Laboratories Limited",
       "reason": "Stale price history"
@@ -3596,6 +3621,11 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
+      "symbol": "NRAIL",
+      "name": "NR Agarwal Industries Ltd.",
+      "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
       "symbol": "NRBBEARING",
       "name": "NRB Bearings Ltd.",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -3669,11 +3699,6 @@
       "symbol": "ONESOURCE",
       "name": "OneSource Specialty Pharma Limited",
       "reason": "No suitable peer group (minimum 3 members)"
-    },
-    {
-      "symbol": "ONIXSOLAR",
-      "name": "Onix Solar Energy Ltd.",
-      "reason": "Awaiting weekly group assignment"
     },
     {
       "symbol": "OPTIEMUS",
@@ -3773,7 +3798,7 @@
     {
       "symbol": "PATELENG",
       "name": "Patel Engineering Limited",
-      "reason": "Awaiting company description"
+      "reason": "No suitable peer group (minimum 3 members)"
     },
     {
       "symbol": "PAUSHAKLTD",
@@ -4006,11 +4031,6 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
-      "symbol": "PRIMESECU",
-      "name": "Prime Securities Limited",
-      "reason": "No suitable peer group (minimum 3 members)"
-    },
-    {
       "symbol": "PRINCEPIPE",
       "name": "Prince Pipes And Fittings Ltd",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -4193,11 +4213,6 @@
     {
       "symbol": "REFEX",
       "name": "Refex Industries Limited",
-      "reason": "No suitable peer group (minimum 3 members)"
-    },
-    {
-      "symbol": "REGAAL",
-      "name": "Regaal Resources Limited",
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
@@ -4396,11 +4411,6 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
-      "symbol": "SANATHAN",
-      "name": "Sanathan Textiles Limited",
-      "reason": "No suitable peer group (minimum 3 members)"
-    },
-    {
       "symbol": "SANDHAR",
       "name": "Sandhar Technologies Ltd.",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -4428,11 +4438,6 @@
     {
       "symbol": "SANOFICONR",
       "name": "Sanofi Consumer Healthcare India Limited",
-      "reason": "No suitable peer group (minimum 3 members)"
-    },
-    {
-      "symbol": "SANSTAR",
-      "name": "Sanstar Limited",
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
@@ -4568,6 +4573,11 @@
     {
       "symbol": "SHAKTIPUMP",
       "name": "Shakti Pumps (India) Limited",
+      "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
+      "symbol": "SHALPAINTS",
+      "name": "Shalimar Paints Ltd",
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
@@ -4828,7 +4838,7 @@
     {
       "symbol": "SRM",
       "name": "SRM Contractors Ltd.",
-      "reason": "Awaiting weekly group assignment"
+      "reason": "No suitable peer group (minimum 3 members)"
     },
     {
       "symbol": "SSRETAIL",
@@ -5003,7 +5013,7 @@
     {
       "symbol": "SWARAJ",
       "name": "Swaraj Suiting Limited",
-      "reason": "Awaiting weekly group assignment"
+      "reason": "No suitable peer group (minimum 3 members)"
     },
     {
       "symbol": "SWARAJENG",
@@ -5406,6 +5416,11 @@
       "reason": "Missing price history"
     },
     {
+      "symbol": "UTTAMSUGAR",
+      "name": "Uttam Sugar Mills Limited",
+      "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
       "symbol": "V2RETAIL",
       "name": "V2 Retail Limited",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -5733,1112 +5748,97 @@
   ],
   "changes": {
     "added": [
-      "ABB",
-      "ACGL",
-      "ADANIENSOL",
-      "ADANIENT",
-      "ADANIGREEN",
-      "ADANIPORTS",
-      "ADANIPOWER",
-      "AFSL",
-      "AKCAPIT",
-      "ALLDIGI",
-      "ALLTIME",
-      "ALPEXSOLAR",
-      "ANANTAM",
-      "ANDHRAPAP",
-      "AONESTEELS",
-      "APOLLOHOSP",
-      "ARYAMAN",
-      "ASALCBR",
-      "ASIANPAINT",
-      "AUTOAXLES",
-      "AXISBANK",
-      "BAFNAPH",
-      "BAJAJFINSV",
-      "BAJAJHLDNG",
-      "BAJEL",
-      "BANARISUG",
-      "BANKBARODA",
-      "BEL",
-      "BELDING",
-      "BENARAS",
-      "BENGALASM",
-      "BHARATCOAL",
-      "BHARATRAS",
-      "BHEL",
-      "BIL",
-      "BLIL",
-      "BLSPOLY",
-      "BONDADA",
-      "BOSCHLTD",
-      "BPCL",
-      "BRIGHOTEL",
-      "BRITANNIA",
-      "BSE",
-      "BUTTERFLY",
-      "CANBK",
-      "CAPINVIT",
-      "CENTRALBK",
-      "CGPOWER",
-      "CHOLAFIN",
-      "CIPLA",
-      "COALINDIA",
-      "CONSOFINVT",
-      "CUMMINSIND",
-      "DBCORP",
-      "DCAL",
-      "DDEVPLSTIK",
-      "DHANBANK",
-      "DISAQ",
-      "DIVISLAB",
-      "DLF",
-      "DMART",
-      "DPEL",
-      "DRAGARWQ",
-      "DVL",
-      "EDELALTS",
-      "EICHERMOT",
-      "EIHAHOTELS",
-      "ELANTAS",
-      "ELEVATE",
-      "ESAFSFB",
-      "ETERNAL",
-      "EVEREADY",
-      "EVONILE",
-      "EXCELINDUS",
-      "FAZE3Q",
-      "FUSIONCX",
-      "GAIL",
-      "GANDHITUBE",
-      "GOODYEAR",
-      "GPTINFRA",
-      "GRANDOAK",
-      "GRASIM",
-      "GRAUWEIL",
-      "GROWW",
-      "GSPLTRANS",
-      "GVT&D",
-      "HAL",
-      "HAWKINCOOK",
-      "HCLTECH",
-      "HDFCLIFE",
-      "HDFIRE",
-      "HEIDELBERG",
-      "HINDALCO",
-      "HINDWAREAP",
-      "HINDZINC",
-      "HMAAGRO",
-      "HMT",
-      "HONDAPOWER",
-      "HYUNDAI",
-      "IBULLSLTD",
-      "ICICIAMC",
-      "IFGLEXPOR",
-      "IMPAL",
-      "INDIANB",
-      "INDIANHUME",
-      "INDIGO",
-      "INDIQUBE",
-      "INDOKEM",
-      "INDPRUD",
-      "INFY",
-      "INSECTICID",
-      "INVPRECQ",
-      "IOB",
-      "IOC",
-      "IPL",
-      "ITC",
-      "JINDALPOLY",
-      "JINDALSTEL",
-      "JINDWORLD",
-      "JIOFIN",
-      "JISLJALEQS",
-      "JSWSTEEL",
-      "JYOTIRES",
-      "KAMAHOLD",
-      "KAMDHENU",
-      "KHAZANCHI",
-      "KICL",
-      "KKCL",
-      "KODYTECH",
-      "KOLTEPATIL",
-      "KOTIC",
-      "KRSNAA",
-      "KWIL",
-      "LGEINDIA",
-      "LGHL",
-      "LINCOLN",
-      "LTM",
-      "M&M",
-      "MARICO",
-      "MARUTI",
-      "MASTERTR",
-      "MATRIMONY",
-      "MONARCH",
-      "MOTHERSON",
-      "MSPL",
-      "MSUMI",
-      "NESTLEIND",
-      "NINSYS",
-      "NRAIL",
-      "NSIL",
-      "NTPC",
-      "OAL",
-      "OLAELEC",
-      "ONGC",
-      "PANORAMA",
-      "PARKHOTELS",
-      "PERMAGN",
-      "PERNIASPOP",
-      "PFC",
-      "PIDILITIND",
-      "PILANIINVS",
-      "PLATIND",
-      "PNB",
-      "POLYCAB",
-      "POWERGRID",
-      "POWERINDIA",
-      "PRIMESECU",
-      "RTNINDIA",
-      "RUBYMILLS",
-      "SAGILITY",
-      "SBILIFE",
-      "SEJALLTD",
-      "SFCTECH",
-      "SHALBY",
-      "SHRIRAMFIN",
-      "SHUKRAMED",
-      "SIEMENS",
-      "SIGACHI",
-      "SOLARINDS",
-      "STEL",
-      "STLNETWORK",
-      "STUDDS",
-      "SUMMITSEC",
-      "SUNCLAY",
-      "SUNDROP",
-      "SUNPHARMA",
-      "SUNRAKSHAK",
-      "SYSTMTXC",
-      "TATACAP",
-      "TATAPOWER",
-      "TATASTEEL",
-      "TCPLPACK",
-      "TECHM",
-      "TECHNVISN",
-      "TEXINFRA",
-      "TGVSL",
-      "TITAN",
-      "TMCV",
-      "TORNTPHARM",
-      "TRENT",
-      "TTML",
-      "TVSMOTOR",
-      "ULTRACEMCO",
-      "UNIONBANK",
-      "VAML",
-      "VBL",
-      "VEDPOWER",
-      "VHL",
-      "VHLTD",
-      "VINYAS",
-      "VOGL",
-      "WIPRO",
-      "YUKEN",
-      "ZSARACOM"
+      "BHARATWIRE",
+      "CRYSTALCP",
+      "DBOL",
+      "FISCHER",
+      "HINDUNILVR",
+      "KOTAKBANK",
+      "MAHACOAL",
+      "ONIXSOLAR",
+      "PATELENG",
+      "SHALPAINTS",
+      "SOLARWORLD",
+      "SRM",
+      "SWARAJ"
     ],
-    "removed": [],
+    "removed": [
+      "ANAWIL",
+      "CENTENKA",
+      "PRIMESECU",
+      "REGAAL",
+      "RTNINDIA"
+    ],
     "moved": [
       {
-        "symbol": "AADHARHFC",
-        "from": "group_0001",
-        "to": "singleton_0193"
-      },
-      {
-        "symbol": "AAVAS",
-        "from": "group_0001",
-        "to": "group_0030"
-      },
-      {
-        "symbol": "ABCAPITAL",
-        "from": "group_0003",
-        "to": "group_0005"
-      },
-      {
-        "symbol": "ABREL",
-        "from": "group_0005",
-        "to": "singleton_0197"
-      },
-      {
-        "symbol": "ABSLAMC",
-        "from": "singleton_0006",
-        "to": "group_0005"
-      },
-      {
-        "symbol": "ACC",
-        "from": "singleton_0007",
-        "to": "group_0081"
-      },
-      {
         "symbol": "ACMESOLAR",
-        "from": "group_0095",
-        "to": "group_0094"
+        "from": "group_0094",
+        "to": "singleton_0025"
       },
       {
-        "symbol": "AEGISLOG",
-        "from": "group_0137",
-        "to": "singleton_0248"
+        "symbol": "AYMSYNTEX",
+        "from": "singleton_0090",
+        "to": "group_0067"
       },
       {
-        "symbol": "AEGISVOPAK",
-        "from": "group_0137",
-        "to": "singleton_0252"
+        "symbol": "BHARATCOAL",
+        "from": "singleton_0467",
+        "to": "group_0012"
       },
       {
-        "symbol": "AGARWALEYE",
-        "from": "singleton_0025",
-        "to": "group_0083"
-      },
-      {
-        "symbol": "AIIL",
-        "from": "group_0003",
-        "to": "singleton_0253"
-      },
-      {
-        "symbol": "AJMERA",
-        "from": "group_0008",
-        "to": "singleton_0263"
-      },
-      {
-        "symbol": "ALIVUS",
-        "from": "singleton_0035",
-        "to": "group_0106"
-      },
-      {
-        "symbol": "ALKYLAMINE",
-        "from": "singleton_0036",
-        "to": "group_0116"
-      },
-      {
-        "symbol": "AMBER",
-        "from": "group_0012",
-        "to": "group_0027"
-      },
-      {
-        "symbol": "AMBUJACEM",
-        "from": "group_0013",
-        "to": "singleton_0267"
-      },
-      {
-        "symbol": "ANONDITA",
-        "from": "group_0016",
-        "to": "singleton_0277"
-      },
-      {
-        "symbol": "ANTELOPUS",
-        "from": "group_0017",
-        "to": "group_0049"
-      },
-      {
-        "symbol": "ANZEN",
-        "from": "group_0019",
-        "to": "singleton_0283"
-      },
-      {
-        "symbol": "APTUS",
-        "from": "group_0001",
-        "to": "group_0030"
-      },
-      {
-        "symbol": "ARFIN",
-        "from": "singleton_0055",
-        "to": "group_0148"
-      },
-      {
-        "symbol": "ARKADE",
-        "from": "group_0008",
-        "to": "group_0149"
-      },
-      {
-        "symbol": "ARMANFIN",
-        "from": "group_0003",
-        "to": "singleton_0300"
-      },
-      {
-        "symbol": "ARSSBL",
-        "from": "singleton_0059",
-        "to": "group_0000"
-      },
-      {
-        "symbol": "ARTEMISMED",
-        "from": "singleton_0060",
-        "to": "group_0035"
-      },
-      {
-        "symbol": "ARVINDFASN",
-        "from": "group_0139",
-        "to": "group_0136"
-      },
-      {
-        "symbol": "ASHIANA",
-        "from": "singleton_0067",
-        "to": "group_0037"
-      },
-      {
-        "symbol": "ASHOKA",
-        "from": "group_0007",
-        "to": "singleton_0306"
-      },
-      {
-        "symbol": "ASHOKLEY",
-        "from": "group_0021",
-        "to": "singleton_0312"
-      },
-      {
-        "symbol": "ASTERDM",
-        "from": "group_0022",
-        "to": "singleton_0319"
-      },
-      {
-        "symbol": "ATUL",
-        "from": "group_0025",
-        "to": "singleton_0327"
-      },
-      {
-        "symbol": "AVADHSUGAR",
-        "from": "singleton_0081",
-        "to": "group_0031"
-      },
-      {
-        "symbol": "AYE",
-        "from": "group_0003",
-        "to": "singleton_0335"
-      },
-      {
-        "symbol": "BAJAJHCARE",
-        "from": "group_0010",
-        "to": "group_0150"
-      },
-      {
-        "symbol": "BALAMINES",
-        "from": "singleton_0092",
-        "to": "group_0116"
-      },
-      {
-        "symbol": "BEML",
-        "from": "group_0032",
-        "to": "group_0151"
-      },
-      {
-        "symbol": "BEPL",
-        "from": "group_0033",
-        "to": "singleton_0453"
-      },
-      {
-        "symbol": "BERGEPAINT",
-        "from": "group_0034",
-        "to": "singleton_0455"
-      },
-      {
-        "symbol": "BFINVEST",
-        "from": "singleton_0106",
-        "to": "group_0003"
-      },
-      {
-        "symbol": "BHARATSE",
-        "from": "group_0036",
-        "to": "singleton_0485"
-      },
-      {
-        "symbol": "BIKAJI",
-        "from": "singleton_0114",
-        "to": "group_0028"
-      },
-      {
-        "symbol": "BLKASHYAP",
-        "from": "group_0038",
-        "to": "singleton_0502"
-      },
-      {
-        "symbol": "BLS",
-        "from": "group_0039",
-        "to": "singleton_0504"
-      },
-      {
-        "symbol": "BLSE",
-        "from": "group_0039",
-        "to": "singleton_0507"
-      },
-      {
-        "symbol": "BLUEJET",
-        "from": "group_0009",
-        "to": "group_0152"
-      },
-      {
-        "symbol": "BOMDYEING",
-        "from": "singleton_0125",
-        "to": "group_0037"
-      },
-      {
-        "symbol": "BONFIG",
-        "from": "group_0140",
-        "to": "singleton_0516"
-      },
-      {
-        "symbol": "CAMPUS",
-        "from": "singleton_0132",
-        "to": "group_0153"
-      },
-      {
-        "symbol": "CAMS",
-        "from": "group_0042",
-        "to": "singleton_0551"
-      },
-      {
-        "symbol": "CAPACITE",
-        "from": "group_0038",
-        "to": "singleton_0576"
-      },
-      {
-        "symbol": "CCL",
-        "from": "singleton_0140",
-        "to": "group_0154"
-      },
-      {
-        "symbol": "CESC",
-        "from": "singleton_0146",
-        "to": "group_0155"
-      },
-      {
-        "symbol": "CHALET",
-        "from": "singleton_0147",
-        "to": "group_0156"
-      },
-      {
-        "symbol": "COHANCE",
-        "from": "singleton_0161",
-        "to": "group_0009"
-      },
-      {
-        "symbol": "COSMOFIRST",
-        "from": "singleton_0168",
-        "to": "group_0157"
-      },
-      {
-        "symbol": "CRAMC",
-        "from": "singleton_0171",
-        "to": "group_0043"
-      },
-      {
-        "symbol": "CSBBANK",
-        "from": "group_0052",
-        "to": "group_0014"
-      },
-      {
-        "symbol": "CUB",
-        "from": "group_0052",
-        "to": "singleton_0596"
-      },
-      {
-        "symbol": "CYIENT",
-        "from": "singleton_0176",
-        "to": "group_0158"
-      },
-      {
-        "symbol": "CYIENTDLM",
-        "from": "singleton_0177",
-        "to": "group_0158"
-      },
-      {
-        "symbol": "DCBBANK",
-        "from": "group_0052",
-        "to": "group_0160"
-      },
-      {
-        "symbol": "DIVGIITTS",
-        "from": "group_0058",
-        "to": "group_0027"
-      },
-      {
-        "symbol": "DIXON",
-        "from": "group_0059",
-        "to": "singleton_0617"
-      },
-      {
-        "symbol": "DPABHUSHAN",
-        "from": "singleton_0202",
-        "to": "group_0060"
-      },
-      {
-        "symbol": "EBGNG",
-        "from": "singleton_0208",
-        "to": "group_0161"
-      },
-      {
-        "symbol": "EIHOTEL",
-        "from": "singleton_0214",
-        "to": "group_0162"
-      },
-      {
-        "symbol": "EMIL",
-        "from": "singleton_0224",
-        "to": "group_0161"
-      },
-      {
-        "symbol": "EPACK",
-        "from": "group_0012",
-        "to": "group_0027"
-      },
-      {
-        "symbol": "EPACKPEB",
-        "from": "group_0065",
-        "to": "singleton_0666"
-      },
-      {
-        "symbol": "FIVESTAR",
-        "from": "group_0003",
-        "to": "singleton_0713"
-      },
-      {
-        "symbol": "FORCEMOT",
-        "from": "group_0142",
-        "to": "singleton_0737"
-      },
-      {
-        "symbol": "FSL",
-        "from": "singleton_0256",
-        "to": "group_0155"
-      },
-      {
-        "symbol": "GALAPREC",
-        "from": "singleton_0882",
-        "to": "group_0027"
-      },
-      {
-        "symbol": "GARUDA",
-        "from": "group_0038",
-        "to": "group_0007"
-      },
-      {
-        "symbol": "GCSL",
-        "from": "singleton_0268",
-        "to": "group_0089"
-      },
-      {
-        "symbol": "GEOJITFSL",
-        "from": "group_0022",
-        "to": "singleton_0771"
-      },
-      {
-        "symbol": "GLENMARK",
-        "from": "group_0143",
-        "to": "singleton_0778"
-      },
-      {
-        "symbol": "GNFC",
-        "from": "group_0075",
-        "to": "group_0111"
-      },
-      {
-        "symbol": "GPIL",
-        "from": "singleton_0291",
-        "to": "group_0094"
-      },
-      {
-        "symbol": "GRINFRA",
-        "from": "group_0007",
-        "to": "singleton_0814"
-      },
-      {
-        "symbol": "GRSE",
-        "from": "group_0032",
-        "to": "group_0151"
-      },
-      {
-        "symbol": "GSFC",
-        "from": "group_0075",
-        "to": "group_0111"
-      },
-      {
-        "symbol": "HEXT",
-        "from": "singleton_0316",
-        "to": "group_0165"
-      },
-      {
-        "symbol": "HIKAL",
-        "from": "singleton_0318",
-        "to": "group_0106"
-      },
-      {
-        "symbol": "HINDOILEXP",
-        "from": "group_0017",
-        "to": "group_0049"
-      },
-      {
-        "symbol": "HUHTAMAKI",
-        "from": "group_0144",
-        "to": "singleton_0911"
-      },
-      {
-        "symbol": "ICICIGI",
-        "from": "group_0043",
-        "to": "singleton_0914"
-      },
-      {
-        "symbol": "IDBI",
-        "from": "group_0052",
-        "to": "singleton_0915"
-      },
-      {
-        "symbol": "IFBIND",
-        "from": "singleton_0336",
-        "to": "group_0166"
-      },
-      {
-        "symbol": "IMAGICAA",
-        "from": "group_0086",
-        "to": "singleton_0917"
-      },
-      {
-        "symbol": "INDIASHLTR",
-        "from": "group_0001",
-        "to": "group_0030"
-      },
-      {
-        "symbol": "INDRAMEDCO",
-        "from": "singleton_0353",
-        "to": "group_0147"
-      },
-      {
-        "symbol": "INFOBEAN",
-        "from": "singleton_0356",
-        "to": "group_0169"
-      },
-      {
-        "symbol": "INTERARCH",
-        "from": "group_0065",
-        "to": "singleton_0922"
-      },
-      {
-        "symbol": "ITI",
-        "from": "singleton_0364",
-        "to": "group_0032"
-      },
-      {
-        "symbol": "J&KBANK",
-        "from": "singleton_0368",
-        "to": "group_0014"
-      },
-      {
-        "symbol": "JAGRAN",
-        "from": "singleton_0369",
-        "to": "group_0159"
-      },
-      {
-        "symbol": "JKPAPER",
-        "from": "singleton_0378",
-        "to": "group_0131"
-      },
-      {
-        "symbol": "JNPR",
-        "from": "group_0095",
-        "to": "group_0094"
-      },
-      {
-        "symbol": "JSWENERGY",
-        "from": "group_0096",
-        "to": "group_0094"
-      },
-      {
-        "symbol": "JUNIPER",
-        "from": "singleton_0391",
-        "to": "group_0156"
-      },
-      {
-        "symbol": "KALYANKJIL",
-        "from": "singleton_0396",
-        "to": "group_0060"
-      },
-      {
-        "symbol": "KANSAINER",
-        "from": "group_0034",
-        "to": "singleton_0930"
-      },
-      {
-        "symbol": "KARURVYSYA",
-        "from": "group_0052",
-        "to": "group_0014"
-      },
-      {
-        "symbol": "KFINTECH",
-        "from": "group_0042",
-        "to": "singleton_0931"
-      },
-      {
-        "symbol": "KOVAI",
-        "from": "singleton_0414",
-        "to": "group_0035"
-      },
-      {
-        "symbol": "KPEL",
-        "from": "group_0103",
-        "to": "singleton_0935"
-      },
-      {
-        "symbol": "KPIGREEN",
-        "from": "group_0103",
-        "to": "singleton_0936"
-      },
-      {
-        "symbol": "KRBL",
-        "from": "singleton_0417",
-        "to": "group_0006"
-      },
-      {
-        "symbol": "KTKBANK",
-        "from": "group_0052",
-        "to": "group_0160"
-      },
-      {
-        "symbol": "LCCPROJECT",
-        "from": "singleton_0433",
-        "to": "group_0168"
-      },
-      {
-        "symbol": "M&MFIN",
-        "from": "group_0051",
-        "to": "singleton_0943"
-      },
-      {
-        "symbol": "MEDANTA",
-        "from": "singleton_0469",
-        "to": "group_0035"
-      },
-      {
-        "symbol": "METROBRAND",
-        "from": "group_0139",
-        "to": "singleton_0947"
-      },
-      {
-        "symbol": "MMTC",
-        "from": "singleton_0484",
-        "to": "group_0101"
-      },
-      {
-        "symbol": "MODISONLTD",
-        "from": "singleton_0889",
-        "to": "group_0100"
-      },
-      {
-        "symbol": "MOTILALOFS",
-        "from": "singleton_0494",
-        "to": "group_0003"
-      },
-      {
-        "symbol": "MWL",
-        "from": "singleton_0505",
-        "to": "group_0173"
-      },
-      {
-        "symbol": "NAZARA",
-        "from": "group_0143",
-        "to": "singleton_0948"
-      },
-      {
-        "symbol": "NDRAUTO",
-        "from": "group_0058",
-        "to": "group_0027"
-      },
-      {
-        "symbol": "NTPCGREEN",
-        "from": "group_0095",
-        "to": "group_0094"
-      },
-      {
-        "symbol": "OIL",
-        "from": "group_0017",
-        "to": "group_0049"
-      },
-      {
-        "symbol": "ONESOURCE",
-        "from": "group_0009",
-        "to": "group_0152"
-      },
-      {
-        "symbol": "ORIENTCEM",
-        "from": "group_0013",
-        "to": "singleton_0953"
-      },
-      {
-        "symbol": "PERSISTENT",
-        "from": "singleton_0566",
-        "to": "group_0164"
-      },
-      {
-        "symbol": "PGEL",
-        "from": "group_0059",
-        "to": "singleton_0959"
-      },
-      {
-        "symbol": "PIXTRANS",
-        "from": "group_0140",
-        "to": "singleton_0961"
-      },
-      {
-        "symbol": "PNBGILTS",
-        "from": "singleton_0577",
-        "to": "group_0174"
-      },
-      {
-        "symbol": "POWERMECH",
-        "from": "group_0145",
-        "to": "group_0007"
-      },
-      {
-        "symbol": "PRAKASH",
-        "from": "singleton_0590",
-        "to": "group_0094"
-      },
-      {
-        "symbol": "PRESTIGE",
-        "from": "group_0146",
-        "to": "singleton_0965"
-      },
-      {
-        "symbol": "RAJRATAN",
-        "from": "group_0031",
-        "to": "singleton_0967"
-      },
-      {
-        "symbol": "RBLBANK",
-        "from": "singleton_0630",
-        "to": "group_0052"
-      },
-      {
-        "symbol": "RELAXO",
-        "from": "singleton_0635",
-        "to": "group_0153"
-      },
-      {
-        "symbol": "RELTD",
-        "from": "group_0066",
-        "to": "singleton_0968"
-      },
-      {
-        "symbol": "RICOAUTO",
-        "from": "singleton_0642",
-        "to": "group_0148"
-      },
-      {
-        "symbol": "ROUTE",
-        "from": "singleton_0652",
-        "to": "group_0175"
-      },
-      {
-        "symbol": "RSL",
-        "from": "singleton_0658",
-        "to": "group_0173"
-      },
-      {
-        "symbol": "RUNWALENTR",
-        "from": "group_0146",
-        "to": "singleton_0971"
-      },
-      {
-        "symbol": "SAIL",
-        "from": "singleton_0667",
-        "to": "group_0093"
-      },
-      {
-        "symbol": "SENCO",
-        "from": "singleton_0692",
-        "to": "group_0105"
-      },
-      {
-        "symbol": "SHANTIGEAR",
-        "from": "group_0122",
-        "to": "singleton_0975"
-      },
-      {
-        "symbol": "SHAREINDIA",
-        "from": "group_0138",
-        "to": "singleton_0976"
-      },
-      {
-        "symbol": "SHILCTECH",
-        "from": "singleton_0703",
-        "to": "group_0024"
-      },
-      {
-        "symbol": "SHYAMMETL",
-        "from": "singleton_0714",
-        "to": "group_0094"
-      },
-      {
-        "symbol": "SJS",
-        "from": "singleton_0724",
-        "to": "group_0163"
-      },
-      {
-        "symbol": "SMLMAH",
-        "from": "group_0021",
-        "to": "singleton_0980"
-      },
-      {
-        "symbol": "SOBHA",
-        "from": "singleton_0728",
-        "to": "group_0037"
-      },
-      {
-        "symbol": "SOMANYCERA",
-        "from": "group_0129",
-        "to": "singleton_0982"
-      },
-      {
-        "symbol": "SOUTHBANK",
-        "from": "group_0052",
-        "to": "group_0014"
-      },
-      {
-        "symbol": "SPARC",
-        "from": "group_0130",
-        "to": "singleton_0983"
-      },
-      {
-        "symbol": "SPECTRUM",
-        "from": "group_0012",
-        "to": "group_0027"
-      },
-      {
-        "symbol": "SSRETAIL",
-        "from": "singleton_0738",
-        "to": "group_0176"
-      },
-      {
-        "symbol": "STYLAMIND",
-        "from": "singleton_0745",
-        "to": "group_0167"
-      },
-      {
-        "symbol": "STYRENIX",
-        "from": "group_0033",
-        "to": "singleton_0985"
-      },
-      {
-        "symbol": "SUVEN",
-        "from": "group_0130",
-        "to": "singleton_0989"
-      },
-      {
-        "symbol": "TANLA",
-        "from": "singleton_0769",
-        "to": "group_0175"
-      },
-      {
-        "symbol": "TARC",
-        "from": "singleton_0770",
-        "to": "group_0149"
-      },
-      {
-        "symbol": "TARSONS",
-        "from": "group_0142",
-        "to": "singleton_0991"
-      },
-      {
-        "symbol": "TCI",
-        "from": "group_0124",
-        "to": "singleton_0993"
-      },
-      {
-        "symbol": "TECHNOE",
-        "from": "group_0099",
-        "to": "group_0007"
-      },
-      {
-        "symbol": "TIINDIA",
-        "from": "group_0122",
-        "to": "singleton_0999"
-      },
-      {
-        "symbol": "TMPV",
-        "from": "singleton_0902",
-        "to": "group_0133"
-      },
-      {
-        "symbol": "TORNTPOWER",
-        "from": "group_0096",
-        "to": "group_0094"
-      },
-      {
-        "symbol": "TTKPRESTIG",
-        "from": "group_0134",
-        "to": "singleton_1002"
-      },
-      {
-        "symbol": "UFLEX",
-        "from": "group_0144",
-        "to": "singleton_1004"
-      },
-      {
-        "symbol": "UTLSOLAR",
-        "from": "singleton_0823",
+        "symbol": "BONDADA",
+        "from": "singleton_0515",
         "to": "group_0041"
       },
       {
+        "symbol": "CAMS",
+        "from": "singleton_0551",
+        "to": "group_0021"
+      },
+      {
+        "symbol": "FIVESTAR",
+        "from": "singleton_0713",
+        "to": "group_0003"
+      },
+      {
+        "symbol": "ITI",
+        "from": "group_0032",
+        "to": "singleton_0035"
+      },
+      {
+        "symbol": "J&KBANK",
+        "from": "group_0014",
+        "to": "singleton_0036"
+      },
+      {
+        "symbol": "JNPR",
+        "from": "group_0094",
+        "to": "singleton_0038"
+      },
+      {
+        "symbol": "KFINTECH",
+        "from": "singleton_0931",
+        "to": "group_0021"
+      },
+      {
+        "symbol": "RAJRATAN",
+        "from": "singleton_0967",
+        "to": "group_0013"
+      },
+      {
+        "symbol": "SANSTAR",
+        "from": "singleton_0680",
+        "to": "group_0024"
+      },
+      {
+        "symbol": "SPORTKING",
+        "from": "singleton_0901",
+        "to": "group_0022"
+      },
+      {
         "symbol": "UTTAMSUGAR",
-        "from": "singleton_0824",
-        "to": "group_0055"
-      },
-      {
-        "symbol": "VADILALIND",
-        "from": "singleton_0826",
-        "to": "group_0171"
-      },
-      {
-        "symbol": "VARMORA",
-        "from": "group_0129",
-        "to": "singleton_1006"
-      },
-      {
-        "symbol": "VEDL",
-        "from": "singleton_0905",
-        "to": "group_0177"
-      },
-      {
-        "symbol": "VIKRAN",
-        "from": "group_0145",
-        "to": "group_0007"
-      },
-      {
-        "symbol": "VINCOFE",
-        "from": "singleton_0841",
-        "to": "group_0154"
-      },
-      {
-        "symbol": "VINDHYATEL",
-        "from": "singleton_0842",
-        "to": "group_0007"
-      },
-      {
-        "symbol": "VMART",
-        "from": "singleton_0845",
-        "to": "group_0176"
-      },
-      {
-        "symbol": "VOEPL",
-        "from": "group_0012",
-        "to": "group_0027"
-      },
-      {
-        "symbol": "WHIRLPOOL",
-        "from": "group_0134",
-        "to": "singleton_1010"
-      },
-      {
-        "symbol": "WONDERLA",
-        "from": "group_0086",
-        "to": "singleton_1011"
+        "from": "group_0055",
+        "to": "singleton_0058"
       }
     ]
   },
@@ -6859,58 +5859,58 @@
   ],
   "weekly_rs": {
     "group_0003": {
-      "above": 6,
-      "evaluated": 25,
-      "unavailable": 15,
-      "pct": 24.0
+      "above": 10,
+      "evaluated": 36,
+      "unavailable": 5,
+      "pct": 27.77777777777778
     },
     "group_0032": {
-      "above": 4,
+      "above": 2,
       "evaluated": 19,
-      "unavailable": 1,
-      "pct": 21.05263157894737
+      "unavailable": 0,
+      "pct": 10.526315789473685
     },
     "group_0010": {
-      "above": 4,
-      "evaluated": 15,
-      "unavailable": 3,
-      "pct": 26.666666666666668
-    },
-    "group_0027": {
-      "above": 10,
-      "evaluated": 15,
-      "unavailable": 3,
-      "pct": 66.66666666666667
-    },
-    "group_0094": {
-      "above": 6,
-      "evaluated": 12,
-      "unavailable": 5,
-      "pct": 50.0
-    },
-    "group_0028": {
-      "above": 7,
-      "evaluated": 16,
+      "above": 5,
+      "evaluated": 17,
       "unavailable": 1,
-      "pct": 43.75
+      "pct": 29.41176470588235
     },
     "group_0041": {
       "above": 3,
-      "evaluated": 12,
+      "evaluated": 15,
       "unavailable": 3,
-      "pct": 25.0
+      "pct": 20.0
+    },
+    "group_0027": {
+      "above": 7,
+      "evaluated": 17,
+      "unavailable": 1,
+      "pct": 41.1764705882353
+    },
+    "group_0028": {
+      "above": 9,
+      "evaluated": 18,
+      "unavailable": 0,
+      "pct": 50.0
+    },
+    "group_0094": {
+      "above": 8,
+      "evaluated": 15,
+      "unavailable": 0,
+      "pct": 53.333333333333336
     },
     "group_0007": {
-      "above": 2,
+      "above": 1,
       "evaluated": 12,
       "unavailable": 0,
-      "pct": 16.666666666666668
+      "pct": 8.333333333333334
     },
     "group_0049": {
-      "above": 2,
-      "evaluated": 6,
-      "unavailable": 5,
-      "pct": 33.333333333333336
+      "above": 4,
+      "evaluated": 11,
+      "unavailable": 0,
+      "pct": 36.36363636363637
     },
     "group_0004": {
       "above": 4,
@@ -6924,41 +5924,41 @@
       "unavailable": 8,
       "pct": null
     },
-    "group_0026": {
+    "group_0024": {
       "above": 1,
-      "evaluated": 7,
-      "unavailable": 1,
-      "pct": 14.285714285714286
-    },
-    "group_0008": {
-      "above": 5,
       "evaluated": 6,
       "unavailable": 2,
-      "pct": 83.33333333333333
+      "pct": 16.666666666666668
     },
-    "group_0024": {
-      "above": 0,
-      "evaluated": 4,
-      "unavailable": 3,
-      "pct": 0.0
+    "group_0026": {
+      "above": 1,
+      "evaluated": 8,
+      "unavailable": 0,
+      "pct": 12.5
+    },
+    "group_0008": {
+      "above": 6,
+      "evaluated": 8,
+      "unavailable": 0,
+      "pct": 75.0
     },
     "group_0023": {
-      "above": 1,
-      "evaluated": 5,
-      "unavailable": 1,
-      "pct": 20.0
-    },
-    "group_0001": {
-      "above": 4,
+      "above": 2,
       "evaluated": 6,
       "unavailable": 0,
-      "pct": 66.66666666666667
+      "pct": 33.333333333333336
+    },
+    "group_0001": {
+      "above": 2,
+      "evaluated": 6,
+      "unavailable": 0,
+      "pct": 33.333333333333336
     },
     "group_0009": {
-      "above": 3,
+      "above": 1,
       "evaluated": 5,
       "unavailable": 0,
-      "pct": 60.0
+      "pct": 20.0
     },
     "group_0136": {
       "above": 2,
@@ -6967,28 +5967,22 @@
       "pct": 40.0
     },
     "group_0052": {
-      "above": 2,
-      "evaluated": 3,
-      "unavailable": 2,
-      "pct": 66.66666666666667
-    },
-    "group_0043": {
-      "above": 0,
-      "evaluated": 2,
-      "unavailable": 3,
-      "pct": 0.0
-    },
-    "group_0051": {
-      "above": 1,
-      "evaluated": 5,
-      "unavailable": 0,
-      "pct": 20.0
-    },
-    "group_0014": {
       "above": 4,
       "evaluated": 5,
       "unavailable": 0,
       "pct": 80.0
+    },
+    "group_0043": {
+      "above": 2,
+      "evaluated": 5,
+      "unavailable": 0,
+      "pct": 40.0
+    },
+    "group_0051": {
+      "above": 0,
+      "evaluated": 5,
+      "unavailable": 0,
+      "pct": 0.0
     },
     "group_0102": {
       "above": 0,
@@ -6998,21 +5992,27 @@
     },
     "group_0133": {
       "above": 0,
-      "evaluated": 3,
-      "unavailable": 2,
+      "evaluated": 5,
+      "unavailable": 0,
       "pct": 0.0
     },
     "group_0000": {
-      "above": 4,
+      "above": 2,
       "evaluated": 4,
       "unavailable": 0,
-      "pct": 100.0
+      "pct": 50.0
     },
     "group_0005": {
       "above": 2,
-      "evaluated": 3,
-      "unavailable": 1,
-      "pct": 66.66666666666667
+      "evaluated": 4,
+      "unavailable": 0,
+      "pct": 50.0
+    },
+    "group_0014": {
+      "above": 2,
+      "evaluated": 4,
+      "unavailable": 0,
+      "pct": 50.0
     },
     "group_0111": {
       "above": 0,
@@ -7021,16 +6021,16 @@
       "pct": 0.0
     },
     "group_0080": {
-      "above": 0,
-      "evaluated": 3,
-      "unavailable": 1,
-      "pct": 0.0
+      "above": 1,
+      "evaluated": 4,
+      "unavailable": 0,
+      "pct": 25.0
     },
     "group_0093": {
-      "above": 0,
-      "evaluated": 3,
-      "unavailable": 1,
-      "pct": 0.0
+      "above": 1,
+      "evaluated": 4,
+      "unavailable": 0,
+      "pct": 25.0
     },
     "group_0101": {
       "above": 0,
@@ -7039,10 +6039,10 @@
       "pct": 0.0
     },
     "group_0135": {
-      "above": 1,
-      "evaluated": 3,
-      "unavailable": 1,
-      "pct": 33.333333333333336
+      "above": 2,
+      "evaluated": 4,
+      "unavailable": 0,
+      "pct": 50.0
     },
     "group_0030": {
       "above": 0,
@@ -7052,15 +6052,15 @@
     },
     "group_0006": {
       "above": 1,
-      "evaluated": 2,
-      "unavailable": 1,
-      "pct": 50.0
-    },
-    "group_0011": {
-      "above": 1,
       "evaluated": 3,
       "unavailable": 0,
       "pct": 33.333333333333336
+    },
+    "group_0011": {
+      "above": 0,
+      "evaluated": 3,
+      "unavailable": 0,
+      "pct": 0.0
     },
     "group_0015": {
       "above": 2,
@@ -7075,10 +6075,10 @@
       "pct": 100.0
     },
     "group_0035": {
-      "above": 3,
+      "above": 2,
       "evaluated": 3,
       "unavailable": 0,
-      "pct": 100.0
+      "pct": 66.66666666666667
     },
     "group_0037": {
       "above": 1,
@@ -7086,10 +6086,16 @@
       "unavailable": 0,
       "pct": 33.333333333333336
     },
+    "group_0067": {
+      "above": 2,
+      "evaluated": 3,
+      "unavailable": 0,
+      "pct": 66.66666666666667
+    },
     "group_0029": {
       "above": 0,
-      "evaluated": 2,
-      "unavailable": 1,
+      "evaluated": 3,
+      "unavailable": 0,
       "pct": 0.0
     },
     "group_0048": {
@@ -7099,22 +6105,28 @@
       "pct": 0.0
     },
     "group_0127": {
-      "above": 0,
-      "evaluated": 1,
-      "unavailable": 2,
-      "pct": 0.0
-    },
-    "group_0054": {
-      "above": 0,
+      "above": 1,
       "evaluated": 3,
       "unavailable": 0,
-      "pct": 0.0
+      "pct": 33.333333333333336
+    },
+    "group_0056": {
+      "above": 1,
+      "evaluated": 2,
+      "unavailable": 1,
+      "pct": 50.0
     },
     "group_0055": {
       "above": 2,
       "evaluated": 3,
       "unavailable": 0,
       "pct": 66.66666666666667
+    },
+    "group_0054": {
+      "above": 0,
+      "evaluated": 3,
+      "unavailable": 0,
+      "pct": 0.0
     },
     "group_0060": {
       "above": 1,
@@ -7129,22 +6141,22 @@
       "pct": 0.0
     },
     "group_0069": {
-      "above": 2,
+      "above": 3,
       "evaluated": 3,
       "unavailable": 0,
-      "pct": 66.66666666666667
+      "pct": 100.0
     },
     "group_0073": {
-      "above": 2,
+      "above": 1,
       "evaluated": 3,
       "unavailable": 0,
-      "pct": 66.66666666666667
+      "pct": 33.333333333333336
     },
     "group_0084": {
-      "above": 1,
+      "above": 0,
       "evaluated": 1,
       "unavailable": 2,
-      "pct": 100.0
+      "pct": 0.0
     },
     "group_0085": {
       "above": 2,
@@ -7153,10 +6165,10 @@
       "pct": 66.66666666666667
     },
     "group_0087": {
-      "above": 1,
-      "evaluated": 2,
-      "unavailable": 1,
-      "pct": 50.0
+      "above": 2,
+      "evaluated": 3,
+      "unavailable": 0,
+      "pct": 66.66666666666667
     },
     "group_0128": {
       "above": 2,
@@ -7177,15 +6189,15 @@
       "pct": 0.0
     },
     "group_0104": {
-      "above": 0,
-      "evaluated": 2,
-      "unavailable": 1,
-      "pct": 0.0
+      "above": 1,
+      "evaluated": 3,
+      "unavailable": 0,
+      "pct": 33.333333333333336
     },
     "group_0105": {
       "above": 0,
-      "evaluated": 1,
-      "unavailable": 2,
+      "evaluated": 2,
+      "unavailable": 1,
       "pct": 0.0
     },
     "group_0123": {
