@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-01",
+  "generated": "2026-12-01 16:06 IST",
+  "reports": [
+    {
+      "date": "2026-11-30",
+      "source": "20261201_1722.pdf",
+      "themes": [
+        "Premiumization",
+        "Consumer Upgrade",
+        "Spirits Industry Consolidation",
+        "Portfolio Shift to Premium",
+        "India-UK FTA Impact",
+        "State Policy Support"
+      ],
+      "companies": [
+        {
+          "symbol": "UNSP",
+          "name": "United Spirits",
+          "sentiment": "neutral",
+          "nse_code": "UNITDSPR",
+          "res_conf": 0.97,
+          "res_method": "name_exact"
+        },
+        {
+          "symbol": "RDCK",
+          "name": "Radico Khaitan",
+          "sentiment": "bullish",
+          "nse_code": "RADICO",
+          "res_conf": 0.97,
+          "res_method": "name_exact"
+        },
+        {
+          "symbol": "UBBL",
+          "name": "Pernod Ricard India",
+          "sentiment": "neutral",
+          "nse_code": "UBL",
+          "res_conf": 0.857,
+          "res_method": "fuzzy_symbol"
+        },
+        {
+          "symbol": "ABD",
+          "name": "Allied Blenders and Distillers",
+          "sentiment": "bullish",
+          "nse_code": "ABDL",
+          "res_conf": 0.864,
+          "res_method": "fuzzy_name"
+        },
+        {
+          "symbol": "TILAKNAGAR",
+          "name": "Tilaknagar Industries",
+          "sentiment": "bullish",
+          "nse_code": "TI",
+          "res_conf": 0.97,
+          "res_method": "name_exact"
+        }
+      ],
+      "key_points": [
+        "Indian spirits market crossed 1200m cases in FY26 with consumer spending exceeding INR3.7t (~USD45b)",
+        "Top five players hold 50% of spirits market and 75% of prestige and above segment",
+        "EBITDA per bottle nearly doubled for Radico Khaitan and increased 2.6x for Allied Blenders over FY23-26",
+        "Liquor universe achieved revenue/EBITDA/PAT CAGR of 10%/25%/31% in FY23-26, widest EBITDA growth gap among consumer categories",
+        "Indian companies gaining market share as MNCs rationalize lower-end portfolios",
+        "India-UK FTA reduces whisky import duty from 150% to 75% with gradual reduction to 40% over 10 years",
+        "Glass and ENA represent two-thirds of raw material costs; packaging accounts for 66% of packaging costs",
+        "South India contributes 55% of spirits volumes with preference for premium brands"
+      ],
+      "catalysts": [
+        "India-UK FTA duty reduction trajectory and BIO portfolio pricing dynamics",
+        "Premium portfolio launches and brand scaling (ICONiQ White, Rampur, Jaisalmer)",
+        "State policy support for private retail and tax reduction on premium liquor",
+        "EBITDA margin expansion through premiumization and cost absorption",
+        "Market consolidation and share gains by top five players",
+        "Glass and input cost normalization over medium term",
+        "Acquisition integration benefits from Imperial Blue addition"
+      ],
+      "time_horizon": "2Y+",
+      "conviction": "High",
+      "summary": "The Indian spirits industry presents a structural premiumization story with top five players consolidating 50% market share and capturing 75% of the prestige segment. EBITDA growth outpacing revenue 2.5x reflects consumers trading up to premium products rather than increasing consumption volume. Despite near-term headwinds from glass cost inflation, medium-term tailwinds from India-UK FTA, state policy support, and portfolio mix shifts position players with premium portfolios for sustained outperformance through FY29.",
+      "connection_narrative": "India's liquor industry is experiencing a structural shift toward premiumization that reflects broader consumer spending patterns in an aspirational emerging market economy. The government's constructive stance on state policies—evidenced by Karnataka reducing taxes on premium liquor, Andhra Pradesh and Jharkhand shifting to private retail, and the India-UK FTA coming into force—creates a favorable policy backdrop that reduces distribution friction and input costs for premium products. Additionally, with spirits accounting for only 50% of total liquor industry value despite capturing 70% of spending, significant room exists for further category upgrade. The top five players, particularly Indian-owned companies, are positioning themselves to capture this opportunity as global majors like Diageo and Pernod strategically exit the lower-margin popular segment and exit mass-market brands. Radico Khaitan exemplifies this strategy by building luxury portfolios around Rampur and Jaisalmer, posting EBITDA per bottle nearly doubling from INR11 to INR22 over FY23-26, while Allied Blenders capitalized on rapid scaling of ICONiQ White to 11 million cases—one of the fastest ramp-ups in Indian spirits—lifting its prestige segment to 47% of volumes from 36% in just three years. Tilaknagar Industries, through the Imperial Blue acquisition, has become the third-largest prestige player and leverages flagship Mansion House brandy, the second-largest globally, providing a platform for sustained volume and margin growth. The India-UK FTA, while creating temporary customs clearance issues with bulk Scotch imports, ultimately benefits Indian spirits makers with captive distilleries by reducing imported whisky duty from 150% to 75% initially and gradually to 40% over ten years, allowing for competitive pricing of blended portfolios while protecting local production economics. The most critical near-term catalyst to monitor is resolution of the bulk Scotch whisky classification dispute currently holding up import consignments at Indian ports, as delayed clarity could disrupt supply chains and working capital efficiency for companies reliant on imported bulk spirit blending. The principal risk remains adverse state policy changes, particularly excise duty increases or categories favoring local producers—exemplified by Telangana's INR37 billion in delayed payments to liquor companies—which could unexpectedly compress margins despite positive premiumization momentum."
+    },
+    {
+      "date": "2026-11-30",
+      "source": "20261201_1721.pdf",
+      "themes": [
+        "Coal demand from thermal power generation",
+        "India's energy security and coal dependency",
+        "Cost leadership in non-coking coal production",
+        "E-auction premium realization",
+        "Long-term resource visibility and volume growth"
+      ],
+      "companies": [
+        {
+          "symbol": "MCL",
+          "name": "Mahanadi Coalfields Limited",
+          "sentiment": "bullish",
+          "nse_code": "MICEL",
+          "res_conf": 0.75,
+          "res_method": "fuzzy_symbol"
+        },
+        {
+          "symbol": "COAL",
+          "name": "Coal India Limited",
+          "sentiment": "neutral",
+          "nse_code": "COALINDIA",
+          "res_conf": 0.97,
+          "res_method": "name_exact"
+        }
+      ],
+      "key_points": [
+        "MCL is India's largest non-coking coal producer with 21.8% market share and 31% of COAL's production",
+        "Coal-based thermal power contributes 70.2% of generation capacity despite being only 40.1% of installed capacity, underpinning sustained demand",
+        "MCL maintains lowest-cost position (Rs578 adj. EBITDA/tonne vs COAL's Rs499) despite lower coal grade due to opencast mining and surface miner technology",
+        "E-auction volumes expected to rise from 26.5m tonne in FY26 to 37.4m tonne by FY29e with normalized premium of 32.5-35%, driving margin expansion",
+        "Production capacity expected to grow to 387.4m tonne by FY30e supporting 358m tonne production by FY35-36, representing 23% of India's coal output",
+        "9.8bn tonne audited reserves provide multi-decadal visibility (~45 years at current run-rate)",
+        "Strong dividend yield of 8-9% expected to continue with 65% payout ratio"
+      ],
+      "catalysts": [
+        "India's thermal power capacity additions between Sep-27 and Dec-32",
+        "E-auction volume and premium normalization",
+        "Forest clearance approvals for capacity expansion",
+        "Production ramp-up milestones in FY27-29 and FY30-36",
+        "Coal demand reaching 1.5bn+ tonne by FY36"
+      ],
+      "time_horizon": "6-12M",
+      "conviction": "High",
+      "summary": "Mahanadi Coalfields initiates coverage with BUY rating and 12-month target price of Rs165 (5.5x Sep-28e EV/Adj. EBITDA). As India's largest non-coking coal producer with structural cost advantages and multi-decadal resource visibility, MCL is positioned to capture growing thermal power demand with capacity expansion to 387.4m tonne by FY30e. Rising e-auction premiums and volume growth are expected to drive margin expansion alongside robust dividend yield of 8-9%.",
+      "connection_narrative": "India's energy transition remains coal-dependent, with thermal power generation accounting for 70.2% of actual generation despite comprising only 40.1% of installed capacity, creating a structural demand tailwind for the next decade. This policy reality, combined with India's non-coking coal demand projected to exceed 1.5 billion tonnes by FY36, establishes the core macro driver for coal producers. Mahanadi Coalfields benefits uniquely from this demand through its dominant 21.8% market share and production representing 31% of parent Coal India's output, positioning it at the center of India's coal supply growth. The company's competitive moat is reinforced by its geology—thick continuous coal seams at shallow depths in the Talcher and Ib Valley coalfields—which enables extensive mechanized opencast mining through surface miner technology, reducing costs and environmental impact simultaneously. Despite operating coal with lower average grade of G13 versus competitors' G11, MCL achieves the highest adjusted EBITDA per tonne at Rs578 compared to Coal India's Rs499 and SECL's Rs416, demonstrating structural cost leadership. This cost advantage is widening through two distinct catalysts: rising e-auction volumes climbing from 26.5 million tonnes in FY26 to 37.4 million tonnes by FY29e at normalized premiums of 32.5-35%, and capacity expansion supporting production growth from current 210-220 million tonnes toward 358 million tonnes by FY35-36. The company's 9.8 billion tonne audited reserve base provides exceptional multi-decadal visibility, supporting expansion capex rising to Rs40 billion annually by FY29e and forest clearances expanding from 4,490 hectares to 7,703 hectares by FY30e. The most critical near-term catalyst is the normalization of e-auction premiums as volumes scale, which could structurally uplift margins given MCL's 70% fixed cost base. The principal risk remains whether renewable energy's share in India's generation mix could accelerate faster than consensus expects, though current trajectory suggests coal's dominance will persist through the 2030s given the massive thermal power fleet and MCL's unmatched position to supply it."
+    },
+    {
+      "date": "2026-11-30",
+      "source": "20261201_1720.pdf",
+      "themes": [
+        "GST-driven demand recovery",
+        "Scooterisation trend",
+        "Electric two-wheeler adoption",
+        "Premiumisation of motorcycles",
+        "Export growth momentum"
+      ],
+      "companies": [
+        {
+          "symbol": "ATHER",
+          "name": "Ather Energy",
+          "sentiment": "bullish",
+          "nse_code": "ATHERENERG",
+          "res_conf": 0.97,
+          "res_method": "name_exact"
+        },
+        {
+          "symbol": "BAJAJAUT",
+          "name": "Bajaj Auto",
+          "sentiment": "bullish",
+          "nse_code": "BAJAJ-AUTO",
+          "res_conf": 0.97,
+          "res_method": "name_exact"
+        },
+        {
+          "symbol": "EICHERMOT",
+          "name": "Eicher Motors",
+          "sentiment": "bullish",
+          "nse_code": "EICHERMOT",
+          "res_conf": 1.0,
+          "res_method": "exact"
+        },
+        {
+          "symbol": "HEROMOTOCO",
+          "name": "Hero MotoCorp",
+          "sentiment": "neutral",
+          "nse_code": "HEROMOTOCO",
+          "res_conf": 1.0,
+          "res_method": "exact"
+        },
+        {
+          "symbol": "TVSMOTOR",
+          "name": "TVS Motors",
+          "sentiment": "bullish",
+          "nse_code": "TVSMOTOR",
+          "res_conf": 1.0,
+          "res_method": "exact"
+        }
+      ],
+      "key_points": [
+        "GST reduction from 28% to 18% in September 2025 revived 2W industry growth to 19% in 2HFY26 and sustained at 15% in 1HFY27",
+        "Scooter volumes expected to grow at 12% CAGR FY26-30E versus 4% for motorcycles, driven by urbanisation and changing mobility preferences",
+        "E2W penetration reached 11-12% in 2QFY27 with 30.8% expected CAGR through FY30E, one in four scooter buyers now choosing electric",
+        "Premiumisation trend improving ASPs and product mix, with 125cc-plus motorcycles gaining traction over entry-level segments",
+        "2W exports projected to grow at 15.7% CAGR FY26-30E, with Africa and Latin America as key markets; Bajaj Auto leads, TVS gaining share"
+      ],
+      "catalysts": [
+        "GST 2.0 rate reduction impact on affordability and demand",
+        "New EV product launches and capacity expansion",
+        "Pulsar refresh and KTM-Triumph performance",
+        "Premium motorcycle segment penetration",
+        "Export volume acceleration in emerging markets"
+      ],
+      "time_horizon": "2Y+",
+      "conviction": "High",
+      "summary": "India's two-wheeler industry is entering a structural transformation driven by the GST 2.0 rate cut that rescued demand from near-decline, shifting consumer preferences toward scooters and electric vehicles, and rising premiumisation. The sector is projected to grow at 7% CAGR through FY30E reaching 28.5mn units, with electric two-wheelers and premium motorcycles outpacing traditional segments, creating differentiated opportunities for manufacturers with strong portfolios in these segments and export capabilities.",
+      "connection_narrative": "India's two-wheeler industry has undergone a significant structural reset following the GST reduction from 28% to 18% in September 2025, which addressed a critical affordability crisis where vehicle costs had risen 45-50% above pre-COVID levels. This policy intervention was essential because the industry was on the verge of negative growth in the first half of FY26, with affordability constraints weighing heavily on rural consumers. The 19% recovery in 2HFY26 and sustained 15% growth in 1HFY27 demonstrate this stimulus worked, though growth will moderate to mid-single digits as the high base normalizes. Simultaneously, India's two-wheeler penetration at 180-200 units per thousand people remains far below peer nations like Indonesia at 455 and Thailand at 309, indicating substantial headroom, while 50 million new households expected by 2030 and rising income thresholds will support long-term demand. The scooterisation theme reflects rapid urbanisation and changing mobility preferences, particularly rising female participation in personal mobility, with scooters expected to grow at 12% CAGR through FY30E versus just 4% for motorcycles. This structural shift favours manufacturers with strong scooter portfolios like TVS Motor and Ather Energy. The electrification theme is gaining critical momentum as E2W penetration has reached 11-12% in 2QFY27 with nearly one in four scooter buyers now choosing electric vehicles, supported by improving battery costs, expanding product availability, and improving ownership economics; this 30.8% CAGR growth through FY30E represents the fastest-growing segment and will determine competitive positioning. Premiumisation is simultaneously improving industry value growth as consumer preferences shift toward higher-displacement 125cc-plus motorcycles and feature-rich scooters driven by rising disposable incomes, creating opportunities for manufacturers like Eicher Motors to expand ASPs and product mix. India's two-wheeler export opportunity is structurally significant with 15.7% CAGR growth projected through FY30E, primarily to Africa and Latin America, supported by deeper market penetration, expanding distribution networks, and CKD opportunities, with Bajaj Auto leading and TVS gaining share. Ather Energy's 50%+ volume CAGR and margin expansion through BOM cost reduction and operating leverage position it to capitalize on electrification, while Bajaj Auto's narrowing EV share gap with TVS despite domestic motorcycle share erosion, combined with KTM turnaround momentum reaching 40,000+ quarterly volumes, provides underappreciated upside. Eicher Motors benefits from premium motorcycle tailwinds with strong capacity expansion backing sustained growth, while TVS Motor outpaces industry growth across premium motorcycles, scooters, and electric mobility with robust export momentum. Hero MotoCorp's heavy dependence on commuter motorcycles and delayed EV entry constrain its positioning, though strategic investments in Ather Energy and Euler Motors offer long-term diversification. The single most important catalyst to watch is the pace of electric two-wheeler cost reduction and pricing discipline, which will determine whether the structural EV shift sustains profitability or erodes margins through aggressive competition. The key risk is rural consumer sentiment weakness, which could impede the entry-level motorcycle segment and constrain overall volume growth if macroeconomic conditions deteriorate or if GST-led affordability gains prove temporary as inflation resumes."
+    }
+  ]
+}
