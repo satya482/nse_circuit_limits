@@ -1,7 +1,7 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
 # NIFTY 50 ZLEMA25 Trend Scan
 
-*Generated: 2026-11-30 15:42 IST*
+*Generated: 2026-12-01 15:41 IST*
 *Universe source: NSE refresh*
 
 **Requested: 50 · Analysed: 50 · Skipped: 0 · Flat: 0 · Uptrend: 38 · Downtrend: 12**
@@ -10,65 +10,65 @@ Daily ZLEMA25 direction is based on strict day-over-day slope. Age counts consec
 
 **TradingView watchlist** *(sectioned by direction and trend age)*
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###UP 1 DAY,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:JIOFIN,NSE:JSWSTEEL,NSE:TCS,###UP 2 DAYS,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:HINDALCO,###UP 3 DAYS,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:BSE,NSE:GRASIM,NSE:HCLTECH,NSE:INFY,NSE:NTPC,###UP 6-10 DAYS,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:POWERGRID,###UP 11-15 DAYS,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:HDFCBANK,###UP 15 DAYS+,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:APOLLOHOSP,NSE:ASIANPAINT,NSE:AXISBANK,NSE:BAJAJFINSV,NSE:BAJFINANCE,NSE:BEL,NSE:BHARTIARTL,NSE:CIPLA,NSE:EICHERMOT,NSE:ETERNAL,NSE:HDFCLIFE,NSE:HINDUNILVR,NSE:ICICIBANK,NSE:INDIGO,NSE:ITC,NSE:KOTAKBANK,NSE:LT,NSE:M&M,NSE:MARUTI,NSE:MAXHEALTH,NSE:NESTLEIND,NSE:RELIANCE,NSE:SBILIFE,NSE:SBIN,NSE:SUNPHARMA,NSE:TRENT,NSE:ULTRACEMCO,###DOWN 1 DAY,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:BAJAJ-AUTO,NSE:DRREDDY,NSE:TATACONSUM,NSE:TECHM,###DOWN 2 DAYS,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:ADANIPORTS,NSE:SHRIRAMFIN,###DOWN 3 DAYS,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:ADANIENT,###DOWN 6-10 DAYS,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:COALINDIA,NSE:ONGC,NSE:TATASTEEL,NSE:TITAN,###DOWN 11-15 DAYS,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:TMPV
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###UP 1 DAY,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:COALINDIA,NSE:TATACONSUM,NSE:TCS,NSE:TMPV,###UP 2 DAYS,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:JSWSTEEL,###UP 4-5 DAYS,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:BSE,NSE:GRASIM,NSE:HCLTECH,NSE:INFY,NSE:NTPC,###UP 6-10 DAYS,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:POWERGRID,###UP 11-15 DAYS,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:HDFCBANK,###UP 15 DAYS+,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:APOLLOHOSP,NSE:ASIANPAINT,NSE:AXISBANK,NSE:BAJFINANCE,NSE:BEL,NSE:BHARTIARTL,NSE:CIPLA,NSE:EICHERMOT,NSE:ETERNAL,NSE:HDFCLIFE,NSE:HINDUNILVR,NSE:ICICIBANK,NSE:INDIGO,NSE:ITC,NSE:KOTAKBANK,NSE:LT,NSE:M&M,NSE:MARUTI,NSE:MAXHEALTH,NSE:NESTLEIND,NSE:RELIANCE,NSE:SBILIFE,NSE:SBIN,NSE:SUNPHARMA,NSE:TRENT,NSE:ULTRACEMCO,###DOWN 1 DAY,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:BAJAJ-AUTO,NSE:BAJAJFINSV,NSE:HINDALCO,NSE:JIOFIN,###DOWN 2 DAYS,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:DRREDDY,NSE:TECHM,###DOWN 3 DAYS,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:ADANIPORTS,NSE:SHRIRAMFIN,###DOWN 4-5 DAYS,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:ADANIENT,###DOWN 6-10 DAYS,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:ONGC,NSE:TATASTEEL,NSE:TITAN
 ```
 
 ### ZLEMA25 Uptrend Start and Age
 
 | Symbol | ZL Age | ZL Chg% | Label | Day Chg | Close | Squeeze | Circuit |
 |--------|-------:|--------:|-------|--------:|------:|:-------:|:-------:|
-| [JIOFIN](https://in.tradingview.com/chart/?symbol=NSE:JIOFIN)<br><sub>↘249Cr · 260Cr · ↑CMF18d</sub> | 1d | +0.88% |  | +0.88% | 224.55 | — | 20%  |
-| [JSWSTEEL](https://in.tradingview.com/chart/?symbol=NSE:JSWSTEEL)<br><sub>→345Cr · 1097Cr · ↑CMF23d</sub> | 1d | +0.85% |  | +0.85% | 1332.40 | — | 20%  |
+| [COALINDIA](https://in.tradingview.com/chart/?symbol=NSE:COALINDIA)<br><sub>↗469Cr · 395Cr · ↑CMF1d</sub> | 1d | +0.73% | Coal mining, power sector fuel supply, domestic industrial demand | +0.73% | 393.80 | — | 20%  |
+| [TATACONSUM](https://in.tradingview.com/chart/?symbol=NSE:TATACONSUM)<br><sub>↗190Cr · 160Cr · ↑CMF26d</sub> | 1d | +1.91% | Tea beverages, packaged food, coffee, spices, global consumer markets | +1.91% | 1133.40 | — | 20%  |
 | [TCS](https://in.tradingview.com/chart/?symbol=NSE:TCS)<br><sub>→773Cr · 1817Cr · ↓CMF8d</sub> | 1d | +3.53% |  | +3.53% | 2460.00 | — | 20%  |
-| [HINDALCO](https://in.tradingview.com/chart/?symbol=NSE:HINDALCO)<br><sub>↗841Cr · 739Cr · ↑CMF23d</sub> | 2d | +1.29% |  | +0.47% | 927.30 | — | 20%  |
-| [BSE](https://in.tradingview.com/chart/?symbol=NSE:BSE)<br><sub>→1600Cr · 1201Cr · ↑CMF30d</sub> | 3d | +7.87% |  | +2.73% | 4052.60 | — | 20%  |
-| [GRASIM](https://in.tradingview.com/chart/?symbol=NSE:GRASIM)<br><sub>→279Cr · 520Cr · ↑CMF18d</sub> | 3d | +5.33% |  | +3.67% | 3239.00 | — | 20%  |
-| [HCLTECH](https://in.tradingview.com/chart/?symbol=NSE:HCLTECH)<br><sub>→503Cr · 931Cr · ↓CMF8d</sub> | 3d | +5.17% |  | +0.75% | 1434.80 | — | 20%  |
-| [INFY](https://in.tradingview.com/chart/?symbol=NSE:INFY)<br><sub>→1286Cr · 2444Cr · ↑CMF30d</sub> | 3d | +7.34% |  | +2.88% | 1184.40 | — | 20%  |
-| [NTPC](https://in.tradingview.com/chart/?symbol=NSE:NTPC)<br><sub>→322Cr · 860Cr · ↑CMF19d</sub> | 3d | +6.31% |  | +4.88% | 335.35 | ✓ | 20%  |
-| [POWERGRID](https://in.tradingview.com/chart/?symbol=NSE:POWERGRID)<br><sub>→303Cr · 743Cr · ↑CMF16d</sub> | 7d | +8.43% |  | +4.31% | 279.75 | — | 20%  |
+| [TMPV](https://in.tradingview.com/chart/?symbol=NSE:TMPV)<br><sub>→343Cr · 786Cr · ↓CMF11d</sub> | 1d | +3.45% | Passenger cars and utility vehicles manufacturing India | +3.45% | 269.85 | — | 20%  |
+| [JSWSTEEL](https://in.tradingview.com/chart/?symbol=NSE:JSWSTEEL)<br><sub>→349Cr · 257Cr · ↑CMF24d · DEL88%(T-1)</sub> | 2d | +0.92% | Integrated steel manufacturer, mining to specialty products, India | +0.08% | 1333.40 | ✓ | 20%  |
+| [BSE](https://in.tradingview.com/chart/?symbol=NSE:BSE)<br><sub>→1681Cr · 1901Cr · ↑CMF30d</sub> | 4d | +8.60% | Stock exchange platform equity derivatives debt mutual funds | +0.68% | 4080.00 | — | 20%  |
+| [GRASIM](https://in.tradingview.com/chart/?symbol=NSE:GRASIM)<br><sub>→236Cr · 125Cr · ↑CMF19d</sub> | 4d | +2.55% | Viscose fiber, caustic soda, chlor-alkali chemicals producer | -2.64% | 3153.60 | — | 20%  |
+| [HCLTECH](https://in.tradingview.com/chart/?symbol=NSE:HCLTECH)<br><sub>↗507Cr · 344Cr · ↓CMF9d</sub> | 4d | +5.08% | IT services, digital transformation, cloud infrastructure for enterprises | -0.08% | 1433.60 | — | 20%  |
+| [INFY](https://in.tradingview.com/chart/?symbol=NSE:INFY)<br><sub>↗1320Cr · 1125Cr · ↑CMF30d</sub> | 4d | +6.64% | IT services, digital transformation, enterprise clients worldwide | -0.65% | 1176.70 | — | 20%  |
+| [NTPC](https://in.tradingview.com/chart/?symbol=NSE:NTPC)<br><sub>→341Cr · 431Cr · ↑CMF20d</sub> | 4d | +3.77% | Thermal coal power generation electricity distribution utilities | -2.39% | 327.35 | ✓ | 20%  |
+| [POWERGRID](https://in.tradingview.com/chart/?symbol=NSE:POWERGRID)<br><sub>→350Cr · 695Cr · ↑CMF17d</sub> | 8d | +5.25% | High-voltage electricity transmission and distribution infrastructure | -2.93% | 271.55 | — | 20%  |
 | [HDFCBANK](https://in.tradingview.com/chart/?symbol=NSE:HDFCBANK)<br><sub>→3406Cr · 4549Cr · ↑CMF14d</sub> | 15d | +17.26% |  | -3.33% | 817.80 | — | 20%  |
 | [BAJFINANCE](https://in.tradingview.com/chart/?symbol=NSE:BAJFINANCE)<br><sub>→1003Cr · 1054Cr · ↑CMF14d</sub> | 16d | +16.65% |  | -2.36% | 1095.50 | — | 20%  |
 | [RELIANCE](https://in.tradingview.com/chart/?symbol=NSE:RELIANCE)<br><sub>↘2022Cr · 2080Cr · ↑CMF15d</sub> | 16d | +15.98% |  | -1.92% | 1351.00 | — | 20%  |
-| [HDFCLIFE](https://in.tradingview.com/chart/?symbol=NSE:HDFCLIFE)<br><sub>→194Cr · 244Cr · ↑CMF30d</sub> | 17d | +14.09% |  | +1.89% | 599.55 | — | 20%  |
-| [AXISBANK](https://in.tradingview.com/chart/?symbol=NSE:AXISBANK)<br><sub>↗1242Cr · 1534Cr · ↑CMF30d</sub> | 18d | +15.24% |  | +0.79% | 1391.00 | — | 20%  |
-| [BAJAJFINSV](https://in.tradingview.com/chart/?symbol=NSE:BAJAJFINSV)<br><sub>→190Cr · 379Cr · ↑CMF28d</sub> | 18d | +12.34% |  | +1.90% | 1884.10 | — | 20%  |
-| [NESTLEIND](https://in.tradingview.com/chart/?symbol=NSE:NESTLEIND)<br><sub>↘185Cr · 343Cr · ↑CMF20d</sub> | 18d | +11.70% |  | +0.52% | 1323.80 | — | 20%  |
-| [SBILIFE](https://in.tradingview.com/chart/?symbol=NSE:SBILIFE)<br><sub>↘161Cr · 367Cr · ↑CMF30d</sub> | 18d | +14.02% |  | +1.67% | 1887.00 | — | 20%  |
+| [HDFCLIFE](https://in.tradingview.com/chart/?symbol=NSE:HDFCLIFE)<br><sub>→189Cr · 153Cr · ↑CMF30d</sub> | 18d | +12.70% | Life insurance products for individuals and groups | -1.22% | 592.25 | — | 20%  |
 | [SBIN](https://in.tradingview.com/chart/?symbol=NSE:SBIN)<br><sub>↗2477Cr · 1690Cr · ↑CMF18d</sub> | 18d | +18.38% |  | -2.79% | 1132.65 | — | 20%  |
-| [BEL](https://in.tradingview.com/chart/?symbol=NSE:BEL)<br><sub>→424Cr · 1309Cr · ↑CMF27d</sub> | 19d | +11.02% |  | -0.19% | 410.65 | — | 20%  |
+| [AXISBANK](https://in.tradingview.com/chart/?symbol=NSE:AXISBANK)<br><sub>↗1291Cr · 920Cr · ↑CMF30d</sub> | 19d | +16.85% | Private bank retail corporate wholesale lending deposits | +1.39% | 1410.40 | — | 20%  |
 | [LT](https://in.tradingview.com/chart/?symbol=NSE:LT)<br><sub>↘813Cr · 516Cr · ↑CMF17d</sub> | 19d | +11.86% |  | -2.59% | 4099.90 | — | 20%  |
-| [M&M](https://in.tradingview.com/chart/?symbol=NSE:M&M)<br><sub>↘882Cr · 1041Cr · ↑CMF17d</sub> | 19d | +23.23% |  | +1.45% | 3500.00 | — | 20%  |
-| [ASIANPAINT](https://in.tradingview.com/chart/?symbol=NSE:ASIANPAINT)<br><sub>→269Cr · 854Cr · ↓CMF0d</sub> | 20d | +10.60% |  | +0.53% | 2546.10 | — | 20%  |
-| [INDIGO](https://in.tradingview.com/chart/?symbol=NSE:INDIGO)<br><sub>↘471Cr · 725Cr · ↑CMF14d</sub> | 20d | +20.73% |  | -0.27% | 5644.10 | — | 20%  |
-| [ITC](https://in.tradingview.com/chart/?symbol=NSE:ITC)<br><sub>→702Cr · 740Cr · ↑CMF23d</sub> | 21d | +19.67% |  | +1.92% | 310.55 | — | 20%  |
-| [MAXHEALTH](https://in.tradingview.com/chart/?symbol=NSE:MAXHEALTH)<br><sub>↗496Cr · 458Cr · ↑CMF15d</sub> | 21d | +24.60% | Tertiary quaternary hospital network Delhi NCR North India | -1.01% | 1060.50 | — | 20%  |
-| [SUNPHARMA](https://in.tradingview.com/chart/?symbol=NSE:SUNPHARMA)<br><sub>↘407Cr · 936Cr · ↓CMF11d</sub> | 21d | +12.09% |  | +3.69% | 1970.00 | — | 20%  |
-| [APOLLOHOSP](https://in.tradingview.com/chart/?symbol=NSE:APOLLOHOSP)<br><sub>→544Cr · 821Cr · ↑CMF30d</sub> | 22d | +16.72% |  | -0.37% | 9094.00 | — | 20%  |
-| [HINDUNILVR](https://in.tradingview.com/chart/?symbol=NSE:HINDUNILVR)<br><sub>↗482Cr · 739Cr · ↑CMF23d</sub> | 22d | +19.30% |  | +2.31% | 2166.20 | — | 20%  |
-| [TRENT](https://in.tradingview.com/chart/?symbol=NSE:TRENT)<br><sub>↘262Cr · 427Cr · ↑CMF30d</sub> | 22d | +17.32% |  | +1.10% | 3309.00 | — | 20%  |
-| [EICHERMOT](https://in.tradingview.com/chart/?symbol=NSE:EICHERMOT)<br><sub>↗638Cr · 1140Cr · ↑CMF21d</sub> | 23d | +13.67% |  | +0.83% | 8070.00 | — | 20%  |
-| [MARUTI](https://in.tradingview.com/chart/?symbol=NSE:MARUTI)<br><sub>↗1090Cr · 783Cr · ↑CMF21d</sub> | 23d | +23.71% |  | +0.84% | 13880.00 | — | 20%  |
-| [CIPLA](https://in.tradingview.com/chart/?symbol=NSE:CIPLA)<br><sub>↗252Cr · 575Cr · ↑CMF19d</sub> | 24d | +9.78% |  | +1.07% | 1455.30 | — | 20%  |
-| [ETERNAL](https://in.tradingview.com/chart/?symbol=NSE:ETERNAL)<br><sub>→843Cr · 1218Cr · ↑CMF20d</sub> | 24d | +20.56% |  | +5.18% | 381.80 | — | 20%  |
-| [KOTAKBANK](https://in.tradingview.com/chart/?symbol=NSE:KOTAKBANK)<br><sub>→838Cr · 891Cr · ↑CMF19d</sub> | 25d | +19.62% |  | +2.63% | 513.15 | — | 20%  |
+| [NESTLEIND](https://in.tradingview.com/chart/?symbol=NSE:NESTLEIND)<br><sub>→194Cr · 228Cr · ↑CMF21d</sub> | 19d | +9.91% | FMCG foods beverages packaged consumer staples manufacturer distributor | -1.60% | 1302.60 | — | 20%  |
+| [SBILIFE](https://in.tradingview.com/chart/?symbol=NSE:SBILIFE)<br><sub>→177Cr · 258Cr · ↑CMF30d</sub> | 19d | +13.90% | Life insurance products for retail and corporate customers | -0.11% | 1885.00 | — | 20%  |
+| [BEL](https://in.tradingview.com/chart/?symbol=NSE:BEL)<br><sub>→459Cr · 573Cr · ↑CMF28d</sub> | 20d | +13.42% | Defence electronics manufacturing for military applications | +2.17% | 419.55 | — | 20%  |
+| [M&M](https://in.tradingview.com/chart/?symbol=NSE:M&M)<br><sub>↘910Cr · 1152Cr · ↑CMF18d</sub> | 20d | +20.48% | Tractors, SUVs, commercial vehicles, farm equipment manufacturing | -2.23% | 3422.00 | — | 20%  |
+| [ASIANPAINT](https://in.tradingview.com/chart/?symbol=NSE:ASIANPAINT)<br><sub>→273Cr · 156Cr · ↓CMF1d · DEL80%(T-1)</sub> | 21d | +12.35% | Paint manufacturer decorative industrial coatings home décor | +1.58% | 2586.40 | — | 20%  |
+| [INDIGO](https://in.tradingview.com/chart/?symbol=NSE:INDIGO)<br><sub>↘450Cr · 281Cr · ↑CMF15d</sub> | 21d | +20.73% | Low-cost airline serving domestic and international passengers | -0.00% | 5644.00 | — | 20%  |
+| [HINDUNILVR](https://in.tradingview.com/chart/?symbol=NSE:HINDUNILVR)<br><sub>↗482Cr · 739Cr · ↑CMF23d</sub> | 22d | +19.30% | Consumer goods home care beauty personal care foods | +2.31% | 2166.20 | — | 20%  |
+| [ITC](https://in.tradingview.com/chart/?symbol=NSE:ITC)<br><sub>→714Cr · 422Cr · ↑CMF24d</sub> | 22d | +18.79% | Cigarettes, hotels, agribusiness, packaging, FMCG conglomerate | -0.74% | 308.25 | — | 20%  |
+| [MAXHEALTH](https://in.tradingview.com/chart/?symbol=NSE:MAXHEALTH)<br><sub>↗426Cr · 270Cr · ↑CMF16d</sub> | 22d | +21.58% | Tertiary quaternary hospitals North India Delhi NCR | -2.42% | 1034.80 | — | 20%  |
+| [SUNPHARMA](https://in.tradingview.com/chart/?symbol=NSE:SUNPHARMA)<br><sub>↘402Cr · 453Cr · ↓CMF12d</sub> | 22d | +8.87% | Specialty generics, APIs, chronic acute therapies globally | -2.87% | 1913.40 | — | 20%  |
+| [APOLLOHOSP](https://in.tradingview.com/chart/?symbol=NSE:APOLLOHOSP)<br><sub>→530Cr · 353Cr · ↑CMF30d · DEL80%(T-1)</sub> | 23d | +16.92% | Private hospital chain, diagnostic centers, pharmacy services | +0.18% | 9110.00 | — | 20%  |
+| [TRENT](https://in.tradingview.com/chart/?symbol=NSE:TRENT)<br><sub>→271Cr · 272Cr · ↑CMF30d</sub> | 23d | +17.88% | Apparel footwear accessories retail consumer lifestyle | +0.48% | 3325.00 | — | 20%  |
+| [EICHERMOT](https://in.tradingview.com/chart/?symbol=NSE:EICHERMOT)<br><sub>↗670Cr · 734Cr · ↑CMF22d</sub> | 24d | +13.67% | Mid-size motorcycles, commercial vehicles, automotive | +0.00% | 8070.00 | — | 20%  |
+| [MARUTI](https://in.tradingview.com/chart/?symbol=NSE:MARUTI)<br><sub>↗1087Cr · 851Cr · ↑CMF22d</sub> | 24d | +21.21% | Passenger car manufacturer, India domestic and export markets | -2.02% | 13600.00 | — | 20%  |
+| [CIPLA](https://in.tradingview.com/chart/?symbol=NSE:CIPLA)<br><sub>↗255Cr · 177Cr · ↑CMF20d</sub> | 25d | +9.80% | Affordable generic drugs, respiratory, global markets | +0.02% | 1455.60 | — | 20%  |
+| [ETERNAL](https://in.tradingview.com/chart/?symbol=NSE:ETERNAL)<br><sub>→852Cr · 793Cr · ↑CMF21d</sub> | 25d | +17.97% | Food delivery and quick commerce platform connecting consumers restaurants | -2.15% | 373.60 | — | 20%  |
+| [KOTAKBANK](https://in.tradingview.com/chart/?symbol=NSE:KOTAKBANK)<br><sub>→838Cr · 891Cr · ↑CMF19d</sub> | 25d | +19.62% | Retail banking, corporate banking, investment, stock broking, finance | +2.63% | 513.15 | — | 20%  |
 | [BHARTIARTL](https://in.tradingview.com/chart/?symbol=NSE:BHARTIARTL)<br><sub>↘1411Cr · 1213Cr · ↑CMF25d</sub> | 27d | +18.61% |  | -1.54% | 2128.50 | — | 20%  |
 | [ICICIBANK](https://in.tradingview.com/chart/?symbol=NSE:ICICIBANK)<br><sub>→2728Cr · 3527Cr · ↑CMF20d</sub> | 27d | +18.44% | Retail corporate SME banking loans deposits investments | -3.32% | 1585.50 | — | 20%  |
-| [ULTRACEMCO](https://in.tradingview.com/chart/?symbol=NSE:ULTRACEMCO)<br><sub>→310Cr · 407Cr · ↑CMF20d</sub> | 27d | +20.35% |  | +1.90% | 12817.00 | — | 20%  |
+| [ULTRACEMCO](https://in.tradingview.com/chart/?symbol=NSE:ULTRACEMCO)<br><sub>→306Cr · 218Cr · ↑CMF21d</sub> | 28d | +18.37% | Grey cement, RMC, white cement manufacturing for construction | -1.65% | 12606.00 | — | 20%  |
 
 #### Uptrend TradingView Watchlists by Age
 
-**1 DAY** (3)
+**1 DAY** (4)
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:JIOFIN,NSE:JSWSTEEL,NSE:TCS
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:COALINDIA,NSE:TATACONSUM,NSE:TCS,NSE:TMPV
 ```
 
 **2 DAYS** (1)
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:HINDALCO
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:JSWSTEEL
 ```
 
-**3 DAYS** (5)
+**4-5 DAYS** (5)
 ```
 ###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:BSE,NSE:GRASIM,NSE:HCLTECH,NSE:INFY,NSE:NTPC
 ```
@@ -83,9 +83,9 @@ Daily ZLEMA25 direction is based on strict day-over-day slope. Age counts consec
 ###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:HDFCBANK
 ```
 
-**15 DAYS+** (27)
+**15 DAYS+** (26)
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:APOLLOHOSP,NSE:ASIANPAINT,NSE:AXISBANK,NSE:BAJAJFINSV,NSE:BAJFINANCE,NSE:BEL,NSE:BHARTIARTL,NSE:CIPLA,NSE:EICHERMOT,NSE:ETERNAL,NSE:HDFCLIFE,NSE:HINDUNILVR,NSE:ICICIBANK,NSE:INDIGO,NSE:ITC,NSE:KOTAKBANK,NSE:LT,NSE:M&M,NSE:MARUTI,NSE:MAXHEALTH,NSE:NESTLEIND,NSE:RELIANCE,NSE:SBILIFE,NSE:SBIN,NSE:SUNPHARMA,NSE:TRENT,NSE:ULTRACEMCO
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:APOLLOHOSP,NSE:ASIANPAINT,NSE:AXISBANK,NSE:BAJFINANCE,NSE:BEL,NSE:BHARTIARTL,NSE:CIPLA,NSE:EICHERMOT,NSE:ETERNAL,NSE:HDFCLIFE,NSE:HINDUNILVR,NSE:ICICIBANK,NSE:INDIGO,NSE:ITC,NSE:KOTAKBANK,NSE:LT,NSE:M&M,NSE:MARUTI,NSE:MAXHEALTH,NSE:NESTLEIND,NSE:RELIANCE,NSE:SBILIFE,NSE:SBIN,NSE:SUNPHARMA,NSE:TRENT,NSE:ULTRACEMCO
 ```
 
 ### ZLEMA25 Downtrend Start and Age
@@ -93,43 +93,43 @@ Daily ZLEMA25 direction is based on strict day-over-day slope. Age counts consec
 | Symbol | ZL Age | ZL Chg% | Label | Day Chg | Close | Squeeze | Circuit |
 |--------|-------:|--------:|-------|--------:|------:|:-------:|:-------:|
 | [BAJAJ-AUTO](https://in.tradingview.com/chart/?symbol=NSE:BAJAJ-AUTO)<br><sub>↘311Cr · 241Cr · ↑CMF2d</sub> | 1d | -1.85% |  | -1.85% | 9483.00 | — | 20%  |
-| [DRREDDY](https://in.tradingview.com/chart/?symbol=NSE:DRREDDY)<br><sub>↘167Cr · 390Cr · ↓CMF0d</sub> | 1d | -1.07% | Generics, APIs, biosimilars for global emerging markets | -1.07% | 1366.90 | ✓ | 20%  |
-| [TATACONSUM](https://in.tradingview.com/chart/?symbol=NSE:TATACONSUM)<br><sub>→178Cr · 602Cr · ↑CMF25d</sub> | 1d | -3.71% | Tea, coffee, salt brands for Indian households and global markets | -3.71% | 1112.20 | — | 20%  |
-| [TECHM](https://in.tradingview.com/chart/?symbol=NSE:TECHM)<br><sub>→219Cr · 479Cr · ↓CMF6d</sub> | 1d | -47.60% |  | -47.60% | 950.50 | — | 20%  |
-| [ADANIPORTS](https://in.tradingview.com/chart/?symbol=NSE:ADANIPORTS)<br><sub>→469Cr · 997Cr · ↓CMF0d · DEL81%(T-1)</sub> | 2d | -3.00% |  | -1.38% | 1854.00 | ✓ | 20%  |
-| [SHRIRAMFIN](https://in.tradingview.com/chart/?symbol=NSE:SHRIRAMFIN)<br><sub>↗761Cr · 1173Cr · ↑CMF18d</sub> | 2d | -2.33% |  | +1.72% | 939.40 | — | 20%  |
-| [ADANIENT](https://in.tradingview.com/chart/?symbol=NSE:ADANIENT)<br><sub>↗411Cr · 1096Cr · ↓CMF0d · DEL57%(T-1)</sub> | 3d | -1.45% |  | -0.05% | 2639.10 | ✓ | 20%  |
-| [TATASTEEL](https://in.tradingview.com/chart/?symbol=NSE:TATASTEEL)<br><sub>↗712Cr · 634Cr · ↓CMF1d</sub> | 7d | -8.68% |  | +1.10% | 165.75 | — | 20%  |
-| [TITAN](https://in.tradingview.com/chart/?symbol=NSE:TITAN)<br><sub>→511Cr · 690Cr · ↑CMF17d</sub> | 7d | -3.93% |  | +0.85% | 4715.00 | — | 20%  |
-| [ONGC](https://in.tradingview.com/chart/?symbol=NSE:ONGC)<br><sub>↘246Cr · 449Cr · ↓CMF0d</sub> | 8d | -1.58% |  | -0.41% | 223.40 | ✓ | 20%  |
-| [COALINDIA](https://in.tradingview.com/chart/?symbol=NSE:COALINDIA)<br><sub>→444Cr · 840Cr · ↑CMF0d</sub> | 9d | -3.11% |  | +0.54% | 390.95 | — | 20%  |
-| [TMPV](https://in.tradingview.com/chart/?symbol=NSE:TMPV)<br><sub>→305Cr · 327Cr · ↓CMF10d</sub> | 11d | -9.24% |  | +1.10% | 260.85 | — | 20%  |
+| [BAJAJFINSV](https://in.tradingview.com/chart/?symbol=NSE:BAJAJFINSV)<br><sub>→193Cr · 153Cr · ↑CMF29d</sub> | 1d | -2.39% | Finance holding: lending, insurance, asset management | -2.39% | 1839.10 | — | 20%  |
+| [HINDALCO](https://in.tradingview.com/chart/?symbol=NSE:HINDALCO)<br><sub>↗848Cr · 1033Cr · ↑CMF24d</sub> | 1d | -1.83% | Aluminium copper producer integrated metals manufacturing | -1.83% | 910.30 | — | 20%  |
+| [JIOFIN](https://in.tradingview.com/chart/?symbol=NSE:JIOFIN)<br><sub>↘250Cr · 201Cr · ↑CMF19d</sub> | 1d | -0.53% | Digital lending platform for retail customers | -0.53% | 223.36 | — | 20%  |
+| [DRREDDY](https://in.tradingview.com/chart/?symbol=NSE:DRREDDY)<br><sub>→207Cr · 561Cr · ↓CMF1d</sub> | 2d | -0.25% | Generic drugs, APIs, biosimilars for global markets | +0.83% | 1378.30 | ✓ | 20%  |
+| [TECHM](https://in.tradingview.com/chart/?symbol=NSE:TECHM)<br><sub>↗257Cr · 559Cr · ↓CMF7d</sub> | 2d | -49.04% | IT services, digital transformation, enterprise consulting, global | -2.74% | 924.45 | — | 20%  |
+| [ADANIPORTS](https://in.tradingview.com/chart/?symbol=NSE:ADANIPORTS)<br><sub>→522Cr · 863Cr · ↓CMF1d · DEL83%(T-1)</sub> | 3d | -2.29% | Port operations and logistics across Indian coastline | +0.73% | 1867.60 | ✓ | 20%  |
+| [SHRIRAMFIN](https://in.tradingview.com/chart/?symbol=NSE:SHRIRAMFIN)<br><sub>↗762Cr · 752Cr · ↑CMF19d</sub> | 3d | -4.29% | Commercial vehicle loans, rural retail financing, underbanked markets | -2.00% | 920.60 | — | 20%  |
+| [ADANIENT](https://in.tradingview.com/chart/?symbol=NSE:ADANIENT)<br><sub>↗453Cr · 700Cr · ↓CMF1d · DEL74%(T-1)</sub> | 4d | -2.24% | Infrastructure conglomerate mining ports airports roads data centres | -0.80% | 2618.00 | ✓ | 20%  |
+| [TATASTEEL](https://in.tradingview.com/chart/?symbol=NSE:TATASTEEL)<br><sub>↗738Cr · 591Cr · ↓CMF2d</sub> | 8d | -10.18% | Steel manufacturing mining iron ore coal processing distribution | -1.65% | 163.02 | — | 20%  |
+| [TITAN](https://in.tradingview.com/chart/?symbol=NSE:TITAN)<br><sub>→536Cr · 551Cr · ↑CMF18d</sub> | 8d | -4.03% | Jewelry watches eyewear retail luxury lifestyle goods | -0.11% | 4710.00 | — | 20%  |
+| [ONGC](https://in.tradingview.com/chart/?symbol=NSE:ONGC)<br><sub>↘258Cr · 323Cr · ↓CMF1d</sub> | 9d | -1.68% | Crude oil natural gas extraction production domestic upstream | -0.10% | 223.18 | ✓ | 20%  |
 
 #### Downtrend TradingView Watchlists by Age
 
 **1 DAY** (4)
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:BAJAJ-AUTO,NSE:DRREDDY,NSE:TATACONSUM,NSE:TECHM
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:BAJAJ-AUTO,NSE:BAJAJFINSV,NSE:HINDALCO,NSE:JIOFIN
 ```
 
 **2 DAYS** (2)
 ```
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:DRREDDY,NSE:TECHM
+```
+
+**3 DAYS** (2)
+```
 ###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:ADANIPORTS,NSE:SHRIRAMFIN
 ```
 
-**3 DAYS** (1)
+**4-5 DAYS** (1)
 ```
 ###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:ADANIENT
 ```
 
-**6-10 DAYS** (4)
+**6-10 DAYS** (3)
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:COALINDIA,NSE:ONGC,NSE:TATASTEEL,NSE:TITAN
-```
-
-**11-15 DAYS** (1)
-```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:TMPV
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:ONGC,NSE:TATASTEEL,NSE:TITAN
 ```
 ---
 
