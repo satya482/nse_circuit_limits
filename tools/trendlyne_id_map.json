@@ -2751,7 +2751,7 @@
     "id": "883",
     "slug": "mrf-ltd"
   },
-  "UMIYA-MRO": {
+  "MROTEK": {
     "id": "884",
     "slug": "mro-tek-networks-ltd"
   },
@@ -4670,10 +4670,6 @@
   "WHIRLPOOL": {
     "id": "1521",
     "slug": "whirlpool-of-india-ltd"
-  },
-  "WILLAMAGOR": {
-    "id": "1522",
-    "slug": "williamson-magor-company-ltd"
   },
   "WINDMACHIN": {
     "id": "1523",
@@ -7535,10 +7531,6 @@
     "id": "2812",
     "slug": "transglobe-foods-ltd"
   },
-  "PIONAGR": {
-    "id": "2814",
-    "slug": "pioneer-agro-extracts-ltd"
-  },
   "VIRATCRA": {
     "id": "2816",
     "slug": "virat-crane-industries-ltd"
@@ -8365,7 +8357,7 @@
   },
   "SHUKRAMED": {
     "id": "3059",
-    "slug": "shukra-meditech-ltd"
+    "slug": "shukra-medtech-ltd"
   },
   "ALUFLUOR": {
     "id": "3060",
@@ -10907,10 +10899,6 @@
     "id": "3872",
     "slug": "sahyadri-industries-ltd"
   },
-  "HARYNACAP": {
-    "id": "3873",
-    "slug": "haryana-capfin-ltd"
-  },
   "PARLESOFT": {
     "id": "3878",
     "slug": "parle-industries-ltd"
@@ -11503,6 +11491,10 @@
     "id": "4092",
     "slug": "aryaman-capital-markets-ltd"
   },
+  "POWERGYM": {
+    "id": "4093",
+    "slug": "hanman-fit-ltd"
+  },
   "VGCL": {
     "id": "4094",
     "slug": "vibrant-global-capital-ltd"
@@ -11526,10 +11518,6 @@
   "M3GLOBAL": {
     "id": "4101",
     "slug": "niyogin-fintech-ltd"
-  },
-  "ASIACAP": {
-    "id": "4102",
-    "slug": "asia-capital-ltd"
   },
   "AKASHDEEP": {
     "id": "4103",
@@ -11638,6 +11626,10 @@
   "VINCOFE": {
     "id": "4137",
     "slug": "vintage-coffee-and-beverages-ltd"
+  },
+  "RAFL": {
+    "id": "4138",
+    "slug": "raghuvansh-agrofarms-ltd"
   },
   "COSYN": {
     "id": "4139",
@@ -12406,6 +12398,10 @@
   "ZSWASTSA": {
     "id": "4410",
     "slug": "e-e-enterprises-ltd"
+  },
+  "ZGAEKWAR": {
+    "id": "4415",
+    "slug": "gaekwar-mills-ltd"
   },
   "VIKSHEN": {
     "id": "4429",
@@ -13431,6 +13427,10 @@
     "id": "82445",
     "slug": "frontline-financial-services-ltd"
   },
+  "DUGAR": {
+    "id": "82448",
+    "slug": "axentra-corp-ltd"
+  },
   "TELESYS": {
     "id": "82455",
     "slug": "groarc-industries-india-ltd"
@@ -13454,10 +13454,6 @@
   "KENVI": {
     "id": "82482",
     "slug": "kenvi-jewels-ltd"
-  },
-  "MS": {
-    "id": "82499",
-    "slug": "swadha-nature-ltd"
   },
   "WAGEND": {
     "id": "82503",
@@ -13723,7 +13719,7 @@
     "id": "82955",
     "slug": "mukat-pipes-ltd"
   },
-  "LAL": {
+  "MONTEIL": {
     "id": "82961",
     "slug": "lorenzini-apparels-ltd"
   },
@@ -14474,10 +14470,6 @@
   "MASKINVEST": {
     "id": "87829",
     "slug": "mask-investments-ltd"
-  },
-  "KKVAPOW": {
-    "id": "87830",
-    "slug": "kkv-agro-powers-ltd"
   },
   "HECPROJECT": {
     "id": "87831",
@@ -16023,6 +16015,10 @@
     "id": "644312",
     "slug": "naapbooks-ltd"
   },
+  "13240199": {
+    "id": "644313",
+    "slug": "platinumone-business-services-ltd"
+  },
   "VIJAYA": {
     "id": "644314",
     "slug": "vijaya-diagnostic-centre-ltd"
@@ -16279,6 +16275,10 @@
     "id": "772150",
     "slug": "timescan-logistics-india-ltd"
   },
+  "12541676": {
+    "id": "772927",
+    "slug": "fabino-enterprises-ltd"
+  },
   "17080258": {
     "id": "790311",
     "slug": "alkosign-ltd"
@@ -16510,10 +16510,6 @@
   "PRECISION": {
     "id": "941098",
     "slug": "precision-metaliks-ltd"
-  },
-  "17090178": {
-    "id": "942098",
-    "slug": "sailani-tours-n-travels-ltd"
   },
   "15070573": {
     "id": "943494",
@@ -20285,7 +20281,7 @@
   },
   "17080272": {
     "id": "3212713",
-    "slug": "icodex-publishing-solutions-ltd"
+    "slug": "icodex-ltd"
   },
   "MRIL": {
     "id": "3212714",
@@ -22399,9 +22395,29 @@
     "id": "3723925",
     "slug": "crystal-crop-protection-ltd"
   },
+  "WATRANA": {
+    "id": "3723926",
+    "slug": "watrana-rentals-ltd"
+  },
+  "MAHACOAL": {
+    "id": "3725853",
+    "slug": "mahanadi-coalfields-ltd"
+  },
   "JKSHAH": {
     "id": "3726552",
     "slug": "j-k-shah-commerce-education-ltd"
+  },
+  "HEGRAPHITE": {
+    "id": "3734884",
+    "slug": "heg-ltd"
+  },
+  "890243": {
+    "id": "3734885",
+    "slug": "indrayani-biotech-ltd-partly-paidup"
+  },
+  "890244": {
+    "id": "3734886",
+    "slug": "fratelli-vineyards-ltd-partly-paidup"
   },
   "CONTINENTAL-WAREHOUSING-IPO": {
     "id": "53220",
@@ -22895,14 +22911,6 @@
     "id": "3660633",
     "slug": "uti-master-growth-1993-ds"
   },
-  "WATRANA": {
-    "id": "3723926",
-    "slug": "watrana-rentals-ltd"
-  },
-  "MAHACOAL": {
-    "id": "3725853",
-    "slug": "mahanadi-coalfields-ltd"
-  },
   "SHREESIDHI": {
     "id": "3729102",
     "slug": "shree-siddhivinayak-greentech-industries-ltd"
@@ -22919,13 +22927,25 @@
     "id": "3732616",
     "slug": "monomark-engineering-india-ltd"
   },
-  "14610181": {
+  "MATANGI": {
     "id": "3732617",
     "slug": "matangi-rubber-ltd"
   },
   "AJPACK": {
     "id": "3732618",
     "slug": "a-j-packaging-ltd"
+  },
+  "SWARA": {
+    "id": "3736197",
+    "slug": "swara-baby-products-ltd"
+  },
+  "11120254": {
+    "id": "3736664",
+    "slug": "vishwas-refoils-consumer-ltd"
+  },
+  "12542166": {
+    "id": "3738512",
+    "slug": "encube-ethicals-ltd"
   },
   "NIFTY": {
     "id": "1887",
