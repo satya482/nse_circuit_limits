@@ -27,7 +27,7 @@
 | Symbol | Company | Consec | Price vs ZL | ZL Weeks | ZL Chg% | Day Chg | Close | Sqz | Circuit |
 |--------|---------|-------:|:-----------:|---------:|--------:|--------:|------:|:---:|:-------:|
 | [MTARTECH](https://in.tradingview.com/chart/?symbol=NSE:MTARTECH)<br><sub>↑CMF0d</sub> | Precision components for defense aerospace nuclear energy | 1w | TOUCH | 1w | +21.5% | +20.00% | 7047.50 | — | 20%  |
-| [GUJALKALI](https://in.tradingview.com/chart/?symbol=NSE:GUJALKALI)<br><sub>↓CMF18d · DEL60%(T-1)</sub> | Chlor-alkali chemicals caustic soda chlorine industrial manufacturing | 1w | TOUCH | 1w | +6.8% | +7.68% | 611.70 | — | 20%  |
+| [GUJALKALI](https://in.tradingview.com/chart/?symbol=NSE:GUJALKALI)<br><sub>↓CMF18d</sub> | Chlor-alkali chemicals caustic soda chlorine industrial manufacturing | 1w | TOUCH | 1w | +6.8% | +7.68% | 611.70 | — | 20%  |
 | [NAUKRI](https://in.tradingview.com/chart/?symbol=NSE:NAUKRI)<br><sub>↓CMF1d</sub> | Job boards, real estate, matrimony classifieds platform | 1w | TOUCH | 1w | +1.4% | +0.73% | 1220.00 | — | 20%  |
 | [ONESOURCE](https://in.tradingview.com/chart/?symbol=NSE:ONESOURCE)<br><sub>↓CMF5d</sub> | Specialty pharma CDMO injectables biologics manufacturing services | 1w | TOUCH | 1w | +1.1% | +1.77% | 1554.70 | 10w | 20%  |
 | [SUVEN](https://in.tradingview.com/chart/?symbol=NSE:SUVEN)<br><sub>↑CMF0d</sub> | CNS disorder drugs, clinical stage, neuropsychiatric patients | 1w | TOUCH | 1w | +14.7% | +7.39% | 303.05 | — | 20%  |
@@ -55,7 +55,7 @@
 | [YUKEN](https://in.tradingview.com/chart/?symbol=NSE:YUKEN)<br><sub>↓CMF4d</sub> | Hydraulic pumps and controls for industrial machinery | 1w | TOUCH | 1w | +7.1% | +0.99% | 1096.90 | — | 20%  |
 | [KRYSTAL](https://in.tradingview.com/chart/?symbol=NSE:KRYSTAL)<br><sub>↓CMF30d</sub> |  | 1w | TOUCH | 1w | +8.1% | -0.05% | 615.65 | 17w | 20%  |
 | [ULTRAMAR](https://in.tradingview.com/chart/?symbol=NSE:ULTRAMAR)<br><sub>↑CMF3d</sub> | Inorganic pigments, surfactants manufacturer for coatings, plastics | 1w | TOUCH | 1w | +1.8% | +0.51% | 397.00 | 5w | 20%  |
-| [AFCONS](https://in.tradingview.com/chart/?symbol=NSE:AFCONS)<br><sub>↑CMF0d · DEL73%(T-1)</sub> | EPC contractor for offshore oil pipelines and industrial projects | 1w | ABOVE | 1w | +12.2% | +13.56% | 245.26 | — | 20%  |
+| [AFCONS](https://in.tradingview.com/chart/?symbol=NSE:AFCONS)<br><sub>↑CMF0d</sub> | EPC contractor for offshore oil pipelines and industrial projects | 1w | ABOVE | 1w | +12.2% | +13.56% | 245.26 | — | 20%  |
 | [TATAINVEST](https://in.tradingview.com/chart/?symbol=NSE:TATAINVEST)<br><sub>↓CMF0d</sub> | Investment holding company equity shares debt instruments NBFC | 1w | ABOVE | 1w | +12.1% | +9.30% | 649.65 | — | 20%  |
 | [LUPIN](https://in.tradingview.com/chart/?symbol=NSE:LUPIN)<br><sub>↑CMF1d</sub> | Generic and branded drugs, APIs, biotechnology products globally | 1w | ABOVE | 1w | +6.8% | +1.96% | 2152.30 | — | 20%  |
 | [SCHAEFFLER](https://in.tradingview.com/chart/?symbol=NSE:SCHAEFFLER)<br><sub>↑CMF0d</sub> | Precision bearings and drivetrain components for automotive | 1w | ABOVE | 1w | +6.2% | +6.23% | 3887.10 | — | 20%  |
@@ -67,7 +67,7 @@
 | [AMBER](https://in.tradingview.com/chart/?symbol=NSE:AMBER)<br><sub>↑CMF12d</sub> | AC manufacturing, OEM/ODM services, Indian consumer durables | 1w | ABOVE | 1w | +0.6% | -0.05% | 6806.50 | — | 20%  |
 | [GODFRYPHLP](https://in.tradingview.com/chart/?symbol=NSE:GODFRYPHLP)<br><sub>↑CMF1d</sub> | Cigarettes and tobacco products for Indian consumers | 1w | ABOVE | 1w | +4.2% | -2.95% | 1873.00 | — | 20%  |
 | [INDIGOPNTS](https://in.tradingview.com/chart/?symbol=NSE:INDIGOPNTS)<br><sub>↑CMF1d</sub> | Decorative paints manufacturer for residential and commercial construction | 1w | ABOVE | 1w | +6.4% | +5.98% | 1042.65 | — | 20%  |
-| [COLPAL](https://in.tradingview.com/chart/?symbol=NSE:COLPAL)<br><sub>↑CMF16d · DEL75%(T-1)</sub> | Toothpaste, oral care, mouthwash, personal hygiene products FMCG | 1w | ABOVE | 1w | +1.8% | -0.95% | 1802.00 | — | 20%  |
+| [COLPAL](https://in.tradingview.com/chart/?symbol=NSE:COLPAL)<br><sub>↑CMF16d</sub> | Toothpaste, oral care, mouthwash, personal hygiene products FMCG | 1w | ABOVE | 1w | +1.8% | -0.95% | 1802.00 | — | 20%  |
 | [PGIL](https://in.tradingview.com/chart/?symbol=NSE:PGIL)<br><sub>↑CMF24d</sub> | Apparel manufacturing and export, global fashion brands | 1w | ABOVE | 1w | +5.7% | -0.24% | 1522.20 | — | 20%  |
 | [AVANTEL](https://in.tradingview.com/chart/?symbol=NSE:AVANTEL)<br><sub>↑CMF14d</sub> | Defense wireless, satellite comm, radar systems, aerospace | 1w | ABOVE | 1w | +3.5% | +5.20% | 157.94 | 2w | 20%  |
 | [VADILALIND](https://in.tradingview.com/chart/?symbol=NSE:VADILALIND)<br><sub>↑CMF1d</sub> | Frozen ice cream and processed foods manufacturer India | 1w | ABOVE | 1w | +13.6% | +5.67% | 7879.50 | 4w | 20%  |
@@ -82,7 +82,7 @@
 | [SAMHI](https://in.tradingview.com/chart/?symbol=NSE:SAMHI)<br><sub>↓CMF8d</sub> | Branded hotel ownership asset management Marriott IHG Hyatt | 1w | ABOVE | 1w | +1.7% | -0.28% | 159.13 | — | 20%  |
 | [GODREJIND](https://in.tradingview.com/chart/?symbol=NSE:GODREJIND)<br><sub>↑CMF13d</sub> | Oleochemicals, real estate, agriculture, chemicals manufacturer | 1w | ABOVE | 1w | +3.8% | +0.76% | 1087.40 | — | 20%  |
 | [ELECON](https://in.tradingview.com/chart/?symbol=NSE:ELECON)<br><sub>↑CMF8d</sub> | Industrial gears, material handling systems, power transmission equipment manufacturer | 1w | ABOVE | 1w | +3.2% | +0.32% | 455.10 | 4w | 20%  |
-| [MANINFRA](https://in.tradingview.com/chart/?symbol=NSE:MANINFRA)<br><sub>↑CMF0d · DEL63%(T-1)</sub> | EPC contractor ports residential commercial industrial roads | 1w | ABOVE | 1w | +3.3% | +3.08% | 114.70 | — | 20%  |
+| [MANINFRA](https://in.tradingview.com/chart/?symbol=NSE:MANINFRA)<br><sub>↑CMF0d</sub> | EPC contractor ports residential commercial industrial roads | 1w | ABOVE | 1w | +3.3% | +3.08% | 114.70 | — | 20%  |
 | [JSWHL](https://in.tradingview.com/chart/?symbol=NSE:JSWHL)<br><sub>↑CMF1d</sub> | Investment holding company financing JSW Group subsidiaries operations | 1w | ABOVE | 1w | +7.3% | +0.85% | 11365.00 | 8w | 20%  |
 | [VGUARD](https://in.tradingview.com/chart/?symbol=NSE:VGUARD)<br><sub>↑CMF1d</sub> | Stabilizers, surge protectors, home appliances for Indian households | 1w | ABOVE | 1w | +3.3% | +0.76% | 305.95 | — | 20%  |
 | [CIEINDIA](https://in.tradingview.com/chart/?symbol=NSE:CIEINDIA)<br><sub>↑CMF13d</sub> | Automotive parts supplier, engine and chassis components, OEMs | 1w | ABOVE | 1w | +4.1% | -1.02% | 388.55 | — | 20%  |
@@ -114,7 +114,7 @@
 | [SUDARCOLOR](https://in.tradingview.com/chart/?symbol=NSE:SUDARCOLOR)<br><sub>↓CMF23d</sub> |  | 1w | ABOVE | 1w | +4.9% | +0.01% | 377.95 | 17w | 20%  |
 | [VHL](https://in.tradingview.com/chart/?symbol=NSE:VHL)<br><sub>↓CMF18d</sub> | NBFC lending and investment portfolio management Vardhman Group | 1w | ABOVE | 1w | +3.9% | -1.27% | 3631.10 | 19w | 20%  |
 | [SYRMA](https://in.tradingview.com/chart/?symbol=NSE:SYRMA)<br><sub>↑CMF1d</sub> | Electronics manufacturing, design, assembly, testing services | 1w | BELOW | 1w | +7.6% | +0.32% | 1616.00 | — | -%  |
-| [WELCORP](https://in.tradingview.com/chart/?symbol=NSE:WELCORP)<br><sub>↓CMF20d · DEL66%(T-1)</sub> | Large-diameter pipes, steel products, infrastructure sector | 1w | BELOW | 1w | +2.6% | +1.81% | 2361.80 | — | 20%  |
+| [WELCORP](https://in.tradingview.com/chart/?symbol=NSE:WELCORP)<br><sub>↓CMF20d</sub> | Large-diameter pipes, steel products, infrastructure sector | 1w | BELOW | 1w | +2.6% | +1.81% | 2361.80 | — | 20%  |
 | [SKYGOLD](https://in.tradingview.com/chart/?symbol=NSE:SKYGOLD)<br><sub>↓CMF7d</sub> | Gold jewelry manufacturer serving retail jewelers B2B | 1w | BELOW | 1w | +10.5% | +6.21% | 926.60 | — | 20%  |
 | [HAPPYFORGE](https://in.tradingview.com/chart/?symbol=NSE:HAPPYFORGE)<br><sub>↓CMF11d</sub> | Heavy forged components supplier to automotive OEMs | 1w | BELOW | 1w | +8.1% | +3.39% | 1940.00 | — | 10% 🟩 |
 | [KISSHT](https://in.tradingview.com/chart/?symbol=NSE:KISSHT)<br><sub>↓CMF30d</sub> | Digital lending platform for mass-market consumption and small business | 1w | BELOW | 1w | +2.9% | +2.74% | 342.65 | 6w | 20%  |
