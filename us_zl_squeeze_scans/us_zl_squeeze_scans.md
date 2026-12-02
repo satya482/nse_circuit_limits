@@ -1,6 +1,6 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
-# US ZL Squeeze Scan — 2026-12-01
-*Generated 2026-12-01 16:04 IST*
+# US ZL Squeeze Scan — 2026-12-02
+*Generated 2026-12-02 15:56 IST*
 
 ### Scan definition
 | Filter | Value |
@@ -18,39 +18,25 @@
 
 ---
 
-**29 stocks: ZLEMA25 Rising + Squeeze ON**
+**15 stocks: ZLEMA25 Rising + Squeeze ON**
 
 | Symbol | Close | Day Chg | Rel Vol | Sqz Days | ZL Days | ZL Chg% | RS_EMA9 | RS_EMA21 | Weekly-RS_EMA9 |
 |--------|------:|--------:|--------:|---------:|--------:|--------:|:-------:|:--------:|:--------------:|
-| [OLLI](https://www.tradingview.com/chart/?symbol=OLLI) | 95.26 | +3.12% | 1.5x | 3d | 0d | +3.1% | ✓ | ✓ | ✓ |
-| [FIGS](https://www.tradingview.com/chart/?symbol=FIGS) | 22.72 | +0.58% | 1.5x | 8d | 1d | +8.8% | ✓ | ✓ | ✓ |
-| [BLMN](https://www.tradingview.com/chart/?symbol=BLMN) | 11.67 | +7.46% | 1.6x | 5d | 1d | +12.9% | ✓ | ✓ | ✓ |
-| [M](https://www.tradingview.com/chart/?symbol=M) | 24.71 | +1.19% | 2.6x | 16d | 3d | +7.3% | ✓ | ✓ | ✓ |
-| [PHVS](https://www.tradingview.com/chart/?symbol=PHVS) | 34.77 | +1.02% | 3.6x | 6d | 3d | +7.7% | ✓ | ✓ | ✓ |
-| [FELE](https://www.tradingview.com/chart/?symbol=FELE) | 100.13 | +0.89% | 1.6x | 28d | 4d | +4.9% | ✓ | ✓ | ✓ |
-| [NAVN](https://www.tradingview.com/chart/?symbol=NAVN) | 28.93 | +2.59% | 1.5x | 13d | 4d | +19.6% | ✓ | ✓ | ✓ |
-| [DPC](https://www.tradingview.com/chart/?symbol=DPC) | 35.50 | +1.60% | 1.7x | 5d | 4d | +15.5% | ✓ | ✓ | ✓ |
-| [RGNX](https://www.tradingview.com/chart/?symbol=RGNX) | 8.08 | +1.13% | 1.8x | 4d | 4d | +12.8% | ✓ | ✓ | ✓ |
-| [OSW](https://www.tradingview.com/chart/?symbol=OSW) | 32.02 | +2.14% | 1.7x | 3d | 4d | +6.2% | ✓ | ✓ | ✓ |
-| [CAE](https://www.tradingview.com/chart/?symbol=CAE) | 28.10 | +0.54% | 1.5x | 2d | 4d | +5.2% | ✓ | ✓ | ✓ |
-| [VSTS](https://www.tradingview.com/chart/?symbol=VSTS) | 14.61 | -2.79% | 2.3x | 1d | 4d | +6.8% | ✓ | ✓ | ✓ |
-| [VOR](https://www.tradingview.com/chart/?symbol=VOR) | 21.34 | +0.61% | 2.3x | 29d | 5d | +15.2% | ✓ | ✓ | ✓ |
-| [AIP](https://www.tradingview.com/chart/?symbol=AIP) | 19.17 | +6.92% | 2.8x | 2d | 0d | +6.9% | ✓ | ✓ | — |
-| [CSTL](https://www.tradingview.com/chart/?symbol=CSTL) | 34.83 | +5.93% | 2.7x | 1d | 0d | +5.9% | ✓ | ✓ | — |
-| [PLAB](https://www.tradingview.com/chart/?symbol=PLAB) | 26.85 | +0.37% | 1.5x | 1d | 1d | +7.3% | ✓ | ✓ | — |
-| [CTRI](https://www.tradingview.com/chart/?symbol=CTRI) | 21.76 | -3.29% | 7.8x | 5d | 2d | +4.3% | — | ✓ | ✓ |
-| [REYN](https://www.tradingview.com/chart/?symbol=REYN) | 25.04 | -3.43% | 1.5x | 4d | 3d | +2.6% | — | ✓ | ✓ |
-| [CSWC](https://www.tradingview.com/chart/?symbol=CSWC) | 23.40 | -1.14% | 2.0x | 4d | 3d | +1.9% | — | ✓ | ✓ |
-| [FRT](https://www.tradingview.com/chart/?symbol=FRT) | 112.72 | -1.55% | 1.6x | 2d | 3d | +2.0% | — | ✓ | ✓ |
-| [OCTV](https://www.tradingview.com/chart/?symbol=OCTV) | 21.85 | -1.18% | 4.8x | 13d | 4d | +8.0% | — | ✓ | ✓ |
-| [CXM](https://www.tradingview.com/chart/?symbol=CXM) | 6.72 | -3.17% | 1.6x | 9d | 4d | +2.6% | — | ✓ | ✓ |
-| [AOS](https://www.tradingview.com/chart/?symbol=AOS) | 65.77 | -2.42% | 1.6x | 5d | 4d | +4.0% | — | ✓ | ✓ |
-| [STAG](https://www.tradingview.com/chart/?symbol=STAG) | 37.29 | -1.04% | 1.6x | 5d | 4d | +3.6% | — | ✓ | ✓ |
-| [PVH](https://www.tradingview.com/chart/?symbol=PVH) | 96.27 | -2.51% | 1.6x | 2d | 4d | +6.8% | — | ✓ | ✓ |
-| [CRUS](https://www.tradingview.com/chart/?symbol=CRUS) | 116.62 | -3.92% | 1.6x | 1d | 4d | +5.4% | — | ✓ | ✓ |
-| [UE](https://www.tradingview.com/chart/?symbol=UE) | 20.78 | -1.52% | 2.3x | 1d | 4d | +1.3% | — | ✓ | ✓ |
-| [AMBQ](https://www.tradingview.com/chart/?symbol=AMBQ) | 43.78 | +9.83% | 2.2x | 1d | 0d | +9.8% | ✓ | — | — |
-| [MAN](https://www.tradingview.com/chart/?symbol=MAN) | 46.55 | -2.04% | 1.8x | 9d | 4d | +5.9% | — | ✓ | — |
+| [BLBD](https://www.tradingview.com/chart/?symbol=BLBD) | 58.21 | +4.26% | 2.1x | 9d | 0d | +4.3% | ✓ | ✓ | ✓ |
+| [ALMR](https://www.tradingview.com/chart/?symbol=ALMR) | 30.47 | +7.55% | 2.0x | 4d | 0d | +7.5% | ✓ | ✓ | ✓ |
+| [OGS](https://www.tradingview.com/chart/?symbol=OGS) | 84.30 | +3.37% | 1.7x | 2d | 0d | +3.4% | ✓ | ✓ | ✓ |
+| [MWH](https://www.tradingview.com/chart/?symbol=MWH) | 28.19 | +2.14% | 2.6x | 5d | 2d | +9.1% | ✓ | ✓ | ✓ |
+| [XHR](https://www.tradingview.com/chart/?symbol=XHR) | 22.29 | +2.29% | 1.8x | 1d | 2d | +2.9% | ✓ | ✓ | ✓ |
+| [AMPL](https://www.tradingview.com/chart/?symbol=AMPL) | 19.41 | +10.91% | 2.2x | 11d | 3d | +14.3% | ✓ | ✓ | ✓ |
+| [TAC](https://www.tradingview.com/chart/?symbol=TAC) | 13.66 | +2.94% | 1.6x | 6d | 3d | +7.2% | ✓ | ✓ | ✓ |
+| [M](https://www.tradingview.com/chart/?symbol=M) | 24.78 | +0.28% | 1.8x | 17d | 4d | +7.6% | ✓ | ✓ | ✓ |
+| [BRCB](https://www.tradingview.com/chart/?symbol=BRCB) | 11.99 | +11.22% | 1.8x | 9d | 4d | +26.5% | ✓ | ✓ | ✓ |
+| [PVH](https://www.tradingview.com/chart/?symbol=PVH) | 97.29 | +1.06% | 1.8x | 3d | 5d | +7.9% | ✓ | ✓ | ✓ |
+| [PHR](https://www.tradingview.com/chart/?symbol=PHR) | 12.38 | +0.73% | 1.7x | 3d | 0d | +0.7% | — | ✓ | ✓ |
+| [CSTL](https://www.tradingview.com/chart/?symbol=CSTL) | 34.88 | +0.14% | 2.3x | 2d | 1d | +6.1% | ✓ | ✓ | — |
+| [REF](https://www.tradingview.com/chart/?symbol=REF) | 19.28 | -5.58% | 2.1x | 1d | 4d | +5.9% | — | ✓ | ✓ |
+| [GFF](https://www.tradingview.com/chart/?symbol=GFF) | 107.72 | +1.40% | 1.5x | 7d | 5d | +5.2% | — | ✓ | ✓ |
+| [VFC](https://www.tradingview.com/chart/?symbol=VFC) | 20.68 | -0.58% | 1.5x | 1d | 5d | +7.2% | — | ✓ | ✓ |
 ---
 
 *⚠️ Disclaimer: I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.*
