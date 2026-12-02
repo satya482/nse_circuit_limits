@@ -62,7 +62,7 @@
 | [AVANTEL](https://in.tradingview.com/chart/?symbol=NSE:AVANTEL)<br><sub>↑CMF15d</sub> | Defense wireless, satellite comm, radar systems, aerospace | 1w | ABOVE | 1w | +3.9% | +0.37% | 158.52 | 2w | 20%  |
 | [TARIL](https://in.tradingview.com/chart/?symbol=NSE:TARIL)<br><sub>↓CMF17d</sub> | Power transformers, distribution, furnace, electrical equipment manufacturer | 1w | ABOVE | 1w | +2.9% | +0.08% | 299.95 | 5w | 20%  |
 | [VADILALIND](https://in.tradingview.com/chart/?symbol=NSE:VADILALIND)<br><sub>↑CMF2d</sub> | Frozen ice cream and processed foods manufacturer India | 1w | ABOVE | 1w | +13.2% | -0.39% | 7849.00 | 4w | 20%  |
-| [ARFIN](https://in.tradingview.com/chart/?symbol=NSE:ARFIN)<br><sub>↑CMF9d</sub> | Aluminium ferroalloys manufacturing trading steel auto sector | 1w | ABOVE | 1w | +9.1% | +4.33% | 101.24 | 19w | 20%  |
+| [ARFIN](https://in.tradingview.com/chart/?symbol=NSE:ARFIN)<br><sub>↑CMF9d · DEL53%</sub> | Aluminium ferroalloys manufacturing trading steel auto sector | 1w | ABOVE | 1w | +9.1% | +4.33% | 101.24 | 19w | 20%  |
 | [JAYKAY](https://in.tradingview.com/chart/?symbol=NSE:JAYKAY)<br><sub>↓CMF21d</sub> | Additive manufacturing and 3D printing services for industrial prototyping | 1w | ABOVE | 1w | +10.7% | +6.69% | 197.49 | — | 10% 🟨 |
 | [GICRE](https://in.tradingview.com/chart/?symbol=NSE:GICRE)<br><sub>↑CMF4d</sub> | Domestic and global reinsurance risk underwriting services | 1w | ABOVE | 1w | +0.8% | -1.60% | 338.30 | — | 20%  |
 | [BERGEPAINT](https://in.tradingview.com/chart/?symbol=NSE:BERGEPAINT)<br><sub>↓CMF5d</sub> | Decorative and industrial paints manufacturer for construction homeowners | 1w | ABOVE | 1w | +2.4% | +1.27% | 478.20 | — | 20%  |
@@ -112,7 +112,7 @@
 | [RBA](https://in.tradingview.com/chart/?symbol=NSE:RBA)<br><sub>↓CMF1d</sub> | Burger King franchisee, QSR operator, India Indonesia markets | 1w | BELOW | 1w | +3.1% | +2.21% | 91.07 | — | 20% 🟦 |
 | [NRBBEARING](https://in.tradingview.com/chart/?symbol=NSE:NRBBEARING)<br><sub>↓CMF30d</sub> | Needle roller bearings manufacturer for automotive industrial applications | 1w | BELOW | 1w | +7.8% | -2.32% | 470.85 | — | 20%  |
 | [MSTCLTD](https://in.tradingview.com/chart/?symbol=NSE:MSTCLTD)<br><sub>↑CMF13d</sub> | Metal scrap export and e-commerce trading for industries | 1w | BELOW | 1w | +2.3% | +0.14% | 673.15 | — | 20% 🟦 |
-| [FEDDERSHOL](https://in.tradingview.com/chart/?symbol=NSE:FEDDERSHOL)<br><sub>↓CMF30d</sub> | Investment holding, finance consultancy, project manufacturing operations | 1w | BELOW | 1w | +1.7% | +0.90% | 54.81 | — | 20%  |
+| [FEDDERSHOL](https://in.tradingview.com/chart/?symbol=NSE:FEDDERSHOL)<br><sub>↓CMF30d · DEL47%</sub> | Investment holding, finance consultancy, project manufacturing operations | 1w | BELOW | 1w | +1.7% | +0.90% | 54.81 | — | 20%  |
 | [63MOONS](https://in.tradingview.com/chart/?symbol=NSE:63MOONS)<br><sub>↓CMF7d</sub> | Financial tech software for banks and trading platforms | 1w | BELOW | 1w | +3.0% | +2.27% | 885.05 | 2w | 20%  |
 | [VARROC](https://in.tradingview.com/chart/?symbol=NSE:VARROC)<br><sub>↓CMF10d</sub> | Two-wheeler three-wheeler automotive electrical lighting components | 1w | BELOW | 1w | +4.3% | +1.06% | 816.70 | — | 20%  |
 | [PANAMAPET](https://in.tradingview.com/chart/?symbol=NSE:PANAMAPET)<br><sub>↓CMF20d</sub> | Specialty petroleum derivatives for pharma cosmetics rubber textiles | 1w | BELOW | 1w | +5.7% | +2.66% | 463.85 | 8w | 20%  |

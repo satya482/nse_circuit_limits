@@ -25,7 +25,7 @@
 
 | Symbol | Name | Close | 1D% | RS-High | Above% | RS | ZL | ZL-days | ZL+% | Sqz | ATR% | Early | Liq |
 |--------|------|------:|----:|--------:|-------:|:--:|:--:|--------:|-----:|:---:|-----:|------:|-----|
-| [KANOHAR](https://in.tradingview.com/chart/?symbol=NSE:KANOHAR) [20%]<br><sub>↓CMF20d · DEL32%(T-1)</sub> | Transformer manufacturer for power transmission railways renewable energy | 1062.00 | +3.42% | 1046.95 | +1.44% | 🔄 | ↑1d | 1d | +3.4% | ● | 4.3% | 89 | ↘107Cr · 309Cr |
+| [KANOHAR](https://in.tradingview.com/chart/?symbol=NSE:KANOHAR) [20%]<br><sub>↓CMF20d</sub> | Transformer manufacturer for power transmission railways renewable energy | 1062.00 | +3.42% | 1046.95 | +1.44% | 🔄 | ↑1d | 1d | +3.4% | ● | 4.3% | 89 | ↘107Cr · 309Cr |
 | [KIRLOSENG](https://in.tradingview.com/chart/?symbol=NSE:KIRLOSENG) [20%]<br><sub>↓CMF26d</sub> | Diesel engines gensets pumps industrial power generation | 1784.20 | +4.59% | 1751.80 | +1.85% | 🔄 | ↑10d | 10d | +7.4% | ● | 3.9% | 80 | ↘53Cr · 130Cr |
 | [TECHNOE](https://in.tradingview.com/chart/?symbol=NSE:TECHNOE) [20%]<br><sub>↑CMF0d</sub> | Power infrastructure EPC contractor for generation and transmission | 978.70 | +8.37% | 912.50 | +7.25% | 🔄 | ↑1d | 1d | +8.4% | — | 3.9% | 49 | ↗141Cr · 1336Cr |
 | [AEQUS](https://in.tradingview.com/chart/?symbol=NSE:AEQUS) [20%]<br><sub>↑CMF2d</sub> | Aerospace precision components, defense, civil aviation OEMs | 236.66 | +5.17% | 228.10 | +3.75% | 🔄 | ↑1d | 1d | +5.2% | — | 4.3% | 49 | ↗74Cr · 123Cr |
