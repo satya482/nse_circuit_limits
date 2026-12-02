@@ -1,6 +1,6 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
-## RS Leadership — 2026-12-01
-*Generated 2026-12-01 15:48 IST*
+## RS Leadership — 2026-12-02
+*Generated 2026-12-02 15:48 IST*
 
 ### Scan definition
 | Filter | Value |
@@ -18,44 +18,38 @@
 
 ---
 
-**27 signals — RS leadership combined cross today**
+**21 signals — RS leadership combined cross today**
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:HEGAM,NSE:POLICYBZR,NSE:DABUR,NSE:TATACHEM,NSE:RAYMOND,NSE:SCHAEFFLER,NSE:TATAINVEST,NSE:HAPPYFORGE,NSE:KALYANKJIL,NSE:POWERINDIA,NSE:DATAPATTNS,NSE:AEGISVOPAK,NSE:RKFORGE,NSE:SWIGGY,NSE:GESHIP,NSE:BBOX,NSE:CMPDI,NSE:NAUKRI,NSE:SHYAMMETL,NSE:QPOWER,NSE:PPLPHARMA,NSE:GRAPHITE,NSE:CLEANMAX,NSE:GVT&D,NSE:UNIMECH,NSE:ITI,NSE:JWL
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:WELSPUNLIV,NSE:PGIL,NSE:ABDL,NSE:TRENT,NSE:OBEROIRLTY,NSE:NAVINFLUOR,NSE:PINELABS,NSE:VAML,NSE:CUMMINSIND,NSE:TECHNOE,NSE:E2E,NSE:IIFLCAPS,NSE:ACUTAAS,NSE:NEOGEN,NSE:KIRLOSENG,NSE:THELEELA,NSE:TITAGARH,NSE:SKYGOLD,NSE:CGPOWER,NSE:AEQUS,NSE:NUVAMA
 ```
 
 | Symbol | Name | Close | 1D% | RelPerf% | PerfEMA | Score | RS | ZL | Sqz | Liq |
 |--------|------|------:|----:|---------:|--------:|------:|:--:|:--:|:---:|-----|
-| [HEGAM](https://in.tradingview.com/chart/?symbol=NSE:HEGAM) [20%]<br><sub>↑CMF24d</sub> | Graphite electrodes for electric arc furnace steel production | 331.80 | +19.62% | +21.01% | 5.85 | 5/5 | ↑ | ↑ | — | ↗297Cr · 1468Cr |
-| [POLICYBZR](https://in.tradingview.com/chart/?symbol=NSE:POLICYBZR) [20%]<br><sub>↑CMF12d</sub> | Online insurance and lending marketplace aggregator India | 1190.00 | +3.48% | +12.19% | 9.52 | 5/5 | ↑ | ↑ | — | ↗581Cr · 252Cr |
-| [DABUR](https://in.tradingview.com/chart/?symbol=NSE:DABUR) [20%]<br><sub>↑CMF8d</sub> | Ayurvedic FMCG health personal care food beverages consumer products | 417.50 | +2.88% | +7.44% | 6.78 | 5/5 | 🔄 | ↑ | — | ↗190Cr · 108Cr |
-| [TATACHEM](https://in.tradingview.com/chart/?symbol=NSE:TATACHEM) [20%]<br><sub>↓CMF30d</sub> | Soda ash, salt, specialty chemicals manufacturer | 696.85 | +3.95% | +7.17% | 6.35 | 5/5 | ↑ | ↑ | — | ↗195Cr · 917Cr |
-| [RAYMOND](https://in.tradingview.com/chart/?symbol=NSE:RAYMOND) [10% 🟨]<br><sub>↑CMF13d</sub> | Worsted suiting, apparel fabrics, real estate, FMCG conglomerate | 1324.00 | +3.48% | +6.74% | 5.88 | 5/5 | ↑ | ↑ | — | →80Cr · 108Cr |
-| [SCHAEFFLER](https://in.tradingview.com/chart/?symbol=NSE:SCHAEFFLER) [20%]<br><sub>↑CMF0d</sub> | Precision bearings and drivetrain components for automotive | 3887.10 | +6.23% | +6.66% | 2.71 | 5/5 | 🔄 | ↑ | — | ↗87Cr · 300Cr |
-| [TATAINVEST](https://in.tradingview.com/chart/?symbol=NSE:TATAINVEST) [20%]<br><sub>↓CMF0d</sub> | Investment holding company equity shares debt instruments NBFC | 649.65 | +9.30% | +6.56% | 1.37 | 5/5 | ↑ | ↑ | — | ↗104Cr · 877Cr |
-| [HAPPYFORGE](https://in.tradingview.com/chart/?symbol=NSE:HAPPYFORGE) [10% 🟩]<br><sub>↓CMF11d</sub> | Heavy forged components supplier to automotive OEMs | 1940.00 | +3.39% | +6.43% | -0.30 | 5/5 | ↑ | ↑ | ● | ↘42Cr · 64Cr |
-| [KALYANKJIL](https://in.tradingview.com/chart/?symbol=NSE:KALYANKJIL) [20%]<br><sub>↑CMF17d</sub> | Gold jewelry retail, pan-India stores, mass-affluent consumers | 703.95 | +6.55% | +5.69% | -0.62 | 5/5 | ↑ | ↑ | — | ↘836Cr · 1412Cr |
-| [POWERINDIA](https://in.tradingview.com/chart/?symbol=NSE:POWERINDIA) [20%]<br><sub>↑CMF10d</sub> | Power grid solutions and electrical equipment for utilities | 33150.00 | +3.48% | +5.57% | 5.04 | 5/5 | ↑ | ↑ | — | ↘493Cr · 708Cr |
-| [DATAPATTNS](https://in.tradingview.com/chart/?symbol=NSE:DATAPATTNS) [-%]<br><sub>↑CMF19d</sub> | Defense aerospace electronics systems manufacturing India | 4420.00 | +2.91% | +4.93% | 2.61 | 5/5 | ↑ | ↑ | — | ↘246Cr · 575Cr |
-| [AEGISVOPAK](https://in.tradingview.com/chart/?symbol=NSE:AEGISVOPAK) [20%]<br><sub>↑CMF12d</sub> | LPG liquid storage terminals operator India logistics | 301.15 | +5.06% | +4.88% | 3.38 | 5/5 | ↑ | ↑ | — | ↘14Cr · 43Cr |
-| [RKFORGE](https://in.tradingview.com/chart/?symbol=NSE:RKFORGE) [20%]<br><sub>↑CMF24d</sub> | Precision forged parts for auto, railway, industrial | 809.30 | +3.39% | +4.11% | 1.03 | 5/5 | ↑ | ↑ | — | ↘52Cr · 119Cr |
-| [SWIGGY](https://in.tradingview.com/chart/?symbol=NSE:SWIGGY) [20%]<br><sub>↓CMF30d</sub> | Food delivery, quick commerce, hyperlocal logistics platform | 192.37 | +7.75% | +4.02% | -2.35 | 5/5 | 🔄 | ↑ | — | →357Cr · 1275Cr |
-| [GESHIP](https://in.tradingview.com/chart/?symbol=NSE:GESHIP) [20%]<br><sub>↑CMF0d</sub> | Crude oil tankers, offshore vessels, shipping services | 1627.30 | +4.32% | +3.76% | 2.47 | 5/5 | 🔄 | ↑ | — | ↘68Cr · 158Cr |
-| [BBOX](https://in.tradingview.com/chart/?symbol=NSE:BBOX) [20% 🟦]<br><sub>↓CMF30d</sub> | Digital infrastructure integration, managed services, enterprise networks | 935.25 | +6.42% | +3.72% | -0.26 | 5/5 | 🔄 | ↑ | — | ↘79Cr · 149Cr |
-| [CMPDI](https://in.tradingview.com/chart/?symbol=NSE:CMPDI) [20%]<br><sub>↑CMF0d</sub> | Coal mine planning design engineering consultancy | 195.60 | +3.87% | +3.30% | -0.46 | 5/5 | ↑ | ↑ | ● | →19Cr · 56Cr |
-| [NAUKRI](https://in.tradingview.com/chart/?symbol=NSE:NAUKRI) [20%]<br><sub>↓CMF1d</sub> | Job boards, real estate, matrimony classifieds platform | 1220.00 | +0.73% | +3.08% | 2.11 | 5/5 | 🔄 | ↑ | ● | →144Cr · 87Cr |
-| [SHYAMMETL](https://in.tradingview.com/chart/?symbol=NSE:SHYAMMETL) [20%]<br><sub>↑CMF1d</sub> | Steel long products, ferro alloys, sponge iron manufacturing | 1390.20 | +5.40% | +3.01% | 0.05 | 5/5 | ↑ | ↑ | ● | ↘38Cr · 126Cr |
-| [QPOWER](https://in.tradingview.com/chart/?symbol=NSE:QPOWER) [10% 🟩]<br><sub>↓CMF30d</sub> | High-voltage electrical equipment and power quality systems manufacturer | 1626.80 | +2.86% | +2.69% | 0.73 | 5/5 | ↑ | ↑ | — | →54Cr · 41Cr |
-| [PPLPHARMA](https://in.tradingview.com/chart/?symbol=NSE:PPLPHARMA) [20%]<br><sub>↑CMF24d</sub> | CDMO services, hospital generics, pharma manufacturing solutions | 249.42 | +3.96% | +1.87% | -1.60 | 5/5 | 🔄 | ↑ | ● | ↗167Cr · 223Cr |
-| [GRAPHITE](https://in.tradingview.com/chart/?symbol=NSE:GRAPHITE) [20%]<br><sub>↑CMF19d</sub> | Graphite electrodes for electric arc furnace steel production | 813.65 | +0.75% | +1.48% | 0.82 | 5/5 | ↑ | ↑ | — | ↘42Cr · 84Cr |
-| [CLEANMAX](https://in.tradingview.com/chart/?symbol=NSE:CLEANMAX) [20%]<br><sub>↑CMF16d</sub> | Commercial Industrial rooftop solar power solutions provider | 1294.00 | +0.47% | +1.15% | -1.37 | 5/5 | ↑ | ↑ | ● | ↘22Cr · 20Cr |
-| [GVT&D](https://in.tradingview.com/chart/?symbol=NSE:GVT&D) [20%]<br><sub>↑CMF24d</sub> | Power transformers and switchgear for electrical grid infrastructure | 4455.00 | +0.54% | +1.03% | 0.81 | 5/5 | ↑ | ↑ | — | ↘301Cr · 263Cr |
-| [UNIMECH](https://in.tradingview.com/chart/?symbol=NSE:UNIMECH) [20%]<br><sub>↑CMF19d</sub> | Precision components aerospace defence energy oil gas | 1854.20 | -0.52% | +0.73% | -2.44 | 5/5 | ↑ | ↑ | — | ↘23Cr · 31Cr |
-| [ITI](https://in.tradingview.com/chart/?symbol=NSE:ITI) [20%]<br><sub>↑CMF21d</sub> | Telecom equipment manufacturing, cables, defense electronics PSU | 263.30 | +3.18% | +2.92% | 1.51 | 4/5 | 🔄 | ↑ | ● | ↗174Cr · 190Cr |
-| [JWL](https://in.tradingview.com/chart/?symbol=NSE:JWL) [20%]<br><sub>↑CMF14d</sub> | Railway wagons and commercial vehicle load bodies manufacturing | 213.74 | +0.29% | +4.94% | 4.89 | 3/5 | ↓ | ↑ | — | ↗451Cr · 144Cr |
+| [WELSPUNLIV](https://in.tradingview.com/chart/?symbol=NSE:WELSPUNLIV) [20%]<br><sub>↑CMF22d · DEL43%(T-1)</sub> | Home textiles manufacturer, exports, global retail markets | 288.75 | +2.03% | +13.26% | 10.48 | 5/5 | ↑ | ↑ | — | ↗210Cr · 141Cr |
+| [PGIL](https://in.tradingview.com/chart/?symbol=NSE:PGIL) [20%]<br><sub>↑CMF25d</sub> | Apparel manufacturing and export, global fashion brands | 1533.80 | +0.76% | +8.47% | 7.62 | 5/5 | ↑ | ↑ | — | →42Cr · 35Cr |
+| [ABDL](https://in.tradingview.com/chart/?symbol=NSE:ABDL) [20%]<br><sub>↑CMF10d</sub> | Spirits distiller, domestic and export markets, IMFL focus | 881.40 | +1.05% | +8.29% | 7.80 | 5/5 | ↑ | ↑ | — | →64Cr · 68Cr |
+| [TRENT](https://in.tradingview.com/chart/?symbol=NSE:TRENT) [20%]<br><sub>↑CMF30d</sub> | Apparel footwear accessories retail consumer lifestyle | 3450.00 | +3.76% | +7.86% | 4.40 | 5/5 | ↑ | ↑ | — | ↗351Cr · 849Cr |
+| [OBEROIRLTY](https://in.tradingview.com/chart/?symbol=NSE:OBEROIRLTY) [20%]<br><sub>↑CMF22d</sub> | Premium residential commercial retail hospitality real estate developer | 1955.50 | -0.08% | +7.28% | 6.53 | 5/5 | ↑ | ↑ | — | ↗115Cr · 146Cr |
+| [NAVINFLUOR](https://in.tradingview.com/chart/?symbol=NSE:NAVINFLUOR) [-%]<br><sub>↑CMF26d</sub> | Fluorochemicals manufacturer for refrigeration automotive pharmaceutical industries | 10910.00 | +2.84% | +6.18% | 4.44 | 5/5 | ↑ | ↑ | — | ↘213Cr · 164Cr |
+| [PINELABS](https://in.tradingview.com/chart/?symbol=NSE:PINELABS) [20%]<br><sub>↑CMF3d</sub> | POS terminals, payment processing, merchant lending platform | 171.47 | +0.05% | +5.60% | -0.20 | 5/5 | ↑ | ↑ | — | ↘138Cr · 83Cr |
+| [VAML](https://in.tradingview.com/chart/?symbol=NSE:VAML) [20%]<br><sub>↑CMF17d</sub> | Aluminium smelting production exporter global industrial metals | 399.80 | +2.04% | +5.04% | -0.47 | 5/5 | ↑ | ↑ | — | ↗383Cr · 208Cr |
+| [CUMMINSIND](https://in.tradingview.com/chart/?symbol=NSE:CUMMINSIND) [20%]<br><sub>↑CMF16d</sub> | Diesel engines, generators, power systems for industry | 4282.00 | -0.05% | +4.60% | 0.21 | 5/5 | ↑ | ↑ | — | ↘362Cr · 296Cr |
+| [TECHNOE](https://in.tradingview.com/chart/?symbol=NSE:TECHNOE) [20%]<br><sub>↑CMF0d</sub> | Power infrastructure EPC contractor for generation and transmission | 978.70 | +8.37% | +4.17% | -2.75 | 5/5 | 🔄 | ↑ | — | ↗141Cr · 1336Cr |
+| [E2E](https://in.tradingview.com/chart/?symbol=NSE:E2E) [20%]<br><sub>↓CMF0d</sub> | GPU cloud infrastructure for AI model training deployment | 520.75 | +0.80% | +3.37% | -2.42 | 5/5 | ↑ | ↑ | — | →74Cr · 54Cr |
+| [IIFLCAPS](https://in.tradingview.com/chart/?symbol=NSE:IIFLCAPS) [20%]<br><sub>↓CMF13d</sub> | Retail equities broking wealth management investment banking services | 346.75 | -0.01% | +3.26% | -1.30 | 5/5 | ↑ | ↑ | — | ↘63Cr · 21Cr |
+| [ACUTAAS](https://in.tradingview.com/chart/?symbol=NSE:ACUTAAS) [20%]<br><sub>↑CMF2d</sub> | Pharmaceutical intermediates specialty chemicals manufacturer global markets | 4135.00 | +0.49% | +3.24% | 1.92 | 5/5 | ↑ | ↑ | ● | →164Cr · 116Cr |
+| [NEOGEN](https://in.tradingview.com/chart/?symbol=NSE:NEOGEN) [20%]<br><sub>↑CMF14d</sub> | Bromine lithium specialty chemicals pharma agrichemicals manufacturing | 2993.20 | +4.83% | +2.90% | 2.69 | 5/5 | ↑ | ↑ | — | ↘32Cr · 34Cr |
+| [KIRLOSENG](https://in.tradingview.com/chart/?symbol=NSE:KIRLOSENG) [20%]<br><sub>↓CMF26d</sub> | Diesel engines gensets pumps industrial power generation | 1784.20 | +4.59% | +2.78% | 2.71 | 5/5 | 🔄 | ↑ | ● | ↘53Cr · 130Cr |
+| [THELEELA](https://in.tradingview.com/chart/?symbol=NSE:THELEELA) [20%]<br><sub>↑CMF14d</sub> | Luxury five-star hotels resorts India premium hospitality | 717.45 | +0.64% | +2.41% | 2.32 | 5/5 | ↑ | ↑ | ● | ↗43Cr · 75Cr |
+| [TITAGARH](https://in.tradingview.com/chart/?symbol=NSE:TITAGARH) [20%]<br><sub>↓CMF3d</sub> | Rail coaches wagons metro trains manufacturing sector | 759.10 | -0.05% | +2.23% | 1.71 | 5/5 | ↑ | ↑ | — | ↗71Cr · 73Cr |
+| [SKYGOLD](https://in.tradingview.com/chart/?symbol=NSE:SKYGOLD) [20%]<br><sub>↓CMF8d</sub> | Gold jewelry manufacturer serving retail jewelers B2B | 950.40 | +2.57% | +1.88% | -6.11 | 5/5 | ↑ | ↑ | — | →119Cr · 188Cr |
+| [CGPOWER](https://in.tradingview.com/chart/?symbol=NSE:CGPOWER) [20%]<br><sub>↑CMF26d</sub> | Electrical transformers switchgear distribution equipment utilities industries | 818.00 | +0.02% | +1.41% | -1.13 | 5/5 | ↑ | ↑ | ● | ↘266Cr · 195Cr |
+| [AEQUS](https://in.tradingview.com/chart/?symbol=NSE:AEQUS) [20%]<br><sub>↑CMF2d</sub> | Aerospace precision components, defense, civil aviation OEMs | 236.66 | +5.17% | +1.25% | -3.69 | 5/5 | 🔄 | ↑ | — | ↗74Cr · 123Cr |
+| [NUVAMA](https://in.tradingview.com/chart/?symbol=NSE:NUVAMA) [20%]<br><sub>↓CMF10d</sub> | Wealth management advisory, trading, broking for UHNIs HNIs | 1853.50 | +0.68% | +0.32% | -2.20 | 4/5 | 🔄 | ↑ | ● | ↘40Cr · 32Cr |
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:HEGAM,NSE:POLICYBZR,NSE:DABUR,NSE:TATACHEM,NSE:RAYMOND,NSE:SCHAEFFLER,NSE:TATAINVEST,NSE:HAPPYFORGE,NSE:KALYANKJIL,NSE:POWERINDIA,NSE:DATAPATTNS,NSE:AEGISVOPAK,NSE:RKFORGE,NSE:SWIGGY,NSE:GESHIP,NSE:BBOX,NSE:CMPDI,NSE:NAUKRI,NSE:SHYAMMETL,NSE:QPOWER,NSE:PPLPHARMA,NSE:GRAPHITE,NSE:CLEANMAX,NSE:GVT&D,NSE:UNIMECH,NSE:ITI,NSE:JWL
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:WELSPUNLIV,NSE:PGIL,NSE:ABDL,NSE:TRENT,NSE:OBEROIRLTY,NSE:NAVINFLUOR,NSE:PINELABS,NSE:VAML,NSE:CUMMINSIND,NSE:TECHNOE,NSE:E2E,NSE:IIFLCAPS,NSE:ACUTAAS,NSE:NEOGEN,NSE:KIRLOSENG,NSE:THELEELA,NSE:TITAGARH,NSE:SKYGOLD,NSE:CGPOWER,NSE:AEQUS,NSE:NUVAMA
 ```
 
 ---
