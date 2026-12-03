@@ -54,11 +54,14 @@ for(const view of ['performance','relative'])for(const period of ['1M','3M','6M'
     assert.ok(positions.every(y=>y>=22&&y<=Number(svg.attrs.height)-36),'Endpoint labels must fit inside the SVG');
     for(let i=1;i<positions.length;i++)assert.ok(positions[i]-positions[i-1]>=19.99,'Endpoint labels must not overlap');
     const bucket=section.children[0].textContent;
-    const expected=run(`DATA.buckets[${JSON.stringify(bucket)}].filter(s=>chosen.has(s)&&!DATA.periods[state.period].stocks[s].reason).length+1`);
+    const expected=run(`DATA.buckets[${JSON.stringify(bucket)}].filter(s=>chosen.has(s)&&!DATA.periods[state.period].stocks[s].reason&&DATA.periods[state.period].stocks[s].difference>0).length+1`);
     assert.equal(labels.length,expected,'Every selected eligible stock plus benchmark must have a label');
     labelCount+=labels.length;
     // Each line run must match a contiguous sequence of valid values, never bridge a gap.
     const bucketLines=run(`charts.get(${JSON.stringify(bucket)}).lines`);
+    for(const line of bucketLines)if(line.symbol!=='__benchmark')assert.ok(run(`DATA.periods[state.period].stocks[${JSON.stringify(line.symbol)}].difference>0`),'Chart must exclude tied and underperforming stocks');
+    const listed=section.querySelector('tbody').querySelectorAll('input');
+    for(const input of listed){const symbol=input.attrs['aria-label'].slice(5);assert.ok(run(`DATA.periods[state.period].stocks[${JSON.stringify(symbol)}].difference>0`),'Table must exclude tied, unavailable and underperforming stocks');}
     for(const line of bucketLines){
       assert.equal(line.series.flatMap(s=>s.points).length,line.values.filter(v=>v!=null).length);
       for(const series of line.series){
@@ -71,9 +74,9 @@ for(const view of ['performance','relative'])for(const period of ['1M','3M','6M'
   }
 }
 run("state.period='3M';state.view='performance';render();");
-let section=nodes.get('panels').children.find(s=>run(`DATA.buckets[${JSON.stringify(s.children[0].textContent)}].length>0`));
+let section=nodes.get('panels').children.find(s=>run(`DATA.buckets[${JSON.stringify(s.children[0].textContent)}].some(s=>DATA.periods[state.period].stocks[s].difference>0)`));
 const bucket=section.children[0].textContent;
-const stock=run(`DATA.buckets[${JSON.stringify(bucket)}][0]`);
+const stock=run(`DATA.buckets[${JSON.stringify(bucket)}].find(s=>DATA.periods[state.period].stocks[s].difference>0)`);
 run(`{
  const entry=charts.get(${JSON.stringify(bucket)}),line=entry.lines.find(l=>l.symbol===${JSON.stringify(stock)});
  const series=line.series[0];entry.api.onCrosshair({hoveredSeries:series,time:series.points[0].time,point:{x:50,y:100}});
@@ -88,6 +91,7 @@ assert.equal(section.querySelector('svg').querySelectorAll('text').filter(t=>t.t
 assert.equal(run(`DATA.buckets[${JSON.stringify(bucket)}].some(s=>chosen.has(s))`),false);
 run("state.view='relative';state.period='1M';render();");
 assert.equal(run(`DATA.buckets[${JSON.stringify(bucket)}].some(s=>chosen.has(s))`),false,'Selection persists across view/period changes');
+run("state.period='3M';render();");
 controls=section.children.find(c=>c.className==='panel-controls');
 controls.children.find(c=>c.textContent==='Select all').onclick();
 let table=section.querySelector('table');

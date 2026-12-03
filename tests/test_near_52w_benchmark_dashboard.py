@@ -13,7 +13,7 @@ from near_52w_benchmark_dashboard import BENCH_SYM, build_payload, generate, bui
 
 REPORT = '''# NSE Near-52W-High Watchlist - 2026-12-02
 ```
-###0-10%,NSE:NIFTYMIDSML400,NSE:NIFTYSMLCAP250,NSE:AAA,NSE:AAA,NSE:GAP,NSE:IPO,NSE:BAD,###NEW LISTING,NSE:ABSENT
+###0-10%,NSE:NIFTYMIDSML400,NSE:NIFTYSMLCAP250,NSE:AAA,NSE:AAA,NSE:GAP,NSE:IPO,NSE:BAD,NSE:EQUAL,NSE:BELOW,###NEW LISTING,NSE:ABSENT
 ```
 '''
 
@@ -25,7 +25,7 @@ def frame(values, dates=('2026-09-02', '2026-10-01', '2026-12-02')):
 def data():
     return {BENCH_SYM: frame([100, 105, 110]), 'AAA': frame([200, 210, 240]),
             'GAP': frame([100, None, 120]), 'IPO': frame([10, 12], ('2026-10-01', '2026-12-02')),
-            'BAD': frame([0, 1, 2])}
+            'BAD': frame([0, 1, 2]), 'EQUAL': frame([100, 105, 110]), 'BELOW': frame([100, 100, 90])}
 
 
 def test_normalization_and_full_membership():
@@ -37,7 +37,7 @@ def test_normalization_and_full_membership():
     assert r['relative'][-1] == pytest.approx(120 / 110 * 100)
     assert r['return'] == pytest.approx(20)
     assert r['difference'] == pytest.approx(10)
-    assert payload['buckets']['0-10%'] == ['AAA', 'GAP', 'IPO', 'BAD']
+    assert payload['buckets']['0-10%'] == ['AAA', 'GAP', 'IPO', 'BAD', 'EQUAL', 'BELOW']
     assert 'ABSENT' in p['stocks']
     assert payload['report_age_days'] == 1
     json.dumps(payload, allow_nan=False)

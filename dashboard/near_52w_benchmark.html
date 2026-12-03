@@ -19,6 +19,7 @@
 const DATA=JSON.parse(document.getElementById('chart-data').textContent);
 const chosen=new Set(Object.values(DATA.buckets).flat());
 const state={period:'3M',view:'performance',search:{},sort:{},pin:{}};
+const beatsBenchmark=record=>record&&!record.reason&&Number.isFinite(record.difference)&&record.difference>0;
 const byId=id=>document.getElementById(id);
 const element=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
 const number=(value,suffix='%')=>value==null?'—':`${value>=0?'+':''}${value.toFixed(2)}${suffix}`;
@@ -35,7 +36,7 @@ function highlight(entry,symbol){
 }
 function chart(container,bucket,symbols,period){
  if(typeof LightweightCharts==='undefined'){container.append(element('p','TradingView chart library could not load. Reload this page with its vendor folder available.','notice'));return;}
- const records=symbols.filter(s=>chosen.has(s)&&period.stocks[s]&&!period.stocks[s].reason);
+ const records=symbols.filter(s=>chosen.has(s)&&beatsBenchmark(period.stocks[s]));
  const width=Math.max(780,container.clientWidth-20),height=Math.max(420,(records.length+1)*22+100);
  const reference=state.view==='performance'?period.benchmark:period.dates.map(()=>100);
  const lines=[{symbol:'__benchmark',name:'Nifty MidSmallcap 400',values:reference,color:'#ffffff'},...records.map(s=>({symbol:s,name:s,values:period.stocks[s][state.view],color:color(s)}))];
@@ -100,7 +101,7 @@ function chart(container,bucket,symbols,period){
  });
  api.subscribeClick(param=>{const line=hovered(param);state.pin[bucket]=!line||state.pin[bucket]===line.symbol?null:line.symbol;highlight(entry,state.pin[bucket]);});
  scheduleLabels();
- if(!records.length)container.prepend(element('p','No eligible stocks selected. The benchmark remains visible.','muted'));
+ if(!records.length)container.prepend(element('p',symbols.some(s=>beatsBenchmark(period.stocks[s]))?'No outperforming stocks selected. The benchmark remains visible.':'No stocks outperform the benchmark in this period. The benchmark remains visible.','muted'));
 }
 function table(container,bucket,symbols,period){
  const wrapper=element('div',undefined,'table-scroll'),table=element('table'),head=element('thead'),row=element('tr');
@@ -109,7 +110,7 @@ function table(container,bucket,symbols,period){
  for(const [key,title] of columns){const th=element('th');th.scope='col';th.setAttribute('aria-sort',sort.key===key?(sort.asc?'ascending':'descending'):'none');const button=element('button',title+(sort.key===key?(sort.asc?' ↑':' ↓'):''));button.onclick=()=>{state.sort[bucket]={key,asc:sort.key===key?!sort.asc:true};renderBucket(bucket);};th.append(button);row.append(th);}
  head.append(row);table.append(head);const body=element('tbody');
  const get=(s,key)=>{const r=period.stocks[s];if(key==='symbol')return s;if(key==='status')return r?.reason||period.reason||'Available';if(key==='benchmark')return period.benchmark_return??null;return r?.[key]??null;};
- const filtered=symbols.filter(s=>s.toLowerCase().includes((state.search[bucket]||'').toLowerCase()));
+ const filtered=symbols.filter(s=>beatsBenchmark(period.stocks[s])&&s.toLowerCase().includes((state.search[bucket]||'').toLowerCase()));
  filtered.sort((a,b)=>{const av=get(a,sort.key),bv=get(b,sort.key);if(av==null)return bv==null?a.localeCompare(b):1;if(bv==null)return -1;const result=typeof av==='string'?av.localeCompare(bv):av-bv;return (sort.asc?1:-1)*result||a.localeCompare(b);});
  for(const symbol of filtered){
   const tr=element('tr'),td=element('td'),label=element('label'),checkbox=element('input');checkbox.type='checkbox';checkbox.checked=chosen.has(symbol);checkbox.setAttribute('aria-label',`Show ${symbol}`);
@@ -118,7 +119,7 @@ function table(container,bucket,symbols,period){
   for(const key of ['return','benchmark','difference']){const value=get(symbol,key),cell=element('td',number(value,key==='difference'?' pp':'%'));if(value!=null)cell.className=value>=0?'positive':'negative';tr.append(cell);}
   tr.append(element('td',get(symbol,'status'),'status'));body.append(tr);
  }
- if(!filtered.length){const tr=element('tr'),td=element('td','No symbols match this search.');td.colSpan=5;tr.append(td);body.append(tr);}
+ if(!filtered.length){const tr=element('tr'),td=element('td',state.search[bucket]?'No symbols match this search.':period.reason||'No stocks outperform the benchmark in this period.');td.colSpan=5;tr.append(td);body.append(tr);}
  table.append(body);wrapper.append(table);container.append(wrapper);
 }
 const sections=new Map();
@@ -126,8 +127,8 @@ function renderBucket(bucket){
  const previous=charts.get(bucket);if(previous){previous.disposed=true;previous.api.remove();charts.delete(bucket);}
  const section=sections.get(bucket),symbols=DATA.buckets[bucket],period=DATA.periods[state.period];
  section.replaceChildren();section.append(element('h2',bucket));
- const eligible=symbols.filter(s=>!period.reason&&period.stocks[s]&&!period.stocks[s].reason),selected=eligible.filter(s=>chosen.has(s));
- section.append(element('p',`${symbols.length} members · ${eligible.length} eligible · ${selected.length} shown`,'muted'));
+ const eligible=symbols.filter(s=>!period.reason&&beatsBenchmark(period.stocks[s])),selected=eligible.filter(s=>chosen.has(s));
+ section.append(element('p',`${symbols.length} scanner members · ${eligible.length} outperform benchmark · ${selected.length} shown`,'muted'));
  const controls=element('div',undefined,'panel-controls'),search=element('input');search.type='search';search.placeholder='Search symbols';search.setAttribute('aria-label',`Search ${bucket} symbols`);search.value=state.search[bucket]||'';
  search.oninput=()=>{state.search[bucket]=search.value;const old=section.querySelector('.table-scroll');if(old)old.remove();table(section,bucket,symbols,period);};
  const all=element('button','Select all'),clear=element('button','Clear');all.onclick=()=>{symbols.forEach(s=>chosen.add(s));renderBucket(bucket);};clear.onclick=()=>{symbols.forEach(s=>chosen.delete(s));renderBucket(bucket);};controls.append(search,all,clear);section.append(controls);
@@ -139,7 +140,7 @@ function renderBucket(bucket){
 function render(){
  byId('tooltip').hidden=true;
  const p=DATA.periods[state.period];byId('range').textContent=p.reason||`${p.start} → ${p.end} · all lines start at 100`;
- byId('explanation').textContent=state.view==='performance'?'Performance = 100 × close / common starting close. Higher lines gained more (or lost less) over the selected period.':'Relative Strength = 100 × (stock / benchmark) / starting (stock / benchmark). Above 100 means outperformance since the common start date; the benchmark reference is 100.';
+ byId('explanation').textContent='Showing only stocks whose return is strictly above the benchmark return for the selected period. Ties and unavailable histories are excluded. '+(state.view==='performance'?'Performance = 100 × close / common starting close. Higher lines gained more (or lost less) over the selected period.':'Relative Strength = 100 × (stock / benchmark) / starting (stock / benchmark). Above 100 means outperformance since the common start date; the benchmark reference is 100.');
  for(const bucket of sections.keys())renderBucket(bucket);
 }
 byId('metadata').textContent=`Report: ${DATA.report_date} · ${DATA.report_age_days} day(s) old at generation · Price data through: ${DATA.end} · Generated: ${DATA.generated_date} IST`;

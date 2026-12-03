@@ -15,8 +15,11 @@ Updated 2026-12-03 by Codex, near-52W benchmark comparison:
   rebases the stock/benchmark ratio to 100; its benchmark reference is flat 100.
   Shared calendar 1M/3M/6M/1Y windows (default 3M), scanner bucket panels, full
   member tables, sorting, search, selection and spaced endpoint labels.
+- Display only stocks with strictly positive return difference versus the benchmark
+  over the selected period, in both charts and tables. Ties and unavailable
+  histories are hidden; bucket counts retain the full scanner-member total.
 - All eligible stocks start selected. Common actual start/end closes required;
-  internal missing sessions remain gaps. Unavailable IPOs remain in tables.
+  internal missing sessions remain gaps. Unavailable IPOs stay in embedded data.
   Report age and price end date are explicit; latest cohort is not a backtest.
 - `run_near_52w_high_chart_dashboard.ps1` now builds both chart pages and includes
   both outputs in its existing commit/push. Generator failure exits before publish.
