@@ -7,7 +7,7 @@
 </style></head><body>
 @@BANNER@@
 <header><a href="near_52w_high_charts.html">Candlestick charts</a><h1>Near 52W High · Benchmark Comparison</h1><p class="muted">Follow the latest scanner cohort against Nifty MidSmallcap 400.</p><p id="metadata"></p></header>
-<div class="toolbar"><label>Group by <select id="grouping"><option value="industry" selected>Industry</option><option value="distance">52W Distance</option></select></label><label>View <select id="view"><option value="performance">Performance</option><option value="relative">Relative Strength</option></select></label><label>Period <select id="period"><option>1M</option><option selected>3M</option><option>6M</option><option>1Y</option></select></label><span id="range" class="muted" aria-live="polite"></span></div>
+<div class="toolbar"><label>Group by <select id="grouping"><option value="industry" selected>Industry</option><option value="distance">52W Distance</option></select></label><label>View <select id="view"><option value="performance">Performance</option><option value="relative">Relative Strength</option></select></label><label>Period <select id="period"><option selected>1M</option><option>3M</option><option>6M</option><option>1Y</option></select></label><span id="range" class="muted" aria-live="polite"></span></div>
 <p id="explanation" class="muted"></p><p class="muted">Hover a line for dated values; click a line or its endpoint label to pin the highlight. Click again to release. All selected lines keep their endpoint labels; scroll tall charts to see them. Returns are price returns, excluding dividends. This compares the latest cohort historically, rather than returns since scanner entry.</p>
 <p class="muted">Charts powered by <a href="https://www.tradingview.com/" target="_blank" rel="noopener">TradingView Lightweight Charts</a> &middot; Copyright (c) 2024 TradingView, Inc. Pan and zoom within each chart; drag the price scale to adjust it.</p>
 <main id="panels"></main><div id="tooltip" role="status" hidden></div>
@@ -18,7 +18,7 @@
 'use strict';
 const DATA=JSON.parse(document.getElementById('chart-data').textContent);
 const chosen=new Set(Object.values(DATA.buckets).flat());
-const state={grouping:'industry',period:'3M',view:'performance',search:{},sort:{},pin:{}};
+const state={grouping:'industry',period:'1M',view:'performance',search:{},sort:{},pin:{}};
 const beatsBenchmark=record=>record&&!record.reason&&Number.isFinite(record.difference)&&record.difference>0;
 const byId=id=>document.getElementById(id);
 const element=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};

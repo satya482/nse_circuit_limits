@@ -12,7 +12,7 @@ User update: charts and tables show only stocks with stock return strictly great
 
 Provide Performance and Relative Strength views, opening on Performance. Use separate panels for the scanner's existing buckets, including new listings. Display all eligible stocks initially in each panel. Each panel has search, Select all, Clear, and individual symbol selection. Clearing stocks retains the benchmark reference. Symbol selections persist when switching views or periods; ineligible selections remain listed with their reason.
 
-A shared period selector offers 1M, 3M, 6M and 1Y, default 3M. Interpret these as calendar lookbacks ending at the latest benchmark session on or before the report date; choose the first benchmark session on or after the lookback boundary. Display the actual start and end dates. All eligible stocks use those same dates.
+A shared period selector offers 1M, 3M, 6M and 1Y, default 1M. Interpret these as calendar lookbacks ending at the latest benchmark session on or before the report date; choose the first benchmark session on or after the lookback boundary. Display the actual start and end dates. All eligible stocks use those same dates.
 
 ## Calculations
 Performance = 100 * stock close at t / stock close at start. Apply the same formula to the benchmark.

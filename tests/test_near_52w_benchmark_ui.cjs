@@ -44,6 +44,7 @@ const script=html.match(/<script>\s*([\s\S]*?)<\/script>/)[1];
 vm.runInContext(script,context);
 function run(code){return vm.runInContext(code,context);}
 assert.equal(run('state.grouping'),'industry','Industry must be the default grouping');
+assert.equal(run('state.period'),'1M','The dashboard must open on the 1M period');
 let labelCount=0;
 for(const grouping of ['industry','distance']){
  run(`state.grouping=${JSON.stringify(grouping)};rebuildSections();render();`);
