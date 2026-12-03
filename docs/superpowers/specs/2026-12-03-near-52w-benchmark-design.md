@@ -18,6 +18,8 @@ Relative Strength = 100 * (stock close at t / benchmark close at t) / (stock clo
 Use matching trading-session dates and positive finite closes. Require actual closes on the common start and end sessions. Do not forward-fill missing prices, shift individual baselines or fabricate earlier history. Internal missing sessions appear as gaps. Stocks without sufficient history remain visible in the symbol list as unavailable for the selected period. A shorter period may make them eligible.
 
 ## Chart presentation
+User update: use the repo-bundled TradingView Lightweight Charts library to render the chart lines. Keep SVG only for collision-spaced symbol labels alongside the canvas. Preserve gaps with separate contiguous line runs, and dispose chart instances on redraw. Include TradingView attribution.
+
 Give each stock a stable color across periods and views. Show symbol names and latest return at Performance endpoints; in Relative Strength show symbol names and the normalized RS value. Keep the benchmark bold and clearly labelled. Hover or click highlights a stock and dims others; show date, symbol and values in tooltips.
 
 Prevent endpoint label collisions using vertically spaced labels with connector lines. Permit a taller chart and vertical scrolling as needed so every selected eligible symbol retains a readable label; do not silently hide labels or restrict stocks to a top-N subset.

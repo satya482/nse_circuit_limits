@@ -5,8 +5,8 @@
 Execute inline using executing-plans and test-driven-development.
 
 Goal: Build the approved bucketed Performance/RS dashboard from local report and OHLC data.
-Architecture: A Python generator prepares every rolling period, embeds validated JSON in a standalone HTML template, and writes atomically. Native SVG and JavaScript render interactive lines without network dependencies.
-Tech stack: Python, pandas, existing ohlc_db/report parser, SVG, vanilla JavaScript.
+Architecture: A Python generator prepares every rolling period, embeds validated JSON in a standalone HTML template, and writes atomically. The existing vendored TradingView Lightweight Charts library renders interactive lines; SVG handles spaced symbol labels. Separate series preserve missing-data gaps.
+Tech stack: Python, pandas, existing ohlc_db/report parser, TradingView Lightweight Charts v4.1.3, SVG labels, vanilla JavaScript.
 
 ## Constraints
 Keep existing charts intact. Preserve unrelated worktree changes. Use disclaimer.py constants. Do not run the publishing runner or fetch prices during local verification.
@@ -24,7 +24,7 @@ Interfaces: build_payload(report_text, ohlc_map, today) -> dict; generate(report
 Files: templates/near_52w_benchmark.html, near_52w_benchmark_dashboard.py.
 Consumes: payload with report_date, generated_date, end, buckets, periods and per-symbol results.
 Produces: dashboard/near_52w_benchmark.html.
-- [x] Build native SVG charts for all buckets; stable colors, highlighted stock, shared period/view selectors, tooltips, collision-spaced endpoint labels with connectors and vertical scrolling.
+- [x] Build TradingView Lightweight Charts for all buckets; stable colors, highlighted stock, shared period/view selectors, tooltips, collision-spaced endpoint labels with connectors and vertical scrolling.
 - [x] Add searchable symbol selections, Select all/Clear, sortable full-membership tables and explicit unavailable/empty messages.
 - [x] Embed JSON safely and include SEBI_HTML_BANNER/SEBI_HTML_FOOTER.
 - [x] Generate from local data with python near_52w_benchmark_dashboard.py.

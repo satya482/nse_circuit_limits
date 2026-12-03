@@ -1,4 +1,4 @@
-// Execute the actual embedded renderer against a small DOM adapter, using real data.
+// Execute application code against DOM and TradingView API adapters using real data.
 // Native Chrome is used separately for visual and accessibility inspection.
 const fs = require('node:fs');
 const vm = require('node:vm');
@@ -13,6 +13,7 @@ class Element {
   replaceChildren() { this.children = []; }
   remove() { this.parent.children = this.parent.children.filter(c=>c!==this); }
   addEventListener(event, fn) { this.events[event] = fn; }
+  getBoundingClientRect() { return {left:0,top:0}; }
   querySelectorAll(selector) {
     const found=[];
     const match=e=>selector==='[data-series]'?e.dataset.series!=null:selector.startsWith('.')?e.className===selector.slice(1):e.tagName===selector;
@@ -25,7 +26,20 @@ const nodes = new Map();
 for(const id of ['chart-data','metadata','view','period','range','explanation','panels','tooltip'])nodes.set(id,new Element('div'));
 nodes.get('chart-data').textContent=html.match(/<script id="chart-data" type="application\/json">([\s\S]*?)<\/script>/)[1];
 const document={getElementById:id=>nodes.get(id),createElement:tag=>new Element(tag),createElementNS:(_,tag)=>new Element(tag),createTextNode:text=>Object.assign(new Element('#text'),{textContent:text})};
-const context=vm.createContext({document,window:{addEventListener(){}},console,setTimeout,clearTimeout,innerWidth:1200,innerHeight:800});
+const createdCharts=[];
+const LightweightCharts={createChart(host,options){
+  host.append(new Element('canvas'));
+  const api={options,series:[],removed:false,
+    addLineSeries(settings){
+      const series={settings,points:[],setData(points){this.points=points;},applyOptions(options){Object.assign(this.settings,options);},
+        priceToCoordinate(value){const values=api.series.flatMap(s=>s.points.map(p=>p.value));const lo=Math.min(...values)-2,hi=Math.max(...values)+2;return options.height-45-(value-lo)/(hi-lo)*(options.height-75);}};
+      api.series.push(series);return series;
+    },
+    timeScale(){return {fitContent(){},subscribeVisibleLogicalRangeChange(fn){api.onRange=fn;}};},
+    subscribeCrosshairMove(fn){api.onCrosshair=fn;},subscribeClick(fn){api.onClick=fn;},remove(){this.removed=true;}
+  };createdCharts.push(api);return api;
+}};
+const context=vm.createContext({document,LightweightCharts,requestAnimationFrame:fn=>fn(),window:{addEventListener(){}},console,setTimeout,clearTimeout,innerWidth:1200,innerHeight:800});
 const script=html.match(/<script>\s*([\s\S]*?)<\/script>/)[1];
 vm.runInContext(script,context);
 function run(code){return vm.runInContext(code,context);}
@@ -34,20 +48,38 @@ for(const view of ['performance','relative'])for(const period of ['1M','3M','6M'
   run(`state.view=${JSON.stringify(view)};state.period=${JSON.stringify(period)};render();`);
   for(const section of nodes.get('panels').children){
     const svg=section.querySelector('svg');if(!svg)continue;
-    const labels=svg.children.filter(c=>c.tagName==='g'&&c.dataset.hit).map(g=>g.querySelector('text'));
+    assert.ok(section.querySelector('canvas'),'TradingView host should render a canvas');
+    const labels=svg.children.filter(c=>c.tagName==='g'&&c.dataset.series).map(g=>g.querySelector('text'));
     const positions=labels.map(t=>Number(t.attrs.y)).sort((a,b)=>a-b);
-    assert.ok(positions.every(y=>y>=30&&y<=Number(svg.attrs.height)-40),'Endpoint labels must fit inside the SVG');
+    assert.ok(positions.every(y=>y>=22&&y<=Number(svg.attrs.height)-36),'Endpoint labels must fit inside the SVG');
     for(let i=1;i<positions.length;i++)assert.ok(positions[i]-positions[i-1]>=19.99,'Endpoint labels must not overlap');
     const bucket=section.children[0].textContent;
     const expected=run(`DATA.buckets[${JSON.stringify(bucket)}].filter(s=>chosen.has(s)&&!DATA.periods[state.period].stocks[s].reason).length+1`);
     assert.equal(labels.length,expected,'Every selected eligible stock plus benchmark must have a label');
     labelCount+=labels.length;
+    // Each line run must match a contiguous sequence of valid values, never bridge a gap.
+    const bucketLines=run(`charts.get(${JSON.stringify(bucket)}).lines`);
+    for(const line of bucketLines){
+      assert.equal(line.series.flatMap(s=>s.points).length,line.values.filter(v=>v!=null).length);
+      for(const series of line.series){
+        assert.equal(series.settings.title,'','External labels must not create duplicate TradingView axis titles');
+        const dates=run('DATA.periods[state.period].dates');
+        const indices=series.points.map(p=>dates.indexOf(p.time));
+        for(let i=1;i<indices.length;i++)assert.equal(indices[i]-indices[i-1],1,'Missing dates must split line runs');
+      }
+    }
   }
 }
 run("state.period='3M';state.view='performance';render();");
 let section=nodes.get('panels').children.find(s=>run(`DATA.buckets[${JSON.stringify(s.children[0].textContent)}].length>0`));
 const bucket=section.children[0].textContent;
 const stock=run(`DATA.buckets[${JSON.stringify(bucket)}][0]`);
+run(`{
+ const entry=charts.get(${JSON.stringify(bucket)}),line=entry.lines.find(l=>l.symbol===${JSON.stringify(stock)});
+ const series=line.series[0];entry.api.onCrosshair({hoveredSeries:series,time:series.points[0].time,point:{x:50,y:100}});
+ entry.api.onRange();
+}`);
+assert.equal(run(`charts.get(${JSON.stringify(bucket)}).focus`),stock,'A later label update must preserve crosshair hover highlighting');
 run(`state.pin[${JSON.stringify(bucket)}]=${JSON.stringify(stock)};chosen.delete(${JSON.stringify(stock)});renderBucket(${JSON.stringify(bucket)});`);
 assert.equal(run(`state.pin[${JSON.stringify(bucket)}]`),null,'Removing the pinned stock must release the highlight');
 let controls=section.children.find(c=>c.className==='panel-controls');
@@ -73,5 +105,7 @@ assert.equal(section.querySelector('tbody').children[0].children[0].textContent,
 // Narrow viewport must keep the chart internally scrollable, not remove labels.
 viewportWidth=375;
 run('render();');
-for(const section of nodes.get('panels').children){const svg=section.querySelector('svg');if(svg)assert.equal(Number(svg.attrs.width),780);}
-console.log(`UI checks passed: ${labelCount} endpoint labels across 8 period/view combinations; pin reset, clear/select, persistence, sorting and search.`);
+for(const api of run('[...charts.values()].map(e=>e.api)'))assert.equal(api.options.width,530);
+assert.ok(createdCharts.some(c=>c.removed),'Replacing a chart must dispose its TradingView instance');
+assert.equal(createdCharts.filter(c=>!c.removed).length,run('charts.size'));
+console.log(`UI checks passed: ${labelCount} endpoint labels across 8 period/view combinations; TradingView series, gaps, lifecycle, pin reset, selection, sorting and search.`);

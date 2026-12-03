@@ -93,7 +93,7 @@ def test_generate_preserves_previous_output_on_failure(tmp_path):
     assert output.read_text() == 'previous'
 
 
-def test_html_is_standalone_and_generation_succeeds(tmp_path):
+def test_html_uses_bundled_tradingview_and_generation_succeeds(tmp_path):
     report = tmp_path / 'report.md'
     output = tmp_path / 'out.html'
     report.write_text(REPORT, encoding='utf-8')
@@ -101,7 +101,10 @@ def test_html_is_standalone_and_generation_succeeds(tmp_path):
     html = output.read_text(encoding='utf-8')
     assert 'SEBI registered' in html
     assert '<svg' in html or 'createElementNS' in html
-    assert '<script src=' not in html
+    assert '<script src="vendor/lightweight-charts.js"></script>' in html
+    assert 'LightweightCharts.createChart' in html
+    assert 'addLineSeries' in html
+    assert 'https://www.tradingview.com/' in html
     assert 'Select all' in html
     assert json.loads(html.split('<script id="chart-data" type="application/json">')[1].split('</script>')[0]) == payload
 

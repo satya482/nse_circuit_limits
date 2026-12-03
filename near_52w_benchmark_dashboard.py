@@ -1,4 +1,4 @@
-"""Standalone price-performance / relative-strength charts from local scanner data."""
+"""TradingView price-performance / relative-strength charts from local scanner data."""
 
 import argparse
 import json

@@ -6,7 +6,11 @@ Updated 2026-12-03 by Codex, near-52W benchmark comparison:
 
 - `near_52w_benchmark_dashboard.py` reads the latest near-52W report and local
   OHLC through `ohlc_db`, writing `dashboard/near_52w_benchmark.html` atomically.
-  Native SVG/JavaScript template: `templates/near_52w_benchmark.html`; no CDN.
+  TradingView Lightweight Charts (existing vendored v4.1.3) renders the lines;
+  `templates/near_52w_benchmark.html` retains SVG only for spaced symbol labels.
+  The existing `dashboard/vendor/lightweight-charts.js` is required; no CDN.
+  Contiguous runs are separate series so missing dates remain visible gaps.
+  Chart instances are disposed on redraw; crosshair, pan/zoom and pinning supported.
 - Performance rebases stock and NIFTY MIDSML 400 closes to 100. Relative Strength
   rebases the stock/benchmark ratio to 100; its benchmark reference is flat 100.
   Shared calendar 1M/3M/6M/1Y windows (default 3M), scanner bucket panels, full
