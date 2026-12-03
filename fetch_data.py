@@ -369,6 +369,17 @@ def delta_update(
 ) -> None:
     today = date.today().isoformat()
     total = len(symbols)
+    if not symbols:
+        return
+    # quote() can return the previous session's OHLC on a holiday. Confirm an
+    # actual index candle before assigning those quotes to today's date.
+    benchmark = instruments_df[instruments_df['tradingsymbol'] == BENCHMARK_SYM]
+    if benchmark.empty:
+        raise RuntimeError('Cannot verify NSE session without benchmark instrument')
+    calendar = kite.historical_data(int(benchmark.iloc[0]['instrument_token']), today, today, 'day')
+    if not any(str(row['date'])[:10] == today and row.get('close', 0) > 0 for row in calendar):
+        print(f'  No confirmed NSE historical session for {today}; skipping quote delta.')
+        return
     print(f"\n  Phase 2 — Delta update via quote(): {total} symbols for {today}...")
 
     # Build "NSE:SYMBOL" strings; keep mapping back to plain symbol

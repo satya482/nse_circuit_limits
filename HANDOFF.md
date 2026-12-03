@@ -2,6 +2,29 @@
 
 # Repo Handoff
 
+Updated 2026-12-03 by Codex, scanner OHLC gap repair:
+
+- `tools/repair_near52_ohlc.py --apply` audits the latest near-52W cohort plus
+  benchmark over the 1Y chart window against actual Kite index sessions.
+  Uses current exact instruments and verified -BE/-BZ/-SM/-ST aliases.
+  Inserts missing candles only; keeps source-unavailable dates as real gaps.
+- Suspected non-session rows require a day-specific benchmark request plus
+  confirmation that NIFTY 50 also has no candle. A missing date in a range
+  response alone cannot authorize deletion. Conflicting calendars abort.
+  Undo snapshots and source exceptions stay in ignored `logs/`; local DB and
+  credentials are never committed. Existing valid prices are preserved.
+- Executed source-verified repair: 368 missing candles inserted, 1,247 false
+  session rows removed from the 331-stock cohort plus benchmark. Remaining:
+  GCSL 1 session and CCAVENUE 4 sessions have no Kite historical candle.
+  Default 1M displayed stocks have zero missing price points after rebuild.
+- The near-52W chart runner now repairs data before generating either chart
+  page, within NSE_AllScanners. Kite source errors exit before publishing.
+  `fetch_data.delta_update` confirms an actual historical benchmark session
+  before assigning quotes to today's date, preventing holiday duplicate bars.
+- NSE_AllScanners and NSE_BreadthMonitor were Ready during the repair; a full
+  scanner rerun was not triggered. Refreshing the expired local Kite token
+  used the existing auth script. Only the repaired comparison page was rebuilt.
+
 Updated 2026-12-03 by Codex, near-52W benchmark comparison:
 
 - `near_52w_benchmark_dashboard.py` reads the latest near-52W report and local

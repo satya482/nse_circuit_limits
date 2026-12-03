@@ -10,6 +10,15 @@ function Log($msg) {
 
 Log "=== NSE_NEAR_52W_HIGH_CHART_DASHBOARD START ==="
 
+Log "--- Repairing scanner OHLC gaps against Kite sessions ---"
+& C:\Python313\python.exe C:\Users\satya\nse_circuit_limits\tools\repair_near52_ohlc.py --apply 2>&1 |
+    ForEach-Object { $_ | Tee-Object -FilePath $logFile -Append }
+$pythonExit = $LASTEXITCODE
+if ($pythonExit -ne 0) {
+    Log "=== ERROR: OHLC repair FAILED (exit $pythonExit) ==="
+    exit $pythonExit
+}
+
 & C:\Python313\python.exe C:\Users\satya\nse_circuit_limits\near_52w_high_chart_dashboard.py 2>&1 |
     ForEach-Object { $_ | Tee-Object -FilePath $logFile -Append }
 $pythonExit = $LASTEXITCODE
