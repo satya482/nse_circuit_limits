@@ -13,10 +13,24 @@ from disclaimer import SEBI_HTML_BANNER, SEBI_HTML_FOOTER
 from near_52w_high_chart_dashboard import parse_near_52w_buckets
 from near_52w_high_scanner import _PCT_BUCKETS_ORDER, NEW_LISTING_LABEL
 from ohlc_db import load_ohlc_many
-from union_chart_dashboard import BENCH_SYM, INDEX_ANCHORS
+from union_chart_dashboard import BENCH_SYM, INDEX_ANCHORS, INDUSTRY_CACHE
 
 ROOT = Path(__file__).resolve().parent
 PERIODS = {'1M': 1, '3M': 3, '6M': 6, '1Y': 12}
+
+
+def load_cached_industries(cache_path=INDUSTRY_CACHE):
+    """Reuse the existing chart classification cache without network or writes."""
+    try:
+        payload = json.loads(Path(cache_path).read_text(encoding='utf-8'))
+        cached = payload.get('industries', {}) if isinstance(payload, dict) else {}
+        if not isinstance(cached, dict):
+            return {}
+        return {symbol.strip(): industry.strip() for symbol, industry in cached.items()
+                if isinstance(symbol, str) and symbol.strip()
+                and isinstance(industry, str) and industry.strip()}
+    except (OSError, ValueError):
+        return {}
 
 
 def _report(text):
@@ -42,7 +56,7 @@ def _closes(frame):
     return result.where(result.map(lambda v: pd.notna(v) and math.isfinite(v) and v > 0))
 
 
-def build_payload(report_text, ohlc_map, today):
+def build_payload(report_text, ohlc_map, today, industries=None):
     report_date, members = _report(report_text)
     generated = pd.Timestamp(today).normalize()
     if report_date > generated:
@@ -56,9 +70,15 @@ def build_payload(report_text, ohlc_map, today):
     end = bench.index[-1]
     buckets = {b: [s for s, bucket in members.items() if bucket == b]
                for b in [*_PCT_BUCKETS_ORDER, NEW_LISTING_LABEL]}
+    industry_groups = {}
+    for symbol in members:
+        raw = (industries or {}).get(symbol)
+        industry = raw.strip() if isinstance(raw, str) and raw.strip() else 'Unclassified'
+        industry_groups.setdefault(industry, []).append(symbol)
+    industry_groups = dict(sorted(industry_groups.items(), key=lambda item: (item[0] == 'Unclassified', item[0].casefold())))
     result = {'report_date': report_date.date().isoformat(), 'generated_date': generated.date().isoformat(),
               'report_age_days': (generated - report_date).days, 'end': end.date().isoformat(),
-              'benchmark': BENCH_SYM, 'buckets': buckets, 'periods': {}}
+              'benchmark': BENCH_SYM, 'buckets': buckets, 'industry_groups': industry_groups, 'periods': {}}
     prices = {}
     for symbol in members:
         try:
@@ -109,7 +129,7 @@ def generate(report_path, output_path, loader=load_ohlc_many, today=None):
     text = Path(report_path).read_text(encoding='utf-8')
     _, members = _report(text)
     prices = loader([*members, BENCH_SYM], lookback=800)
-    payload = build_payload(text, prices, today)
+    payload = build_payload(text, prices, today, industries=load_cached_industries())
     html = build_html(payload)
     output = Path(output_path)
     output.parent.mkdir(parents=True, exist_ok=True)

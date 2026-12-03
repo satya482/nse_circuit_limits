@@ -13,8 +13,13 @@ Updated 2026-12-03 by Codex, near-52W benchmark comparison:
   Chart instances are disposed on redraw; crosshair, pan/zoom and pinning supported.
 - Performance rebases stock and NIFTY MIDSML 400 closes to 100. Relative Strength
   rebases the stock/benchmark ratio to 100; its benchmark reference is flat 100.
-  Shared calendar 1M/3M/6M/1Y windows (default 3M), scanner bucket panels, full
+  Shared calendar 1M/3M/6M/1Y windows (default 3M), industry panels by default
+  with a 52W Distance grouping option, full
   member tables, sorting, search, selection and spaced endpoint labels.
+- Industry labels reuse `.union_chart_cache/industries.json` without fetching
+  or mutating the cache; missing labels go to Unclassified. Each industry has
+  its own chart and table. Charts initialize near the viewport to limit canvas
+  memory, with observers and charts disposed on regrouping.
 - Display only stocks with strictly positive return difference versus the benchmark
   over the selected period, in both charts and tables. Ties and unavailable
   histories are hidden; bucket counts retain the full scanner-member total.

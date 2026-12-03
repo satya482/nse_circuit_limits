@@ -6,6 +6,8 @@
 Compare the latest near-52-week scanner stocks against Nifty MidSmallcap 400 using interactive line charts. This is a historical comparison of the latest scanner cohort, not a strategy backtest or a record of returns since entry.
 
 ## Views and controls
+User update: default to one chart/table per industry, with a Group by selector retaining 52W Distance as an alternative. Use existing cached TradingView industry classifications; missing/invalid labels become Unclassified, ordered last. All selections and comparison settings persist across grouping changes. Initialize offscreen charts near the viewport and dispose old instances/observers on redraw.
+
 User update: charts and tables show only stocks with stock return strictly greater than benchmark return for the selected period (difference > 0 percentage points). Apply in both views and recalculate on period changes. Exclude ties and unavailable histories from display. Retain full membership in embedded data and scanner totals; this display rule supersedes the full-member table requirement below.
 
 Provide Performance and Relative Strength views, opening on Performance. Use separate panels for the scanner's existing buckets, including new listings. Display all eligible stocks initially in each panel. Each panel has search, Select all, Clear, and individual symbol selection. Clearing stocks retains the benchmark reference. Symbol selections persist when switching views or periods; ineligible selections remain listed with their reason.

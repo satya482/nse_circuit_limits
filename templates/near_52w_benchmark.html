@@ -7,7 +7,7 @@
 </style></head><body>
 @@BANNER@@
 <header><a href="near_52w_high_charts.html">Candlestick charts</a><h1>Near 52W High · Benchmark Comparison</h1><p class="muted">Follow the latest scanner cohort against Nifty MidSmallcap 400.</p><p id="metadata"></p></header>
-<div class="toolbar"><label>View <select id="view"><option value="performance">Performance</option><option value="relative">Relative Strength</option></select></label><label>Period <select id="period"><option>1M</option><option selected>3M</option><option>6M</option><option>1Y</option></select></label><span id="range" class="muted" aria-live="polite"></span></div>
+<div class="toolbar"><label>Group by <select id="grouping"><option value="industry" selected>Industry</option><option value="distance">52W Distance</option></select></label><label>View <select id="view"><option value="performance">Performance</option><option value="relative">Relative Strength</option></select></label><label>Period <select id="period"><option>1M</option><option selected>3M</option><option>6M</option><option>1Y</option></select></label><span id="range" class="muted" aria-live="polite"></span></div>
 <p id="explanation" class="muted"></p><p class="muted">Hover a line for dated values; click a line or its endpoint label to pin the highlight. Click again to release. All selected lines keep their endpoint labels; scroll tall charts to see them. Returns are price returns, excluding dividends. This compares the latest cohort historically, rather than returns since scanner entry.</p>
 <p class="muted">Charts powered by <a href="https://www.tradingview.com/" target="_blank" rel="noopener">TradingView Lightweight Charts</a> &middot; Copyright (c) 2024 TradingView, Inc. Pan and zoom within each chart; drag the price scale to adjust it.</p>
 <main id="panels"></main><div id="tooltip" role="status" hidden></div>
@@ -18,7 +18,7 @@
 'use strict';
 const DATA=JSON.parse(document.getElementById('chart-data').textContent);
 const chosen=new Set(Object.values(DATA.buckets).flat());
-const state={period:'3M',view:'performance',search:{},sort:{},pin:{}};
+const state={grouping:'industry',period:'3M',view:'performance',search:{},sort:{},pin:{}};
 const beatsBenchmark=record=>record&&!record.reason&&Number.isFinite(record.difference)&&record.difference>0;
 const byId=id=>document.getElementById(id);
 const element=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
@@ -123,9 +123,18 @@ function table(container,bucket,symbols,period){
  table.append(body);wrapper.append(table);container.append(wrapper);
 }
 const sections=new Map();
+const lazyCharts=new Map();
+const groups=()=>state.grouping==='industry'?DATA.industry_groups:DATA.buckets;
+function rebuildSections(){
+ for(const entry of charts.values()){entry.disposed=true;entry.api.remove();}charts.clear();
+ for(const observer of lazyCharts.values())observer.disconnect();lazyCharts.clear();
+ sections.clear();byId('panels').replaceChildren();
+ for(const group of Object.keys(groups())){const section=element('section');sections.set(group,section);byId('panels').append(section);}
+}
 function renderBucket(bucket){
+ const pending=lazyCharts.get(bucket);if(pending){pending.disconnect();lazyCharts.delete(bucket);}
  const previous=charts.get(bucket);if(previous){previous.disposed=true;previous.api.remove();charts.delete(bucket);}
- const section=sections.get(bucket),symbols=DATA.buckets[bucket],period=DATA.periods[state.period];
+ const section=sections.get(bucket),symbols=groups()[bucket],period=DATA.periods[state.period];
  section.replaceChildren();section.append(element('h2',bucket));
  const eligible=symbols.filter(s=>!period.reason&&beatsBenchmark(period.stocks[s])),selected=eligible.filter(s=>chosen.has(s));
  section.append(element('p',`${symbols.length} scanner members · ${eligible.length} outperform benchmark · ${selected.length} shown`,'muted'));
@@ -134,7 +143,14 @@ function renderBucket(bucket){
  const all=element('button','Select all'),clear=element('button','Clear');all.onclick=()=>{symbols.forEach(s=>chosen.add(s));renderBucket(bucket);};clear.onclick=()=>{symbols.forEach(s=>chosen.delete(s));renderBucket(bucket);};controls.append(search,all,clear);section.append(controls);
  if(period.reason)section.append(element('p',period.reason,'notice'));
  else if(!symbols.length)section.append(element('p','No scanner members in this bucket.','muted'));
- const scroller=element('div',undefined,'chart-scroll');section.append(scroller);if(!period.reason)chart(scroller,bucket,symbols,period);
+ const scroller=element('div',undefined,'chart-scroll');section.append(scroller);if(!period.reason){
+  if(typeof IntersectionObserver==='undefined')chart(scroller,bucket,symbols,period);
+  else{
+   scroller.style.minHeight='420px';
+   const observer=new IntersectionObserver(entries=>{if(lazyCharts.get(bucket)!==observer)return;if(entries.some(e=>e.isIntersecting)){observer.disconnect();lazyCharts.delete(bucket);chart(scroller,bucket,symbols,period);}}, {rootMargin:'600px'});
+   lazyCharts.set(bucket,observer);observer.observe(scroller);
+  }
+ }
  table(section,bucket,symbols,period);
 }
 function render(){
@@ -146,7 +162,8 @@ function render(){
 byId('metadata').textContent=`Report: ${DATA.report_date} · ${DATA.report_age_days} day(s) old at generation · Price data through: ${DATA.end} · Generated: ${DATA.generated_date} IST`;
 const liveAge=Math.floor((Date.parse(new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Kolkata'}))-Date.parse(DATA.report_date))/86400000);
 if(liveAge>0)byId('metadata').append(element('span',` · Latest available report is ${liveAge} day(s) old`,'notice'));
-for(const bucket of Object.keys(DATA.buckets)){const section=element('section');sections.set(bucket,section);byId('panels').append(section);}
+rebuildSections();
+byId('grouping').onchange=e=>{state.grouping=e.target.value;byId('tooltip').hidden=true;state.pin={};rebuildSections();render();};
 byId('period').onchange=e=>{state.period=e.target.value;render();};byId('view').onchange=e=>{state.view=e.target.value;render();};
 let resizeTimer;window.addEventListener('resize',()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(render,150);});
 render();

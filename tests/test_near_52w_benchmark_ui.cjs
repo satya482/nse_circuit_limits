@@ -23,7 +23,7 @@ class Element {
   querySelector(selector) { return this.querySelectorAll(selector)[0] || null; }
 }
 const nodes = new Map();
-for(const id of ['chart-data','metadata','view','period','range','explanation','panels','tooltip'])nodes.set(id,new Element('div'));
+for(const id of ['chart-data','metadata','grouping','view','period','range','explanation','panels','tooltip'])nodes.set(id,new Element('div'));
 nodes.get('chart-data').textContent=html.match(/<script id="chart-data" type="application\/json">([\s\S]*?)<\/script>/)[1];
 const document={getElementById:id=>nodes.get(id),createElement:tag=>new Element(tag),createElementNS:(_,tag)=>new Element(tag),createTextNode:text=>Object.assign(new Element('#text'),{textContent:text})};
 const createdCharts=[];
@@ -43,7 +43,10 @@ const context=vm.createContext({document,LightweightCharts,requestAnimationFrame
 const script=html.match(/<script>\s*([\s\S]*?)<\/script>/)[1];
 vm.runInContext(script,context);
 function run(code){return vm.runInContext(code,context);}
+assert.equal(run('state.grouping'),'industry','Industry must be the default grouping');
 let labelCount=0;
+for(const grouping of ['industry','distance']){
+ run(`state.grouping=${JSON.stringify(grouping)};rebuildSections();render();`);
 for(const view of ['performance','relative'])for(const period of ['1M','3M','6M','1Y']){
   run(`state.view=${JSON.stringify(view)};state.period=${JSON.stringify(period)};render();`);
   for(const section of nodes.get('panels').children){
@@ -54,7 +57,7 @@ for(const view of ['performance','relative'])for(const period of ['1M','3M','6M'
     assert.ok(positions.every(y=>y>=22&&y<=Number(svg.attrs.height)-36),'Endpoint labels must fit inside the SVG');
     for(let i=1;i<positions.length;i++)assert.ok(positions[i]-positions[i-1]>=19.99,'Endpoint labels must not overlap');
     const bucket=section.children[0].textContent;
-    const expected=run(`DATA.buckets[${JSON.stringify(bucket)}].filter(s=>chosen.has(s)&&!DATA.periods[state.period].stocks[s].reason&&DATA.periods[state.period].stocks[s].difference>0).length+1`);
+    const expected=run(`groups()[${JSON.stringify(bucket)}].filter(s=>chosen.has(s)&&!DATA.periods[state.period].stocks[s].reason&&DATA.periods[state.period].stocks[s].difference>0).length+1`);
     assert.equal(labels.length,expected,'Every selected eligible stock plus benchmark must have a label');
     labelCount+=labels.length;
     // Each line run must match a contiguous sequence of valid values, never bridge a gap.
@@ -73,10 +76,11 @@ for(const view of ['performance','relative'])for(const period of ['1M','3M','6M'
     }
   }
 }
-run("state.period='3M';state.view='performance';render();");
-let section=nodes.get('panels').children.find(s=>run(`DATA.buckets[${JSON.stringify(s.children[0].textContent)}].some(s=>DATA.periods[state.period].stocks[s].difference>0)`));
+}
+run("state.grouping='industry';state.period='3M';state.view='performance';rebuildSections();render();");
+let section=nodes.get('panels').children.find(s=>run(`groups()[${JSON.stringify(s.children[0].textContent)}].some(s=>DATA.periods[state.period].stocks[s].difference>0)`));
 const bucket=section.children[0].textContent;
-const stock=run(`DATA.buckets[${JSON.stringify(bucket)}].find(s=>DATA.periods[state.period].stocks[s].difference>0)`);
+const stock=run(`groups()[${JSON.stringify(bucket)}].find(s=>DATA.periods[state.period].stocks[s].difference>0)`);
 run(`{
  const entry=charts.get(${JSON.stringify(bucket)}),line=entry.lines.find(l=>l.symbol===${JSON.stringify(stock)});
  const series=line.series[0];entry.api.onCrosshair({hoveredSeries:series,time:series.points[0].time,point:{x:50,y:100}});
@@ -88,9 +92,9 @@ assert.equal(run(`state.pin[${JSON.stringify(bucket)}]`),null,'Removing the pinn
 let controls=section.children.find(c=>c.className==='panel-controls');
 controls.children.find(c=>c.textContent==='Clear').onclick();
 assert.equal(section.querySelector('svg').querySelectorAll('text').filter(t=>t.textContent.includes('Nifty MidSmallcap')).length,1);
-assert.equal(run(`DATA.buckets[${JSON.stringify(bucket)}].some(s=>chosen.has(s))`),false);
+assert.equal(run(`groups()[${JSON.stringify(bucket)}].some(s=>chosen.has(s))`),false);
 run("state.view='relative';state.period='1M';render();");
-assert.equal(run(`DATA.buckets[${JSON.stringify(bucket)}].some(s=>chosen.has(s))`),false,'Selection persists across view/period changes');
+assert.equal(run(`groups()[${JSON.stringify(bucket)}].some(s=>chosen.has(s))`),false,'Selection persists across view/period changes');
 run("state.period='3M';render();");
 controls=section.children.find(c=>c.className==='panel-controls');
 controls.children.find(c=>c.textContent==='Select all').onclick();
@@ -112,4 +116,27 @@ run('render();');
 for(const api of run('[...charts.values()].map(e=>e.api)'))assert.equal(api.options.width,530);
 assert.ok(createdCharts.some(c=>c.removed),'Replacing a chart must dispose its TradingView instance');
 assert.equal(createdCharts.filter(c=>!c.removed).length,run('charts.size'));
-console.log(`UI checks passed: ${labelCount} endpoint labels across 8 period/view combinations; TradingView series, gaps, lifecycle, pin reset, selection, sorting and search.`);
+const selectionBefore=run('JSON.stringify([...chosen].sort())');
+run("byId('grouping').onchange({target:{value:'distance'}});");
+assert.equal(run('state.grouping'),'distance');
+assert.equal(run('JSON.stringify([...chosen].sort())'),selectionBefore,'Regrouping must preserve symbol choices');
+assert.equal(nodes.get('panels').children.length,run('Object.keys(DATA.buckets).length'));
+run("byId('grouping').onchange({target:{value:'industry'}});");
+assert.equal(nodes.get('panels').children.length,run('Object.keys(DATA.industry_groups).length'));
+assert.equal(run('JSON.stringify([...chosen].sort())'),selectionBefore);
+const observers=[];
+context.IntersectionObserver=class {
+  constructor(fn){this.fn=fn;this.disconnected=false;observers.push(this);}
+  observe(target){this.target=target;}
+  disconnect(){this.disconnected=true;}
+};
+run('render();');
+assert.equal(run('charts.size'),0,'Offscreen charts should wait for intersection');
+observers[0].fn([{isIntersecting:true}]);
+assert.equal(run('charts.size'),1,'A visible panel should initialize its chart');
+const oldObservers=[...observers];
+run("byId('grouping').onchange({target:{value:'distance'}});");
+assert.ok(oldObservers.every(o=>o.disconnected),'Regrouping must disconnect pending observers');
+oldObservers.at(-1).fn([{isIntersecting:true}]);
+assert.equal(run('charts.size'),0,'Queued stale observers must not recreate removed charts');
+console.log(`UI checks passed: ${labelCount} endpoint labels across both groupings and 8 period/view combinations; TradingView series, gaps, lifecycle, pin reset, selection, sorting and search.`);

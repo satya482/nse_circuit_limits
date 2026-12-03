@@ -8,7 +8,7 @@ import pandas as pd
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from near_52w_benchmark_dashboard import BENCH_SYM, build_payload, generate, build_html
+from near_52w_benchmark_dashboard import BENCH_SYM, build_payload, generate, build_html, load_cached_industries
 
 
 REPORT = '''# NSE Near-52W-High Watchlist - 2026-12-02
@@ -112,6 +112,27 @@ def test_html_uses_bundled_tradingview_and_generation_succeeds(tmp_path):
 def test_html_escapes_script_terminators():
     html = build_html({'unsafe': '</script><script>alert(1)</script>'})
     assert '</script><script>alert(1)' not in html
+
+
+def test_industry_groups_preserve_membership_and_fallback():
+    industries = {'AAA': ' Software ', 'GAP': 'Software', 'IPO': 'Banks', 'BAD': '', 'EQUAL': None}
+    payload = build_payload(REPORT, data(), '2026-12-03', industries=industries)
+    assert payload['industry_groups']['Software'] == ['AAA', 'GAP']
+    assert payload['industry_groups']['Banks'] == ['IPO']
+    assert set(payload['industry_groups']['Unclassified']) == {'BAD', 'EQUAL', 'BELOW', 'ABSENT'}
+    assert sorted(s for group in payload['industry_groups'].values() for s in group) == sorted(payload['periods']['3M']['stocks'])
+    assert list(payload['industry_groups']) == ['Banks', 'Software', 'Unclassified']
+
+
+def test_read_industry_cache_without_mutation(tmp_path):
+    cache = tmp_path / 'industries.json'
+    original = '{"as_of":"2026-12-02","industries":{"AAA":"Software","BAD":null}}'
+    cache.write_text(original)
+    assert load_cached_industries(cache) == {'AAA': 'Software'}
+    assert cache.read_text() == original
+    cache.write_text('invalid json')
+    assert load_cached_industries(cache) == {}
+    assert load_cached_industries(tmp_path / 'missing.json') == {}
 
 
 def test_embedded_renderer_interactions(tmp_path):
