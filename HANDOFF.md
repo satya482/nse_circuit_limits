@@ -28,7 +28,10 @@ Updated 2026-12-03 by Codex, near-52W benchmark comparison:
   Report age and price end date are explicit; latest cohort is not a backtest.
 - `run_near_52w_high_chart_dashboard.ps1` now builds both chart pages and includes
   both outputs in its existing commit/push. Generator failure exits before publish.
-  Local generation does not fetch data. The publishing runner was not executed.
+  `NSE_AllScanners` invokes this runner after `Near52WHigh`; no additional task.
+  Verified 2026-12-03: existing task enabled/Ready, weekdays 15:35 IST, invoking
+  `run_all_scanners.ps1`. Local generation does not fetch data; the complete
+  scanner orchestration was not manually triggered for this integration.
 - Verification: focused Python tests plus `node tests/test_near_52w_benchmark_ui.cjs`
   exercise the embedded renderer and actual generated endpoint labels. Native
   Chrome inspection covered the default chart, RS, 1M and Clear/Select all.
