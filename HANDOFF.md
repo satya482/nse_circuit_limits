@@ -2,6 +2,27 @@
 
 # Repo Handoff
 
+Updated 2026-12-03 by Codex, near-52W benchmark comparison:
+
+- `near_52w_benchmark_dashboard.py` reads the latest near-52W report and local
+  OHLC through `ohlc_db`, writing `dashboard/near_52w_benchmark.html` atomically.
+  Native SVG/JavaScript template: `templates/near_52w_benchmark.html`; no CDN.
+- Performance rebases stock and NIFTY MIDSML 400 closes to 100. Relative Strength
+  rebases the stock/benchmark ratio to 100; its benchmark reference is flat 100.
+  Shared calendar 1M/3M/6M/1Y windows (default 3M), scanner bucket panels, full
+  member tables, sorting, search, selection and spaced endpoint labels.
+- All eligible stocks start selected. Common actual start/end closes required;
+  internal missing sessions remain gaps. Unavailable IPOs remain in tables.
+  Report age and price end date are explicit; latest cohort is not a backtest.
+- `run_near_52w_high_chart_dashboard.ps1` now builds both chart pages and includes
+  both outputs in its existing commit/push. Generator failure exits before publish.
+  Local generation does not fetch data. The publishing runner was not executed.
+- Verification: focused Python tests plus `node tests/test_near_52w_benchmark_ui.cjs`
+  exercise the embedded renderer and actual generated endpoint labels. Native
+  Chrome inspection covered the default chart, RS, 1M and Clear/Select all.
+  Browser DOM automation was unavailable; narrow chart sizing is checked in the
+  DOM-adapter tests rather than a mobile browser emulator.
+
 Updated 2026-11-26 by Codex, cluster developing weekly RS breadth:
 
 - Each cluster row adds sortable RS > W EMA9 (above/evaluated), RS Breadth %

@@ -1,0 +1,124 @@
+<!doctype html>
+<!-- SEBI registered disclaimer is inserted from disclaimer.py at generation time. -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Near 52W High • Benchmark Comparison</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#0c111b;color:#e2e8f0}*{box-sizing:border-box}body{margin:0;padding:24px;max-width:1600px;margin-inline:auto}h1{font-size:28px;margin-bottom:8px}h2{margin:0;font-size:20px}p{line-height:1.6}.muted{color:#a7b4c8}.toolbar,.panel-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.toolbar{padding:16px;background:#182233;border-radius:12px;margin:24px 0}button,select,input{font:inherit;color:inherit;background:#202d43;border:1px solid #4b5e79;border-radius:6px;padding:8px}button{cursor:pointer}button:hover{background:#354969}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #7dd3fc;outline-offset:2px}input[type=checkbox]{accent-color:#7dd3fc;width:17px;height:17px;cursor:pointer}section{margin:24px 0;border:1px solid #2c3d55;border-radius:12px;background:#111a29;padding:18px}.panel-controls{margin:14px 0}.panel-controls input[type=search]{min-width:180px;max-width:100%}.chart-scroll{max-height:650px;overflow:auto;border:1px solid #2c3d55;border-radius:8px;background:#0c1421}svg{display:block}svg text{font-family:system-ui,sans-serif;font-size:12px}.table-scroll{max-height:390px;overflow:auto;margin-top:16px}table{border-collapse:collapse;width:100%;font-size:13px}th,td{padding:9px;text-align:right;border-bottom:1px solid #26344a}th{position:sticky;top:0;background:#182233;z-index:1}th:first-child,td:first-child,th:last-child,td:last-child{text-align:left}th button{font-size:12px;padding:5px;border:0;background:transparent}tr:hover{background:#1b2b42}.positive{color:#86efac}.negative{color:#fda4af}.status{font-size:12px;color:#b6c5da}.legend-dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 6px}.notice{color:#fcd68a}#tooltip{position:fixed;z-index:5;pointer-events:none;background:#1c2b41;border:1px solid #7890b3;border-radius:8px;padding:10px;white-space:pre-line;font-size:13px;max-width:290px;box-shadow:0 4px 15px #0008}a{color:#7dd3fc}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}@media(max-width:600px){body{padding:10px}h1{font-size:23px}section{padding:10px}.toolbar{gap:8px}}
+</style></head><body>
+@@BANNER@@
+<header><a href="near_52w_high_charts.html">Candlestick charts</a><h1>Near 52W High · Benchmark Comparison</h1><p class="muted">Follow the latest scanner cohort against Nifty MidSmallcap 400.</p><p id="metadata"></p></header>
+<div class="toolbar"><label>View <select id="view"><option value="performance">Performance</option><option value="relative">Relative Strength</option></select></label><label>Period <select id="period"><option>1M</option><option selected>3M</option><option>6M</option><option>1Y</option></select></label><span id="range" class="muted" aria-live="polite"></span></div>
+<p id="explanation" class="muted"></p><p class="muted">Hover a line for dated values; click a line or its endpoint label to pin the highlight. Click again to release. All selected lines keep their endpoint labels; scroll tall charts to see them. Returns are price returns, excluding dividends. This compares the latest cohort historically, rather than returns since scanner entry.</p>
+<main id="panels"></main><div id="tooltip" role="status" hidden></div>
+@@FOOTER@@
+<script id="chart-data" type="application/json">@@DATA@@</script>
+<script>
+'use strict';
+const DATA=JSON.parse(document.getElementById('chart-data').textContent);
+const chosen=new Set(Object.values(DATA.buckets).flat());
+const state={period:'3M',view:'performance',search:{},sort:{},pin:{}};
+const byId=id=>document.getElementById(id);
+const element=(tag,text,cls)=>{const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e;};
+const number=(value,suffix='%')=>value==null?'—':`${value>=0?'+':''}${value.toFixed(2)}${suffix}`;
+const color=s=>{let hash=0;for(const c of s)hash=(hash*31+c.charCodeAt(0))>>>0;return `hsl(${hash%360} 75% 70%)`;};
+const svgElement=(tag,attrs={},text)=>{const e=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);if(text!==undefined)e.textContent=text;return e;};
+function highlight(svg,symbol){for(const e of svg.querySelectorAll('[data-series]')){const active=!symbol||e.dataset.series===symbol;e.style.opacity=active?'1':'.12';if(e.tagName==='path')e.setAttribute('stroke-width',e.dataset.series===symbol?3.5:e.dataset.series==='__benchmark'?3:1.5);}}
+function chart(container,bucket,symbols,period){
+ const records=symbols.filter(s=>chosen.has(s)&&period.stocks[s]&&!period.stocks[s].reason);
+ const width=Math.max(780,container.clientWidth-2),height=Math.max(420,(records.length+1)*22+100);
+ const left=66,right=width-248,top=30,bottom=height-48;
+ const reference=state.view==='performance'?period.benchmark:period.dates.map(()=>100);
+ const lines=[{symbol:'__benchmark',name:'Nifty MidSmallcap 400',values:reference,color:'#ffffff'},...records.map(s=>({symbol:s,name:s,values:period.stocks[s][state.view],color:color(s)}))];
+ let lo=100,hi=100;for(const line of lines)for(const v of line.values)if(v!=null){lo=Math.min(lo,v);hi=Math.max(hi,v);}
+ const pad=Math.max(2,(hi-lo)*.08);lo-=pad;hi+=pad;
+ const x=i=>left+i/Math.max(1,period.dates.length-1)*(right-left),y=v=>bottom-(v-lo)/(hi-lo)*(bottom-top);
+ const svg=svgElement('svg',{width,height,role:'img','aria-label':`${bucket}: ${state.view}, ${period.start} through ${period.end}`});
+ svg.append(svgElement('title',{},`${bucket} versus Nifty MidSmallcap 400; numeric returns and selection controls are in the table below.`));
+ for(let i=0;i<=5;i++){const v=lo+(hi-lo)*i/5;svg.append(svgElement('line',{x1:left,x2:right,y1:y(v),y2:y(v),stroke:'#26344a'}),svgElement('text',{x:left-9,y:y(v)+4,fill:'#a7b4c8','text-anchor':'end'},v.toFixed(1)));}
+ for(const i of [...new Set([0,Math.floor((period.dates.length-1)/2),period.dates.length-1])])svg.append(svgElement('text',{x:x(i),y:height-18,fill:'#a7b4c8','text-anchor':'middle'},period.dates[i]));
+ const endpoints=[];
+ for(const line of lines){
+  let path='',open=false;line.values.forEach((v,i)=>{if(v==null){open=false;return;}path+=`${open?'L':'M'}${x(i).toFixed(2)},${y(v).toFixed(2)} `;open=true;});
+  const group=svgElement('g',{'data-series':line.symbol});
+  const visible=svgElement('path',{d:path,fill:'none',stroke:line.color,'stroke-width':line.symbol==='__benchmark'?3:1.5,'data-series':line.symbol});
+  if(state.view==='relative'&&line.symbol==='__benchmark')visible.setAttribute('stroke-dasharray','7 5');
+  group.append(visible);
+  // A generous transparent hit target keeps thin stock lines easy to inspect.
+  group.append(svgElement('path',{d:path,fill:'none',stroke:'transparent','stroke-width':10,'pointer-events':'stroke','data-hit':line.symbol}));
+  if(line.values.length===1)group.append(svgElement('circle',{cx:x(0),cy:y(line.values[0]),r:4,fill:line.color,'data-hit':line.symbol}));
+  svg.append(group);endpoints.push({...line,target:y(line.values.at(-1))});
+ }
+ endpoints.sort((a,b)=>a.target-b.target);
+ endpoints.forEach((line,i)=>line.labelY=Math.max(line.target,i?endpoints[i-1].labelY+20:top));
+ endpoints.at(-1).labelY=Math.min(endpoints.at(-1).labelY,bottom);
+ for(let i=endpoints.length-2;i>=0;i--)endpoints[i].labelY=Math.min(endpoints[i].labelY,endpoints[i+1].labelY-20);
+ for(const line of endpoints){
+  const group=svgElement('g',{'data-series':line.symbol,'data-hit':line.symbol,style:'cursor:pointer'});
+  group.append(svgElement('path',{d:`M${right},${line.target} L${right+15},${line.labelY} L${right+22},${line.labelY}`,fill:'none',stroke:line.color,'stroke-width':1}));
+  const latest=line.values.at(-1),value=state.view==='performance'?number(latest-100):`${latest.toFixed(2)} RS`;
+  const label=svgElement('text',{x:right+26,y:line.labelY+4,fill:line.color},`${line.name} ${value}`);
+  label.append(svgElement('title',{},`${line.name} ${value}`));group.append(label);svg.append(group);
+ }
+ if(!lines.some(line=>line.symbol===state.pin[bucket]))state.pin[bucket]=null;
+ container.append(svg);highlight(svg,state.pin[bucket]);
+ svg.addEventListener('pointermove',event=>{
+  const target=event.target.closest('[data-hit]'),symbol=target?.dataset.hit;
+  if(!symbol){byId('tooltip').hidden=true;highlight(svg,state.pin[bucket]);return;}
+  const line=lines.find(l=>l.symbol===symbol);highlight(svg,state.pin[bucket]||symbol);
+  const point=svg.createSVGPoint();point.x=event.clientX;point.y=event.clientY;const local=point.matrixTransform(svg.getScreenCTM().inverse());
+  const i=Math.max(0,Math.min(period.dates.length-1,Math.round((local.x-left)/(right-left)*(period.dates.length-1))));
+  const v=line.values[i];const benchmark=reference[i];
+  byId('tooltip').textContent=`${line.name} · ${period.dates[i]}\n${state.view==='performance'?'Rebased performance':'Normalized RS'}: ${v==null?'Missing close':v.toFixed(2)}\nBenchmark: ${benchmark.toFixed(2)}`;
+  const tip=byId('tooltip');tip.hidden=false;tip.style.left=`${Math.max(8,Math.min(innerWidth-tip.offsetWidth-8,event.clientX+14))}px`;tip.style.top=`${Math.max(8,Math.min(innerHeight-tip.offsetHeight-8,event.clientY+14))}px`;
+ });
+ svg.addEventListener('pointerleave',()=>{byId('tooltip').hidden=true;highlight(svg,state.pin[bucket]);});
+ svg.addEventListener('click',event=>{const symbol=event.target.closest('[data-hit]')?.dataset.hit;state.pin[bucket]=state.pin[bucket]===symbol?null:symbol;highlight(svg,state.pin[bucket]);});
+ if(!records.length)container.prepend(element('p','No eligible stocks selected. The benchmark remains visible.','muted'));
+}
+function table(container,bucket,symbols,period){
+ const wrapper=element('div',undefined,'table-scroll'),table=element('table'),head=element('thead'),row=element('tr');
+ const columns=[['symbol','Symbol / show'],['return','Stock return'],['benchmark','Benchmark return'],['difference','Difference (pp)'],['status','Availability']];
+ const sort=state.sort[bucket]||{key:'symbol',asc:true};
+ for(const [key,title] of columns){const th=element('th');th.scope='col';th.setAttribute('aria-sort',sort.key===key?(sort.asc?'ascending':'descending'):'none');const button=element('button',title+(sort.key===key?(sort.asc?' ↑':' ↓'):''));button.onclick=()=>{state.sort[bucket]={key,asc:sort.key===key?!sort.asc:true};renderBucket(bucket);};th.append(button);row.append(th);}
+ head.append(row);table.append(head);const body=element('tbody');
+ const get=(s,key)=>{const r=period.stocks[s];if(key==='symbol')return s;if(key==='status')return r?.reason||period.reason||'Available';if(key==='benchmark')return period.benchmark_return??null;return r?.[key]??null;};
+ const filtered=symbols.filter(s=>s.toLowerCase().includes((state.search[bucket]||'').toLowerCase()));
+ filtered.sort((a,b)=>{const av=get(a,sort.key),bv=get(b,sort.key);if(av==null)return bv==null?a.localeCompare(b):1;if(bv==null)return -1;const result=typeof av==='string'?av.localeCompare(bv):av-bv;return (sort.asc?1:-1)*result||a.localeCompare(b);});
+ for(const symbol of filtered){
+  const tr=element('tr'),td=element('td'),label=element('label'),checkbox=element('input');checkbox.type='checkbox';checkbox.checked=chosen.has(symbol);checkbox.setAttribute('aria-label',`Show ${symbol}`);
+  checkbox.onchange=()=>{checkbox.checked?chosen.add(symbol):chosen.delete(symbol);renderBucket(bucket);};
+  const dot=element('span',undefined,'legend-dot');dot.style.background=color(symbol);label.append(checkbox,dot,document.createTextNode(symbol));td.append(label);tr.append(td);
+  for(const key of ['return','benchmark','difference']){const value=get(symbol,key),cell=element('td',number(value,key==='difference'?' pp':'%'));if(value!=null)cell.className=value>=0?'positive':'negative';tr.append(cell);}
+  tr.append(element('td',get(symbol,'status'),'status'));body.append(tr);
+ }
+ if(!filtered.length){const tr=element('tr'),td=element('td','No symbols match this search.');td.colSpan=5;tr.append(td);body.append(tr);}
+ table.append(body);wrapper.append(table);container.append(wrapper);
+}
+const sections=new Map();
+function renderBucket(bucket){
+ const section=sections.get(bucket),symbols=DATA.buckets[bucket],period=DATA.periods[state.period];
+ section.replaceChildren();section.append(element('h2',bucket));
+ const eligible=symbols.filter(s=>!period.reason&&period.stocks[s]&&!period.stocks[s].reason),selected=eligible.filter(s=>chosen.has(s));
+ section.append(element('p',`${symbols.length} members · ${eligible.length} eligible · ${selected.length} shown`,'muted'));
+ const controls=element('div',undefined,'panel-controls'),search=element('input');search.type='search';search.placeholder='Search symbols';search.setAttribute('aria-label',`Search ${bucket} symbols`);search.value=state.search[bucket]||'';
+ search.oninput=()=>{state.search[bucket]=search.value;const old=section.querySelector('.table-scroll');if(old)old.remove();table(section,bucket,symbols,period);};
+ const all=element('button','Select all'),clear=element('button','Clear');all.onclick=()=>{symbols.forEach(s=>chosen.add(s));renderBucket(bucket);};clear.onclick=()=>{symbols.forEach(s=>chosen.delete(s));renderBucket(bucket);};controls.append(search,all,clear);section.append(controls);
+ if(period.reason)section.append(element('p',period.reason,'notice'));
+ else if(!symbols.length)section.append(element('p','No scanner members in this bucket.','muted'));
+ const scroller=element('div',undefined,'chart-scroll');section.append(scroller);if(!period.reason)chart(scroller,bucket,symbols,period);
+ table(section,bucket,symbols,period);
+}
+function render(){
+ byId('tooltip').hidden=true;
+ const p=DATA.periods[state.period];byId('range').textContent=p.reason||`${p.start} → ${p.end} · all lines start at 100`;
+ byId('explanation').textContent=state.view==='performance'?'Performance = 100 × close / common starting close. Higher lines gained more (or lost less) over the selected period.':'Relative Strength = 100 × (stock / benchmark) / starting (stock / benchmark). Above 100 means outperformance since the common start date; the benchmark reference is 100.';
+ for(const bucket of sections.keys())renderBucket(bucket);
+}
+byId('metadata').textContent=`Report: ${DATA.report_date} · ${DATA.report_age_days} day(s) old at generation · Price data through: ${DATA.end} · Generated: ${DATA.generated_date} IST`;
+const liveAge=Math.floor((Date.parse(new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Kolkata'}))-Date.parse(DATA.report_date))/86400000);
+if(liveAge>0)byId('metadata').append(element('span',` · Latest available report is ${liveAge} day(s) old`,'notice'));
+for(const bucket of Object.keys(DATA.buckets)){const section=element('section');sections.set(bucket,section);byId('panels').append(section);}
+byId('period').onchange=e=>{state.period=e.target.value;render();};byId('view').onchange=e=>{state.view=e.target.value;render();};
+let resizeTimer;window.addEventListener('resize',()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(render,150);});
+render();
+</script></body></html>
