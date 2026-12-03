@@ -64,7 +64,7 @@
 | [CIEINDIA](https://in.tradingview.com/chart/?symbol=NSE:CIEINDIA)<br><sub>↑CMF15d</sub> | Automotive parts supplier, engine and chassis components, OEMs | 1w | ABOVE | 1w | +7.6% | +2.83% | 401.60 | — | 20%  |
 | [DELTACORP](https://in.tradingview.com/chart/?symbol=NSE:DELTACORP)<br><sub>↑CMF3d</sub> | Casinos, online gaming, luxury hotels, entertainment | 1w | ABOVE | 1w | +7.9% | +1.48% | 77.00 | — | 20%  |
 | [DEEPAKNTR](https://in.tradingview.com/chart/?symbol=NSE:DEEPAKNTR)<br><sub>↓CMF30d</sub> | Chemicals manufacturer: nitrites, fine specialty chemicals, pharma | 1w | ABOVE | 1w | +3.5% | +2.02% | 1593.70 | — | 20%  |
-| [ARFIN](https://in.tradingview.com/chart/?symbol=NSE:ARFIN)<br><sub>↑CMF10d · DEL53%(T-1)</sub> | Aluminium ferroalloys manufacturing trading steel auto sector | 1w | ABOVE | 1w | +17.5% | +7.69% | 109.03 | 19w | 20%  |
+| [ARFIN](https://in.tradingview.com/chart/?symbol=NSE:ARFIN)<br><sub>↑CMF10d</sub> | Aluminium ferroalloys manufacturing trading steel auto sector | 1w | ABOVE | 1w | +17.5% | +7.69% | 109.03 | 19w | 20%  |
 | [TARIL](https://in.tradingview.com/chart/?symbol=NSE:TARIL)<br><sub>↓CMF18d</sub> | Power transformers, distribution, furnace, electrical equipment manufacturer | 1w | ABOVE | 1w | +3.9% | +0.93% | 302.75 | 5w | 20%  |
 | [RAINBOW](https://in.tradingview.com/chart/?symbol=NSE:RAINBOW)<br><sub>↓CMF10d</sub> | Pediatric obstetric gynecology hospital chain India | 1w | ABOVE | 1w | +5.4% | +5.48% | 1341.90 | — | 20%  |
 | [TATAINVEST](https://in.tradingview.com/chart/?symbol=NSE:TATAINVEST)<br><sub>↓CMF2d</sub> | Investment holding company equity shares debt instruments NBFC | 1w | ABOVE | 1w | +5.8% | -3.58% | 613.60 | — | 20%  |
@@ -136,7 +136,7 @@
 | [BLUSPRING](https://in.tradingview.com/chart/?symbol=NSE:BLUSPRING)<br><sub>↓CMF18d</sub> | Infrastructure management, facilities, industrial operations | 1w | BELOW | 1w | +3.5% | +1.44% | 145.53 | — | 20% 🟦 |
 | [INDORAMA](https://in.tradingview.com/chart/?symbol=NSE:INDORAMA)<br><sub>↓CMF30d</sub> | Polyester yarn fiber manufacturer for textiles apparel | 1w | BELOW | 1w | +3.9% | -4.87% | 79.46 | — | 5% 🟥 |
 | [ARIHANTCAP](https://in.tradingview.com/chart/?symbol=NSE:ARIHANTCAP)<br><sub>↓CMF16d</sub> |  | 1w | BELOW | 1w | +2.3% | +2.23% | 86.55 | — | 20%  |
-| [NRAIL](https://in.tradingview.com/chart/?symbol=NSE:NRAIL)<br><sub>↓CMF30d · DEL76%(T-1)</sub> | Recycled paper and duplex board manufacturer for packaging | 1w | BELOW | 1w | +4.4% | +2.15% | 627.50 | — | 20%  |
+| [NRAIL](https://in.tradingview.com/chart/?symbol=NSE:NRAIL)<br><sub>↓CMF30d</sub> | Recycled paper and duplex board manufacturer for packaging | 1w | BELOW | 1w | +4.4% | +2.15% | 627.50 | — | 20%  |
 | [YUKEN](https://in.tradingview.com/chart/?symbol=NSE:YUKEN)<br><sub>↓CMF6d</sub> | Hydraulic pumps and controls for industrial machinery | 1w | BELOW | 1w | +4.1% | -1.99% | 1066.20 | — | 20%  |
 | [STEELCAS](https://in.tradingview.com/chart/?symbol=NSE:STEELCAS)<br><sub>↑CMF28d</sub> | Steel alloy castings for heavy engineering OEMs | 1w | BELOW | 1w | +2.5% | -1.06% | 360.05 | 6w | 20%  |
 
