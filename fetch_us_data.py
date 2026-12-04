@@ -4,7 +4,8 @@ US OHLC data fetcher — run at 4:40 PM IST on every trading day.
 Fetches from yfinance; no broker auth required.
 
 Universe:
-  NYSE + NASDAQ common stocks, MCap $300M–$10B, price > $5, avg 10d vol > 300K
+  NYSE + NASDAQ common stocks, MCap >= $300M, price > $5, avg 10d vol > 300K
+  Manual symbols from us_new_listings.txt bypass universe filters.
   SPY (S&P 500 ETF, benchmark for RS calculations)
 
 Two-phase fetch per symbol:
@@ -24,7 +25,6 @@ from pathlib import Path
 
 import pandas as pd
 import yfinance as yf
-from tradingview_screener import Query, col
 
 sys.stdout.reconfigure(encoding="utf-8")
 
@@ -38,8 +38,6 @@ BENCHMARK_SYM = "SPY"
 MIN_ROWS = 200  # symbols below this trigger a 2y backfill
 BATCH_SIZE = 100  # tickers per yf.download() call
 BATCH_SLEEP = 2  # seconds between batches
-MC_LOW = 300_000_000  # $300M
-MC_HIGH = 10_000_000_000  # $10B
 
 # ── Schema ─────────────────────────────────────────────────────────────────────
 _SCHEMA = """
@@ -64,24 +62,10 @@ def init_db(con: sqlite3.Connection) -> None:
 
 # ── Universe ───────────────────────────────────────────────────────────────────
 def get_tv_universe() -> list[str]:
-    print("  Fetching universe from TradingView screener (US)...")
-    _, df = (
-        Query()
-        .set_markets("america")
-        .select("name", "close", "market_cap_basic", "average_volume_10d_calc")
-        .where(
-            col("exchange").isin(["NASDAQ", "NYSE"]),
-            col("type") == "stock",
-            col("typespecs").has(["common"]),
-            col("close") > 5,
-            col("market_cap_basic").between(MC_LOW, MC_HIGH),
-            col("average_volume_10d_calc") > 300_000,
-        )
-        .limit(3000)
-        .get_scanner_data()
-    )
-    symbols = df["name"].tolist()
-    print(f"  TVScreener universe: {len(symbols)} US stocks")
+    """Expanded daily near-high universe; other scanners retain their own gates."""
+    from us_daily_universe import get_universe
+    symbols = list(get_universe())
+    print(f"  TVScreener universe: {len(symbols)} US stocks (market cap >= $300M)")
     return symbols
 
 
@@ -91,8 +75,9 @@ def _download_batch(tickers: list[str], period: str) -> dict[str, pd.DataFrame]:
     if not tickers:
         return {}
 
+    provider_symbols = [symbol.replace('.', '-') for symbol in tickers]
     raw = yf.download(
-        tickers if len(tickers) > 1 else tickers[0],
+        provider_symbols if len(provider_symbols) > 1 else provider_symbols[0],
         period=period,
         auto_adjust=True,
         progress=False,
@@ -102,8 +87,8 @@ def _download_batch(tickers: list[str], period: str) -> dict[str, pd.DataFrame]:
     results = {}
     for sym in tickers:
         try:
-            # Single-ticker download returns flat columns; multi returns MultiIndex
-            df = raw if len(tickers) == 1 else raw[sym]
+            # Current yfinance returns ticker-first MultiIndex even for one ticker.
+            df = raw[sym.replace('.', '-')] if isinstance(raw.columns, pd.MultiIndex) else raw
             df = df.copy()
             df.columns = [c.lower() for c in df.columns]
             needed = ["open", "high", "low", "close", "volume"]
@@ -215,8 +200,10 @@ def main() -> None:
 
     # 1. Build universe (TV screener + SPY)
     tv_symbols = get_tv_universe()
+    from us_daily_universe import read_new_listings
+    manual_symbols = [entry.split(':')[-1] for entry in read_new_listings()]
     all_symbols = list(
-        dict.fromkeys([BENCHMARK_SYM] + tv_symbols)
+        dict.fromkeys([BENCHMARK_SYM] + tv_symbols + manual_symbols)
     )  # SPY first, deduped
     print(f"  Total symbols to track: {len(all_symbols)}  (incl. {BENCHMARK_SYM})")
 

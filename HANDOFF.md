@@ -2,6 +2,35 @@
 
 # Repo Handoff
 
+Updated 2026-12-04 by Codex, US daily near-52-week scanner:
+
+- `us_near_52w_high_scanner.py` adds a separate daily report: at least 260
+  candles, close within 40% of rolling 260-day HIGH and strictly above EMA200.
+  `us_daily_universe.py` paginates NYSE/NASDAQ common stocks with price > $5,
+  market cap >= $300M without an upper limit, average 10-day volume > 300K.
+- `fetch_us_data.py` fetches this expanded universe and `us_new_listings.txt`.
+  The initially empty manual list accepts NASDAQ:SYMBOL / NYSE:SYMBOL or bare
+  tickers with resolvable exchanges; entries bypass universe and signal gates.
+  Yahoo share-class mapping preserves TradingView/DB names (BRK.B -> BRK-B).
+  Single-ticker MultiIndex downloads now work. Weekly scanner rules stay intact.
+- Output: `us_near_52w_high_daily_scans/us_near_52w_high_daily_latest.md` plus
+  an IST generation-date archive. Includes five distance buckets, manual new
+  listings, exchange-prefixed TradingView imports and data-quality counts.
+  Uses latest completed NYSE session, excludes stale/invalid stock prices,
+  and preserves previous reports on missing/stale SPY or total stock failure.
+- `run_all_scanners.ps1` invokes `run_us_near_52w_high_scanner.ps1` after a
+  successful US_FetchData, before the existing weekly scanner. Runner logs
+  and publishes only its two reports using the existing production convention.
+  For generation without publishing: `python us_near_52w_high_scanner.py`.
+- Validation: 69 focused US tests passed; all PowerShell files parse correctly.
+  Live universe verified: 2,219 stocks including large caps. User authorized
+  commit and push on 2026-12-04; local caches and database stay local.
+  Live initial fetch exited 0: 742 backfills and 1,478 delta updates. Daily
+  report for US price date 2026-12-03: 827 qualified, 0 manual, 577 excluded
+  for stale/missing/invalid prices, 85 short history, 730 outside signal.
+  Report row uniqueness, exchange prefixes and disclaimer verified. Existing
+  malformed historical stock candles are excluded; no source-data repair done.
+
 Updated 2026-12-03 by Codex, scanner OHLC gap repair:
 
 - `tools/repair_near52_ohlc.py --apply` audits the latest near-52W cohort plus

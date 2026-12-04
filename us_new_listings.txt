@@ -1,0 +1,3 @@
+# Manual US New Listings: one NASDAQ:SYMBOL or NYSE:SYMBOL per line.
+# Bare tickers are accepted when the exchange can be resolved.
+# Bypasses universe, 260-bar, distance and EMA gates; requires current valid prices.
