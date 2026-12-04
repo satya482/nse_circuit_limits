@@ -1,6 +1,6 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
-## RS High-Line Cross — 2026-12-03
-*Generated 2026-12-03 15:53 IST*
+## RS High-Line Cross — 2026-12-04
+*Generated 2026-12-04 15:50 IST*
 
 ### Scan definition
 | Filter | Value |
@@ -17,49 +17,39 @@
 
 ---
 
-**32 signals — RS high-line cross today**
+**22 signals — RS high-line cross today**
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:THERMAX,NSE:DIACABS,NSE:TIPSMUSIC,NSE:FLUOROCHEM,NSE:GROWW,NSE:RAINBOW,NSE:TRITURBINE,NSE:ZENSARTECH,NSE:BLUEJET,NSE:HATSUN,NSE:KAYNES,NSE:FORTIS,NSE:FIRSTCRY,NSE:COHANCE,NSE:MAXHEALTH,NSE:CUMMINSIND,NSE:AVALON,NSE:SUVEN,NSE:NETWEB,NSE:APOLLO,NSE:SHAILY,NSE:ACUTAAS,NSE:MCX,NSE:ENRIN,NSE:CYIENT,NSE:SHADOWFAX,NSE:CIEINDIA,NSE:FINEORG,NSE:URBANCO,NSE:ANGELONE,NSE:AARTIPHARM,NSE:YATHARTH
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:STAR,NSE:COFORGE,NSE:ECLERX,NSE:RBLBANK,NSE:SHILPAMED,NSE:STARHEALTH,NSE:OLAELEC,NSE:TATACHEM,NSE:BANKINDIA,NSE:UTLSOLAR,NSE:TDPOWERSYS,NSE:TATAINVEST,NSE:BALRAMCHIN,NSE:RPEL,NSE:RUBICON,NSE:LAURUSLABS,NSE:INOXINDIA,NSE:GESHIP,NSE:MEESHO,NSE:CUPID,NSE:WOCKPHARMA,NSE:ANTHEM
 ```
 
 | Symbol | Name | Close | 1D% | RS-High | Above% | RS | ZL | ZL-days | ZL+% | Sqz | ATR% | Early | Liq |
 |--------|------|------:|----:|--------:|-------:|:--:|:--:|--------:|-----:|:---:|-----:|------:|-----|
-| [THERMAX](https://in.tradingview.com/chart/?symbol=NSE:THERMAX) [20%]<br><sub>↓CMF19d</sub> | Boilers, heaters, chillers, power plants, pollution control equipment | 2815.90 | +5.02% | 2729.80 | +3.15% | 🔄 | ↑1d | 1d | +5.0% | ● | 3.6% | 94 | →169Cr · 1306Cr |
-| [DIACABS](https://in.tradingview.com/chart/?symbol=NSE:DIACABS) [20%]<br><sub>↓CMF3d</sub> | Power transmission cables and conductor manufacturing for utilities | 364.00 | +4.99% | 354.00 | +2.82% | 🔄 | ↑1d | 1d | +5.0% | ● | 4.6% | 94 | ↗98Cr · 65Cr |
-| [TIPSMUSIC](https://in.tradingview.com/chart/?symbol=NSE:TIPSMUSIC) [20%]<br><sub>↑CMF5d</sub> | Music content production, distribution, digital monetization | 802.25 | +2.63% | 789.45 | +1.62% | 🔄 | ↑1d | 1d | +2.6% | ● | 3.6% | 94 | ↘19Cr · 25Cr |
-| [FLUOROCHEM](https://in.tradingview.com/chart/?symbol=NSE:FLUOROCHEM) [20%]<br><sub>↑CMF28d</sub> | Fluorochemicals PTFE polymers specialty chemicals manufacturing | 4981.90 | +2.25% | 4933.80 | +0.97% | ↑ | ↑6d | 6d | +5.3% | ● | 3.1% | 59 | →52Cr · 43Cr |
-| [GROWW](https://in.tradingview.com/chart/?symbol=NSE:GROWW) [20%]<br><sub>↑CMF30d</sub> | Direct-to-consumer fintech platform for retail mutual funds stocks | 229.57 | +1.53% | 226.17 | +1.50% | ↑ | ↑7d | 7d | +6.4% | ● | 3.0% | 58 | →985Cr · 403Cr |
-| [RAINBOW](https://in.tradingview.com/chart/?symbol=NSE:RAINBOW) [20%]<br><sub>↓CMF10d</sub> | Pediatric obstetric gynecology hospital chain India | 1341.90 | +5.48% | 1289.00 | +4.10% | ↑ | ↑2d | 2d | +7.3% | ● | 3.3% | 58 | ↗22Cr · 34Cr |
-| [TRITURBINE](https://in.tradingview.com/chart/?symbol=NSE:TRITURBINE) [20%]<br><sub>↓CMF0d</sub> | Steam turbines for power generation industrial applications | 478.80 | +4.37% | 469.45 | +1.99% | 🔄 | ↑1d | 1d | +4.4% | — | 4.2% | 54 | ↗52Cr · 343Cr |
-| [ZENSARTECH](https://in.tradingview.com/chart/?symbol=NSE:ZENSARTECH) [20%]<br><sub>↓CMF1d</sub> | Digital solutions and cloud infrastructure for global enterprises | 551.40 | +3.59% | 538.70 | +2.36% | 🔄 | ↑1d | 1d | +3.6% | — | 3.6% | 54 | →36Cr · 54Cr |
-| [BLUEJET](https://in.tradingview.com/chart/?symbol=NSE:BLUEJET) [20%]<br><sub>↓CMF0d</sub> | Specialty pharma CDMO, niche chemistry, pharmaceutical intermediates | 534.95 | +3.35% | 522.90 | +2.30% | 🔄 | ↑2d | 2d | +3.5% | — | 3.1% | 53 | ↘11Cr · 27Cr |
-| [HATSUN](https://in.tradingview.com/chart/?symbol=NSE:HATSUN) [20%]<br><sub>↓CMF30d</sub> | Dairy milk ice cream manufacturer integrated farm retail | 1137.20 | +2.45% | 1110.05 | +2.45% | ↑ | ↑10d | 10d | +10.2% | ● | 4.6% | 50 | ↗35Cr · 48Cr |
-| [KAYNES](https://in.tradingview.com/chart/?symbol=NSE:KAYNES) [20%]<br><sub>↓CMF12d</sub> | Electronics manufacturing IoT solutions contract manufacturing | 2940.00 | +8.65% | 2773.10 | +6.02% | 🔄 | ↑1d | 1d | +8.7% | — | 4.2% | 49 | ↘356Cr · 1321Cr |
-| [FORTIS](https://in.tradingview.com/chart/?symbol=NSE:FORTIS) [20%]<br><sub>↑CMF23d</sub> | Multi-specialty hospitals, diagnostics, quaternary care services, India | 872.75 | +8.28% | 828.25 | +5.37% | 🔄 | ↑1d | 1d | +8.3% | — | 3.2% | 49 | ↗156Cr · 634Cr |
-| [FIRSTCRY](https://in.tradingview.com/chart/?symbol=NSE:FIRSTCRY) [20%]<br><sub>↑CMF12d</sub> | Online baby mothers kids products retail platform | 174.63 | +5.66% | 168.15 | +3.85% | 🔄 | ↑1d | 1d | +5.7% | — | 4.4% | 49 | ↘49Cr · 127Cr |
-| [COHANCE](https://in.tradingview.com/chart/?symbol=NSE:COHANCE) [20%]<br><sub>↑CMF0d</sub> | Pharma CDMO drug development manufacturing lifecycle solutions | 520.45 | +7.06% | 504.75 | +3.11% | 🔄 | ↑11d | 11d | +15.2% | — | 4.5% | 39 | ↗199Cr · 870Cr |
-| [MAXHEALTH](https://in.tradingview.com/chart/?symbol=NSE:MAXHEALTH) [20%]<br><sub>↑CMF18d</sub> | Tertiary quaternary hospitals North India Delhi NCR | 1110.00 | +5.92% | 1061.70 | +4.55% | 🔄 | ↑24d | 24d | +30.4% | — | 3.1% | 30 | ↗423Cr · 417Cr |
-| [CUMMINSIND](https://in.tradingview.com/chart/?symbol=NSE:CUMMINSIND) [20%]<br><sub>↑CMF17d</sub> | Diesel engines, generators, power systems for industry | 4337.20 | +1.29% | 4307.80 | +0.68% | ↑ | ↑5d | 5d | +5.8% | — | 3.1% | 20 | ↘341Cr · 397Cr |
-| [AVALON](https://in.tradingview.com/chart/?symbol=NSE:AVALON) [20%]<br><sub>↓CMF7d</sub> | Electronics manufacturing services for complex precision products | 2017.90 | +3.45% | 1985.10 | +1.65% | ↑ | ↑4d | 4d | +9.8% | — | 5.1% | 16 | →77Cr · 59Cr |
-| [SUVEN](https://in.tradingview.com/chart/?symbol=NSE:SUVEN) [20%]<br><sub>↑CMF2d</sub> | CNS disorder drugs, clinical stage, neuropsychiatric patients | 303.65 | +3.95% | 302.40 | +0.41% | ↑ | ↑4d | 4d | +14.9% | — | 4.7% | 16 | ↗21Cr · 24Cr |
-| [NETWEB](https://in.tradingview.com/chart/?symbol=NSE:NETWEB) [20%]<br><sub>↑CMF0d</sub> | Supercomputing systems design, manufacture, AI computing hardware | 4478.40 | +6.67% | 4290.00 | +4.39% | ↑ | ↑5d | 5d | +10.4% | — | 3.5% | 15 | ↘332Cr · 946Cr |
-| [APOLLO](https://in.tradingview.com/chart/?symbol=NSE:APOLLO) [20%]<br><sub>↓CMF0d</sub> | Defense electronics assembly testing mission critical systems | 454.80 | +3.49% | 446.20 | +1.93% | ↑ | ↑5d | 5d | +6.1% | — | 4.1% | 15 | ↘396Cr · 586Cr |
-| [SHAILY](https://in.tradingview.com/chart/?symbol=NSE:SHAILY) [20%]<br><sub>↑CMF5d</sub> | Precision injection molded plastic components for automotive OEMs | 3457.30 | +3.05% | 3435.40 | +0.64% | ↑ | ↑6d | 6d | +19.0% | — | 4.2% | 14 | ↗124Cr · 41Cr |
-| [ACUTAAS](https://in.tradingview.com/chart/?symbol=NSE:ACUTAAS) [20%]<br><sub>↑CMF2d</sub> | Pharmaceutical intermediates specialty chemicals manufacturer global markets | 4190.00 | +1.33% | 4165.50 | +0.59% | ↑ | ↑7d | 7d | +8.1% | — | 3.2% | 13 | →190Cr · 230Cr |
-| [MCX](https://in.tradingview.com/chart/?symbol=NSE:MCX) [20%]<br><sub>↑CMF24d</sub> | Commodity futures derivatives exchange platform India | 4070.00 | +3.56% | 4051.10 | +0.47% | ↑ | ↑8d | 8d | +15.1% | — | 3.8% | 12 | →1101Cr · 1053Cr |
-| [ENRIN](https://in.tradingview.com/chart/?symbol=NSE:ENRIN) [-%]<br><sub>↑CMF3d</sub> | Power generation transmission equipment solutions energy sector | 3418.00 | +2.95% | 3353.90 | +1.91% | ↑ | ↑8d | 8d | +16.1% | — | 4.0% | 12 | ↗408Cr · 516Cr |
-| [CYIENT](https://in.tradingview.com/chart/?symbol=NSE:CYIENT) [20%]<br><sub>↑CMF2d</sub> | Engineering services, product design, manufacturing digital transformation | 1320.40 | +7.72% | 1254.90 | +5.22% | ↑ | ↑9d | 9d | +18.9% | — | 4.0% | 11 | ↗140Cr · 787Cr |
-| [SHADOWFAX](https://in.tradingview.com/chart/?symbol=NSE:SHADOWFAX) [20%]<br><sub>↑CMF30d</sub> | Last-mile delivery platform for e-commerce merchants | 320.00 | +2.32% | 318.90 | +0.34% | ↑ | ↑13d | 13d | +12.7% | — | 3.9% | 7 | ↗175Cr · 103Cr |
-| [CIEINDIA](https://in.tradingview.com/chart/?symbol=NSE:CIEINDIA) [20%]<br><sub>↑CMF15d</sub> | Automotive parts supplier, engine and chassis components, OEMs | 401.60 | +2.83% | 394.95 | +1.68% | ↑ | ↑19d | 19d | +13.4% | — | 3.1% | 1 | ↗17Cr · 92Cr |
-| [FINEORG](https://in.tradingview.com/chart/?symbol=NSE:FINEORG) [20%]<br><sub>↑CMF15d</sub> | Oleochemical additives for food plastics cosmetics coatings | 5989.50 | +4.37% | 5876.00 | +1.93% | ↑ | ↑19d | 19d | +18.0% | — | 3.2% | 1 | ↗17Cr · 40Cr |
-| [URBANCO](https://in.tradingview.com/chart/?symbol=NSE:URBANCO) [20%]<br><sub>↑CMF14d</sub> | Home services marketplace connecting customers with beauty plumbers electricians | 195.89 | +5.85% | 188.42 | +3.96% | ↑ | ↑24d | 24d | +34.0% | — | 5.1% | 0 | ↗368Cr · 829Cr |
-| [ANGELONE](https://in.tradingview.com/chart/?symbol=NSE:ANGELONE) [20%]<br><sub>↓CMF11d</sub> | Digital brokerage platform, stock commodity currency trading | 393.50 | +3.12% | 386.65 | +1.77% | ↑ | ↑22d | 22d | +35.7% | — | 3.9% | 0 | →492Cr · 410Cr |
-| [AARTIPHARM](https://in.tradingview.com/chart/?symbol=NSE:AARTIPHARM) [20%]<br><sub>↓CMF1d</sub> | API manufacturer, advanced intermediates, global pharma supply | 1070.70 | +3.05% | 1053.10 | +1.67% | ↑ | ↑23d | 23d | +22.7% | — | 3.8% | 0 | →60Cr · 95Cr |
-| [YATHARTH](https://in.tradingview.com/chart/?symbol=NSE:YATHARTH) [20%]<br><sub>↓CMF1d</sub> | Multi-specialty hospital chain trauma acute care NCR MP | 1146.00 | +4.82% | 1113.00 | +2.96% | ↑ | ↑23d | 23d | +22.1% | — | 3.3% | 0 | ↘20Cr · 39Cr |
+| [STAR](https://in.tradingview.com/chart/?symbol=NSE:STAR) [20%]<br><sub>↑CMF2d</sub> | Niche pharma formulations, 100+ countries, global distribution | 988.80 | +1.88% | 981.90 | +0.70% | 🔄 | ↑1d | 1d | +1.9% | ● | 3.1% | 99 | →24Cr · 29Cr |
+| [COFORGE](https://in.tradingview.com/chart/?symbol=NSE:COFORGE) [20%]<br><sub>↑CMF26d</sub> | Software services, digital transformation, financial and airline sectors | 2122.00 | +2.76% | 2096.00 | +1.24% | 🔄 | ↑1d | 1d | +2.8% | ● | 3.7% | 94 | ↗1581Cr · 659Cr |
+| [ECLERX](https://in.tradingview.com/chart/?symbol=NSE:ECLERX) [20%]<br><sub>↓CMF26d</sub> | BPM automation analytics services Fortune 2000 enterprises | 1584.80 | +4.61% | 1544.70 | +2.60% | 🔄 | ↑1d | 1d | +4.6% | ● | 3.8% | 89 | ↗35Cr · 43Cr |
+| [RBLBANK](https://in.tradingview.com/chart/?symbol=NSE:RBLBANK) [20%]<br><sub>↑CMF14d</sub> | Private bank retail corporate lending payment services | 408.90 | +4.85% | 397.40 | +2.89% | 🔄 | ↑22d | 22d | +16.8% | ● | 3.1% | 70 | ↗182Cr · 424Cr |
+| [SHILPAMED](https://in.tradingview.com/chart/?symbol=NSE:SHILPAMED) [20%]<br><sub>↓CMF30d</sub> | Niche APIs, formulations, contract manufacturing for pharma | 913.45 | +2.79% | 907.65 | +0.64% | 🔄 | ↑1d | 1d | +2.8% | — | 4.2% | 54 | →72Cr · 65Cr |
+| [STARHEALTH](https://in.tradingview.com/chart/?symbol=NSE:STARHEALTH) [20%]<br><sub>↑CMF7d</sub> | Health insurance retail segment India standalone provider | 589.00 | +2.96% | 582.75 | +1.07% | ↑ | ↑13d | 13d | +7.3% | ● | 3.1% | 52 | →19Cr · 50Cr |
+| [OLAELEC](https://in.tradingview.com/chart/?symbol=NSE:OLAELEC) [20%]<br><sub>↑CMF0d</sub> | Electric two-wheeler manufacturer, batteries, India consumer mobility | 34.11 | +18.27% | 30.02 | +13.62% | 🔄 | ↑1d | 1d | +18.3% | — | 5.3% | 49 | ↗345Cr · 2444Cr |
+| [TATACHEM](https://in.tradingview.com/chart/?symbol=NSE:TATACHEM) [20%]<br><sub>↓CMF30d</sub> | Soda ash, salt, specialty chemicals manufacturer | 709.10 | +7.99% | 677.00 | +4.74% | 🔄 | ↑16d | 16d | +17.4% | — | 4.6% | 34 | ↗224Cr · 608Cr |
+| [BANKINDIA](https://in.tradingview.com/chart/?symbol=NSE:BANKINDIA) [20%]<br><sub>↑CMF27d</sub> | Public sector bank for retail corporate MSME segments | 168.59 | +4.73% | 165.00 | +2.18% | 🔄 | ↑24d | 24d | +26.9% | — | 3.4% | 30 | →234Cr · 475Cr |
+| [UTLSOLAR](https://in.tradingview.com/chart/?symbol=NSE:UTLSOLAR) [20%]<br><sub>↑CMF0d</sub> | Solar panels rooftop systems on-grid off-grid hybrid | 326.40 | +4.99% | 320.00 | +2.00% | ↑ | ↑2d | 2d | +10.2% | — | 5.9% | 18 | ↗23Cr · 42Cr |
+| [TDPOWERSYS](https://in.tradingview.com/chart/?symbol=NSE:TDPOWERSYS) [20%]<br><sub>↓CMF21d</sub> | AC generators electric motors steam turbine power systems | 684.20 | +1.11% | 683.80 | +0.06% | ↑ | ↑5d | 5d | +10.8% | — | 4.8% | 15 | ↘260Cr · 210Cr |
+| [TATAINVEST](https://in.tradingview.com/chart/?symbol=NSE:TATAINVEST) [20%]<br><sub>↓CMF3d</sub> | Investment holding company equity shares debt instruments NBFC | 640.70 | +4.42% | 636.15 | +0.72% | ↑ | ↑5d | 5d | +10.5% | — | 4.1% | 15 | ↗115Cr · 102Cr |
+| [BALRAMCHIN](https://in.tradingview.com/chart/?symbol=NSE:BALRAMCHIN) [20%]<br><sub>↓CMF0d</sub> | Sugar mills, distillery, power cogeneration for domestic consumption | 697.20 | +3.40% | 693.90 | +0.48% | ↑ | ↑7d | 7d | +14.0% | — | 4.2% | 13 | ↗140Cr · 701Cr |
+| [RPEL](https://in.tradingview.com/chart/?symbol=NSE:RPEL) [20% 🟦]<br><sub>↑CMF30d</sub> | Silica ramming mass manufacturer for induction furnaces | 2058.80 | +3.14% | 2029.90 | +1.42% | ↑ | ↑8d | 8d | +10.5% | — | 3.6% | 12 | ↘17Cr · 39Cr |
+| [RUBICON](https://in.tradingview.com/chart/?symbol=NSE:RUBICON) [20%]<br><sub>↑CMF30d</sub> | Complex generics and specialty formulations for Indian patients | 1980.20 | +2.85% | 1976.20 | +0.20% | ↑ | ↑8d | 8d | +18.2% | — | 4.0% | 12 | ↗48Cr · 32Cr |
+| [LAURUSLABS](https://in.tradingview.com/chart/?symbol=NSE:LAURUSLABS) [20%]<br><sub>↑CMF28d</sub> | High-potency APIs and antiretroviral drugs manufacturer | 2592.00 | +1.53% | 2571.00 | +0.82% | ↑ | ↑9d | 9d | +13.0% | — | 3.1% | 11 | ↘559Cr · 449Cr |
+| [INOXINDIA](https://in.tradingview.com/chart/?symbol=NSE:INOXINDIA) [20%]<br><sub>↑CMF11d</sub> | Cryogenic equipment manufacturer for LNG and industrial gases | 2310.20 | +3.11% | 2278.70 | +1.38% | ↑ | ↑13d | 13d | +21.6% | — | 3.9% | 7 | ↘60Cr · 181Cr |
+| [GESHIP](https://in.tradingview.com/chart/?symbol=NSE:GESHIP) [20%]<br><sub>↑CMF0d</sub> | Crude oil tankers, offshore vessels, shipping services | 1683.70 | +2.23% | 1674.80 | +0.53% | ↑ | ↑15d | 15d | +16.2% | — | 3.2% | 5 | ↘89Cr · 86Cr |
+| [MEESHO](https://in.tradingview.com/chart/?symbol=NSE:MEESHO) [20%]<br><sub>↓CMF4d</sub> | Social commerce marketplace connecting small retailers to consumers | 268.70 | +1.47% | 265.75 | +1.11% | ↑ | ↑21d | 21d | +19.7% | — | 4.2% | 0 | ↗1189Cr · 552Cr |
+| [CUPID](https://in.tradingview.com/chart/?symbol=NSE:CUPID) [20%]<br><sub>↑CMF15d</sub> | Condoms lubricants diagnostics manufacturer global sexual wellness | 439.90 | +2.50% | 434.50 | +1.24% | ↑ | ↑24d | 24d | +35.5% | — | 3.8% | 0 | →602Cr · 512Cr |
+| [WOCKPHARMA](https://in.tradingview.com/chart/?symbol=NSE:WOCKPHARMA) [20%]<br><sub>↑CMF19d</sub> | Pharma injectables oral formulations anti-infectives diabetes cardiology | 2403.30 | +0.92% | 2400.00 | +0.14% | ↑ | ↑21d | 21d | +26.6% | — | 3.8% | 0 | ↗254Cr · 132Cr |
+| [ANTHEM](https://in.tradingview.com/chart/?symbol=NSE:ANTHEM) [20%]<br><sub>↑CMF29d</sub> | Biotech drug development and manufacturing for pharma companies | 1042.40 | +2.09% | 1035.00 | +0.71% | ↑ | ↑23d | 23d | +24.8% | — | 3.1% | 0 | →55Cr · 54Cr |
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:THERMAX,NSE:DIACABS,NSE:TIPSMUSIC,NSE:FLUOROCHEM,NSE:GROWW,NSE:RAINBOW,NSE:TRITURBINE,NSE:ZENSARTECH,NSE:BLUEJET,NSE:HATSUN,NSE:KAYNES,NSE:FORTIS,NSE:FIRSTCRY,NSE:COHANCE,NSE:MAXHEALTH,NSE:CUMMINSIND,NSE:AVALON,NSE:SUVEN,NSE:NETWEB,NSE:APOLLO,NSE:SHAILY,NSE:ACUTAAS,NSE:MCX,NSE:ENRIN,NSE:CYIENT,NSE:SHADOWFAX,NSE:CIEINDIA,NSE:FINEORG,NSE:URBANCO,NSE:ANGELONE,NSE:AARTIPHARM,NSE:YATHARTH
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:STAR,NSE:COFORGE,NSE:ECLERX,NSE:RBLBANK,NSE:SHILPAMED,NSE:STARHEALTH,NSE:OLAELEC,NSE:TATACHEM,NSE:BANKINDIA,NSE:UTLSOLAR,NSE:TDPOWERSYS,NSE:TATAINVEST,NSE:BALRAMCHIN,NSE:RPEL,NSE:RUBICON,NSE:LAURUSLABS,NSE:INOXINDIA,NSE:GESHIP,NSE:MEESHO,NSE:CUPID,NSE:WOCKPHARMA,NSE:ANTHEM
 ```
 
 ---
