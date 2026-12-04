@@ -1,9 +1,9 @@
 {
-  "discovered_at": "2026-12-03T10:05:12.862065+00:00",
+  "discovered_at": "2026-12-04T10:05:11.452730+00:00",
   "groups_updated": "2026-11-30",
-  "price_date": "2026-12-03",
-  "eligible": 1491,
-  "ready": 334,
+  "price_date": "2026-12-04",
+  "eligible": 1493,
+  "ready": 332,
   "pending": [
     {
       "symbol": "3BBLACKBIO",
@@ -1161,6 +1161,11 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
+      "symbol": "CONTROLPR",
+      "name": "Control Print Limited",
+      "reason": "Awaiting weekly group assignment"
+    },
+    {
       "symbol": "CORDELIA",
       "name": "Waterways Leisure Tourism Limited",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -1276,6 +1281,11 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
+      "symbol": "DBOL",
+      "name": "Dhampur Bio Organics Ltd",
+      "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
       "symbol": "DBREALTY",
       "name": "Valor Estate Ltd",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -1343,6 +1353,11 @@
     {
       "symbol": "DELTACORP",
       "name": "Delta Corp. Ltd. (India)",
+      "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
+      "symbol": "DHAMPURSUG",
+      "name": "Dhampur Sugar Mills Limited",
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
@@ -1739,6 +1754,11 @@
       "symbol": "FMGOETZE",
       "name": "Federal-Mogul Goetze (India) Limited",
       "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
+      "symbol": "FOODLINK",
+      "name": "Foodlink F&B Holdings (India) Limited",
+      "reason": "Awaiting company description"
     },
     {
       "symbol": "FORCEMOT",
@@ -3396,6 +3416,11 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
+      "symbol": "MONTECARLO",
+      "name": "Monte Carlo Fashions Ltd.",
+      "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
       "symbol": "MOREPENLAB",
       "name": "Morepen Laboratories Limited",
       "reason": "Stale price history"
@@ -3444,6 +3469,11 @@
       "symbol": "MTARTECH",
       "name": "MTAR Technologies Ltd.",
       "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
+      "symbol": "MTNL",
+      "name": "Mahanagar Telephone Nigam Limited",
+      "reason": "Awaiting company description"
     },
     {
       "symbol": "MUFIN",
@@ -4146,11 +4176,6 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
-      "symbol": "RAJOOENG",
-      "name": "Rajoo Engineers Limited",
-      "reason": "Awaiting weekly group assignment"
-    },
-    {
       "symbol": "RAJRATAN",
       "name": "Rajratan Global Wire Limited",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -4554,11 +4579,6 @@
       "symbol": "SEITINVIT",
       "name": "Sustainable Energy Infra Trust",
       "reason": "Missing price history"
-    },
-    {
-      "symbol": "SEJALLTD",
-      "name": "Sejal Glass Limited",
-      "reason": "No suitable peer group (minimum 3 members)"
     },
     {
       "symbol": "SENCO",
@@ -5904,16 +5924,16 @@
   ],
   "weekly_rs": {
     "group_0003": {
-      "above": 11,
+      "above": 10,
       "evaluated": 36,
       "unavailable": 5,
-      "pct": 30.555555555555557
+      "pct": 27.77777777777778
     },
     "group_0032": {
-      "above": 2,
+      "above": 1,
       "evaluated": 19,
       "unavailable": 0,
-      "pct": 10.526315789473685
+      "pct": 5.2631578947368425
     },
     "group_0010": {
       "above": 7,
@@ -5922,10 +5942,10 @@
       "pct": 41.1764705882353
     },
     "group_0041": {
-      "above": 2,
+      "above": 4,
       "evaluated": 14,
       "unavailable": 3,
-      "pct": 14.285714285714286
+      "pct": 28.571428571428573
     },
     "group_0027": {
       "above": 10,
@@ -5934,10 +5954,10 @@
       "pct": 58.8235294117647
     },
     "group_0028": {
-      "above": 6,
+      "above": 7,
       "evaluated": 17,
       "unavailable": 0,
-      "pct": 35.294117647058826
+      "pct": 41.1764705882353
     },
     "group_0094": {
       "above": 6,
@@ -5952,16 +5972,16 @@
       "pct": 16.666666666666668
     },
     "group_0049": {
-      "above": 2,
+      "above": 4,
       "evaluated": 11,
       "unavailable": 0,
-      "pct": 18.181818181818183
+      "pct": 36.36363636363637
     },
     "group_0004": {
-      "above": 3,
+      "above": 4,
       "evaluated": 8,
       "unavailable": 0,
-      "pct": 37.5
+      "pct": 50.0
     },
     "group_0019": {
       "above": 0,
@@ -5989,15 +6009,15 @@
     },
     "group_0023": {
       "above": 2,
-      "evaluated": 5,
-      "unavailable": 0,
-      "pct": 40.0
-    },
-    "group_0001": {
-      "above": 2,
       "evaluated": 6,
       "unavailable": 0,
       "pct": 33.333333333333336
+    },
+    "group_0001": {
+      "above": 3,
+      "evaluated": 6,
+      "unavailable": 0,
+      "pct": 50.0
     },
     "group_0009": {
       "above": 3,
@@ -6012,10 +6032,10 @@
       "pct": 20.0
     },
     "group_0052": {
-      "above": 3,
+      "above": 4,
       "evaluated": 5,
       "unavailable": 0,
-      "pct": 60.0
+      "pct": 80.0
     },
     "group_0043": {
       "above": 2,
@@ -6030,22 +6050,22 @@
       "pct": 0.0
     },
     "group_0102": {
-      "above": 0,
+      "above": 1,
       "evaluated": 5,
       "unavailable": 0,
-      "pct": 0.0
+      "pct": 20.0
     },
     "group_0133": {
-      "above": 0,
+      "above": 1,
       "evaluated": 5,
       "unavailable": 0,
-      "pct": 0.0
+      "pct": 20.0
     },
     "group_0000": {
-      "above": 3,
+      "above": 2,
       "evaluated": 4,
       "unavailable": 0,
-      "pct": 75.0
+      "pct": 50.0
     },
     "group_0005": {
       "above": 2,
@@ -6084,10 +6104,10 @@
       "pct": 0.0
     },
     "group_0135": {
-      "above": 2,
+      "above": 1,
       "evaluated": 4,
       "unavailable": 0,
-      "pct": 50.0
+      "pct": 25.0
     },
     "group_0030": {
       "above": 0,
@@ -6096,10 +6116,10 @@
       "pct": 0.0
     },
     "group_0006": {
-      "above": 1,
+      "above": 2,
       "evaluated": 3,
       "unavailable": 0,
-      "pct": 33.333333333333336
+      "pct": 66.66666666666667
     },
     "group_0011": {
       "above": 1,
@@ -6132,10 +6152,10 @@
       "pct": 33.333333333333336
     },
     "group_0067": {
-      "above": 1,
+      "above": 2,
       "evaluated": 3,
       "unavailable": 0,
-      "pct": 33.333333333333336
+      "pct": 66.66666666666667
     },
     "group_0029": {
       "above": 0,
@@ -6150,22 +6170,16 @@
       "pct": 33.333333333333336
     },
     "group_0127": {
-      "above": 2,
+      "above": 1,
       "evaluated": 3,
       "unavailable": 0,
-      "pct": 66.66666666666667
+      "pct": 33.333333333333336
     },
     "group_0056": {
       "above": 1,
       "evaluated": 2,
       "unavailable": 1,
       "pct": 50.0
-    },
-    "group_0055": {
-      "above": 2,
-      "evaluated": 3,
-      "unavailable": 0,
-      "pct": 66.66666666666667
     },
     "group_0054": {
       "above": 0,
@@ -6180,10 +6194,10 @@
       "pct": 100.0
     },
     "group_0066": {
-      "above": 1,
+      "above": 0,
       "evaluated": 3,
       "unavailable": 0,
-      "pct": 33.333333333333336
+      "pct": 0.0
     },
     "group_0069": {
       "above": 3,
@@ -6246,10 +6260,10 @@
       "pct": 0.0
     },
     "group_0123": {
-      "above": 1,
+      "above": 0,
       "evaluated": 2,
       "unavailable": 1,
-      "pct": 50.0
+      "pct": 0.0
     }
   }
 }
