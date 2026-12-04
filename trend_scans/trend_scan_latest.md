@@ -29,7 +29,7 @@
 | [SAMBHV](https://in.tradingview.com/chart/?symbol=NSE:SAMBHV)<br><sub>↑CMF9d</sub> | ✓ SAFE | ERW steel pipes tubes structural hollow sections manufacturer | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 78 | ↑88 | ↑1.025 | 100% | 117% ↑ | ✅8/8 | 🔵0.41x | ↑10d | +13.0% | +1.91% | 20%  |
 | [MENONBE](https://in.tradingview.com/chart/?symbol=NSE:MENONBE)<br><sub>↓CMF3d</sub> | ✓ SAFE | Engine bearings manufacturer for automotive OEMs and aftermarket | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 77 | ↑97 | ↓1.025 | 92% | 230% ↑ | ✅8/8 | 🔵0.60x | ↑5d | +11.8% | -4.15% | 10% 🟨 |
 | [EIMCOELECO](https://in.tradingview.com/chart/?symbol=NSE:EIMCOELECO)<br><sub>↑CMF30d</sub> | ✓ SAFE | Underground mining machinery manufacturer coal sector India | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 76 | ↑88 | ↑1.059 | 100% | 101% ↑ | ✅8/8 | 🔵0.59x | ↑8d | +19.5% | +3.60% | 20%  |
-| [WELSPUNLIV](https://in.tradingview.com/chart/?symbol=NSE:WELSPUNLIV)<br><sub>↑CMF24d · DEL45%(T-1)</sub> | ✓ SAFE | Home textiles manufacturer, exports, global retail markets | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 76 | ↑94 | ↓1.014 | 98% | 162% ↑ | ✅8/8 | 🔵0.53x | ↑25d | +33.8% | -2.46% | 20%  |
+| [WELSPUNLIV](https://in.tradingview.com/chart/?symbol=NSE:WELSPUNLIV)<br><sub>↑CMF24d · DEL44%</sub> | ✓ SAFE | Home textiles manufacturer, exports, global retail markets | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 76 | ↑94 | ↓1.014 | 98% | 162% ↑ | ✅8/8 | 🔵0.53x | ↑25d | +33.8% | -2.46% | 20%  |
 | [GLAND](https://in.tradingview.com/chart/?symbol=NSE:GLAND)<br><sub>↑CMF30d</sub> | ✓ SAFE | Generic injectables manufacturer, regulated markets export focused | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 74 | ↑85 | ↓1.009 | 98% | 115% ↑ | ✅8/8 | 🔵0.49x | ↑27d | +16.1% | -0.96% | 20%  |
 | [VIJAYA](https://in.tradingview.com/chart/?symbol=NSE:VIJAYA)<br><sub>↑CMF30d</sub> | ✓ SAFE | Diagnostic imaging radiology labs southern India healthcare | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 72 | ↑68 | ↑1.037 | 100% | 90% ↑ | ✅8/8 | 🔵0.35x | ↑15d | +15.8% | +2.13% | 20%  |
 | [PDSL](https://in.tradingview.com/chart/?symbol=NSE:PDSL)<br><sub>↑CMF23d</sub> | ✓ SAFE | Apparel sourcing, design, manufacturing for global fashion brands | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 70 | ↑74 | ↓1.044 | 97% | 83% ↑ | ✅8/8 | 🔵0.45x | ↑24d | +40.7% | -0.03% | 20%  |
@@ -104,7 +104,7 @@
 | [BLUSPRING](https://in.tradingview.com/chart/?symbol=NSE:BLUSPRING)<br><sub>↓CMF19d</sub> | ✓ SAFE | Infrastructure management, facilities, industrial operations | 🔵 Bounce EMA50 · RS holds | 76 | 🔄92 | ↑1.026 | 88% | 237% ↑ | ✅7/8 | 🔵0.65x | ↑1d | +3.7% | +3.66% | 20% 🟦 |
 | [KROSS](https://in.tradingview.com/chart/?symbol=NSE:KROSS)<br><sub>↓CMF11d</sub> | ✓ SAFE | Commercial vehicle axles and farm equipment safety components | 🔵 Bounce EMA50 · RS holds | 74 | 🔄82 | ↑1.020 | 92% | 79% ↑ | ✅8/8 | 0.66x | ↑1d | +2.9% | +2.88% | 20%  |
 | [BIL](https://in.tradingview.com/chart/?symbol=NSE:BIL)<br><sub>↓CMF13d</sub> | ✓ SAFE | Leather garments textiles accessories design manufacture export | 🔵 Bounce EMA50 · RS holds | 73 | 🔄60 | ↑1.010 | 88% | 69% ↑ | ✅7/8 | 🔵0.20x | ↑1d | +2.4% | +2.43% | 20%  |
-| [TCPLPACK](https://in.tradingview.com/chart/?symbol=NSE:TCPLPACK)<br><sub>↑CMF0d · DEL68%(T-1)</sub> | ✓ SAFE | Paperboard and flexible packaging converter for FMCG companies | 🔵 Bounce EMA50 · RS holds | 71 | 🔄78 | ↑1.041 | 99% | 105% ↑ | ✅8/8 | 2.89x | ↑1d | +6.7% | +6.69% | 20%  |
+| [TCPLPACK](https://in.tradingview.com/chart/?symbol=NSE:TCPLPACK)<br><sub>↑CMF0d</sub> | ✓ SAFE | Paperboard and flexible packaging converter for FMCG companies | 🔵 Bounce EMA50 · RS holds | 71 | 🔄78 | ↑1.041 | 99% | 105% ↑ | ✅8/8 | 2.89x | ↑1d | +6.7% | +6.69% | 20%  |
 | [SUNFLAG](https://in.tradingview.com/chart/?symbol=NSE:SUNFLAG)<br><sub>↓CMF24d</sub> | ✓ SAFE | Alloy steel producer for automotive and industrial applications | 🔵 Bounce EMA50 · RS holds | 53 | ↑66 | ↓1.048 | 84% | 105% ↑ | ✅7/8 | 1.55x | ↑4d | +9.1% | +0.88% | 5% 🟥 |
 
 ```
@@ -114,7 +114,7 @@
 ### 📈 ZL ENTRY — ZLEMA25 touch (RS pct ≥ 60, short-term transitioning) (2)
 | Symbol | Trap | Label | Signal | Score | RS | C/AvgC | 52W% | AbvLow | S2 | Vol | ZL | ZL Chg% | Day Chg | Circuit |
 |--------|:----:|-------|--------|------:|:--:|-------:|-----:|-------:|:--:|:---:|:--:|--------:|--------:|:-------:|
-| [IRISDOREME](https://in.tradingview.com/chart/?symbol=NSE:IRISDOREME)<br><sub>↓CMF0d</sub> | ⚠ CAUTION | Kids apparel manufacturer, design to retail distribution | 📈 ZLEMA25 touch · RS transitioning | 40 | ↓73 | ↓1.000 | 85% | 103% ↑ | ✅7/8 | 1.05x | ↑6d | +3.0% | -1.03% | 20%  |
+| [IRISDOREME](https://in.tradingview.com/chart/?symbol=NSE:IRISDOREME)<br><sub>↓CMF0d · DEL93%</sub> | ⚠ CAUTION | Kids apparel manufacturer, design to retail distribution | 📈 ZLEMA25 touch · RS transitioning | 40 | ↓73 | ↓1.000 | 85% | 103% ↑ | ✅7/8 | 1.05x | ↑6d | +3.0% | -1.03% | 20%  |
 | [VENUSPIPES](https://in.tradingview.com/chart/?symbol=NSE:VENUSPIPES)<br><sub>↓CMF2d</sub> | ✓ SAFE | Stainless steel pipes tubes seamless welded chemical pharma sectors | 📈 ZLEMA25 touch · RS transitioning | 37 | ↓62 | ↓1.001 | 77% | 96% ↑ | ✅7/8 | 0.82x | ↑3d | +1.0% | -0.61% | 20%  |
 
 ```

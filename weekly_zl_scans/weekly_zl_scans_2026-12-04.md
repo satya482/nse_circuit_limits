@@ -39,7 +39,7 @@
 | [INDNIPPON](https://in.tradingview.com/chart/?symbol=NSE:INDNIPPON)<br><sub>↑CMF15d</sub> | Two-wheeler ignition systems manufacturer, automotive components sector | 1w | TOUCH | 1w | +6.8% | -1.24% | 1223.20 | 5w | 20%  |
 | [VARROC](https://in.tradingview.com/chart/?symbol=NSE:VARROC)<br><sub>↓CMF12d</sub> | Two-wheeler three-wheeler automotive electrical lighting components | 1w | TOUCH | 1w | +5.7% | +1.04% | 827.90 | — | 20%  |
 | [JASH](https://in.tradingview.com/chart/?symbol=NSE:JASH)<br><sub>↑CMF1d</sub> | Water infrastructure pumps and intake systems equipment manufacturer | 1w | TOUCH | 1w | +5.2% | -0.49% | 538.40 | — | 20%  |
-| [FOSECOIND](https://in.tradingview.com/chart/?symbol=NSE:FOSECOIND)<br><sub>↓CMF3d</sub> | Foundry chemicals and consumables for metal casting | 1w | TOUCH | 1w | +4.1% | -1.86% | 6074.50 | — | 20%  |
+| [FOSECOIND](https://in.tradingview.com/chart/?symbol=NSE:FOSECOIND)<br><sub>↓CMF3d · DEL80%</sub> | Foundry chemicals and consumables for metal casting | 1w | TOUCH | 1w | +4.1% | -1.86% | 6074.50 | — | 20%  |
 | [JAYKAY](https://in.tradingview.com/chart/?symbol=NSE:JAYKAY)<br><sub>↓CMF23d</sub> | Additive manufacturing and 3D printing services for industrial prototyping | 1w | TOUCH | 1w | +6.6% | -2.68% | 190.17 | — | 10% 🟨 |
 | [GALAXYSURF](https://in.tradingview.com/chart/?symbol=NSE:GALAXYSURF)<br><sub>↑CMF5d</sub> | Surfactants and specialty chemicals for home personal care | 1w | TOUCH | 1w | +7.5% | +0.11% | 2234.00 | — | 20%  |
 | [MANYAVAR](https://in.tradingview.com/chart/?symbol=NSE:MANYAVAR)<br><sub>↑CMF3d</sub> | Ethnic celebration wear brands for Indian weddings | 1w | TOUCH | 1w | +7.7% | +1.20% | 490.60 | — | 20%  |
@@ -64,7 +64,7 @@
 | [STUDDS](https://in.tradingview.com/chart/?symbol=NSE:STUDDS)<br><sub>↑CMF20d</sub> | Two-wheeler helmets and protective gear manufacturer | 1w | ABOVE | 1w | +14.3% | +8.33% | 461.50 | 2w | 20%  |
 | [TATAINVEST](https://in.tradingview.com/chart/?symbol=NSE:TATAINVEST)<br><sub>↓CMF3d</sub> | Investment holding company equity shares debt instruments NBFC | 1w | ABOVE | 1w | +10.5% | +4.42% | 640.70 | — | 20%  |
 | [BDL](https://in.tradingview.com/chart/?symbol=NSE:BDL)<br><sub>↓CMF2d</sub> | Guided missiles, defense systems, Indian Armed Forces | 1w | ABOVE | 1w | +4.9% | -0.20% | 1130.70 | — | 20%  |
-| [ARFIN](https://in.tradingview.com/chart/?symbol=NSE:ARFIN)<br><sub>↑CMF10d</sub> | Aluminium ferroalloys manufacturing trading steel auto sector | 1w | ABOVE | 1w | +22.6% | +4.39% | 113.82 | — | 20%  |
+| [ARFIN](https://in.tradingview.com/chart/?symbol=NSE:ARFIN)<br><sub>↑CMF10d · DEL30%</sub> | Aluminium ferroalloys manufacturing trading steel auto sector | 1w | ABOVE | 1w | +22.6% | +4.39% | 113.82 | — | 20%  |
 | [CMPDI](https://in.tradingview.com/chart/?symbol=NSE:CMPDI)<br><sub>↓CMF1d</sub> | Coal mine planning design engineering consultancy | 1w | ABOVE | 1w | +12.6% | +0.06% | 206.60 | — | 20%  |
 | [EMUDHRA](https://in.tradingview.com/chart/?symbol=NSE:EMUDHRA)<br><sub>↑CMF5d</sub> | Digital signature certificates and cybersecurity solutions for Indian enterprises | 1w | ABOVE | 1w | +25.9% | +9.99% | 442.65 | — | 10% 🟨 |
 | [SHRINGARMS](https://in.tradingview.com/chart/?symbol=NSE:SHRINGARMS)<br><sub>↓CMF13d</sub> | Mangalsutra manufacturer, 18k-22k gold, bridal jewelry market | 1w | ABOVE | 1w | +13.4% | +4.14% | 286.85 | — | 10% 🟨 |
@@ -133,7 +133,7 @@
 | [SAKAR](https://in.tradingview.com/chart/?symbol=NSE:SAKAR)<br><sub>↑CMF0d</sub> | Pharma manufacturing, R&D, therapeutic drugs, domestic market | 1w | BELOW | 1w | +6.4% | +2.72% | 1028.85 | — | 20% 🟦 |
 | [BLUSPRING](https://in.tradingview.com/chart/?symbol=NSE:BLUSPRING)<br><sub>↓CMF19d</sub> | Infrastructure management, facilities, industrial operations | 1w | BELOW | 1w | +7.3% | +3.66% | 150.85 | — | 20% 🟦 |
 | [RSL](https://in.tradingview.com/chart/?symbol=NSE:RSL)<br><sub>↓CMF30d</sub> | Stainless steel bars billets rods domestic international markets | 1w | BELOW | 1w | +6.9% | -3.47% | 167.00 | — | 20%  |
-| [FEDDERSHOL](https://in.tradingview.com/chart/?symbol=NSE:FEDDERSHOL)<br><sub>↓CMF30d · DEL47%(T-1)</sub> | Investment holding, finance consultancy, project manufacturing operations | 1w | BELOW | 1w | +2.0% | +2.71% | 55.00 | — | 20%  |
+| [FEDDERSHOL](https://in.tradingview.com/chart/?symbol=NSE:FEDDERSHOL)<br><sub>↓CMF30d · DEL69%</sub> | Investment holding, finance consultancy, project manufacturing operations | 1w | BELOW | 1w | +2.0% | +2.71% | 55.00 | — | 20%  |
 | [WINDLAS](https://in.tradingview.com/chart/?symbol=NSE:WINDLAS)<br><sub>↓CMF0d</sub> | Pharma CDMO oral solid liquid dosage forms | 1w | BELOW | 1w | +4.2% | +0.53% | 971.10 | — | 20%  |
 | [RGL](https://in.tradingview.com/chart/?symbol=NSE:RGL)<br><sub>↑CMF0d</sub> | Diamond jewellery manufacturing and polished diamond trading | 1w | BELOW | 1w | +3.4% | -2.08% | 146.29 | — | 20%  |
 | [TNPETRO](https://in.tradingview.com/chart/?symbol=NSE:TNPETRO)<br><sub>↓CMF30d</sub> | Petrochemical intermediates for detergents and industrial chemicals | 1w | BELOW | 1w | +3.9% | +0.42% | 115.04 | — | 20%  |
