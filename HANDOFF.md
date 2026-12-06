@@ -2,6 +2,13 @@
 
 # Repo Handoff
 
+Updated 2026-12-06 by Codex, monthly Darvas chart support:
+
+- `pine_scripts/Monthly_Darvas_Box.pine` accepts standard 1D and 1W charts.
+  Monthly calculations and candle modes are unchanged; projections span 15
+  chart bars (daily on 1D, weekly on 1W). Static diff checks passed; TradingView
+  compilation and visual behavior remain unverified.
+
 Updated 2026-12-06 by Codex, monthly Darvas on daily:
 
 - Added `pine_scripts/Monthly_Darvas_Box.pine`: monthly Darvas calculations,

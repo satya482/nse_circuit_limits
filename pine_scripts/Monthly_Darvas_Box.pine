@@ -1,17 +1,17 @@
 //@version=6
 // I am not a SEBI registered investment advisor. Educational use only.
-// Monthly adaptation of Darvas_Box.pine; apply to a standard 1-day chart.
-indicator("Satya DARVAS Monthly Box on Daily", shorttitle="M DARVAS", overlay=true, max_lines_count=2)
+// Monthly adaptation of Darvas_Box.pine; apply to a standard 1-day or 1-week chart.
+indicator("Satya DARVAS Monthly Box on Daily / Weekly", shorttitle="M DARVAS", overlay=true, max_lines_count=2)
 
 boxp = input.int(5, "Box length (months)", minval=3)
 candleMode = input.string("Completed months", "Monthly candles", options=["Completed months", "Developing month"], tooltip="Completed months uses the previous closed monthly box from the start of the next month. Developing month can change during the month and after reloading; historical values update at monthly close.")
 closedOnly = candleMode == "Completed months"
 
-if not (timeframe.isdaily and timeframe.multiplier == 1)
-    runtime.error("Use this indicator on a 1-day chart so projections span 15 daily bars.")
+if not ((timeframe.isdaily or timeframe.isweekly) and timeframe.multiplier == 1)
+    runtime.error("Use this indicator on a 1-day or 1-week chart. Projections span 15 chart bars.")
 
 // Run ALL Darvas calculations inside the monthly request, not on repeated
-// monthly values mapped onto daily bars. Preserve the original box rules.
+// monthly values mapped onto chart bars. Preserve the original box rules.
 monthlyDarvas(int offset) =>
     LL = ta.lowest(low, boxp)
     k1 = ta.highest(high, boxp)
@@ -38,7 +38,7 @@ getMonthlyBox() =>
 plot(monthlyTop, title="Monthly box top", color=color.olive, linewidth=1, style=plot.style_stepline)
 plot(monthlyBottom, title="Monthly box bottom", color=color.purple, linewidth=1, style=plot.style_stepline)
 
-// Reuse exactly two lines. Bar indices count trading bars, not calendar days.
+// Reuse exactly two lines. Projections span 15 chart bars: daily bars on 1D, weekly bars on 1W.
 // Levels stay na until the first monthly box has been confirmed.
 var line topProjection = line.new(na, na, na, na, xloc=xloc.bar_index, color=color.olive, width=1)
 var line bottomProjection = line.new(na, na, na, na, xloc=xloc.bar_index, color=color.purple, width=1)
