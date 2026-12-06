@@ -1,0 +1,49 @@
+//@version=6
+// I am not a SEBI registered investment advisor. Educational use only.
+// Monthly adaptation of Darvas_Box.pine; apply to a standard 1-day chart.
+indicator("Satya DARVAS Monthly Box on Daily", shorttitle="M DARVAS", overlay=true, max_lines_count=2)
+
+boxp = input.int(5, "Box length (months)", minval=3)
+candleMode = input.string("Completed months", "Monthly candles", options=["Completed months", "Developing month"], tooltip="Completed months uses the previous closed monthly box from the start of the next month. Developing month can change during the month and after reloading; historical values update at monthly close.")
+closedOnly = candleMode == "Completed months"
+
+if not (timeframe.isdaily and timeframe.multiplier == 1)
+    runtime.error("Use this indicator on a 1-day chart so projections span 15 daily bars.")
+
+// Run ALL Darvas calculations inside the monthly request, not on repeated
+// monthly values mapped onto daily bars. Preserve the original box rules.
+monthlyDarvas(int offset) =>
+    LL = ta.lowest(low, boxp)
+    k1 = ta.highest(high, boxp)
+    k2 = ta.highest(high, boxp - 1)
+    k3 = ta.highest(high, boxp - 2)
+    newHigh = high > k1[1]
+    NH = ta.valuewhen(newHigh, high, 0)
+    box1 = k3 < k2
+    confirmed = ta.barssince(newHigh) == boxp - 2 and box1
+    TopBox = ta.valuewhen(confirmed, NH, 0)
+    BottomBox = ta.valuewhen(confirmed, LL, 0)
+    [TopBox[offset], BottomBox[offset]]
+
+getMonthlyBox() =>
+    if closedOnly
+        // Offset both results in monthly context before enabling lookahead.
+        // This exposes completed levels next month without future data leakage.
+        request.security(syminfo.tickerid, "1M", monthlyDarvas(1), gaps=barmerge.gaps_off, lookahead=barmerge.lookahead_on)
+    else
+        request.security(syminfo.tickerid, "1M", monthlyDarvas(0), gaps=barmerge.gaps_off, lookahead=barmerge.lookahead_off)
+
+[monthlyTop, monthlyBottom] = getMonthlyBox()
+
+plot(monthlyTop, title="Monthly box top", color=color.olive, linewidth=1, style=plot.style_stepline)
+plot(monthlyBottom, title="Monthly box bottom", color=color.purple, linewidth=1, style=plot.style_stepline)
+
+// Reuse exactly two lines. Bar indices count trading bars, not calendar days.
+// Levels stay na until the first monthly box has been confirmed.
+var line topProjection = line.new(na, na, na, na, xloc=xloc.bar_index, color=color.olive, width=1)
+var line bottomProjection = line.new(na, na, na, na, xloc=xloc.bar_index, color=color.purple, width=1)
+if barstate.islast
+    line.set_xy1(topProjection, bar_index, monthlyTop)
+    line.set_xy2(topProjection, bar_index + 15, monthlyTop)
+    line.set_xy1(bottomProjection, bar_index, monthlyBottom)
+    line.set_xy2(bottomProjection, bar_index + 15, monthlyBottom)

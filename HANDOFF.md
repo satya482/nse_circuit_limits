@@ -2,6 +2,14 @@
 
 # Repo Handoff
 
+Updated 2026-12-06 by Codex, monthly Darvas on daily:
+
+- Added `pine_scripts/Monthly_Darvas_Box.pine`: monthly Darvas calculations,
+  default length 5 months, completed/developing monthly candle modes, 1D guard,
+  olive/purple levels and 15 trading-bar projections, matching the supplied script.
+- Static adaptation checks passed; TradingView compilation and visual behavior
+  remain unverified. Weekly script unchanged. User authorized git push.
+
 Updated 2026-12-04 by Codex, US daily near-52-week scanner:
 
 - `us_near_52w_high_scanner.py` adds a separate daily report: at least 260
