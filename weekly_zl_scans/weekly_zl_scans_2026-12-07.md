@@ -53,7 +53,7 @@
 | [ICRA](https://in.tradingview.com/chart/?symbol=NSE:ICRA)<br><sub>↓CMF19d</sub> | Credit ratings for bonds, corporates, infrastructure | 1w | ABOVE | 1w | +2.8% | +2.76% | 4626.00 | — | 20%  |
 | [EPIGRAL](https://in.tradingview.com/chart/?symbol=NSE:EPIGRAL)<br><sub>↓CMF5d</sub> | Chlor-alkali chemicals and specialty compounds manufacturing | 1w | ABOVE | 1w | +3.9% | +3.91% | 1011.50 | — | 20%  |
 | [JUBLPHARMA](https://in.tradingview.com/chart/?symbol=NSE:JUBLPHARMA)<br><sub>↑CMF0d</sub> | Radiopharmaceuticals, allergy immunotherapy, contract pharma manufacturing | 1w | ABOVE | 1w | +6.5% | +6.55% | 1014.45 | — | 20%  |
-| [DCXINDIA](https://in.tradingview.com/chart/?symbol=NSE:DCXINDIA)<br><sub>↑CMF17d · DEL70%(T-1)</sub> | Defense aerospace cable harnesses electronic systems integration | 1w | ABOVE | 1w | +3.6% | +3.63% | 157.50 | — | 20%  |
+| [DCXINDIA](https://in.tradingview.com/chart/?symbol=NSE:DCXINDIA)<br><sub>↑CMF17d</sub> | Defense aerospace cable harnesses electronic systems integration | 1w | ABOVE | 1w | +3.6% | +3.63% | 157.50 | — | 20%  |
 | [PANACEABIO](https://in.tradingview.com/chart/?symbol=NSE:PANACEABIO)<br><sub>↓CMF19d</sub> | Vaccine and pharmaceutical manufacturing biotech company | 1w | ABOVE | 1w | +6.1% | +6.06% | 370.10 | — | 20% 🟦 |
 | [RSYSTEMS](https://in.tradingview.com/chart/?symbol=NSE:RSYSTEMS)<br><sub>↓CMF21d</sub> | Digital product engineering and AI transformation services | 1w | ABOVE | 1w | +5.2% | +5.25% | 254.50 | 26w | 20%  |
 | [APOLLOTYRE](https://in.tradingview.com/chart/?symbol=NSE:APOLLOTYRE)<br><sub>↓CMF30d</sub> | Radial tyres for cars trucks farm vehicles manufacturing | 1w | ABOVE | 1w | +1.1% | +1.08% | 415.80 | — | 20%  |
@@ -63,12 +63,12 @@
 | [KRSNAA](https://in.tradingview.com/chart/?symbol=NSE:KRSNAA)<br><sub>↑CMF2d</sub> | Radiology pathology imaging diagnostics hospitals PPP model | 1w | ABOVE | 1w | +4.0% | +4.04% | 531.00 | 22w | 20%  |
 | [BBTC](https://in.tradingview.com/chart/?symbol=NSE:BBTC)<br><sub>↑CMF18d</sub> | Teak lumber, chemicals, textiles, insurance operations conglomerate | 1w | ABOVE | 1w | +1.2% | +1.23% | 1320.30 | — | 20%  |
 | [GMBREW](https://in.tradingview.com/chart/?symbol=NSE:GMBREW)<br><sub>↑CMF0d</sub> | Country liquor and IMFL manufacturer, Maharashtra-based spirits producer | 1w | ABOVE | 1w | +1.1% | +1.06% | 874.20 | — | 20%  |
-| [IFBAGRO](https://in.tradingview.com/chart/?symbol=NSE:IFBAGRO)<br><sub>↓CMF30d · DEL68%(T-1)</sub> | Alcohol manufacturing and marine product processing company | 1w | ABOVE | 1w | +3.7% | +3.73% | 915.00 | — | 20%  |
+| [IFBAGRO](https://in.tradingview.com/chart/?symbol=NSE:IFBAGRO)<br><sub>↓CMF30d</sub> | Alcohol manufacturing and marine product processing company | 1w | ABOVE | 1w | +3.7% | +3.73% | 915.00 | — | 20%  |
 | [WEALTH](https://in.tradingview.com/chart/?symbol=NSE:WEALTH)<br><sub>↓CMF0d</sub> |  | 1w | ABOVE | 1w | +1.2% | +1.22% | 862.80 | 6w | 20%  |
 | [AVALON](https://in.tradingview.com/chart/?symbol=NSE:AVALON)<br><sub>↑CMF0d</sub> | Electronics manufacturing services for complex precision products | 1w | BELOW | 1w | +3.8% | +3.81% | 2050.00 | 1w | 20%  |
 | [SUDARSCHEM](https://in.tradingview.com/chart/?symbol=NSE:SUDARSCHEM)<br><sub>↑CMF16d</sub> | Pigment manufacturer serving paints coatings plastics industries globally | 1w | BELOW | 1w | +0.8% | +0.75% | 1117.00 | — | 20%  |
 | [GUFICBIO](https://in.tradingview.com/chart/?symbol=NSE:GUFICBIO)<br><sub>↑CMF23d</sub> | Pharmaceutical APIs and formulations manufacturer for Indian healthcare | 1w | BELOW | 1w | +0.6% | +0.56% | 421.75 | 9w | 20%  |
-| [IRISDOREME](https://in.tradingview.com/chart/?symbol=NSE:IRISDOREME)<br><sub>↓CMF1d · DEL93%(T-1)</sub> | Kids apparel manufacturer, design to retail distribution | 1w | BELOW | 1w | +2.8% | +2.75% | 58.00 | 2w | 20%  |
+| [IRISDOREME](https://in.tradingview.com/chart/?symbol=NSE:IRISDOREME)<br><sub>↓CMF1d</sub> | Kids apparel manufacturer, design to retail distribution | 1w | BELOW | 1w | +2.8% | +2.75% | 58.00 | 2w | 20%  |
 | [IGPL](https://in.tradingview.com/chart/?symbol=NSE:IGPL)<br><sub>↓CMF30d</sub> | Phthalic anhydride producer for coatings paints dyes resins | 1w | BELOW | 1w | +2.2% | +2.20% | 537.85 | — | 20%  |
 
 ```
