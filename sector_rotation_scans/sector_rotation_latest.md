@@ -1,28 +1,40 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
 
-# Sector Rotation — 2026-12-04
+# Sector Rotation — 2026-12-07
 
-Universe: 365 stocks  |  Active groups: 57  |  Rotating In: 3  |  Rotating Out: 7
+Universe: 385 stocks  |  Active groups: 58  |  Rotating In: 4  |  Rotating Out: 9
+
+## High-Conviction (Rotating Group + Rising Leader)
+
+| Symbol | Label | Peer Group | RS Rank (now / 4w ago) | Group RS 4W |
+|--------|-------|-----------|------------------------|-------------|
+| **AUROPHARMA** | Generic drugs and APIs for global markets | Active Pharmaceutical | 4 / 5 of 20 | +8.0% |
+| **SMSPHARMA** | APIs and intermediates manufacturing for global pharma markets | Active Pharmaceutical | 10 / 11 of 20 | +8.0% |
+| **BAJAJHCARE** | APIs and formulations for pharma manufacturers | Active Pharmaceutical | 13 / 15 of 20 | +8.0% |
+| **SYNCOMF** |  | Active Pharmaceutical | 19 / 20 of 20 | +8.0% |
 
 ## Rotating In
 
 | Group | Size | RS Change (4W) | Leaders | Top by RS |
 |-------|------|----------------|---------|-----------|
-| Contract Research | 3 | +12.4% | — | SAILIFE, ANTHEM, SYNGENE |
-| Tertiary Care | 3 | +10.4% | — | KOVAI, MEDANTA, ARTEMISMED |
-| Real Estate | 3 | +9.8% | — | MAXHEALTH, MAXESTATES, ANANTRAJ |
+| Aditya Birla | 3 | +12.3% | — | ABREL, ABLBL, ABFRL |
+| Sebi Category | 3 | +10.8% | — | AKCAPIT, GCSL, ARYAMAN |
+| Contract Research | 3 | +10.8% | — | SAILIFE, ANTHEM, SYNGENE |
+| Active Pharmaceutical | 20 | +8.0% | AUROPHARMA↑, SMSPHARMA↑, BAJAJHCARE↑ | DIVISLAB, NGLFINE, LAURUSLABS, AUROPHARMA |
 
 ## Rotating Out
 
 | Group | Size | RS Change (4W) | Laggards |
 |-------|------|----------------|---------|
-| Microfinance Institution | 5 | -13.7% | FUSION↓ |
-| Wind Energy | 3 | -13.3% | — |
-| Power Distribution | 6 | -11.1% | — |
-| Government Enterprise | 4 | -10.9% | — |
-| Electric Vehicle | 3 | -9.3% | — |
-| Submerged Welded | 4 | -9.3% | — |
-| Fast Moving | 3 | -8.8% | — |
+| Optical Fiber | 3 | -19.2% | — |
+| Wind Energy | 3 | -14.7% | — |
+| Microfinance Institution | 5 | -13.4% | FUSION↓ |
+| Government Enterprise | 4 | -11.5% | — |
+| Power Distribution | 4 | -11.2% | — |
+| Electric Vehicle | 3 | -11.1% | — |
+| Submerged Welded | 4 | -9.4% | — |
+| Fast Moving | 3 | -8.5% | — |
+| Largest Private | 3 | -8.1% | — |
 
 ## ZL Breadth per Group
 
@@ -32,32 +44,31 @@ Weekly RS: developing week; stock / NIFTY MIDSML 400 × 1000 > its weekly EMA9 (
 
 | Group | ZL Rising | Breadth | Avg ZL Days | Avg ZL Chg% | Cluster | Members | RS > W EMA9 | RS Breadth% | RS Unavailable |
 |-------|-----------|---------|------------|-------------|---------|---------|-------------|-------------|----------------|
-| Solar Photovoltaic | 9/14 | ▲ 64% | 7d | +9.2% | ⚡ UTLSOLAR, VIKRAMSOLR, BORORENEW, WEBELSOLAR, INA | BORORENEW, EMMVEE, INA, ONIXSOLAR, SAATVIKGL, SWSOLAR, UTLSOLAR, VIKRAMSOLR, WEBELSOLAR | 4/14 | 28.6% | 3 |
-| Consumer Goods | 10/17 | ↑ 59% | 9d | +5.4% | ⚡ DIAMONDYD, GILLETTE, SUNDROP, HNDFDS, JYOTHYLAB | BECTORFOOD, BIKAJI, DABUR, DIAMONDYD, GILLETTE, GOPAL, HNDFDS, JYOTHYLAB, NESTLEIND, SUNDROP | 7/17 | 41.2% | 0 |
-| Original Equipment | 10/17 | ↑ 59% | 14d | +14.5% | ⚡ HAPPYFORGE, AXISCADES, AZAD, UNIMECH | AMBER, AXISCADES, AZAD, DYNAMATECH, HAPPYFORGE, RACLGEAR, SANSERA, UNIMECH, UNOMINDA, VOEPL | 10/17 | 58.8% | 1 |
-| Active Pharmaceutical | 8/17 | ↑ 47% | 13d | +15.9% | ⚡ GRANULES, KOPRAN, SMSPHARMA, SUPRIYA | APLLTD, AUROPHARMA, DIVISLAB, GRANULES, KOPRAN, LAURUSLABS, SMSPHARMA, SUPRIYA | 7/17 | 41.2% | 1 |
-| Cement Manufacturer | 6/15 | ↑ 40% | 12d | +11.4% | ⚡ MSPL, SHYAMMETL, TORNTPHARM | GPIL, JKLAKSHMI, JKTYRE, MSPL, SHYAMMETL, TORNTPHARM | 6/15 | 40.0% | 0 |
-| Contract Research | 3/3 | ▲ 100% | 27d | +25.7% | ⚡ SAILIFE, SYNGENE | ANTHEM, SAILIFE, SYNGENE | 3/3 | 100.0% | 0 |
-| Tertiary Care | 3/3 | ▲ 100% | 8d | +5.8% | ⚡ ARTEMISMED, MEDANTA | ARTEMISMED, KOVAI, MEDANTA | 3/3 | 100.0% | 0 |
-| Real Estate | 7/8 | ▲ 88% | 13d | +16.2% | ⚡ KALPATARU, LOTUSDEV | HUBTOWN, KALPATARU, LODHA, LOTUSDEV, RAYMONDREL, RUSTOMJEE, SUNTECK | 7/8 | 87.5% | 0 |
-| Basmati Rice | 2/3 | ▲ 67% | 2d | +5.5% | ⚡ KRBL, AEROPLANE | AEROPLANE, KRBL | 2/3 | 66.7% | 0 |
-| Private Bank | 3/5 | ▲ 60% | 15d | +14.7% | ⚡ BANKINDIA, RBLBANK | BANKINDIA, RBLBANK, UNIONBANK | 4/5 | 80.0% | 0 |
-| Tata Communications | 3/5 | ▲ 60% | 5d | +5.1% | ⚡ TMCV, TATACOMM | TATACOMM, TATATECH, TMCV | 1/5 | 20.0% | 0 |
-| Aditya Birla | 2/4 | ↑ 50% | 1d | +1.7% | ⚡ ABCAPITAL, ABLBL | ABCAPITAL, ABLBL | 2/4 | 50.0% | 0 |
-| Healthcare Provider | 3/3 | ▲ 100% | 11d | +13.8% | — | FORTIS, SHALBY, YATHARTH | 3/3 | 100.0% | 0 |
-| Pharmaceuticals Research | 3/3 | ▲ 100% | 9d | +9.2% | — | KPL, SENORES, STAR | 1/3 | 33.3% | 0 |
-| Development Manufacturing | 4/5 | ▲ 80% | 11d | +11.5% | — | AKUMS, COHANCE, NEULANDLAB, WINDLAS | 3/5 | 60.0% | 0 |
-| Kirloskar Group | 4/5 | ▲ 80% | 6d | +4.5% | — | KIRLOSBROS, KIRLOSENG, KIRLOSIND, KIRLPNU | 1/5 | 20.0% | 0 |
-| Value Chain | 2/3 | ▲ 67% | 9d | +13.3% | — | INNOVACAP, ORCHPHARMA | 1/3 | 33.3% | 0 |
-| Real Estate | 2/3 | ▲ 67% | 22d | +24.1% | — | MAXESTATES, MAXHEALTH | 2/3 | 66.7% | 0 |
-| Headquartered Kolkata | 2/3 | ▲ 67% | 6d | +11.0% | — | SKIPPER, TIL | 1/3 | 33.3% | 0 |
-| Quick Service | 2/3 | ▲ 67% | 2d | +2.3% | — | DEVYANI, RBA | 0/3 | 0.0% | 0 |
-| Hotels Ihcl | 2/3 | ▲ 67% | 21d | +15.0% | — | INDHOTEL, ORIENTHOT | 2/3 | 66.7% | 0 |
-| Made Foreign | 4/8 | ↑ 50% | 14d | +11.9% | — | ABDL, GMBREW, TI, UBL | 4/8 | 50.0% | 0 |
-| Wealth Management | 2/4 | ↑ 50% | 29d | +17.9% | — | 360ONE, ANANDRATHI | 2/4 | 50.0% | 0 |
-| Welspun World | 2/4 | ↑ 50% | 16d | +22.0% | — | WELCORP, WELSPUNLIV | 1/4 | 25.0% | 0 |
-| Integrated Textile | 2/5 | ↑ 40% | 4d | +5.1% | — | ARVINDFASN, NITINSPIN | 1/5 | 20.0% | 0 |
-| Life Insurance | 2/5 | ↑ 40% | 15d | +8.9% | — | CANHLIFE, ICICILIFE | 2/5 | 40.0% | 0 |
+| Active Pharmaceutical | 13/20 | ▲ 65% | 11d | +16.5% | ⚡ AHCL, GRANULES, KOPRAN, SMSPHARMA, SUPRIYA | AHCL, APLLTD, AUROPHARMA, BAJAJHCARE, DIVISLAB, GRANULES, GUJTHEM, KOPRAN, LAURUSLABS, SMSPHARMA, SUPRIYA, SYNCOMF, VIYASH | 10/20 | 50.0% | 1 |
+| Original Equipment | 9/14 | ▲ 64% | 15d | +17.8% | ⚡ RACLGEAR, DYNAMATECH, SANSERA, UNOMINDA | AMBER, AZAD, DYNAMATECH, HAPPYFORGE, RACLGEAR, SANSERA, UNIMECH, UNOMINDA, VOEPL | 9/14 | 64.3% | 1 |
+| Solar Photovoltaic | 6/12 | ↑ 50% | 9d | +12.7% | ⚡ VIKRAMSOLR, BORORENEW, WEBELSOLAR, INA | BORORENEW, INA, SAATVIKGL, SWSOLAR, VIKRAMSOLR, WEBELSOLAR | 4/12 | 33.3% | 2 |
+| Healthcare Provider | 7/7 | ▲ 100% | 16d | +15.4% | ⚡ YATHARTH, MAXHEALTH, APOLLOHOSP | ANANTRAJ, APOLLOHOSP, FORTIS, MAXESTATES, MAXHEALTH, SHALBY, YATHARTH | 6/7 | 85.7% | 0 |
+| Private Bank | 5/6 | ▲ 83% | 10d | +10.9% | ⚡ CENTRALBK, INDIANB, UNIONBANK | BANKINDIA, CENTRALBK, INDIANB, RBLBANK, UNIONBANK | 5/6 | 83.3% | 0 |
+| Consumer Goods | 8/15 | ↑ 53% | 8d | +5.8% | ⚡ EMAMILTD, BECTORFOOD, NESTLEIND | BECTORFOOD, DABUR, EMAMILTD, GILLETTE, GOPAL, JYOTHYLAB, NESTLEIND, SUNDROP | 7/15 | 46.7% | 0 |
+| Cement Manufacturer | 8/15 | ↑ 53% | 10d | +9.4% | ⚡ JSWSTEEL, NTPC, GPIL | GPIL, JKLAKSHMI, JKTYRE, JSWSTEEL, MSPL, NTPC, SHYAMMETL, TORNTPHARM | 7/15 | 46.7% | 0 |
+| Public Enterprise | 6/13 | ↑ 46% | 6d | +10.6% | ⚡ ONGC, IOC, VOGL | BALMLAWRIE, HAL, HINDOILEXP, IOC, ONGC, VOGL | 5/13 | 38.5% | 0 |
+| Contract Research | 3/3 | ▲ 100% | 27d | +32.6% | ⚡ SYNGENE, SAILIFE | ANTHEM, SAILIFE, SYNGENE | 3/3 | 100.0% | 0 |
+| Basmati Rice | 2/3 | ▲ 67% | 3d | +5.8% | ⚡ KRBL, AEROPLANE | AEROPLANE, KRBL | 2/3 | 66.7% | 0 |
+| Integrated Textile | 2/5 | ↑ 40% | 6d | +15.9% | ⚡ NAHARSPING, NITINSPIN | NAHARSPING, NITINSPIN | 2/5 | 40.0% | 0 |
+| Pharmaceuticals Research | 3/3 | ▲ 100% | 10d | +9.3% | — | KPL, SENORES, STAR | 1/3 | 33.3% | 1 |
+| Leading Manufacturer | 3/3 | ▲ 100% | 20d | +14.7% | — | BHARATSE, JAYBARMARU, MARUTI | 3/3 | 100.0% | 0 |
+| Primarily Manufacture | 3/4 | ▲ 75% | 10d | +11.0% | — | GHCL, GHCLTEXTIL, TNPETRO | 2/4 | 50.0% | 0 |
+| Made Foreign | 4/6 | ▲ 67% | 11d | +11.2% | — | ABDL, GMBREW, RADICO, TI | 3/6 | 50.0% | 0 |
+| Wealth Management | 2/3 | ▲ 67% | 30d | +17.9% | — | 360ONE, ANANDRATHI | 2/3 | 66.7% | 0 |
+| Sebi Category | 2/3 | ▲ 67% | 43d | +42.1% | — | ARYAMAN, GCSL | 3/3 | 100.0% | 0 |
+| Value Chain | 2/3 | ▲ 67% | 10d | +17.5% | — | INNOVACAP, ORCHPHARMA | 1/3 | 33.3% | 0 |
+| Headquartered Kolkata | 2/3 | ▲ 67% | 6d | +10.6% | — | SKIPPER, TIL | 1/3 | 33.3% | 0 |
+| Quick Service | 2/3 | ▲ 67% | 4d | +6.0% | — | DEVYANI, RBA | 1/3 | 33.3% | 0 |
+| Enterprises Global | 2/3 | ▲ 67% | 4d | +4.8% | — | INDIQUBE, WEWORK | 1/3 | 33.3% | 0 |
+| Kirloskar Group | 3/5 | ▲ 60% | 5d | +3.3% | — | KIRLOSBROS, KIRLOSIND, KIRLPNU | 0/5 | 0.0% | 0 |
+| Development Manufacturing | 4/7 | ↑ 57% | 12d | +14.3% | — | AKUMS, COHANCE, NEULANDLAB, WINDLAS | 3/7 | 42.9% | 0 |
+| Welspun World | 2/4 | ↑ 50% | 17d | +23.6% | — | WELCORP, WELSPUNLIV | 2/4 | 50.0% | 0 |
+| Tata Communications | 2/5 | ↑ 40% | 8d | +4.7% | — | TATACOMM, TATATECH | 0/5 | 0.0% | 0 |
 
 ---
 
