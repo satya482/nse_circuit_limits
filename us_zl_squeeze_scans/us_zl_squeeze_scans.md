@@ -1,6 +1,6 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
-# US ZL Squeeze Scan — 2026-12-07
-*Generated 2026-12-07 16:00 IST*
+# US ZL Squeeze Scan — 2026-12-08
+*Generated 2026-12-08 16:01 IST*
 
 ### Scan definition
 | Filter | Value |
@@ -18,21 +18,16 @@
 
 ---
 
-**11 stocks: ZLEMA25 Rising + Squeeze ON**
+**6 stocks: ZLEMA25 Rising + Squeeze ON**
 
 | Symbol | Close | Day Chg | Rel Vol | Sqz Days | ZL Days | ZL Chg% | RS_EMA9 | RS_EMA21 | Weekly-RS_EMA9 |
 |--------|------:|--------:|--------:|---------:|--------:|--------:|:-------:|:--------:|:--------------:|
-| [PD](https://www.tradingview.com/chart/?symbol=PD) | 15.54 | +5.79% | 2.2x | 1d | 0d | +5.8% | ✓ | ✓ | ✓ |
-| [PVH](https://www.tradingview.com/chart/?symbol=PVH) | 97.81 | -2.30% | 1.9x | 6d | 1d | +3.6% | ✓ | ✓ | ✓ |
-| [BWIN](https://www.tradingview.com/chart/?symbol=BWIN) | 32.23 | -0.06% | 1.5x | 3d | 1d | +0.1% | ✓ | ✓ | ✓ |
-| [MKTX](https://www.tradingview.com/chart/?symbol=MKTX) | 165.78 | +0.04% | 2.6x | 11d | 2d | +0.3% | ✓ | ✓ | ✓ |
-| [SWBI](https://www.tradingview.com/chart/?symbol=SWBI) | 16.49 | +0.37% | 4.0x | 2d | 4d | +9.4% | ✓ | ✓ | ✓ |
-| [PAYO](https://www.tradingview.com/chart/?symbol=PAYO) | 7.21 | -0.14% | 2.9x | 7d | 6d | +0.6% | ✓ | ✓ | ✓ |
-| [FR](https://www.tradingview.com/chart/?symbol=FR) | 56.29 | +0.54% | 1.6x | 11d | 7d | +4.1% | ✓ | ✓ | ✓ |
-| [WLTH](https://www.tradingview.com/chart/?symbol=WLTH) | 10.31 | +7.85% | 2.6x | 1d | 0d | +7.8% | ✓ | ✓ | — |
-| [LTGO](https://www.tradingview.com/chart/?symbol=LTGO) | 15.16 | +1.81% | 1.7x | 12d | 2d | +15.7% | ✓ | ✓ | — |
-| [MRVI](https://www.tradingview.com/chart/?symbol=MRVI) | 7.65 | +1.19% | 1.5x | 6d | 2d | +11.2% | ✓ | ✓ | — |
-| [OCS](https://www.tradingview.com/chart/?symbol=OCS) | 9.04 | +6.10% | 3.2x | 15d | 9d | +20.5% | ✓ | ✓ | — |
+| [COLD](https://www.tradingview.com/chart/?symbol=COLD) | 16.00 | +1.46% | 1.7x | 3d | 0d | +1.5% | ✓ | ✓ | ✓ |
+| [PD](https://www.tradingview.com/chart/?symbol=PD) | 16.88 | +8.62% | 1.7x | 2d | 1d | +14.9% | ✓ | ✓ | ✓ |
+| [HNI](https://www.tradingview.com/chart/?symbol=HNI) | 50.75 | +0.89% | 1.7x | 46d | 3d | +4.1% | ✓ | ✓ | ✓ |
+| [OCS](https://www.tradingview.com/chart/?symbol=OCS) | 8.98 | -0.66% | 18.3x | 16d | 10d | +19.7% | ✓ | ✓ | ✓ |
+| [NVCR](https://www.tradingview.com/chart/?symbol=NVCR) | 12.15 | +3.58% | 2.8x | 1d | 3d | +10.7% | ✓ | ✓ | — |
+| [GTX](https://www.tradingview.com/chart/?symbol=GTX) | 22.21 | +2.21% | 2.0x | 9d | 6d | +7.9% | ✓ | ✓ | — |
 ---
 
 *⚠️ Disclaimer: I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.*
