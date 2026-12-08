@@ -56,9 +56,9 @@
 | [ZAGGLE](https://in.tradingview.com/chart/?symbol=NSE:ZAGGLE)<br><sub>↓CMF11d</sub> | Corporate expense management platform with prepaid cards | 1w | ABOVE | 1w | +7.2% | -2.07% | 169.90 | — | 20%  |
 | [APOLLOTYRE](https://in.tradingview.com/chart/?symbol=NSE:APOLLOTYRE)<br><sub>↓CMF30d</sub> | Radial tyres for cars trucks farm vehicles manufacturing | 1w | ABOVE | 1w | +1.4% | +0.29% | 417.00 | 3w | 20%  |
 | [MOIL](https://in.tradingview.com/chart/?symbol=NSE:MOIL)<br><sub>↑CMF1d</sub> | Manganese ore mining, domestic and export markets | 1w | ABOVE | 1w | +4.1% | +0.55% | 235.90 | — | 20%  |
-| [SUBROS](https://in.tradingview.com/chart/?symbol=NSE:SUBROS)<br><sub>↑CMF14d · DEL65%(T-1)</sub> | Automotive AC and cooling systems manufacturer for vehicles | 1w | ABOVE | 1w | +4.3% | +5.21% | 662.95 | — | 20%  |
+| [SUBROS](https://in.tradingview.com/chart/?symbol=NSE:SUBROS)<br><sub>↑CMF14d</sub> | Automotive AC and cooling systems manufacturer for vehicles | 1w | ABOVE | 1w | +4.3% | +5.21% | 662.95 | — | 20%  |
 | [GUJENERGY](https://in.tradingview.com/chart/?symbol=NSE:GUJENERGY)<br><sub>↑CMF7d</sub> | Piped natural gas distribution across six Indian states | 1w | ABOVE | 1w | +2.2% | +2.05% | 237.26 | — | 20%  |
-| [GALLANTT](https://in.tradingview.com/chart/?symbol=NSE:GALLANTT)<br><sub>↓CMF18d · DEL47%(T-1)</sub> | Integrated steel manufacturing with mining operations Eastern India | 1w | ABOVE | 1w | +4.4% | +2.54% | 566.00 | 4w | 20% 🟦 |
+| [GALLANTT](https://in.tradingview.com/chart/?symbol=NSE:GALLANTT)<br><sub>↓CMF18d</sub> | Integrated steel manufacturing with mining operations Eastern India | 1w | ABOVE | 1w | +4.4% | +2.54% | 566.00 | 4w | 20% 🟦 |
 | [JUBLPHARMA](https://in.tradingview.com/chart/?symbol=NSE:JUBLPHARMA)<br><sub>↓CMF0d</sub> | Radiopharmaceuticals, allergy immunotherapy, contract pharma manufacturing | 1w | ABOVE | 1w | +5.2% | -1.30% | 1001.30 | — | 20%  |
 | [SULA](https://in.tradingview.com/chart/?symbol=NSE:SULA)<br><sub>↓CMF10d</sub> | Premium grape wine producer and wine tourism operator | 1w | ABOVE | 1w | +3.2% | +0.94% | 137.80 | — | 20%  |
 | [YATRA](https://in.tradingview.com/chart/?symbol=NSE:YATRA)<br><sub>↑CMF16d</sub> | Online travel booking platform leisure business travelers | 1w | ABOVE | 1w | +8.3% | +0.28% | 90.65 | — | 20%  |
