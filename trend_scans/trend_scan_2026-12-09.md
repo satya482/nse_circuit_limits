@@ -1,0 +1,135 @@
+> ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
+# Trend Scanner — 2026-12-09
+*Generated 2026-12-09 15:49 IST*
+
+### Scan definition
+| Filter | Value |
+|--------|-------|
+| EMA structure | EMA50 > EMA100 > EMA200 (Stage 2) |
+| Leader filter | Close ≥ 70% of 52W high |
+| RS floor | Percentile ≥ 60 vs NIFTY MIDSML 400 |
+| ZLEMA25 | Rising required |
+| Score | RS%(×0.35) + vol dry-up(20) + 52W proximity(20) + RS holds(15) + ZL fresh(10) |
+| Sort | Score desc — early entries in strongest leaders first |
+| S2 (Stage 2) | Minervini TT score /8: P>SMA50/150/200, SMA150>200, SMA200↑, SMA50>150, AbvLow≥20%, RS≥60 |
+| AbvLow | % above 52W low · SMA200 slope arrow |
+
+---
+
+**Opportunities: 76** · 15 full LEADER_ZL (all 3 conditions)
+
+```
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:GREAVESCOT,NSE:ICIL,NSE:ZIMLAB,NSE:NRL,NSE:ALICON,NSE:ATHERENERG,NSE:NITINSPIN,NSE:BLISSGVS,NSE:WHEELS,NSE:RPEL,NSE:KOPRAN,NSE:FILATEX,NSE:UNITEDPOLY,NSE:GHCLTEXTIL,NSE:BIL,NSE:GABRIEL,NSE:MODISONLTD,NSE:MANAKCOAT,NSE:KALYANKJIL,NSE:SBC,NSE:BLUSPRING,NSE:DBOL,NSE:SONACOMS,NSE:NEOGEN,NSE:CRAFTSMAN,NSE:AVTNPL,NSE:CUPID,NSE:EIMCOELECO,NSE:RUBICON,NSE:UNIMECH,NSE:ACE,NSE:SANSERA,NSE:INDSWFTLAB,NSE:SAMBHV,NSE:63MOONS,NSE:ANGELONE,NSE:GCSL,NSE:GALAPREC,NSE:SHARDAMOTR,NSE:UTTAMSUGAR,NSE:RAYMOND,NSE:ACUTAAS,NSE:KABRAEXTRU,NSE:SANATHAN,NSE:AARTIPHARM,NSE:BHAGERIA,NSE:ASTRAMICRO,NSE:RKFORGE,NSE:MMFL,NSE:PPLPHARMA,NSE:SWARAJ,NSE:ROLEXRINGS,NSE:SETL,NSE:MAHABANK,NSE:IRISDOREME,NSE:GLENMARK,NSE:VSSL,NSE:WOCKPHARMA,NSE:PDSL,NSE:TCPLPACK,NSE:GESHIP,NSE:QUESS,NSE:PAISALO,NSE:PWL,NSE:QUADFUTURE,NSE:DHAMPURSUG,NSE:NGLFINE,NSE:ASAHIINDIA,NSE:DIFFNKG,NSE:URBANCO,NSE:VIJAYA,NSE:SALSTEEL,NSE:SUNFLAG,NSE:RADICO,NSE:DELTACORP,NSE:SMSPHARMA
+```
+
+### 🏆 LEADER ZL — ZLEMA25 touch + RS holds + volume dry-up (15)
+| Symbol | Trap | Label | Signal | Score | RS | C/AvgC | 52W% | AbvLow | S2 | Vol | ZL | ZL Chg% | Day Chg | Circuit |
+|--------|:----:|-------|--------|------:|:--:|-------:|-----:|-------:|:--:|:---:|:--:|--------:|--------:|:-------:|
+| [GREAVESCOT](https://in.tradingview.com/chart/?symbol=NSE:GREAVESCOT)<br><sub>↑CMF27d</sub> | ✓ SAFE | Engines, electric vehicles, agricultural equipment manufacturer | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 82 | ↑94 | ↑1.053 | 99% | 192% ↑ | ✅8/8 | 🔵0.28x | ↑28d | +88.8% | +1.97% | 20%  |
+| [ICIL](https://in.tradingview.com/chart/?symbol=NSE:ICIL)<br><sub>↑CMF30d</sub> | ✓ SAFE | Bed linen manufacturer, spinning to finished products, global export | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 81 | ↑96 | ↑1.059 | 100% | 210% ↑ | ✅8/8 | 🔵0.38x | ↑29d | +62.8% | +3.27% | 20%  |
+| [ZIMLAB](https://in.tradingview.com/chart/?symbol=NSE:ZIMLAB)<br><sub>↓CMF10d</sub> | ✓ SAFE |  | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 80 | ↑90 | ↑1.041 | 100% | 166% ↑ | ✅8/8 | 🔵0.35x | ↑14d | +18.2% | +1.01% | 20%  |
+| [ALICON](https://in.tradingview.com/chart/?symbol=NSE:ALICON)<br><sub>↑CMF30d</sub> | ✓ SAFE | Aluminum castings for automotive engines and components | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 76 | ↑78 | ↓1.029 | 98% | 79% ↑ | ✅8/8 | 🔵0.23x | ↑19d | +26.3% | -0.78% | 20%  |
+| [NITINSPIN](https://in.tradingview.com/chart/?symbol=NSE:NITINSPIN)<br><sub>↑CMF6d</sub> | ✓ SAFE | Cotton yarn and fabric manufacturer for apparel brands | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 75 | ↑85 | ↑1.013 | 98% | 140% ↑ | ✅8/8 | 🔵0.48x | ↑9d | +9.1% | +0.43% | 20%  |
+| [RPEL](https://in.tradingview.com/chart/?symbol=NSE:RPEL)<br><sub>↑CMF30d</sub> | ✓ SAFE | Silica ramming mass manufacturer for induction furnaces | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 75 | ↑93 | ↓1.033 | 99% | 271% ↑ | ✅8/8 | 🔵0.62x | ↑11d | +12.7% | +0.19% | 20% 🟦 |
+| [GHCLTEXTIL](https://in.tradingview.com/chart/?symbol=NSE:GHCLTEXTIL)<br><sub>↓CMF1d</sub> | ✓ SAFE | Cotton yarn and fabric manufacturing for apparel mills | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 74 | ↑87 | ↓1.012 | 98% | 133% ↑ | ✅8/8 | 🔵0.53x | ↑26d | +26.5% | -0.19% | 20%  |
+| [GABRIEL](https://in.tradingview.com/chart/?symbol=NSE:GABRIEL)<br><sub>↑CMF18d</sub> | ✓ SAFE | Shock absorbers struts two-wheeler four-wheeler automotive OEM aftermarket | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 72 | ↑66 | ↓1.008 | 91% | 82% ↑ | ✅8/8 | 🔵0.39x | ↑2d | +3.6% | -0.92% | 20%  |
+| [KALYANKJIL](https://in.tradingview.com/chart/?symbol=NSE:KALYANKJIL)<br><sub>↑CMF22d</sub> | ✓ SAFE | Gold jewelry retail, pan-India stores, mass-affluent consumers | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 72 | ↑82 | ↑1.034 | 100% | 114% ↑ | ✅8/8 | 🔵0.59x | ↑25d | +39.6% | +0.77% | 20%  |
+| [DBOL](https://in.tradingview.com/chart/?symbol=NSE:DBOL)<br><sub>↓CMF4d</sub> | ✓ SAFE | Sugarcane processing, sugar, chemicals, ethanol, power generation | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 71 | ↑83 | ↓1.015 | 98% | 113% ↑ | ✅8/8 | 🔵0.56x | ↑15d | +22.4% | -1.64% | 20%  |
+| [CRAFTSMAN](https://in.tradingview.com/chart/?symbol=NSE:CRAFTSMAN)<br><sub>↑CMF30d</sub> | ⚠ CAUTION | Precision components for automotive powertrains and engines | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 71 | ↑75 | ↑1.037 | 100% | 94% ↑ | ✅8/8 | 🔵0.52x | ↑20d | +20.8% | +1.17% | 20%  |
+| [ACE](https://in.tradingview.com/chart/?symbol=NSE:ACE)<br><sub>↑CMF9d</sub> | ✓ SAFE | Hydraulic cranes, loaders, forklifts for construction sites | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 69 | ↑68 | ↓1.012 | 98% | 77% ↑ | ✅8/8 | 🔵0.43x | ↑25d | +26.1% | -0.45% | 20%  |
+| [ANGELONE](https://in.tradingview.com/chart/?symbol=NSE:ANGELONE)<br><sub>↓CMF15d</sub> | ✓ SAFE | Digital brokerage platform, stock commodity currency trading | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 68 | ↑74 | ↓1.024 | 99% | 83% ↑ | ✅8/8 | 🔵0.61x | ↑26d | +34.3% | +0.10% | 20%  |
+| [SHARDAMOTR](https://in.tradingview.com/chart/?symbol=NSE:SHARDAMOTR)<br><sub>↓CMF30d</sub> | ✓ SAFE | Auto components, emission control, suspension systems | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 67 | ↑65 | ↓1.053 | 99% | 63% ↑ | ✅8/8 | 🔵0.48x | ↑26d | +38.9% | -1.14% | 20%  |
+| [RKFORGE](https://in.tradingview.com/chart/?symbol=NSE:RKFORGE)<br><sub>↑CMF29d</sub> | ✓ SAFE | Precision forged parts for auto, railway, industrial | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 66 | ↑68 | ↓1.015 | 99% | 76% ↑ | ✅8/8 | 🔵0.62x | ↑27d | +25.8% | -0.18% | 20%  |
+
+```
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:GREAVESCOT,NSE:ICIL,NSE:ZIMLAB,NSE:ALICON,NSE:NITINSPIN,NSE:RPEL,NSE:GHCLTEXTIL,NSE:GABRIEL,NSE:KALYANKJIL,NSE:DBOL,NSE:CRAFTSMAN,NSE:ACE,NSE:ANGELONE,NSE:SHARDAMOTR,NSE:RKFORGE
+```
+
+### 🟢 ZL PULLBACK — ZLEMA25 touch + RS holds (49)
+| Symbol | Trap | Label | Signal | Score | RS | C/AvgC | 52W% | AbvLow | S2 | Vol | ZL | ZL Chg% | Day Chg | Circuit |
+|--------|:----:|-------|--------|------:|:--:|-------:|-----:|-------:|:--:|:---:|:--:|--------:|--------:|:-------:|
+| [NRL](https://in.tradingview.com/chart/?symbol=NSE:NRL)<br><sub>↑CMF2d</sub> | ⚠ CAUTION | Non-ferrous metal scrap processing and trading operations | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 76 | ↑99 | ↑1.093 | 100% | 335% ↑ | ✅8/8 | 1.92x | ↑3d | +14.3% | +6.77% | 20%  |
+| [ATHERENERG](https://in.tradingview.com/chart/?symbol=NSE:ATHERENERG)<br><sub>↑CMF1d</sub> | ✓ SAFE | Electric scooters, batteries, charging network, premium segment | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 76 | ↑96 | ↓1.022 | 99% | 234% ↑ | ✅8/8 | 1.01x | ↑2d | +4.0% | -1.05% | -%  |
+| [BLISSGVS](https://in.tradingview.com/chart/?symbol=NSE:BLISSGVS)<br><sub>↑CMF30d</sub> | ✓ SAFE | Suppositories tablets capsules syrups pharma manufacturing | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 75 | ↑99 | ↓1.048 | 97% | 312% ↑ | ✅8/8 | 0.65x | ↑60d+ | +108.7% | +0.68% | 20%  |
+| [WHEELS](https://in.tradingview.com/chart/?symbol=NSE:WHEELS)<br><sub>↓CMF22d</sub> | ✓ SAFE | Steel aluminum wheels automotive commercial vehicles agricultural | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 75 | ↑92 | ↓1.022 | 94% | 222% ↑ | ✅8/8 | 0.82x | ↑2d | +3.0% | -0.78% | 10% 🟨 |
+| [KOPRAN](https://in.tradingview.com/chart/?symbol=NSE:KOPRAN)<br><sub>↑CMF25d</sub> | ✓ SAFE | APIs and formulations manufacturer, global pharma supply | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 74 | ↑91 | ↑1.033 | 99% | 176% ↑ | ✅8/8 | 0.73x | ↑7d | +11.6% | +2.02% | 20%  |
+| [FILATEX](https://in.tradingview.com/chart/?symbol=NSE:FILATEX)<br><sub>↓CMF15d</sub> | ✓ SAFE | Polyester yarn producer for textiles and industrial applications | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 74 | ↑97 | ↑1.033 | 99% | 220% ↑ | ✅8/8 | 0.71x | ↑20d | +25.7% | +1.83% | 20%  |
+| [UNITEDPOLY](https://in.tradingview.com/chart/?symbol=NSE:UNITEDPOLY)<br><sub>↑CMF8d</sub> | n/a | Cotton yarn and grey fabric manufacturer, apparel supply | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 74 | ↑88 | ↑1.050 | 100% | 167% ↑ | ✅8/8 | 1.99x | ↑2d | +8.2% | +2.52% | 20%  |
+| [MODISONLTD](https://in.tradingview.com/chart/?symbol=NSE:MODISONLTD)<br><sub>↑CMF22d</sub> | ✓ SAFE | Electrical contacts manufacturer for switchgear and power distribution | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 72 | ↑99 | ↑1.075 | 99% | 349% ↑ | ✅8/8 | 0.83x | ↑24d | +84.5% | +5.00% | 5% 🟥 |
+| [MANAKCOAT](https://in.tradingview.com/chart/?symbol=NSE:MANAKCOAT)<br><sub>↓CMF12d</sub> | ✓ SAFE | Coated steel sheets manufacturing for construction automotive appliances | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 72 | ↑75 | ↓1.029 | 97% | 78% ↑ | ✅8/8 | 0.73x | ↑3d | +9.5% | +0.00% | 20%  |
+| [SBC](https://in.tradingview.com/chart/?symbol=NSE:SBC)<br><sub>↓CMF27d</sub> | ✓ SAFE | Garment manufacturing and export, manpower supply services | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 72 | ↑96 | ↑1.031 | 100% | 178% ↑ | ✅8/8 | 0.95x | ↑8d | +8.8% | +0.99% | 20%  |
+| [SONACOMS](https://in.tradingview.com/chart/?symbol=NSE:SONACOMS)<br><sub>↑CMF30d</sub> | ✓ SAFE | Precision forged automotive components, EV drivetrain systems | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 71 | ↑86 | ↑1.034 | 100% | 121% ↑ | ✅8/8 | 0.81x | ↑8d | +11.8% | +0.91% | 20%  |
+| [NEOGEN](https://in.tradingview.com/chart/?symbol=NSE:NEOGEN)<br><sub>↑CMF18d</sub> | ✓ SAFE | Bromine lithium specialty chemicals pharma agrichemicals manufacturing | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 71 | ↑93 | ↑1.029 | 100% | 209% ↑ | ✅8/8 | 0.82x | ↑24d | +33.0% | +0.74% | 20%  |
+| [AVTNPL](https://in.tradingview.com/chart/?symbol=NSE:AVTNPL)<br><sub>↓CMF23d · DEL64%(T-1)</sub> | ✓ SAFE | Plant-based extracts for food beverage nutraceutical industries | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 71 | ↑77 | ↑1.037 | 100% | 99% ↑ | ✅8/8 | 0.71x | ↑7d | +10.1% | +2.46% | 20%  |
+| [CUPID](https://in.tradingview.com/chart/?symbol=NSE:CUPID)<br><sub>↑CMF18d</sub> | ✓ SAFE | Condoms lubricants diagnostics manufacturer global sexual wellness | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 70 | ↑100 | ↑1.091 | 100% | 544% ↑ | ✅8/8 | 1.24x | ↑27d | +44.8% | +5.71% | 20%  |
+| [EIMCOELECO](https://in.tradingview.com/chart/?symbol=NSE:EIMCOELECO)<br><sub>↑CMF30d</sub> | ✓ SAFE | Underground mining machinery manufacturer coal sector India | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 70 | ↑86 | ↓1.016 | 97% | 98% ↑ | ✅8/8 | 0.66x | ↑11d | +17.3% | -0.88% | 20%  |
+| [RUBICON](https://in.tradingview.com/chart/?symbol=NSE:RUBICON)<br><sub>↑CMF30d</sub> | ✓ SAFE | Complex generics and specialty formulations for Indian patients | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 70 | ↑94 | ↑1.032 | 100% | 221% ↑ | ✅8/8 | 0.91x | ↑11d | +17.9% | +1.35% | 20%  |
+| [UNIMECH](https://in.tradingview.com/chart/?symbol=NSE:UNIMECH)<br><sub>↑CMF30d</sub> | ✓ SAFE | Precision components aerospace defence energy oil gas | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 69 | ↑89 | ↑1.028 | 98% | 176% ↑ | ✅8/8 | 0.87x | ↑9d | +10.9% | +0.88% | 20%  |
+| [SANSERA](https://in.tradingview.com/chart/?symbol=NSE:SANSERA)<br><sub>↑CMF20d</sub> | ✓ SAFE | Precision forged components for automobiles and industrial equipment | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 68 | ↑96 | ↑1.071 | 100% | 233% ↑ | ✅8/8 | 1.19x | ↑26d | +30.4% | +4.79% | 20%  |
+| [INDSWFTLAB](https://in.tradingview.com/chart/?symbol=NSE:INDSWFTLAB)<br><sub>↑CMF0d</sub> | ✓ SAFE | Pharma manufacturer tablets capsules injectables global markets | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 68 | 🔄96 | ↑1.086 | 86% | 302% ↑ | ✅8/8 | 2.56x | ↑1d | +12.0% | +11.98% | 20%  |
+| [SAMBHV](https://in.tradingview.com/chart/?symbol=NSE:SAMBHV)<br><sub>↑CMF11d</sub> | ✓ SAFE | ERW steel pipes tubes structural hollow sections manufacturer | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 68 | ↑88 | ↓1.015 | 97% | 120% ↑ | ✅8/8 | 0.79x | ↑12d | +14.4% | -3.01% | 20%  |
+| [GCSL](https://in.tradingview.com/chart/?symbol=NSE:GCSL)<br><sub>↑CMF3d</sub> | ✓ SAFE | Merchant banking, IPO advisory, SME capital markets | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 68 | ↑95 | ↓1.019 | 99% | 214% ↑ | ✅8/8 | 1.20x | ↑60d+ | +47.2% | -0.59% | 20%  |
+| [GALAPREC](https://in.tradingview.com/chart/?symbol=NSE:GALAPREC)<br><sub>↓CMF7d</sub> | ✓ SAFE | Precision fasteners and springs for renewable and industrial sectors | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 68 | ↑75 | ↑1.059 | 98% | 77% ↑ | ✅8/8 | 1.32x | ↑2d | +11.1% | +3.99% | 20%  |
+| [UTTAMSUGAR](https://in.tradingview.com/chart/?symbol=NSE:UTTAMSUGAR)<br><sub>↑CMF9d</sub> | ✓ SAFE | Sugar ethanol cogeneration vertically integrated manufacturer | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 67 | ↑89 | ↓1.026 | 98% | 117% ↑ | ✅8/8 | 0.88x | ↑10d | +17.5% | -1.86% | 20%  |
+| [RAYMOND](https://in.tradingview.com/chart/?symbol=NSE:RAYMOND)<br><sub>↑CMF17d</sub> | ✓ SAFE | Worsted suiting, apparel fabrics, real estate, FMCG conglomerate | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 67 | ↑98 | ↓1.026 | 97% | 319% ↑ | ✅8/8 | 1.31x | ↑19d | +23.2% | -3.10% | 10% 🟨 |
+| [ACUTAAS](https://in.tradingview.com/chart/?symbol=NSE:ACUTAAS)<br><sub>↑CMF6d</sub> | ✓ SAFE | Pharmaceutical intermediates specialty chemicals manufacturer global markets | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 67 | ↑90 | ↑1.036 | 100% | 171% ↑ | ✅8/8 | 1.00x | ↑11d | +12.1% | +0.95% | 20%  |
+| [KABRAEXTRU](https://in.tradingview.com/chart/?symbol=NSE:KABRAEXTRU)<br><sub>↑CMF30d</sub> | ✓ SAFE | Plastic extrusion machinery lithium battery packs manufacturing equipment | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 66 | ↑99 | ↓1.044 | 93% | 341% ↑ | ✅8/8 | 1.05x | ↑9d | +27.3% | -2.92% | 5% 🟥 |
+| [SANATHAN](https://in.tradingview.com/chart/?symbol=NSE:SANATHAN)<br><sub>↑CMF2d</sub> | ✓ SAFE | Polyester cotton yarn manufacturer for textiles technical applications | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 66 | ↑70 | ↑1.039 | 100% | 65% ↑ | ✅8/8 | 1.38x | ↑3d | +7.5% | +2.65% | 20%  |
+| [AARTIPHARM](https://in.tradingview.com/chart/?symbol=NSE:AARTIPHARM)<br><sub>↑CMF0d</sub> | ✓ SAFE | API manufacturer, advanced intermediates, global pharma supply | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 66 | ↑80 | ↓1.026 | 97% | 86% ↑ | ✅8/8 | 0.77x | ↑27d | +26.5% | -0.61% | 20%  |
+| [BHAGERIA](https://in.tradingview.com/chart/?symbol=NSE:BHAGERIA)<br><sub>↓CMF28d</sub> | ✓ SAFE | Dye intermediates, specialty chemicals, textile and pharma sectors | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 66 | 🔄87 | ↑1.022 | 87% | 175% ↑ | ✅7/8 | 1.52x | ↑1d | +2.5% | +2.53% | 10% 🟩 |
+| [ASTRAMICRO](https://in.tradingview.com/chart/?symbol=NSE:ASTRAMICRO)<br><sub>↑CMF8d</sub> | ✓ SAFE | RF microwave modules defense space telecom systems | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 66 | 🔄73 | ↑1.039 | 96% | 108% ↑ | ✅8/8 | 1.11x | ↑2d | +6.1% | +4.24% | 20%  |
+| [MMFL](https://in.tradingview.com/chart/?symbol=NSE:MMFL)<br><sub>↑CMF0d</sub> | ✓ SAFE | Steel forged components for automotive and industrial machinery | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 65 | ↑83 | ↑1.075 | 100% | 103% ↑ | ✅8/8 | 1.93x | ↑9d | +19.6% | +7.07% | 20%  |
+| [PPLPHARMA](https://in.tradingview.com/chart/?symbol=NSE:PPLPHARMA)<br><sub>↑CMF29d</sub> | ✓ SAFE | CDMO services, hospital generics, pharma manufacturing solutions | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 64 | ↑72 | ↓1.032 | 100% | 93% ↑ | ✅8/8 | 0.90x | ↑8d | +11.6% | +0.29% | 20%  |
+| [SWARAJ](https://in.tradingview.com/chart/?symbol=NSE:SWARAJ)<br><sub>↑CMF30d</sub> | n/a | Cotton synthetic fabric manufacturer for apparel denim home textiles | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 64 | ↑78 | ↓1.020 | 97% | 92% ↑ | ✅8/8 | 0.80x | ↑11d | +22.2% | -1.50% | 5%  |
+| [ROLEXRINGS](https://in.tradingview.com/chart/?symbol=NSE:ROLEXRINGS)<br><sub>↓CMF3d</sub> | ✓ SAFE | Forged automotive bearing rings precision components supplier | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 64 | ↑76 | ↓1.026 | 91% | 95% ↑ | ✅8/8 | 1.70x | ↑2d | +6.2% | -1.88% | 20%  |
+| [SETL](https://in.tradingview.com/chart/?symbol=NSE:SETL)<br><sub>↑CMF3d</sub> | ✓ SAFE | Glass-lined equipment manufacturer pharma chemical processing | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 62 | ↑97 | ↓1.035 | 87% | 284% ↑ | ✅8/8 | 0.94x | ↑9d | +18.7% | +0.74% | 20%  |
+| [MAHABANK](https://in.tradingview.com/chart/?symbol=NSE:MAHABANK)<br><sub>↑CMF29d</sub> | ✓ SAFE | Public sector bank, retail and corporate lending | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 62 | ↑76 | ↑1.062 | 100% | 88% ↑ | ✅8/8 | 1.47x | ↑24d | +33.0% | +4.66% | -%  |
+| [GLENMARK](https://in.tradingview.com/chart/?symbol=NSE:GLENMARK)<br><sub>↑CMF27d</sub> | ✓ SAFE | Generic drugs, specialty pharmaceuticals, global markets | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 60 | ↑72 | ↑1.047 | 100% | 59% ↑ | ✅8/8 | 1.08x | ↑31d | +37.3% | +2.40% | 20%  |
+| [VSSL](https://in.tradingview.com/chart/?symbol=NSE:VSSL)<br><sub>↑CMF11d</sub> | ⚠ CAUTION | Alloy steel bars billets automotive OEM supplier | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 59 | ↑66 | ↑1.027 | 95% | 88% ↑ | ✅8/8 | 0.96x | ↑6d | +5.3% | +2.19% | 20%  |
+| [WOCKPHARMA](https://in.tradingview.com/chart/?symbol=NSE:WOCKPHARMA)<br><sub>↑CMF22d</sub> | ✓ SAFE | Pharma injectables oral formulations anti-infectives diabetes cardiology | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 59 | ↑74 | ↑1.027 | 97% | 120% ↑ | ✅8/8 | 2.25x | ↑24d | +27.5% | +0.85% | 20%  |
+| [PDSL](https://in.tradingview.com/chart/?symbol=NSE:PDSL)<br><sub>↑CMF26d</sub> | ✓ SAFE | Apparel sourcing, design, manufacturing for global fashion brands | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 58 | ↑76 | ↓1.012 | 95% | 83% ↑ | ✅8/8 | 1.04x | ↑27d | +40.2% | -1.97% | 20%  |
+| [GESHIP](https://in.tradingview.com/chart/?symbol=NSE:GESHIP)<br><sub>↑CMF3d</sub> | ✓ SAFE | Crude oil tankers, offshore vessels, shipping services | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 57 | ↑63 | ↑1.045 | 100% | 61% ↑ | ✅8/8 | 1.16x | ↑18d | +18.8% | +3.96% | 20%  |
+| [QUESS](https://in.tradingview.com/chart/?symbol=NSE:QUESS)<br><sub>↓CMF0d</sub> | ✓ SAFE | Staffing solutions, payroll processing, workforce management services | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 57 | 🔄70 | ↑1.010 | 89% | 99% ↑ | ✅8/8 | 1.15x | ↑5d | +5.4% | +0.51% | 20%  |
+| [PAISALO](https://in.tradingview.com/chart/?symbol=NSE:PAISALO)<br><sub>↑CMF1d</sub> | ✓ SAFE | Microfinance loans to unbanked rural India populations | 🟢 ZLEMA25 touch · RS holds | 56 | 🔄77 | ↑1.009 | 80% | 140% ↑ | ✅7/8 | 1.61x | ↑2d | +2.1% | +0.53% | 20%  |
+| [PWL](https://in.tradingview.com/chart/?symbol=NSE:PWL)<br><sub>↑CMF0d · DEL50%(T-1)</sub> | ✓ SAFE | Edtech platform test prep JEE NEET UPSC competitive exams | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 56 | 🔄62 | ↑1.060 | 96% | 85% ↑ | ✅8/8 | 1.70x | ↑8d | +12.1% | +6.58% | 20%  |
+| [QUADFUTURE](https://in.tradingview.com/chart/?symbol=NSE:QUADFUTURE)<br><sub>↑CMF0d</sub> | ✓ SAFE | Railway signaling systems and specialty cables manufacturer | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 56 | 🔄67 | ↑1.126 | 85% | 84% ↑ | ✅8/8 | 5.72x | ↑3d | +16.0% | +15.63% | 20%  |
+| [NGLFINE](https://in.tradingview.com/chart/?symbol=NSE:NGLFINE)<br><sub>↓CMF13d</sub> | ✓ SAFE | Veterinary APIs and animal health pharmaceuticals manufacturer | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 55 | ↑64 | ↑1.039 | 85% | 130% ↑ | ✅7/8 | 2.15x | ↑2d | +5.7% | +1.12% | 20%  |
+| [ASAHIINDIA](https://in.tradingview.com/chart/?symbol=NSE:ASAHIINDIA)<br><sub>↑CMF26d</sub> | ⚠ CAUTION | Automotive architectural glass solutions manufacturer India | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 55 | ↑62 | ↓1.021 | 97% | 55% ↑ | ✅8/8 | 0.99x | ↑27d | +34.3% | -2.71% | 20%  |
+| [DIFFNKG](https://in.tradingview.com/chart/?symbol=NSE:DIFFNKG)<br><sub>↓CMF3d</sub> | ✓ SAFE | Welding consumables, wear plates, heavy engineering machinery manufacturer | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 55 | 🔄67 | ↑1.024 | 93% | 91% ↑ | ✅8/8 | 1.36x | ↑9d | +6.9% | +2.31% | 20%  |
+| [SUNFLAG](https://in.tradingview.com/chart/?symbol=NSE:SUNFLAG)<br><sub>↓CMF27d</sub> | ✓ SAFE | Alloy steel producer for automotive and industrial applications | 🟢 ZLEMA25 touch · RS holds · EMA20 ↑ | 50 | ↑63 | ↓1.013 | 82% | 100% ↑ | ✅7/8 | 0.89x | ↑7d | +6.8% | -0.82% | 5% 🟥 |
+
+```
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:NRL,NSE:ATHERENERG,NSE:BLISSGVS,NSE:WHEELS,NSE:KOPRAN,NSE:FILATEX,NSE:UNITEDPOLY,NSE:MODISONLTD,NSE:MANAKCOAT,NSE:SBC,NSE:SONACOMS,NSE:NEOGEN,NSE:AVTNPL,NSE:CUPID,NSE:EIMCOELECO,NSE:RUBICON,NSE:UNIMECH,NSE:SANSERA,NSE:INDSWFTLAB,NSE:SAMBHV,NSE:GCSL,NSE:GALAPREC,NSE:UTTAMSUGAR,NSE:RAYMOND,NSE:ACUTAAS,NSE:KABRAEXTRU,NSE:SANATHAN,NSE:AARTIPHARM,NSE:BHAGERIA,NSE:ASTRAMICRO,NSE:MMFL,NSE:PPLPHARMA,NSE:SWARAJ,NSE:ROLEXRINGS,NSE:SETL,NSE:MAHABANK,NSE:GLENMARK,NSE:VSSL,NSE:WOCKPHARMA,NSE:PDSL,NSE:GESHIP,NSE:QUESS,NSE:PAISALO,NSE:PWL,NSE:QUADFUTURE,NSE:NGLFINE,NSE:ASAHIINDIA,NSE:DIFFNKG,NSE:SUNFLAG
+```
+
+### 🔵 EMA SUPPORT — EMA50/100/200 bounce + RS holds (4)
+| Symbol | Trap | Label | Signal | Score | RS | C/AvgC | 52W% | AbvLow | S2 | Vol | ZL | ZL Chg% | Day Chg | Circuit |
+|--------|:----:|-------|--------|------:|:--:|-------:|-----:|-------:|:--:|:---:|:--:|--------:|--------:|:-------:|
+| [BIL](https://in.tradingview.com/chart/?symbol=NSE:BIL)<br><sub>↓CMF16d</sub> | ✓ SAFE | Leather garments textiles accessories design manufacture export | 🔵 Bounce EMA50 · RS holds | 73 | 🔄60 | ↑1.012 | 89% | 71% ↑ | ✅8/8 | 🔵0.22x | ↑1d | +2.1% | +2.14% | 20%  |
+| [BLUSPRING](https://in.tradingview.com/chart/?symbol=NSE:BLUSPRING)<br><sub>↓CMF22d</sub> | ✓ SAFE | Infrastructure management, facilities, industrial operations | 🔵 Bounce EMA50 · RS holds | 72 | 🔄94 | ↑1.022 | 88% | 238% ↑ | ✅7/8 | 0.86x | ↑1d | +3.4% | +3.40% | 20% 🟦 |
+| [63MOONS](https://in.tradingview.com/chart/?symbol=NSE:63MOONS)<br><sub>↑CMF0d</sub> | ✓ SAFE | Financial tech software for banks and trading platforms | 🔵 Bounce EMA50 · RS holds | 68 | 🔄69 | ↑1.109 | 100% | 114% ↑ | ✅8/8 | 4.00x | ↑1d | +14.1% | +14.13% | 20%  |
+| [IRISDOREME](https://in.tradingview.com/chart/?symbol=NSE:IRISDOREME)<br><sub>↓CMF3d</sub> | ⚠ CAUTION | Kids apparel manufacturer, design to retail distribution | 🔵 Bounce EMA50 · RS holds | 61 | 🔄74 | ↑1.010 | 86% | 106% ↑ | ✅7/8 | 1.40x | ↑1d | +2.3% | +2.32% | 20%  |
+
+```
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:BIL,NSE:BLUSPRING,NSE:63MOONS,NSE:IRISDOREME
+```
+
+### 📈 ZL ENTRY — ZLEMA25 touch (RS pct ≥ 60, short-term transitioning) (8)
+| Symbol | Trap | Label | Signal | Score | RS | C/AvgC | 52W% | AbvLow | S2 | Vol | ZL | ZL Chg% | Day Chg | Circuit |
+|--------|:----:|-------|--------|------:|:--:|-------:|-----:|-------:|:--:|:---:|:--:|--------:|--------:|:-------:|
+| [TCPLPACK](https://in.tradingview.com/chart/?symbol=NSE:TCPLPACK)<br><sub>↑CMF2d</sub> | ✓ SAFE | Paperboard and flexible packaging converter for FMCG companies | 📈 ZLEMA25 touch · RS transitioning · EMA20 ↑ | 58 | ↓76 | ↓1.004 | 97% | 101% ↑ | ✅8/8 | 🔵0.63x | ↑4d | +4.6% | -2.20% | 20%  |
+| [DHAMPURSUG](https://in.tradingview.com/chart/?symbol=NSE:DHAMPURSUG)<br><sub>↑CMF9d</sub> | ✓ SAFE | Sugar processing, ethanol, cogeneration from sugarcane | 📈 ZLEMA25 touch · RS transitioning · EMA20 ↑ | 56 | ↓68 | ↓1.012 | 93% | 75% ↑ | ✅8/8 | 🔵0.19x | ↑10d | +21.8% | -2.22% | 20%  |
+| [URBANCO](https://in.tradingview.com/chart/?symbol=NSE:URBANCO)<br><sub>↑CMF18d</sub> | ✓ SAFE | Home services marketplace connecting customers with beauty plumbers electricians | 📈 ZLEMA25 touch · RS transitioning · EMA20 ↑ | 54 | ↓71 | ↓1.008 | 95% | 81% ↑ | ✅8/8 | 🔵0.36x | ↑28d | +27.7% | -0.95% | 20%  |
+| [VIJAYA](https://in.tradingview.com/chart/?symbol=NSE:VIJAYA)<br><sub>↑CMF30d</sub> | ✓ SAFE | Diagnostic imaging radiology labs southern India healthcare | 📈 ZLEMA25 touch · RS transitioning · EMA20 ↑ | 53 | ↓64 | ↓1.000 | 97% | 85% ↑ | ✅8/8 | 🔵0.38x | ↑18d | +13.3% | -2.73% | 20%  |
+| [SALSTEEL](https://in.tradingview.com/chart/?symbol=NSE:SALSTEEL)<br><sub>↓CMF3d</sub> | ✓ SAFE | Sponge iron and ferroalloys manufacturer for domestic steel mills | 📈 ZLEMA25 touch · RS transitioning · EMA20 ↑ | 50 | ↓90 | ↓1.002 | 92% | 171% ↑ | ✅8/8 | 1.55x | ↑6d | +5.7% | -2.23% | 5% 🟥 |
+| [RADICO](https://in.tradingview.com/chart/?symbol=NSE:RADICO)<br><sub>↑CMF26d</sub> | ✓ SAFE | Whisky brandy rum spirits manufacturer consumer beverages | 📈 ZLEMA25 touch · RS transitioning · EMA20 ↑ | 49 | ↓64 | ↓1.003 | 97% | 83% ↑ | ✅8/8 | 0.90x | ↑3d | +1.3% | -1.06% | 20%  |
+| [DELTACORP](https://in.tradingview.com/chart/?symbol=NSE:DELTACORP)<br><sub>↑CMF7d</sub> | ✓ SAFE | Casinos, online gaming, luxury hotels, entertainment | 📈 ZLEMA25 touch · RS transitioning · EMA20 ↑ | 46 | ↓67 | ↓1.004 | 93% | 62% ↑ | ✅8/8 | 2.02x | ↑3d | +3.4% | -3.47% | 20%  |
+| [SMSPHARMA](https://in.tradingview.com/chart/?symbol=NSE:SMSPHARMA)<br><sub>↓CMF7d</sub> | ⚠ CAUTION | APIs and intermediates manufacturing for global pharma markets | 📈 ZLEMA25 touch · RS transitioning · EMA20 ↑ | 45 | ↓67 | ↓1.007 | 95% | 68% ↑ | ✅8/8 | 0.92x | ↑7d | +3.8% | -0.42% | 20%  |
+
+```
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:TCPLPACK,NSE:DHAMPURSUG,NSE:URBANCO,NSE:VIJAYA,NSE:SALSTEEL,NSE:RADICO,NSE:DELTACORP,NSE:SMSPHARMA
+```
+
+---
+
+*⚠️ Disclaimer: I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.*
