@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-09",
+  "generated": "2026-12-09 16:01 IST",
+  "reports": [
+    {
+      "date": "2026-12-09",
+      "source": "20261209_1735.pdf",
+      "themes": [
+        "India's Critical Minerals and REE Opportunity",
+        "Coal Sector Policy Support and CSS Funding",
+        "Energy Infrastructure and Mine Development",
+        "Technology-Driven Service Scaling",
+        "Working Capital Unlocking"
+      ],
+      "companies": [
+        {
+          "symbol": "CMPDI",
+          "name": "Central Mine Planning & Design Institute Ltd",
+          "sentiment": "bullish",
+          "nse_code": "CMPDI",
+          "res_conf": 1.0,
+          "res_method": "exact"
+        }
+      ],
+      "key_points": [
+        "Monopolistic moat in Indian mine planning and exploration with no direct listed peer; asset-light model converts ~100% pre-tax CFO to EBITDA",
+        "Revenue CAGR of 10.1% and EBITDA CAGR of 9.8% forecast over FY26-29E; FY27-29E cumulative FCF of Rs19.8bn with minimal capex of Rs3.4bn",
+        "High-margin Environmental (60-80% EBIT) and Geomatics (60-80% EBIT) verticals represent 32.5% of FY26 revenue, up from 20.5% in FY20, driving structural margin expansion",
+        "Ministry of Coal's Rs59.3bn CSS allocation for FY27-31 exploration provides policy de-risking and clear funding roadmap",
+        "CIL Vision 2035 delivers multi-year visibility across 32.5 lakh metres drilling, 994mtpa evacuation capacity, and 189 environmental clearance proposals (508mtpa)",
+        "Working capital compression targeted from 159 days receivables (FY26) to 114 days (FY29E) via CIL's 75% upfront billing mandate unlocks trapped cash",
+        "Non-CIL client revenue contribution reached 32.5% in FY26 from 17.3% in FY23; management targets ~30% non-coal revenue over five years",
+        "DCF-based target price of Rs295 implies 45% upside at CMP of Rs203; FY28E/29E EV/EBITDA multiples of 13.1x/11.4x versus TP-implied 20.1x/17.8x",
+        "Cash-rich balance sheet with net cash >50% of net worth and RoE of 28.4% offers scope for dividend upside beyond 45% payout guidance",
+        "Critical mineral and REE positioning via partnerships with MECL, NMEDT, and direct acquisition of Nawatala-Devigarh REE block"
+      ],
+      "catalysts": [
+        "Realization of CSS-funded exploration drilling under FY27-31 allocation",
+        "Execution of CIL Vision 2035 drilling and infrastructure projects",
+        "Environmental and forest clearance approvals for 189 CIL proposals",
+        "Commercial coal auction blocks progressing to mine development stage",
+        "Working capital compression from CIL 75% upfront billing mandate",
+        "Revenue mix shift to high-margin Environmental and Geomatics services",
+        "Non-coal revenue contribution crossing 20%+ of total revenue",
+        "Dividend increase announcement reflecting strong FCF generation"
+      ],
+      "time_horizon": "2Y+",
+      "conviction": "High",
+      "summary": "CMPDI is a monopolistic consulting specialist in Indian mine planning and exploration with a unique asset-light, cash-generative business model. The company benefits from multiple structural tailwinds including Ministry of Coal's Rs59.3bn CSS allocation, CIL's Vision 2035 roadmap, and a shift toward high-margin technology-driven Environmental and Geomatics services. With revenue and EBITDA CAGRs of 10.1% and 9.8% respectively over FY26-29E, coupled with working capital unlocking and strong FCF generation, the BUY recommendation at CMP Rs203 targeting Rs295 (45% upside) reflects undervaluation at 13.1x FY28E EV/EBITDA versus TP-implied 20.1x.",
+      "connection_narrative": "India's energy transition is creating three structural tailwinds for CMPDI. First, the government's commitment to coal security and domestic energy independence is reflected in the Ministry of Coal's Rs59.3 billion Central Sector Scheme allocation for exploration over FY27-31, directly funding the geological and drilling services that represent 48% of CMPDI's current revenue. This policy lock-in eliminates historical volatility from exploration-budget cuts that had compressed drilling volumes from 13.7 lakh meters in FY18 to just 6.9 lakh meters in FY23. Second, India's emerging critical minerals and rare earth elements (REE) opportunity is driving demand for front-end exploration and mine-planning services well ahead of commercial production, with CMPDI positioned to capture this spend through direct acquisition of the Nawatala-Devigarh REE block and partnerships with MECL and NMEDT. Management targets expanding non-coal revenue from just 5% currently to approximately 30% over the next five years, providing a secular growth runway beyond traditional coal consulting. Third, the structural shift in CMPDI's service mix toward high-margin Environmental Services (17.4% of FY26 sales) and Geomatics (15.1%), both delivering 60-80% EBIT margins compared to 15-20% for exploration and 8-23% for mine planning, reflects technology-driven scalability that requires lower manpower intensity and enables profitability expansion even as coal sector growth moderates. Coal India's Vision 2035 roadmap anchors near-term visibility with 32.5 lakh meters of identified drilling, 189 environmental clearance proposals representing 508 million tons of production, and 994 million tons of evacuation capacity requiring CMPDI's technical input across mine design, environmental documentation, and First Mile Connectivity work. The critical catalyst to monitor is execution of the environmental clearance pipeline—with 33 proposals already under approval and 156 yet to be filed, each approval drives phased consulting revenue. The key risk is policy dependency: despite CSS de-risking, 37% of revenues in 9MFY26 still derive from Ministry of Coal budgets, leaving CMPDI exposed to potential future exploration budget constraints or shifts in government priorities toward renewable energy infrastructure."
+    }
+  ]
+}
