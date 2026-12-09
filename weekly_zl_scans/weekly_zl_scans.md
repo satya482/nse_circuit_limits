@@ -75,7 +75,7 @@
 | [SHANTIGEAR](https://in.tradingview.com/chart/?symbol=NSE:SHANTIGEAR)<br><sub>↑CMF0d</sub> | Precision gears gearboxes industrial machinery automotive applications | 1w | ABOVE | 1w | +17.3% | +9.99% | 547.60 | — | 5% 🟥 |
 | [MOIL](https://in.tradingview.com/chart/?symbol=NSE:MOIL)<br><sub>↑CMF2d</sub> | Manganese ore mining, domestic and export markets | 1w | ABOVE | 1w | +2.4% | -1.65% | 232.00 | — | 20%  |
 | [EUROPRATIK](https://in.tradingview.com/chart/?symbol=NSE:EUROPRATIK)<br><sub>↓CMF4d</sub> | Decorative wall panels laminates wholesale residential commercial | 1w | ABOVE | 1w | +8.6% | +3.25% | 205.99 | — | 20%  |
-| [GALLANTT](https://in.tradingview.com/chart/?symbol=NSE:GALLANTT)<br><sub>↓CMF19d</sub> | Integrated steel manufacturing with mining operations Eastern India | 1w | ABOVE | 1w | +3.4% | -0.95% | 560.60 | 4w | 20% 🟦 |
+| [GALLANTT](https://in.tradingview.com/chart/?symbol=NSE:GALLANTT)<br><sub>↓CMF19d · DEL46%</sub> | Integrated steel manufacturing with mining operations Eastern India | 1w | ABOVE | 1w | +3.4% | -0.95% | 560.60 | 4w | 20% 🟦 |
 | [SULA](https://in.tradingview.com/chart/?symbol=NSE:SULA)<br><sub>↓CMF11d</sub> | Premium grape wine producer and wine tourism operator | 1w | ABOVE | 1w | +3.2% | +0.00% | 137.80 | — | 20%  |
 | [GALAPREC](https://in.tradingview.com/chart/?symbol=NSE:GALAPREC)<br><sub>↓CMF7d</sub> | Precision fasteners and springs for renewable and industrial sectors | 1w | ABOVE | 1w | +11.3% | +3.99% | 1218.80 | 10w | 20%  |
 | [UGROCAP](https://in.tradingview.com/chart/?symbol=NSE:UGROCAP)<br><sub>↑CMF14d</sub> | MSME lending platform, data-driven credit underwriting, small business | 1w | ABOVE | 1w | +4.4% | +0.81% | 80.03 | — | 20%  |
@@ -94,7 +94,7 @@
 | [APARINDS](https://in.tradingview.com/chart/?symbol=NSE:APARINDS)<br><sub>↑CMF2d</sub> | Electrical cables, transformers oils, specialty chemicals manufacturing | 1w | BELOW | 1w | +1.5% | +1.00% | 15800.00 | — | 20%  |
 | [INDSWFTLAB](https://in.tradingview.com/chart/?symbol=NSE:INDSWFTLAB)<br><sub>↑CMF0d</sub> | Pharma manufacturer tablets capsules injectables global markets | 1w | BELOW | 1w | +10.3% | +11.98% | 354.80 | — | 20%  |
 | [GRANULES](https://in.tradingview.com/chart/?symbol=NSE:GRANULES)<br><sub>↑CMF22d</sub> | APIs and finished pharmaceutical formulations manufacturer | 1w | BELOW | 1w | +1.6% | -1.19% | 836.95 | 9w | 20%  |
-| [ARVIND](https://in.tradingview.com/chart/?symbol=NSE:ARVIND)<br><sub>↑CMF1d · DEL80%(T-1)</sub> | Denim textiles apparel retail advanced materials manufacturing | 1w | BELOW | 1w | +6.8% | +3.73% | 530.15 | 11w | 20%  |
+| [ARVIND](https://in.tradingview.com/chart/?symbol=NSE:ARVIND)<br><sub>↑CMF1d</sub> | Denim textiles apparel retail advanced materials manufacturing | 1w | BELOW | 1w | +6.8% | +3.73% | 530.15 | 11w | 20%  |
 | [SATIN](https://in.tradingview.com/chart/?symbol=NSE:SATIN)<br><sub>↓CMF8d</sub> | Microfinance loans for rural underserved borrowers across India | 1w | BELOW | 1w | +5.2% | -0.40% | 246.00 | 1w | 20%  |
 | [GUFICBIO](https://in.tradingview.com/chart/?symbol=NSE:GUFICBIO)<br><sub>↓CMF1d</sub> | Pharmaceutical APIs and formulations manufacturer for Indian healthcare | 1w | BELOW | 1w | +0.5% | +1.13% | 421.50 | 9w | 20%  |
 | [INDORAMA](https://in.tradingview.com/chart/?symbol=NSE:INDORAMA)<br><sub>↓CMF30d</sub> | Polyester yarn fiber manufacturer for textiles apparel | 1w | BELOW | 1w | +1.9% | +2.65% | 77.50 | — | 5% 🟥 |
