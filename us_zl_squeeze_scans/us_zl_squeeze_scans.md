@@ -1,6 +1,6 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
-# US ZL Squeeze Scan — 2026-12-08
-*Generated 2026-12-08 16:01 IST*
+# US ZL Squeeze Scan — 2026-12-09
+*Generated 2026-12-09 15:58 IST*
 
 ### Scan definition
 | Filter | Value |
@@ -18,16 +18,15 @@
 
 ---
 
-**6 stocks: ZLEMA25 Rising + Squeeze ON**
+**5 stocks: ZLEMA25 Rising + Squeeze ON**
 
 | Symbol | Close | Day Chg | Rel Vol | Sqz Days | ZL Days | ZL Chg% | RS_EMA9 | RS_EMA21 | Weekly-RS_EMA9 |
 |--------|------:|--------:|--------:|---------:|--------:|--------:|:-------:|:--------:|:--------------:|
-| [COLD](https://www.tradingview.com/chart/?symbol=COLD) | 16.00 | +1.46% | 1.7x | 3d | 0d | +1.5% | ✓ | ✓ | ✓ |
-| [PD](https://www.tradingview.com/chart/?symbol=PD) | 16.88 | +8.62% | 1.7x | 2d | 1d | +14.9% | ✓ | ✓ | ✓ |
-| [HNI](https://www.tradingview.com/chart/?symbol=HNI) | 50.75 | +0.89% | 1.7x | 46d | 3d | +4.1% | ✓ | ✓ | ✓ |
-| [OCS](https://www.tradingview.com/chart/?symbol=OCS) | 8.98 | -0.66% | 18.3x | 16d | 10d | +19.7% | ✓ | ✓ | ✓ |
-| [NVCR](https://www.tradingview.com/chart/?symbol=NVCR) | 12.15 | +3.58% | 2.8x | 1d | 3d | +10.7% | ✓ | ✓ | — |
-| [GTX](https://www.tradingview.com/chart/?symbol=GTX) | 22.21 | +2.21% | 2.0x | 9d | 6d | +7.9% | ✓ | ✓ | — |
+| [DHT](https://www.tradingview.com/chart/?symbol=DHT) | 23.06 | +0.65% | 1.7x | 4d | 2d | +5.1% | ✓ | ✓ | ✓ |
+| [CHEF](https://www.tradingview.com/chart/?symbol=CHEF) | 108.26 | +1.50% | 1.5x | 18d | 3d | +4.1% | ✓ | ✓ | ✓ |
+| [XHR](https://www.tradingview.com/chart/?symbol=XHR) | 22.22 | -1.64% | 2.5x | 6d | 7d | +2.6% | ✓ | ✓ | ✓ |
+| [CEPF](https://www.tradingview.com/chart/?symbol=CEPF) | 10.36 | -0.10% | 4.2x | 7d | 27d | +1.0% | ✓ | ✓ | ✓ |
+| [SMWB](https://www.tradingview.com/chart/?symbol=SMWB) | 8.47 | +4.44% | 2.0x | 7d | 0d | +4.4% | ✓ | ✓ | — |
 ---
 
 *⚠️ Disclaimer: I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.*
