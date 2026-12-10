@@ -74,7 +74,7 @@
 | [CARERATING](https://in.tradingview.com/chart/?symbol=NSE:CARERATING)<br><sub>↑CMF5d</sub> | Credit ratings for bonds, corporates, infrastructure projects | 1w | ABOVE | 1w | +7.3% | +1.40% | 1668.00 | 55w | 20%  |
 | [CRIZAC](https://in.tradingview.com/chart/?symbol=NSE:CRIZAC)<br><sub>↑CMF1d</sub> | EdTech platform connecting students to global universities | 1w | ABOVE | 1w | +8.9% | -3.22% | 156.44 | — | 20%  |
 | [RPSGVENT](https://in.tradingview.com/chart/?symbol=NSE:RPSGVENT)<br><sub>↓CMF30d</sub> | Diversified holding company: IT, BPM, FMCG, Ayurveda, sports | 1w | ABOVE | 1w | +2.9% | +3.67% | 875.00 | 12w | 20% 🟦 |
-| [GALLANTT](https://in.tradingview.com/chart/?symbol=NSE:GALLANTT)<br><sub>↓CMF20d · DEL46%(T-1)</sub> | Integrated steel manufacturing with mining operations Eastern India | 1w | ABOVE | 1w | +3.2% | -0.11% | 560.00 | 4w | 20% 🟦 |
+| [GALLANTT](https://in.tradingview.com/chart/?symbol=NSE:GALLANTT)<br><sub>↓CMF20d</sub> | Integrated steel manufacturing with mining operations Eastern India | 1w | ABOVE | 1w | +3.2% | -0.11% | 560.00 | 4w | 20% 🟦 |
 | [ARMANFIN](https://in.tradingview.com/chart/?symbol=NSE:ARMANFIN)<br><sub>↑CMF26d</sub> | NBFC microfinance unorganized sector rural lending | 1w | ABOVE | 1w | +10.5% | +3.44% | 1684.00 | — | 20%  |
 | [ICRA](https://in.tradingview.com/chart/?symbol=NSE:ICRA)<br><sub>↓CMF22d</sub> | Credit ratings for bonds, corporates, infrastructure | 1w | ABOVE | 1w | +3.0% | -1.40% | 4635.10 | — | 20%  |
 | [JARO](https://in.tradingview.com/chart/?symbol=NSE:JARO)<br><sub>↑CMF20d</sub> | Online higher education platform, executive training, career advancement | 1w | ABOVE | 1w | +6.3% | +3.44% | 408.60 | — | 20%  |
