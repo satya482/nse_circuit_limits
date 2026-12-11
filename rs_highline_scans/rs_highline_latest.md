@@ -1,6 +1,6 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
-## RS High-Line Cross — 2026-12-10
-*Generated 2026-12-10 15:48 IST*
+## RS High-Line Cross — 2026-12-11
+*Generated 2026-12-11 15:47 IST*
 
 ### Scan definition
 | Filter | Value |
@@ -17,25 +17,26 @@
 
 ---
 
-**8 signals — RS high-line cross today**
+**9 signals — RS high-line cross today**
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:CARTRADE,NSE:PSB,NSE:PARASHLTH,NSE:JUBLPHARMA,NSE:SHAILY,NSE:ZETWERK,NSE:SAILIFE,NSE:AARTIPHARM
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:BANCOINDIA,NSE:SUNDRMFAST,NSE:PHOENIXLTD,NSE:SYMBIOTEC,NSE:CORONA,NSE:SWANCORP,NSE:CARBORUNIV,NSE:COHANCE,NSE:FORCEMOT
 ```
 
 | Symbol | Name | Close | 1D% | RS-High | Above% | RS | ZL | ZL-days | ZL+% | Sqz | ATR% | Early | Liq |
 |--------|------|------:|----:|--------:|-------:|:--:|:--:|--------:|-----:|:---:|-----:|------:|-----|
-| [CARTRADE](https://in.tradingview.com/chart/?symbol=NSE:CARTRADE) [20%]<br><sub>↓CMF6d</sub> | Online automotive marketplace for new used vehicle trading | 2635.00 | +1.19% | 2614.40 | +0.79% | ↑ | ↑2d | 2d | +4.4% | ● | 4.0% | 63 | ↗93Cr · 207Cr |
-| [PSB](https://in.tradingview.com/chart/?symbol=NSE:PSB) [20%]<br><sub>↓CMF5d</sub> |  | 22.42 | +3.89% | 21.84 | +2.66% | ↑ | ↑2d | 2d | +6.0% | ● | 3.5% | 58 | ↘5Cr · 21Cr |
-| [PARASHLTH](https://in.tradingview.com/chart/?symbol=NSE:PARASHLTH) [20%]<br><sub>↑CMF30d</sub> | Multispecialty hospital chain, tertiary care, North India | 928.00 | +2.88% | 909.45 | +2.04% | ↑ | ↑22d | 22d | +24.9% | ● | 4.4% | 40 | ↘22Cr · 30Cr |
-| [JUBLPHARMA](https://in.tradingview.com/chart/?symbol=NSE:JUBLPHARMA) [20%]<br><sub>↑CMF0d</sub> | Radiopharmaceuticals, allergy immunotherapy, contract pharma manufacturing | 1071.00 | +8.04% | 1014.00 | +5.62% | ↑ | ↑10d | 10d | +14.0% | — | 3.4% | 10 | ↗22Cr · 126Cr |
-| [SHAILY](https://in.tradingview.com/chart/?symbol=NSE:SHAILY) [20%]<br><sub>↑CMF10d</sub> | Precision injection molded plastic components for automotive OEMs | 3570.00 | +3.58% | 3515.10 | +1.56% | ↑ | ↑11d | 11d | +22.9% | — | 3.7% | 9 | ↘49Cr · 90Cr |
-| [ZETWERK](https://in.tradingview.com/chart/?symbol=NSE:ZETWERK) [20%]<br><sub>↓CMF2d</sub> | Digital manufacturing platform connecting suppliers industrial goods | 202.65 | +3.49% | 199.50 | +1.58% | ↑ | ↑15d | 15d | +21.0% | — | 5.5% | 5 | ↗142Cr · 345Cr |
-| [SAILIFE](https://in.tradingview.com/chart/?symbol=NSE:SAILIFE) [20%]<br><sub>↑CMF26d</sub> | CDMO for drug discovery development manufacturing pharma biotech | 2031.90 | +1.70% | 2031.30 | +0.03% | ↑ | ↑32d | 32d | +40.6% | — | 3.2% | 0 | →159Cr · 248Cr |
-| [AARTIPHARM](https://in.tradingview.com/chart/?symbol=NSE:AARTIPHARM) [20%]<br><sub>↑CMF1d</sub> | API manufacturer, advanced intermediates, global pharma supply | 1165.00 | +5.51% | 1126.00 | +3.46% | ↑ | ↑28d | 28d | +33.5% | — | 4.4% | 0 | →81Cr · 171Cr |
+| [BANCOINDIA](https://in.tradingview.com/chart/?symbol=NSE:BANCOINDIA) [20%]<br><sub>↑CMF0d</sub> | Engine cooling modules and sealing systems for automotive OEMs | 784.00 | +12.97% | 718.90 | +9.06% | 🔄 | ↑1d | 1d | +13.0% | ● | 5.0% | 89 | ↗186Cr · 1738Cr |
+| [SUNDRMFAST](https://in.tradingview.com/chart/?symbol=NSE:SUNDRMFAST) [20%]<br><sub>↓CMF11d</sub> | Automotive fasteners and powertrain components supplier globally | 1069.00 | +5.23% | 1039.90 | +2.80% | 🔄 | ↑1d | 1d | +5.2% | ● | 3.5% | 89 | ↗13Cr · 26Cr |
+| [PHOENIXLTD](https://in.tradingview.com/chart/?symbol=NSE:PHOENIXLTD) [20%]<br><sub>↓CMF2d</sub> | Retail malls, mixed-use real estate, tier-1 cities | 2295.80 | +1.58% | 2289.10 | +0.29% | ↑ | ↑2d | 2d | +2.5% | ● | 3.5% | 63 | →175Cr · 66Cr |
+| [SYMBIOTEC](https://in.tradingview.com/chart/?symbol=NSE:SYMBIOTEC) [20%]<br><sub>↑CMF2d</sub> | Corticosteroid APIs, steroids, global pharma supply | 1644.00 | +6.29% | 1578.00 | +4.18% | ↑ | ↑1d | 1d | +6.3% | ● | 4.5% | 59 | ↗71Cr · 361Cr |
+| [CORONA](https://in.tradingview.com/chart/?symbol=NSE:CORONA) [20%]<br><sub>↑CMF2d</sub> | Pharma formulations: women's health, cardiology, pain management | 2680.10 | +3.68% | 2650.00 | +1.14% | ↑ | ↑6d | 6d | +19.0% | — | 4.7% | 14 | ↗57Cr · 50Cr |
+| [SWANCORP](https://in.tradingview.com/chart/?symbol=NSE:SWANCORP) [20%]<br><sub>↑CMF0d</sub> | Cotton polyester textiles manufacturing with energy real estate diversification | 269.60 | +4.29% | 268.00 | +0.60% | ↑ | ↑6d | 6d | +19.1% | — | 5.0% | 14 | ↗80Cr · 46Cr |
+| [CARBORUNIV](https://in.tradingview.com/chart/?symbol=NSE:CARBORUNIV) [20%]<br><sub>↓CMF17d</sub> | Abrasives ceramics refractories for manufacturing industrial applications | 1092.20 | +5.39% | 1041.50 | +4.87% | ↑ | ↑10d | 10d | +9.1% | — | 4.7% | 10 | ↗188Cr · 1478Cr |
+| [COHANCE](https://in.tradingview.com/chart/?symbol=NSE:COHANCE) [20%]<br><sub>↑CMF6d</sub> | Pharma CDMO drug development manufacturing lifecycle solutions | 574.00 | +1.02% | 571.50 | +0.44% | ↑ | ↑17d | 17d | +27.1% | — | 4.4% | 3 | ↗200Cr · 40Cr |
+| [FORCEMOT](https://in.tradingview.com/chart/?symbol=NSE:FORCEMOT) [20%]<br><sub>↑CMF30d</sub> | Small commercial vehicles and agricultural tractors manufacturer | 24625.00 | +1.95% | 24350.00 | +1.13% | ↑ | ↑30d | 30d | +46.1% | — | 3.9% | 0 | ↗421Cr · 406Cr |
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:CARTRADE,NSE:PSB,NSE:PARASHLTH,NSE:JUBLPHARMA,NSE:SHAILY,NSE:ZETWERK,NSE:SAILIFE,NSE:AARTIPHARM
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:BANCOINDIA,NSE:SUNDRMFAST,NSE:PHOENIXLTD,NSE:SYMBIOTEC,NSE:CORONA,NSE:SWANCORP,NSE:CARBORUNIV,NSE:COHANCE,NSE:FORCEMOT
 ```
 
 ---
