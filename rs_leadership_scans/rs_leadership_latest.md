@@ -1,6 +1,6 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
-## RS Leadership — 2026-12-10
-*Generated 2026-12-10 15:48 IST*
+## RS Leadership — 2026-12-11
+*Generated 2026-12-11 15:47 IST*
 
 ### Scan definition
 | Filter | Value |
@@ -18,27 +18,32 @@
 
 ---
 
-**10 signals — RS leadership combined cross today**
+**15 signals — RS leadership combined cross today**
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:AARTIPHARM,NSE:JUBLPHARMA,NSE:ZETWERK,NSE:PARASHLTH,NSE:TATACHEM,NSE:NH,NSE:CGCL,NSE:APOLLOTYRE,NSE:CARTRADE,NSE:COROMANDEL
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:BANCOINDIA,NSE:NAVINFLUOR,NSE:DATAPATTNS,NSE:SUNDRMFAST,NSE:CARBORUNIV,NSE:CEATLTD,NSE:PIDILITIND,NSE:IOC,NSE:INDIGO,NSE:INDUSINDBK,NSE:BLUESTONE,NSE:HINDPETRO,NSE:KFINTECH,NSE:KWIL,NSE:TECHM
 ```
 
 | Symbol | Name | Close | 1D% | RelPerf% | PerfEMA | Score | RS | ZL | Sqz | Liq |
 |--------|------|------:|----:|---------:|--------:|------:|:--:|:--:|:---:|-----|
-| [AARTIPHARM](https://in.tradingview.com/chart/?symbol=NSE:AARTIPHARM) [20%]<br><sub>↑CMF1d</sub> | API manufacturer, advanced intermediates, global pharma supply | 1165.00 | +5.51% | +13.70% | 8.98 | 5/5 | ↑ | ↑ | — | →81Cr · 171Cr |
-| [JUBLPHARMA](https://in.tradingview.com/chart/?symbol=NSE:JUBLPHARMA) [20%]<br><sub>↑CMF0d</sub> | Radiopharmaceuticals, allergy immunotherapy, contract pharma manufacturing | 1071.00 | +8.04% | +12.20% | 6.69 | 5/5 | ↑ | ↑ | — | ↗22Cr · 126Cr |
-| [ZETWERK](https://in.tradingview.com/chart/?symbol=NSE:ZETWERK) [20%]<br><sub>↓CMF2d</sub> | Digital manufacturing platform connecting suppliers industrial goods | 202.65 | +3.49% | +6.79% | 6.57 | 5/5 | ↑ | ↑ | — | ↗142Cr · 345Cr |
-| [PARASHLTH](https://in.tradingview.com/chart/?symbol=NSE:PARASHLTH) [20%]<br><sub>↑CMF30d</sub> | Multispecialty hospital chain, tertiary care, North India | 928.00 | +2.88% | +6.41% | 4.14 | 5/5 | ↑ | ↑ | ● | ↘22Cr · 30Cr |
-| [TATACHEM](https://in.tradingview.com/chart/?symbol=NSE:TATACHEM) [20%]<br><sub>↓CMF21d</sub> | Soda ash, salt, specialty chemicals manufacturer | 706.70 | +0.81% | +5.76% | 4.91 | 5/5 | ↑ | ↑ | — | ↗239Cr · 156Cr |
-| [NH](https://in.tradingview.com/chart/?symbol=NSE:NH) [20%]<br><sub>↑CMF6d</sub> | Cardiac surgery hospitals, affordable tertiary care, mass market patients | 2089.00 | +1.36% | +5.48% | 3.52 | 5/5 | ↑ | ↑ | — | ↘35Cr · 55Cr |
-| [CGCL](https://in.tradingview.com/chart/?symbol=NSE:CGCL) [20%]<br><sub>↓CMF30d</sub> | NBFC lending MSMEs affordable housing construction finance | 239.00 | +4.09% | +4.04% | -3.14 | 5/5 | ↑ | ↑ | — | ↘144Cr · 204Cr |
-| [APOLLOTYRE](https://in.tradingview.com/chart/?symbol=NSE:APOLLOTYRE) [20%]<br><sub>↑CMF0d</sub> | Radial tyres for cars trucks farm vehicles manufacturing | 435.00 | +1.16% | +1.15% | -1.30 | 5/5 | ↑ | ↑ | ● | ↘37Cr · 84Cr |
-| [CARTRADE](https://in.tradingview.com/chart/?symbol=NSE:CARTRADE) [20%]<br><sub>↓CMF6d</sub> | Online automotive marketplace for new used vehicle trading | 2635.00 | +1.19% | +1.05% | -1.56 | 5/5 | ↑ | ↑ | ● | ↗93Cr · 207Cr |
-| [COROMANDEL](https://in.tradingview.com/chart/?symbol=NSE:COROMANDEL) [-%]<br><sub>↑CMF29d</sub> | Phosphatic fertilizers, crop nutrition, Indian agriculture sector | 1994.70 | +1.51% | +0.84% | -0.29 | 5/5 | 🔄 | ↑ | ● | ↘33Cr · 42Cr |
+| [BANCOINDIA](https://in.tradingview.com/chart/?symbol=NSE:BANCOINDIA) [20%]<br><sub>↑CMF0d</sub> | Engine cooling modules and sealing systems for automotive OEMs | 784.00 | +12.97% | +13.30% | 4.47 | 5/5 | 🔄 | ↑ | ● | ↗186Cr · 1738Cr |
+| [NAVINFLUOR](https://in.tradingview.com/chart/?symbol=NSE:NAVINFLUOR) [-%]<br><sub>↑CMF30d</sub> | Fluorochemicals manufacturer for refrigeration automotive pharmaceutical industries | 11440.00 | -0.09% | +10.46% | 9.35 | 5/5 | ↑ | ↑ | — | →228Cr · 260Cr |
+| [DATAPATTNS](https://in.tradingview.com/chart/?symbol=NSE:DATAPATTNS) [-%]<br><sub>↓CMF2d</sub> | Defense aerospace electronics systems manufacturing India | 4692.00 | +2.31% | +9.60% | 7.66 | 5/5 | ↑ | ↑ | — | ↗646Cr · 683Cr |
+| [SUNDRMFAST](https://in.tradingview.com/chart/?symbol=NSE:SUNDRMFAST) [20%]<br><sub>↓CMF11d</sub> | Automotive fasteners and powertrain components supplier globally | 1069.00 | +5.23% | +7.19% | 2.09 | 5/5 | 🔄 | ↑ | ● | ↗13Cr · 26Cr |
+| [CARBORUNIV](https://in.tradingview.com/chart/?symbol=NSE:CARBORUNIV) [20%]<br><sub>↓CMF17d</sub> | Abrasives ceramics refractories for manufacturing industrial applications | 1092.20 | +5.39% | +6.22% | 3.97 | 5/5 | ↑ | ↑ | — | ↗188Cr · 1478Cr |
+| [CEATLTD](https://in.tradingview.com/chart/?symbol=NSE:CEATLTD) [20%]<br><sub>↓CMF11d</sub> | Tyre manufacturer for two-wheelers cars trucks buses | 3718.00 | +4.15% | +5.30% | 0.77 | 5/5 | ↑ | ↑ | ● | →29Cr · 122Cr |
+| [PIDILITIND](https://in.tradingview.com/chart/?symbol=NSE:PIDILITIND) [20%]<br><sub>↓CMF9d</sub> | Adhesives sealants construction chemicals consumer craftsmen products | 1639.20 | +1.86% | +4.55% | 0.00 | 5/5 | ↑ | ↑ | — | ↗174Cr · 177Cr |
+| [IOC](https://in.tradingview.com/chart/?symbol=NSE:IOC) [20%]<br><sub>↓CMF4d</sub> | Crude refining, pipelines, fuel distribution, energy | 147.25 | +1.29% | +3.38% | 0.43 | 5/5 | 🔄 | ↑ | ● | →166Cr · 183Cr |
+| [INDIGO](https://in.tradingview.com/chart/?symbol=NSE:INDIGO) [20%]<br><sub>↓CMF1d</sub> | Low-cost airline serving domestic and international passengers | 5802.00 | +2.69% | +3.14% | 0.08 | 5/5 | ↑ | ↑ | ● | →415Cr · 714Cr |
+| [INDUSINDBK](https://in.tradingview.com/chart/?symbol=NSE:INDUSINDBK) [20%]<br><sub>↑CMF17d</sub> | Private bank offering retail lending, vehicle finance, microfinance | 974.95 | +1.14% | +2.96% | -0.36 | 5/5 | ↑ | ↑ | — | ↘283Cr · 100Cr |
+| [BLUESTONE](https://in.tradingview.com/chart/?symbol=NSE:BLUESTONE) [20%]<br><sub>↓CMF1d</sub> | Design jewellery retail omnichannel diamonds gold platinu | 709.20 | +2.07% | +2.32% | 1.61 | 5/5 | ↑ | ↑ | — | →32Cr · 32Cr |
+| [HINDPETRO](https://in.tradingview.com/chart/?symbol=NSE:HINDPETRO) [20%]<br><sub>↑CMF0d</sub> | Crude oil refining, petroleum products marketing, hydrocarbon production | 393.00 | +1.64% | +2.15% | -0.53 | 5/5 | ↑ | ↑ | ● | →150Cr · 312Cr |
+| [KFINTECH](https://in.tradingview.com/chart/?symbol=NSE:KFINTECH) [20%]<br><sub>↑CMF26d</sub> | Registrar transfer agent technology capital markets India | 984.95 | +0.80% | +0.84% | -0.02 | 5/5 | ↑ | ↑ | ● | ↘80Cr · 57Cr |
+| [KWIL](https://in.tradingview.com/chart/?symbol=NSE:KWIL) [20%]<br><sub>↑CMF28d</sub> | Frozen desserts ice cream retail consumer food | 41.76 | +3.96% | +0.42% | -4.07 | 4/5 | ↑ | ↑ | — | ↘36Cr · 125Cr |
+| [TECHM](https://in.tradingview.com/chart/?symbol=NSE:TECHM) [20%]<br><sub>↑CMF4d</sub> | IT services, digital transformation, enterprise consulting, global | 953.80 | +0.08% | +0.68% | -30.82 | 2/5 | ↓ | ↓ | — | ↗619Cr · 457Cr |
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:AARTIPHARM,NSE:JUBLPHARMA,NSE:ZETWERK,NSE:PARASHLTH,NSE:TATACHEM,NSE:NH,NSE:CGCL,NSE:APOLLOTYRE,NSE:CARTRADE,NSE:COROMANDEL
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:BANCOINDIA,NSE:NAVINFLUOR,NSE:DATAPATTNS,NSE:SUNDRMFAST,NSE:CARBORUNIV,NSE:CEATLTD,NSE:PIDILITIND,NSE:IOC,NSE:INDIGO,NSE:INDUSINDBK,NSE:BLUESTONE,NSE:HINDPETRO,NSE:KFINTECH,NSE:KWIL,NSE:TECHM
 ```
 
 ---
