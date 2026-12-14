@@ -1,6 +1,6 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
-## RS Leadership — 2026-12-11
-*Generated 2026-12-11 15:47 IST*
+## RS Leadership — 2026-12-14
+*Generated 2026-12-14 15:49 IST*
 
 ### Scan definition
 | Filter | Value |
@@ -18,32 +18,37 @@
 
 ---
 
-**15 signals — RS leadership combined cross today**
+**20 signals — RS leadership combined cross today**
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:BANCOINDIA,NSE:NAVINFLUOR,NSE:DATAPATTNS,NSE:SUNDRMFAST,NSE:CARBORUNIV,NSE:CEATLTD,NSE:PIDILITIND,NSE:IOC,NSE:INDIGO,NSE:INDUSINDBK,NSE:BLUESTONE,NSE:HINDPETRO,NSE:KFINTECH,NSE:KWIL,NSE:TECHM
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:CYIENT,NSE:SETL,NSE:LAURUSLABS,NSE:TATACOMM,NSE:PARADEEP,NSE:SHILPAMED,NSE:TI,NSE:360ONE,NSE:CAMS,NSE:SUNPHARMA,NSE:DOMS,NSE:CPPLUS,NSE:PHOENIXLTD,NSE:MSUMI,NSE:ATHERENERG,NSE:M&M,NSE:BAJAJFINSV,NSE:HDFCLIFE,NSE:EXIDEIND,NSE:LUMAXTECH
 ```
 
 | Symbol | Name | Close | 1D% | RelPerf% | PerfEMA | Score | RS | ZL | Sqz | Liq |
 |--------|------|------:|----:|---------:|--------:|------:|:--:|:--:|:---:|-----|
-| [BANCOINDIA](https://in.tradingview.com/chart/?symbol=NSE:BANCOINDIA) [20%]<br><sub>↑CMF0d</sub> | Engine cooling modules and sealing systems for automotive OEMs | 784.00 | +12.97% | +13.30% | 4.47 | 5/5 | 🔄 | ↑ | ● | ↗186Cr · 1738Cr |
-| [NAVINFLUOR](https://in.tradingview.com/chart/?symbol=NSE:NAVINFLUOR) [-%]<br><sub>↑CMF30d</sub> | Fluorochemicals manufacturer for refrigeration automotive pharmaceutical industries | 11440.00 | -0.09% | +10.46% | 9.35 | 5/5 | ↑ | ↑ | — | →228Cr · 260Cr |
-| [DATAPATTNS](https://in.tradingview.com/chart/?symbol=NSE:DATAPATTNS) [-%]<br><sub>↓CMF2d</sub> | Defense aerospace electronics systems manufacturing India | 4692.00 | +2.31% | +9.60% | 7.66 | 5/5 | ↑ | ↑ | — | ↗646Cr · 683Cr |
-| [SUNDRMFAST](https://in.tradingview.com/chart/?symbol=NSE:SUNDRMFAST) [20%]<br><sub>↓CMF11d</sub> | Automotive fasteners and powertrain components supplier globally | 1069.00 | +5.23% | +7.19% | 2.09 | 5/5 | 🔄 | ↑ | ● | ↗13Cr · 26Cr |
-| [CARBORUNIV](https://in.tradingview.com/chart/?symbol=NSE:CARBORUNIV) [20%]<br><sub>↓CMF17d</sub> | Abrasives ceramics refractories for manufacturing industrial applications | 1092.20 | +5.39% | +6.22% | 3.97 | 5/5 | ↑ | ↑ | — | ↗188Cr · 1478Cr |
-| [CEATLTD](https://in.tradingview.com/chart/?symbol=NSE:CEATLTD) [20%]<br><sub>↓CMF11d</sub> | Tyre manufacturer for two-wheelers cars trucks buses | 3718.00 | +4.15% | +5.30% | 0.77 | 5/5 | ↑ | ↑ | ● | →29Cr · 122Cr |
-| [PIDILITIND](https://in.tradingview.com/chart/?symbol=NSE:PIDILITIND) [20%]<br><sub>↓CMF9d</sub> | Adhesives sealants construction chemicals consumer craftsmen products | 1639.20 | +1.86% | +4.55% | 0.00 | 5/5 | ↑ | ↑ | — | ↗174Cr · 177Cr |
-| [IOC](https://in.tradingview.com/chart/?symbol=NSE:IOC) [20%]<br><sub>↓CMF4d</sub> | Crude refining, pipelines, fuel distribution, energy | 147.25 | +1.29% | +3.38% | 0.43 | 5/5 | 🔄 | ↑ | ● | →166Cr · 183Cr |
-| [INDIGO](https://in.tradingview.com/chart/?symbol=NSE:INDIGO) [20%]<br><sub>↓CMF1d</sub> | Low-cost airline serving domestic and international passengers | 5802.00 | +2.69% | +3.14% | 0.08 | 5/5 | ↑ | ↑ | ● | →415Cr · 714Cr |
-| [INDUSINDBK](https://in.tradingview.com/chart/?symbol=NSE:INDUSINDBK) [20%]<br><sub>↑CMF17d</sub> | Private bank offering retail lending, vehicle finance, microfinance | 974.95 | +1.14% | +2.96% | -0.36 | 5/5 | ↑ | ↑ | — | ↘283Cr · 100Cr |
-| [BLUESTONE](https://in.tradingview.com/chart/?symbol=NSE:BLUESTONE) [20%]<br><sub>↓CMF1d</sub> | Design jewellery retail omnichannel diamonds gold platinu | 709.20 | +2.07% | +2.32% | 1.61 | 5/5 | ↑ | ↑ | — | →32Cr · 32Cr |
-| [HINDPETRO](https://in.tradingview.com/chart/?symbol=NSE:HINDPETRO) [20%]<br><sub>↑CMF0d</sub> | Crude oil refining, petroleum products marketing, hydrocarbon production | 393.00 | +1.64% | +2.15% | -0.53 | 5/5 | ↑ | ↑ | ● | →150Cr · 312Cr |
-| [KFINTECH](https://in.tradingview.com/chart/?symbol=NSE:KFINTECH) [20%]<br><sub>↑CMF26d</sub> | Registrar transfer agent technology capital markets India | 984.95 | +0.80% | +0.84% | -0.02 | 5/5 | ↑ | ↑ | ● | ↘80Cr · 57Cr |
-| [KWIL](https://in.tradingview.com/chart/?symbol=NSE:KWIL) [20%]<br><sub>↑CMF28d</sub> | Frozen desserts ice cream retail consumer food | 41.76 | +3.96% | +0.42% | -4.07 | 4/5 | ↑ | ↑ | — | ↘36Cr · 125Cr |
-| [TECHM](https://in.tradingview.com/chart/?symbol=NSE:TECHM) [20%]<br><sub>↑CMF4d</sub> | IT services, digital transformation, enterprise consulting, global | 953.80 | +0.08% | +0.68% | -30.82 | 2/5 | ↓ | ↓ | — | ↗619Cr · 457Cr |
+| [CYIENT](https://in.tradingview.com/chart/?symbol=NSE:CYIENT) [20%]<br><sub>↑CMF9d</sub> | Engineering services, product design, manufacturing digital transformation | 1476.80 | +2.83% | +19.74% | 19.56 | 5/5 | ↑ | ↑ | — | ↗187Cr · 81Cr |
+| [SETL](https://in.tradingview.com/chart/?symbol=NSE:SETL) [20%]<br><sub>↑CMF6d</sub> | Glass-lined equipment manufacturer pharma chemical processing | 437.55 | +6.77% | +15.21% | 12.94 | 5/5 | ↑ | ↑ | — | ↗26Cr · 64Cr |
+| [LAURUSLABS](https://in.tradingview.com/chart/?symbol=NSE:LAURUSLABS) [20%]<br><sub>↑CMF30d</sub> | High-potency APIs and antiretroviral drugs manufacturer | 2770.00 | +1.71% | +10.52% | 8.74 | 5/5 | ↑ | ↑ | — | ↘590Cr · 499Cr |
+| [TATACOMM](https://in.tradingview.com/chart/?symbol=NSE:TATACOMM) [20%]<br><sub>↑CMF22d</sub> | Global telecom infrastructure, voice data internet managed services | 1866.70 | +7.68% | +9.12% | 3.10 | 5/5 | 🔄 | ↑ | — | ↗79Cr · 524Cr |
+| [PARADEEP](https://in.tradingview.com/chart/?symbol=NSE:PARADEEP) [20%]<br><sub>↑CMF0d</sub> | Phosphatic fertilizers manufacturer serving Indian agriculture sector | 147.75 | +7.28% | +7.50% | 1.40 | 5/5 | 🔄 | ↑ | ● | ↗118Cr · 1052Cr |
+| [SHILPAMED](https://in.tradingview.com/chart/?symbol=NSE:SHILPAMED) [20%]<br><sub>↓CMF30d</sub> | Niche APIs, formulations, contract manufacturing for pharma | 960.00 | +7.99% | +7.46% | 3.68 | 5/5 | 🔄 | ↑ | ● | →82Cr · 206Cr |
+| [TI](https://in.tradingview.com/chart/?symbol=NSE:TI) [20%]<br><sub>↑CMF27d</sub> | Brandy and IMFL manufacturer, South India spirits leader | 573.00 | +3.24% | +5.50% | 3.18 | 5/5 | 🔄 | ↑ | — | ↘40Cr · 23Cr |
+| [360ONE](https://in.tradingview.com/chart/?symbol=NSE:360ONE) [20%]<br><sub>↑CMF19d</sub> | Wealth management advisory distribution lending ultra-high-net-worth individuals | 1280.00 | +1.25% | +5.20% | 3.11 | 5/5 | ↑ | ↑ | — | ↘93Cr · 75Cr |
+| [CAMS](https://in.tradingview.com/chart/?symbol=NSE:CAMS) [20%]<br><sub>↓CMF30d</sub> | Mutual fund registry transfer agent backend operations platform | 762.00 | +4.81% | +4.42% | 0.56 | 5/5 | 🔄 | ↑ | ● | ↘116Cr · 414Cr |
+| [SUNPHARMA](https://in.tradingview.com/chart/?symbol=NSE:SUNPHARMA) [20%]<br><sub>↑CMF1d</sub> | Specialty generics, APIs, chronic acute therapies globally | 1987.00 | +2.90% | +4.38% | 0.93 | 5/5 | ↑ | ↑ | — | →412Cr · 1001Cr |
+| [DOMS](https://in.tradingview.com/chart/?symbol=NSE:DOMS) [20%]<br><sub>↑CMF13d</sub> | Pencils pens erasers stationery kids students professionals | 2377.80 | +2.51% | +4.24% | 1.89 | 5/5 | ↑ | ↑ | — | ↘10Cr · 24Cr |
+| [CPPLUS](https://in.tradingview.com/chart/?symbol=NSE:CPPLUS) [10% 🟩]<br><sub>↑CMF4d</sub> | Video surveillance hardware and software solutions manufacturer | 4420.00 | +3.27% | +3.98% | 2.81 | 5/5 | 🔄 | ↑ | — | →79Cr · 80Cr |
+| [PHOENIXLTD](https://in.tradingview.com/chart/?symbol=NSE:PHOENIXLTD) [20%]<br><sub>↓CMF3d</sub> | Retail malls, mixed-use real estate, tier-1 cities | 2324.30 | +1.24% | +3.96% | 0.22 | 5/5 | ↑ | ↑ | ● | →151Cr · 108Cr |
+| [MSUMI](https://in.tradingview.com/chart/?symbol=NSE:MSUMI) [20%]<br><sub>↑CMF18d</sub> | Automotive wiring harnesses, two-wheeler and four-wheeler OEMs | 42.54 | +2.93% | +3.74% | -0.90 | 5/5 | ↑ | ↑ | ● | ↘35Cr · 53Cr |
+| [ATHERENERG](https://in.tradingview.com/chart/?symbol=NSE:ATHERENERG) [-%]<br><sub>↓CMF1d</sub> | Electric scooters, batteries, charging network, premium segment | 2016.40 | -0.13% | +3.67% | 3.09 | 5/5 | ↑ | ↑ | ● | ↘284Cr · 278Cr |
+| [M&M](https://in.tradingview.com/chart/?symbol=NSE:M&M) [20%]<br><sub>↑CMF28d</sub> | Tractors, SUVs, commercial vehicles, farm equipment manufacturing | 3520.00 | +1.14% | +3.40% | -0.52 | 5/5 | ↑ | ↑ | ● | ↘624Cr · 713Cr |
+| [BAJAJFINSV](https://in.tradingview.com/chart/?symbol=NSE:BAJAJFINSV) [20%]<br><sub>↑CMF4d</sub> | Finance holding: lending, insurance, asset management | 1889.50 | +1.31% | +3.27% | -0.79 | 5/5 | ↑ | ↑ | — | ↘224Cr · 293Cr |
+| [HDFCLIFE](https://in.tradingview.com/chart/?symbol=NSE:HDFCLIFE) [20%]<br><sub>↓CMF4d</sub> | Life insurance products for individuals and groups | 602.80 | +2.22% | +2.31% | -0.51 | 5/5 | ↑ | ↑ | ● | ↘146Cr · 207Cr |
+| [EXIDEIND](https://in.tradingview.com/chart/?symbol=NSE:EXIDEIND) [20%]<br><sub>↑CMF18d</sub> | Lead-acid batteries automotive industrial UPS applications | 396.30 | +1.77% | +2.27% | -1.24 | 5/5 | ↑ | ↑ | — | ↘68Cr · 104Cr |
+| [LUMAXTECH](https://in.tradingview.com/chart/?symbol=NSE:LUMAXTECH) [20%]<br><sub>↓CMF2d</sub> | Automotive lamps, plastic parts, chassis for vehicles | 2427.00 | +1.00% | +0.43% | -1.28 | 5/5 | ↑ | ↑ | ● | ↘27Cr · 28Cr |
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:BANCOINDIA,NSE:NAVINFLUOR,NSE:DATAPATTNS,NSE:SUNDRMFAST,NSE:CARBORUNIV,NSE:CEATLTD,NSE:PIDILITIND,NSE:IOC,NSE:INDIGO,NSE:INDUSINDBK,NSE:BLUESTONE,NSE:HINDPETRO,NSE:KFINTECH,NSE:KWIL,NSE:TECHM
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:CYIENT,NSE:SETL,NSE:LAURUSLABS,NSE:TATACOMM,NSE:PARADEEP,NSE:SHILPAMED,NSE:TI,NSE:360ONE,NSE:CAMS,NSE:SUNPHARMA,NSE:DOMS,NSE:CPPLUS,NSE:PHOENIXLTD,NSE:MSUMI,NSE:ATHERENERG,NSE:M&M,NSE:BAJAJFINSV,NSE:HDFCLIFE,NSE:EXIDEIND,NSE:LUMAXTECH
 ```
 
 ---
