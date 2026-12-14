@@ -53,7 +53,7 @@
 | [SIYSIL](https://in.tradingview.com/chart/?symbol=NSE:SIYSIL)<br><sub>↓CMF2d</sub> | Menswear fabrics and garments manufacturer, vertical integration, export-focused | 1w | ABOVE | 1w | +0.9% | +0.95% | 530.00 | — | 20%  |
 | [DHARMAJ](https://in.tradingview.com/chart/?symbol=NSE:DHARMAJ)<br><sub>↑CMF0d</sub> | Agrochemical manufacturer pesticides fungicides herbicides farmers crops | 1w | ABOVE | 1w | +3.2% | +3.17% | 260.00 | — | 20%  |
 | [BLUEDART](https://in.tradingview.com/chart/?symbol=NSE:BLUEDART)<br><sub>↑CMF2d</sub> | Domestic courier, air-ground logistics, e-commerce parcels | 1w | ABOVE | 1w | +0.9% | +0.93% | 4572.00 | — | 20%  |
-| [MADRASFERT](https://in.tradingview.com/chart/?symbol=NSE:MADRASFERT)<br><sub>↓CMF21d · DEL80%(T-1)</sub> |  | 1w | ABOVE | 1w | +2.1% | +2.14% | 60.57 | — | 20%  |
+| [MADRASFERT](https://in.tradingview.com/chart/?symbol=NSE:MADRASFERT)<br><sub>↓CMF21d</sub> |  | 1w | ABOVE | 1w | +2.1% | +2.14% | 60.57 | — | 20%  |
 | [ICEMAKE](https://in.tradingview.com/chart/?symbol=NSE:ICEMAKE)<br><sub>↑CMF30d</sub> | Commercial refrigeration units, cold storage systems, industrial cooling | 1w | ABOVE | 1w | +3.7% | +3.72% | 694.00 | — | 20%  |
 | [SUDARCOLOR](https://in.tradingview.com/chart/?symbol=NSE:SUDARCOLOR)<br><sub>↓CMF30d</sub> |  | 1w | ABOVE | 1w | +1.6% | +1.56% | 370.00 | 19w | 20%  |
 | [PRIMESECU](https://in.tradingview.com/chart/?symbol=NSE:PRIMESECU)<br><sub>↓CMF7d</sub> | Investment banking advisory mergers acquisitions capital markets | 1w | ABOVE | 1w | +5.1% | +5.14% | 307.00 | 62w | 20%  |
