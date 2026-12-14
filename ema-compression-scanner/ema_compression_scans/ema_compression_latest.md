@@ -1,19 +1,21 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
-# EMA Compression + BB Squeeze — 2026-12-11
+# EMA Compression + BB Squeeze — 2026-12-14
 
-**Scanned:** 958 &nbsp;|&nbsp; **Compressed (>=10d):** 154 &nbsp;|&nbsp; **BB Squeeze:** 31 &nbsp;|&nbsp; **Signals:** 5 &nbsp;|&nbsp; **Run time:** 25s
+**Scanned:** 958 &nbsp;|&nbsp; **Compressed (>=10d):** 150 &nbsp;|&nbsp; **BB Squeeze:** 35 &nbsp;|&nbsp; **Signals:** 7 &nbsp;|&nbsp; **Run time:** 24s
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:BALKRISIND,NSE:ASIANPAINT,NSE:CEATLTD,NSE:HINDPETRO,NSE:POWERMECH
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:PARADEEP,NSE:BALKRISIND,NSE:HDFCAMC,NSE:CEATLTD,NSE:BALUFORGE,NSE:POWERMECH,NSE:CAMS
 ```
 
 | # | Symbol | ZL Days | ZL Chg% | Label | Day Chg | Sector | Close | Comp Days | Sqz Days | ZL | Score |
 |---|--------|--------:|---------:|-------|--------:|--------|-------|-----------|----------|----|-------|
-| 1 | [BALKRISIND](https://www.tradingview.com/chart/?symbol=NSE:BALKRISIND) | 0d | +0.0% | Off-highway tires for agriculture, construction, mining sectors | +1.84% | Automobiles & Auto Components | ₹2,362.0 | 23d | 8d | up | **64.4** |
-| 2 | [ASIANPAINT](https://www.tradingview.com/chart/?symbol=NSE:ASIANPAINT) | 0d | +0.0% | Paint manufacturer decorative industrial coatings home décor | +2.28% | Consumer Durables | ₹2,624.1 | 21d | 8d | up | **61.9** |
-| 3 | [CEATLTD](https://www.tradingview.com/chart/?symbol=NSE:CEATLTD) | 1d | +4.2% | Tyre manufacturer for two-wheelers cars trucks buses | +4.15% | Automobiles & Auto Components | ₹3,718.0 | 19d | 10d | up | **58.2** |
-| 4 | [HINDPETRO](https://www.tradingview.com/chart/?symbol=NSE:HINDPETRO) | 3d | +1.5% | Crude oil refining, petroleum products marketing, hydrocarbon production | +1.64% | Oil & Gas | ₹393.0 | 10d | 8d | up | **35.0** |
-| 5 | [POWERMECH](https://www.tradingview.com/chart/?symbol=NSE:POWERMECH) | 25d | +8.6% | Power plant construction and boiler turbine installation services | -1.82% | Cement and Construction | ₹2,467.3 | 18d | 7d | up | **29.4** |
+| 1 | [PARADEEP](https://www.tradingview.com/chart/?symbol=NSE:PARADEEP) | 0d | +0.0% | Phosphatic fertilizers manufacturer serving Indian agriculture sector | +7.28% | Fertilizers | ₹147.8 | 39d | 27d | up | **65.3** |
+| 2 | [BALKRISIND](https://www.tradingview.com/chart/?symbol=NSE:BALKRISIND) | 1d | +1.4% | Off-highway tires for agriculture, construction, mining sectors | +1.44% | Automobiles & Auto Components | ₹2,395.9 | 24d | 9d | up | **48.5** |
+| 3 | [HDFCAMC](https://www.tradingview.com/chart/?symbol=NSE:HDFCAMC) | 3d | +3.4% | Mutual funds equity debt hybrid portfolio management | +2.78% | Banking and Finance | ₹2,754.6 | 22d | 9d | up | **46.7** |
+| 4 | [CEATLTD](https://www.tradingview.com/chart/?symbol=NSE:CEATLTD) | 2d | +4.1% | Tyre manufacturer for two-wheelers cars trucks buses | -0.08% | Automobiles & Auto Components | ₹3,715.0 | 20d | 10d | up | **45.6** |
+| 5 | [BALUFORGE](https://www.tradingview.com/chart/?symbol=NSE:BALUFORGE) | 0d | +0.0% | Crankshafts railway wheels forged components automotive rail | +2.73% | General Industrials | ₹526.5 | 28d | 9d | up | **42.6** |
+| 6 | [POWERMECH](https://www.tradingview.com/chart/?symbol=NSE:POWERMECH) | 26d | +9.2% | Power plant construction and boiler turbine installation services | +0.51% | Cement and Construction | ₹2,480.0 | 19d | 8d | up | **21.4** |
+| 7 | [CAMS](https://www.tradingview.com/chart/?symbol=NSE:CAMS) | 0d | +0.0% | Mutual fund registry transfer agent backend operations platform | +4.81% | Software & Services | ₹762.0 | 13d | 10d | up | **18.2** |
 
 ---
 
@@ -21,15 +23,17 @@
 
 | Symbol | EMA Tight | Duration | Vol Trend | BB Intens | RS Strength | RS Gap | RS Slope |
 |--------|-----------|----------|-----------|-----------|-------------|--------|---------|
-| [BALKRISIND](https://www.tradingview.com/chart/?symbol=NSE:BALKRISIND) | 402.5 | 38.3 | 30.3 | 67.5 | 0.64 | 0.0132 | 0.0035 |
-| [ASIANPAINT](https://www.tradingview.com/chart/?symbol=NSE:ASIANPAINT) | 782.4 | 35.0 | 2.1 | 68.4 | 0.88 | 0.0199 | 0.0027 |
-| [CEATLTD](https://www.tradingview.com/chart/?symbol=NSE:CEATLTD) | 407.6 | 31.7 | 0.0 | 69.9 | 2.17 | 0.0488 | 0.0072 |
-| [HINDPETRO](https://www.tradingview.com/chart/?symbol=NSE:HINDPETRO) | 185.4 | 16.7 | 21.3 | 69.3 | 1.07 | 0.0265 | 0.0004 |
-| [POWERMECH](https://www.tradingview.com/chart/?symbol=NSE:POWERMECH) | 382.3 | 30.0 | 11.2 | 63.8 | 0.18 | 0.0029 | 0.0020 |
+| [PARADEEP](https://www.tradingview.com/chart/?symbol=NSE:PARADEEP) | 501.2 | 65.0 | 0.0 | 96.7 | 1.14 | 0.0283 | 0.0002 |
+| [BALKRISIND](https://www.tradingview.com/chart/?symbol=NSE:BALKRISIND) | 375.3 | 40.0 | 30.0 | 70.5 | 0.96 | 0.0233 | 0.0008 |
+| [HDFCAMC](https://www.tradingview.com/chart/?symbol=NSE:HDFCAMC) | 405.2 | 36.7 | 14.2 | 69.7 | 1.63 | 0.0394 | 0.0019 |
+| [CEATLTD](https://www.tradingview.com/chart/?symbol=NSE:CEATLTD) | 486.4 | 33.3 | 0.0 | 67.0 | 1.78 | 0.0393 | 0.0071 |
+| [BALUFORGE](https://www.tradingview.com/chart/?symbol=NSE:BALUFORGE) | 545.9 | 46.7 | 0.0 | 72.2 | 0.58 | 0.0142 | 0.0004 |
+| [POWERMECH](https://www.tradingview.com/chart/?symbol=NSE:POWERMECH) | 401.5 | 31.7 | 3.5 | 66.2 | 0.37 | 0.0076 | 0.0021 |
+| [CAMS](https://www.tradingview.com/chart/?symbol=NSE:CAMS) | 248.0 | 21.7 | 3.4 | 71.5 | 1.45 | 0.0351 | 0.0015 |
 
 _Gates: EMA spread < 1.5xATR50 + < 3% EMA200 (>=10 bars) + BB(34,2.5) inside KC(34,1.5) (>=5 bars, width bottom 20%) + weekly RS vs NiftyMidSml400 above EMA9 + 4-week slope positive_
 
-_Generated 2026-12-11 15:46:22 IST_
+_Generated 2026-12-14 15:48:33 IST_
 ---
 
 *⚠️ Disclaimer: I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.*
