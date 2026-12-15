@@ -1,48 +1,49 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
-# NSE Momentum Scan — 2026-12-14
-*Generated 2026-12-14 15:41 IST*
+# NSE Momentum Scan — 2026-12-15
+*Generated 2026-12-15 15:40 IST*
 
 **Entry Opportunities: 27**
 *(Price > ₹50 · 1W change > 5% · Price > EMA25 · RS filter)*
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:MINDACORP,NSE:ROTO,NSE:COFORGE,NSE:DATAPATTNS,NSE:RATNAVEER,NSE:NAVINFLUOR,NSE:SBC,NSE:CHEMPLASTS,NSE:ASTERDM,NSE:SAILIFE,NSE:PPLPHARMA,NSE:ROLEXRINGS,NSE:CENTUM,NSE:MARINE,NSE:AJAXENGG,NSE:MMFL,NSE:THELEELA,NSE:GHCLTEXTIL,NSE:ROSSTECH,NSE:63MOONS,NSE:QUADFUTURE,NSE:RACLGEAR,NSE:SATIN,NSE:MANAKSTEEL,NSE:SANATHAN,NSE:GALAPREC,NSE:PRIZOR
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:GALAPREC,NSE:RKFORGE,NSE:PPLPHARMA,NSE:AGIIL,NSE:MANAKCOAT,NSE:MOTILALOFS,NSE:SANSERA,NSE:POONAWALLA,NSE:NAUKRI,NSE:ROLEXRINGS,NSE:PHOENIXLTD,NSE:SPAL,NSE:THELEELA,NSE:PWL,NSE:LUMAXTECH,NSE:MENONBE,NSE:MMFL,NSE:SATIN,NSE:ROSSTECH,NSE:MANAKSTEEL,NSE:NRL,NSE:JAYKAY,NSE:TIIL,NSE:ISGEC,NSE:SHRIPISTON,NSE:CARBORUNIV,NSE:EXICOM
 ```
 
 | Symbol | ZL Days | ZL Chg% | Label | Day Chg | Signal | Circuit |
 |--------|--------:|--------:|-------|--------:|--------|:-------:|
-| [MINDACORP](https://in.tradingview.com/chart/?symbol=NSE:MINDACORP) | 1d | +9.6% | Automotive components, mechatronics, electronics for vehicles | +7.36% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [ROTO](https://in.tradingview.com/chart/?symbol=NSE:ROTO) | 4d | +19.1% | Progressive cavity pumps for industrial wastewater and sugar processing | +10.78% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [COFORGE](https://in.tradingview.com/chart/?symbol=NSE:COFORGE) | 7d | +10.8% | Software services, digital transformation, financial and airline sectors | +0.77% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [DATAPATTNS](https://in.tradingview.com/chart/?symbol=NSE:DATAPATTNS) | 23d | +23.7% | Defense aerospace electronics systems manufacturing India | -0.70% | **STRONG** — ZLEMA25 touch + EMA20 rising | -%  |
-| [RATNAVEER](https://in.tradingview.com/chart/?symbol=NSE:RATNAVEER) | 17d | +44.0% | Stainless steel washers tubes pipes solar mounting hardware | +8.84% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [NAVINFLUOR](https://in.tradingview.com/chart/?symbol=NSE:NAVINFLUOR) | 32d | +53.2% | Fluorochemicals manufacturer for refrigeration automotive pharmaceutical industries | +2.81% | **STRONG** — ZLEMA25 touch + EMA20 rising | -%  |
-| [SBC](https://in.tradingview.com/chart/?symbol=NSE:SBC) | 10d | +18.9% | Garment manufacturing and export, manpower supply services | +7.36% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [CHEMPLASTS](https://in.tradingview.com/chart/?symbol=NSE:CHEMPLASTS) | 27d | +74.8% | Specialty PVC resin, caustic soda, agro-pharma chemicals | +4.40% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [ASTERDM](https://in.tradingview.com/chart/?symbol=NSE:ASTERDM) | 7d | +11.4% | Multi-specialty hospitals clinics diagnostics India healthcare services | +3.94% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [SAILIFE](https://in.tradingview.com/chart/?symbol=NSE:SAILIFE) | 32d | +40.8% | CDMO for drug discovery development manufacturing pharma biotech | +1.03% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [PPLPHARMA](https://in.tradingview.com/chart/?symbol=NSE:PPLPHARMA) | 10d | +14.7% | CDMO services, hospital generics, pharma manufacturing solutions | +1.99% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [ROLEXRINGS](https://in.tradingview.com/chart/?symbol=NSE:ROLEXRINGS) | 4d | +7.2% | Forged automotive bearing rings precision components supplier | +0.01% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [CENTUM](https://in.tradingview.com/chart/?symbol=NSE:CENTUM) | 4d | +7.5% | Aerospace defense electronics design manufacturing systems | +3.34% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [MARINE](https://in.tradingview.com/chart/?symbol=NSE:MARINE) | 9d | +12.0% | Electrical automation, solar systems for marine industrial vessels | +1.47% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [AJAXENGG](https://in.tradingview.com/chart/?symbol=NSE:AJAXENGG) | 5d | +10.7% | Concrete mixers, pumps, pavers manufacturing India | +7.15% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [MMFL](https://in.tradingview.com/chart/?symbol=NSE:MMFL) | 11d | +20.4% | Steel forged components for automotive and industrial machinery | +3.36% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [THELEELA](https://in.tradingview.com/chart/?symbol=NSE:THELEELA) | 5d | +9.2% | Luxury five-star hotels resorts India premium hospitality | +0.50% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [GHCLTEXTIL](https://in.tradingview.com/chart/?symbol=NSE:GHCLTEXTIL) | 26d | +31.1% | Cotton yarn and fabric manufacturing for apparel mills | -0.83% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [ROSSTECH](https://in.tradingview.com/chart/?symbol=NSE:ROSSTECH) | 10d | +15.4% | Aerospace defense semiconductor precision manufacturing components | +3.43% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [63MOONS](https://in.tradingview.com/chart/?symbol=NSE:63MOONS) | 3d | +7.2% | Financial tech software for banks and trading platforms | -2.00% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [QUADFUTURE](https://in.tradingview.com/chart/?symbol=NSE:QUADFUTURE) | 4d | +7.8% | Railway signaling systems and specialty cables manufacturer | +0.97% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [QUADFUTURE](https://in.tradingview.com/chart/?symbol=NSE:QUADFUTURE) | 4d | +7.8% | Railway signaling systems and specialty cables manufacturer | +0.97% | **DEEP PULLBACK** — Bounce from EMA50 | 20%  |
-| [QUADFUTURE](https://in.tradingview.com/chart/?symbol=NSE:QUADFUTURE) | 4d | +7.8% | Railway signaling systems and specialty cables manufacturer | +0.97% | **DEEP PULLBACK** — Bounce from EMA100 | 20%  |
-| [RACLGEAR](https://in.tradingview.com/chart/?symbol=NSE:RACLGEAR) | 25d | +41.2% | Precision gears, transmissions, automotive tier-one supplier | +6.50% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [SATIN](https://in.tradingview.com/chart/?symbol=NSE:SATIN) | 1d | +3.3% | Microfinance loans for rural underserved borrowers across India | +2.02% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [MANAKSTEEL](https://in.tradingview.com/chart/?symbol=NSE:MANAKSTEEL) | 15d | +34.4% |  | +3.76% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [SANATHAN](https://in.tradingview.com/chart/?symbol=NSE:SANATHAN) | 5d | +9.1% | Polyester cotton yarn manufacturer for textiles technical applications | -0.09% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [GALAPREC](https://in.tradingview.com/chart/?symbol=NSE:GALAPREC) | 4d | +10.0% | Precision fasteners and springs for renewable and industrial sectors | -1.45% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [PRIZOR](https://in.tradingview.com/chart/?symbol=NSE:PRIZOR) | 3d | +8.6% | CCTV cameras, surveillance equipment, security sector | +1.16% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [GALAPREC](https://in.tradingview.com/chart/?symbol=NSE:GALAPREC) | 5d | +30.7% | Precision fasteners and springs for renewable and industrial sectors | +19.87% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [RKFORGE](https://in.tradingview.com/chart/?symbol=NSE:RKFORGE) | 29d | +41.1% | Precision forged parts for auto, railway, industrial | +6.56% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [PPLPHARMA](https://in.tradingview.com/chart/?symbol=NSE:PPLPHARMA) | 11d | +18.4% | CDMO services, hospital generics, pharma manufacturing solutions | +3.05% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [AGIIL](https://in.tradingview.com/chart/?symbol=NSE:AGIIL) | 31d | +74.2% | Real estate developer, Punjab focus, residential commercial projects | +11.23% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [MANAKCOAT](https://in.tradingview.com/chart/?symbol=NSE:MANAKCOAT) | 6d | +27.7% | Coated steel sheets manufacturing for construction automotive appliances | +4.16% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [MOTILALOFS](https://in.tradingview.com/chart/?symbol=NSE:MOTILALOFS) | 28d | +35.3% | Broking, wealth management, home finance, retail-institutional | -0.36% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [SANSERA](https://in.tradingview.com/chart/?symbol=NSE:SANSERA) | 28d | +30.4% | Precision forged components for automobiles and industrial equipment | +1.65% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [POONAWALLA](https://in.tradingview.com/chart/?symbol=NSE:POONAWALLA) | 3d | +5.5% | Consumer MSME loans general insurance non-banking finance | +1.43% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [NAUKRI](https://in.tradingview.com/chart/?symbol=NSE:NAUKRI) | 7d | +9.8% | Job boards, real estate, matrimony classifieds platform | +2.52% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [ROLEXRINGS](https://in.tradingview.com/chart/?symbol=NSE:ROLEXRINGS) | 5d | +9.6% | Forged automotive bearing rings precision components supplier | +2.05% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [PHOENIXLTD](https://in.tradingview.com/chart/?symbol=NSE:PHOENIXLTD) | 5d | +4.8% | Retail malls, mixed-use real estate, tier-1 cities | -0.70% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [SPAL](https://in.tradingview.com/chart/?symbol=NSE:SPAL) | 24d | +28.0% | Knitted infant children garments manufacturer exporter textiles | +4.72% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [THELEELA](https://in.tradingview.com/chart/?symbol=NSE:THELEELA) | 6d | +9.2% | Luxury five-star hotels resorts India premium hospitality | +0.53% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [PWL](https://in.tradingview.com/chart/?symbol=NSE:PWL) | 11d | +10.7% | Edtech platform test prep JEE NEET UPSC competitive exams | +0.05% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [LUMAXTECH](https://in.tradingview.com/chart/?symbol=NSE:LUMAXTECH) | 2d | +6.5% | Automotive lamps, plastic parts, chassis for vehicles | +2.39% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [MENONBE](https://in.tradingview.com/chart/?symbol=NSE:MENONBE) | 11d | +27.6% | Engine bearings manufacturer for automotive OEMs and aftermarket | +9.15% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20% 🟦 |
+| [MMFL](https://in.tradingview.com/chart/?symbol=NSE:MMFL) | 12d | +22.6% | Steel forged components for automotive and industrial machinery | +1.81% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [SATIN](https://in.tradingview.com/chart/?symbol=NSE:SATIN) | 2d | +4.2% | Microfinance loans for rural underserved borrowers across India | +1.76% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [ROSSTECH](https://in.tradingview.com/chart/?symbol=NSE:ROSSTECH) | 11d | +14.2% | Aerospace defense semiconductor precision manufacturing components | -1.00% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [MANAKSTEEL](https://in.tradingview.com/chart/?symbol=NSE:MANAKSTEEL) | 16d | +40.7% |  | +5.00% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [NRL](https://in.tradingview.com/chart/?symbol=NSE:NRL) | 6d | +14.0% | Non-ferrous metal scrap processing and trading operations | -5.62% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [JAYKAY](https://in.tradingview.com/chart/?symbol=NSE:JAYKAY) | 5d | +10.6% | Additive manufacturing and 3D printing services for industrial prototyping | -2.03% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20% 🟦 |
+| [TIIL](https://in.tradingview.com/chart/?symbol=NSE:TIIL) | 3d | +5.0% | Drum closures, scaffolding systems, textiles manufacturing and engineering | +2.21% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [TIIL](https://in.tradingview.com/chart/?symbol=NSE:TIIL) | 3d | +5.0% | Drum closures, scaffolding systems, textiles manufacturing and engineering | +2.21% | **DEEP PULLBACK** — Bounce from EMA50 | 20%  |
+| [ISGEC](https://in.tradingview.com/chart/?symbol=NSE:ISGEC) | 2d | +1.3% | Heavy machinery manufacturing, process equipment, industrial sector | -1.85% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [SHRIPISTON](https://in.tradingview.com/chart/?symbol=NSE:SHRIPISTON) | 3d | +13.2% | Piston rings, pistons, valves for auto engines | +7.75% | **DEEP PULLBACK** — Bounce from EMA50 | 20%  |
+| [CARBORUNIV](https://in.tradingview.com/chart/?symbol=NSE:CARBORUNIV) | 4d | +7.8% | Abrasives ceramics refractories for manufacturing industrial applications | +0.57% | **DEEP PULLBACK** — Bounce from EMA50 | 20%  |
+| [CARBORUNIV](https://in.tradingview.com/chart/?symbol=NSE:CARBORUNIV) | 4d | +7.8% | Abrasives ceramics refractories for manufacturing industrial applications | +0.57% | **DEEP PULLBACK** — Bounce from EMA100 | 20%  |
+| [EXICOM](https://in.tradingview.com/chart/?symbol=NSE:EXICOM) | 8d | +21.3% | EV chargers and critical power systems manufacturer | +3.92% | **DEEP PULLBACK** — Bounce from EMA50 | 20%  |
+| [EXICOM](https://in.tradingview.com/chart/?symbol=NSE:EXICOM) | 8d | +21.3% | EV chargers and critical power systems manufacturer | +3.92% | **DEEP PULLBACK** — Bounce from EMA100 | 20%  |
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:MINDACORP,NSE:ROTO,NSE:COFORGE,NSE:DATAPATTNS,NSE:RATNAVEER,NSE:NAVINFLUOR,NSE:SBC,NSE:CHEMPLASTS,NSE:ASTERDM,NSE:SAILIFE,NSE:PPLPHARMA,NSE:ROLEXRINGS,NSE:CENTUM,NSE:MARINE,NSE:AJAXENGG,NSE:MMFL,NSE:THELEELA,NSE:GHCLTEXTIL,NSE:ROSSTECH,NSE:63MOONS,NSE:QUADFUTURE,NSE:RACLGEAR,NSE:SATIN,NSE:MANAKSTEEL,NSE:SANATHAN,NSE:GALAPREC,NSE:PRIZOR
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:GALAPREC,NSE:RKFORGE,NSE:PPLPHARMA,NSE:AGIIL,NSE:MANAKCOAT,NSE:MOTILALOFS,NSE:SANSERA,NSE:POONAWALLA,NSE:NAUKRI,NSE:ROLEXRINGS,NSE:PHOENIXLTD,NSE:SPAL,NSE:THELEELA,NSE:PWL,NSE:LUMAXTECH,NSE:MENONBE,NSE:MMFL,NSE:SATIN,NSE:ROSSTECH,NSE:MANAKSTEEL,NSE:NRL,NSE:JAYKAY,NSE:TIIL,NSE:ISGEC,NSE:SHRIPISTON,NSE:CARBORUNIV,NSE:EXICOM
 ```
 ---
 
