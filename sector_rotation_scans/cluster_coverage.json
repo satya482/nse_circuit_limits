@@ -1,8 +1,8 @@
 {
-  "discovered_at": "2026-12-14T10:05:13.461116+00:00",
+  "discovered_at": "2026-12-15T10:05:14.522518+00:00",
   "groups_updated": "2026-12-14",
-  "price_date": "2026-12-14",
-  "eligible": 1498,
+  "price_date": "2026-12-15",
+  "eligible": 1499,
   "ready": 353,
   "pending": [
     {
@@ -5026,6 +5026,11 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
+      "symbol": "TANFACIND",
+      "name": "TANFAC Industries Limited",
+      "reason": "Awaiting company description"
+    },
+    {
       "symbol": "TANLA",
       "name": "Tanla Platforms Ltd",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -6140,10 +6145,10 @@
   ],
   "weekly_rs": {
     "group_0003": {
-      "above": 12,
+      "above": 13,
       "evaluated": 39,
       "unavailable": 5,
-      "pct": 30.76923076923077
+      "pct": 33.333333333333336
     },
     "group_0041": {
       "above": 4,
@@ -6158,34 +6163,34 @@
       "pct": 50.0
     },
     "group_0032": {
-      "above": 3,
+      "above": 2,
       "evaluated": 19,
       "unavailable": 0,
-      "pct": 15.789473684210526
+      "pct": 10.526315789473685
     },
     "group_0028": {
-      "above": 4,
+      "above": 2,
       "evaluated": 16,
       "unavailable": 0,
-      "pct": 25.0
+      "pct": 12.5
     },
     "group_0027": {
-      "above": 7,
+      "above": 8,
       "evaluated": 14,
       "unavailable": 1,
-      "pct": 50.0
+      "pct": 57.142857142857146
     },
     "group_0094": {
-      "above": 4,
+      "above": 3,
       "evaluated": 15,
       "unavailable": 0,
-      "pct": 26.666666666666668
+      "pct": 20.0
     },
     "group_0049": {
-      "above": 5,
+      "above": 4,
       "evaluated": 13,
       "unavailable": 0,
-      "pct": 38.46153846153846
+      "pct": 30.76923076923077
     },
     "group_0019": {
       "above": 0,
@@ -6194,10 +6199,10 @@
       "pct": null
     },
     "group_0052": {
-      "above": 4,
+      "above": 5,
       "evaluated": 11,
       "unavailable": 0,
-      "pct": 36.36363636363637
+      "pct": 45.45454545454545
     },
     "group_0001": {
       "above": 0,
@@ -6248,22 +6253,22 @@
       "pct": 80.0
     },
     "group_0023": {
-      "above": 4,
-      "evaluated": 5,
-      "unavailable": 0,
-      "pct": 80.0
-    },
-    "group_0087": {
       "above": 2,
       "evaluated": 5,
       "unavailable": 0,
       "pct": 40.0
     },
-    "group_0043": {
-      "above": 0,
+    "group_0087": {
+      "above": 3,
       "evaluated": 5,
       "unavailable": 0,
-      "pct": 0.0
+      "pct": 60.0
+    },
+    "group_0043": {
+      "above": 1,
+      "evaluated": 5,
+      "unavailable": 0,
+      "pct": 20.0
     },
     "group_0051": {
       "above": 1,
@@ -6272,10 +6277,10 @@
       "pct": 20.0
     },
     "group_0102": {
-      "above": 1,
+      "above": 2,
       "evaluated": 5,
       "unavailable": 0,
-      "pct": 20.0
+      "pct": 40.0
     },
     "group_0133": {
       "above": 1,
@@ -6446,10 +6451,10 @@
       "pct": 66.66666666666667
     },
     "group_0084": {
-      "above": 1,
+      "above": 0,
       "evaluated": 2,
       "unavailable": 1,
-      "pct": 50.0
+      "pct": 0.0
     },
     "group_0085": {
       "above": 2,
