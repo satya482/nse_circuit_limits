@@ -1,9 +1,9 @@
 {
-  "discovered_at": "2026-12-15T10:05:14.522518+00:00",
+  "discovered_at": "2026-12-16T10:05:13.724867+00:00",
   "groups_updated": "2026-12-14",
-  "price_date": "2026-12-15",
+  "price_date": "2026-12-16",
   "eligible": 1499,
-  "ready": 353,
+  "ready": 350,
   "pending": [
     {
       "symbol": "3BBLACKBIO",
@@ -311,6 +311,11 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
+      "symbol": "APEX",
+      "name": "Apex Frozen Foods Ltd.",
+      "reason": "Awaiting weekly group assignment"
+    },
+    {
       "symbol": "APLAPOLLO",
       "name": "APL Apollo Tubes Limited",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -391,11 +396,6 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
-      "symbol": "ASALCBR",
-      "name": "Associated Alcohols & Breweries Ltd.",
-      "reason": "No suitable peer group (minimum 3 members)"
-    },
-    {
       "symbol": "ASHAPURMIN",
       "name": "Ashapura Minechem Ltd",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -428,11 +428,6 @@
     {
       "symbol": "ASKAUTOLTD",
       "name": "ASK Automotive Limited",
-      "reason": "No suitable peer group (minimum 3 members)"
-    },
-    {
-      "symbol": "ASTAR",
-      "name": "Asian Star Co. Ltd.",
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
@@ -613,6 +608,11 @@
     {
       "symbol": "BANKBARODA",
       "name": "Bank of Baroda",
+      "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
+      "symbol": "BANSALWIRE",
+      "name": "Bansal Wire Industries Limited",
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
@@ -1566,6 +1566,11 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
+      "symbol": "ETL",
+      "name": "Emkay Tools Limited",
+      "reason": "Awaiting company description"
+    },
+    {
       "symbol": "EUREKAFORB",
       "name": "Eureka Forbes Limited",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -1668,11 +1673,6 @@
     {
       "symbol": "FLUOROCHEM",
       "name": "Gujarat Fluorochemicals Ltd.",
-      "reason": "No suitable peer group (minimum 3 members)"
-    },
-    {
-      "symbol": "FLYSBS",
-      "name": "FlySBS Aviation Limited",
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
@@ -1808,11 +1808,6 @@
     {
       "symbol": "GIPCL",
       "name": "Gujarat Industries Power Co. Ltd.",
-      "reason": "No suitable peer group (minimum 3 members)"
-    },
-    {
-      "symbol": "GKSL",
-      "name": "Gujarat Kidney & Super Speciality Ltd.",
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
@@ -2006,6 +2001,11 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
+      "symbol": "GUJVICTORY",
+      "name": "Gujarat Victory Forgings Limited",
+      "reason": "Awaiting company description"
+    },
+    {
       "symbol": "GULFOILLUB",
       "name": "Gulf Oil Lubricants India Ltd",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -2023,11 +2023,6 @@
     {
       "symbol": "HAPPSTMNDS",
       "name": "Happiest Minds Technologies Ltd.",
-      "reason": "No suitable peer group (minimum 3 members)"
-    },
-    {
-      "symbol": "HARIOMPIPE",
-      "name": "Hariom Pipe Industries Ltd.",
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
@@ -2406,6 +2401,11 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
+      "symbol": "INTEGRIS",
+      "name": "Integris Medtech Limited",
+      "reason": "Awaiting company description"
+    },
+    {
       "symbol": "INTELLECT",
       "name": "Intellect Design Arena Ltd",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -2694,6 +2694,11 @@
       "symbol": "KARAMTARA",
       "name": "Karamtara Engineering Limited",
       "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
+      "symbol": "KARNIKA",
+      "name": "Karnika Industries Ltd.",
+      "reason": "Awaiting company description"
     },
     {
       "symbol": "KAYNES",
@@ -3366,6 +3371,11 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
+      "symbol": "MTNL",
+      "name": "Mahanagar Telephone Nigam Limited",
+      "reason": "Awaiting weekly group assignment"
+    },
+    {
       "symbol": "MUFIN",
       "name": "Mufin Green Finance Limited",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -3558,11 +3568,6 @@
     {
       "symbol": "NPST",
       "name": "Network People Services Technologies Limited",
-      "reason": "No suitable peer group (minimum 3 members)"
-    },
-    {
-      "symbol": "NRAIL",
-      "name": "NR Agarwal Industries Ltd.",
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
@@ -3921,11 +3926,6 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
-      "symbol": "PRADPME",
-      "name": "Pradeep Metals Limited",
-      "reason": "No suitable peer group (minimum 3 members)"
-    },
-    {
       "symbol": "PRAJIND",
       "name": "PRAJ Industries Limited",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -4011,11 +4011,6 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
-      "symbol": "PUNJABCHEM",
-      "name": "Punjab Chemicals & Crop Protection Ltd.",
-      "reason": "No suitable peer group (minimum 3 members)"
-    },
-    {
       "symbol": "PURVA",
       "name": "Puravankara Limited",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -4071,8 +4066,8 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
-      "symbol": "RAJOOENG",
-      "name": "Rajoo Engineers Limited",
+      "symbol": "RAJRATAN",
+      "name": "Rajratan Global Wire Limited",
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
@@ -4283,11 +4278,6 @@
     {
       "symbol": "RSL",
       "name": "Rajputana Stainless Limited",
-      "reason": "No suitable peer group (minimum 3 members)"
-    },
-    {
-      "symbol": "RSWM",
-      "name": "RSWM Ltd",
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
@@ -4519,6 +4509,11 @@
       "symbol": "SGMART",
       "name": "SG Mart Ltd",
       "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
+      "symbol": "SGRL",
+      "name": "Shree Ganesh Remedies Ltd.",
+      "reason": "Awaiting company description"
     },
     {
       "symbol": "SHADOWFAX",
@@ -5086,6 +5081,11 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
+      "symbol": "TCC",
+      "name": "TCC Concept Ltd",
+      "reason": "Awaiting weekly group assignment"
+    },
+    {
       "symbol": "TCI",
       "name": "Transport Corporation of India Limited",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -5256,6 +5256,11 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
+      "symbol": "TMCINDIA",
+      "name": "TMC Transformers (India) Limited",
+      "reason": "Awaiting company description"
+    },
+    {
       "symbol": "TONBO",
       "name": "Tonbo Imaging India Limited",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -5264,6 +5269,11 @@
       "symbol": "TRAVELFOOD",
       "name": "Travel Food Services Limited",
       "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
+      "symbol": "TRAVELPLUS",
+      "name": "Travelstack Tech Limited",
+      "reason": "Awaiting company description"
     },
     {
       "symbol": "TRENT",
@@ -5726,6 +5736,11 @@
       "reason": "Peer group needs 3 members with usable price history"
     },
     {
+      "symbol": "ZSARACOM",
+      "name": "Saraswati Commercial (India) Ltd.",
+      "reason": "Awaiting weekly group assignment"
+    },
+    {
       "symbol": "ZYDUSLIFE",
       "name": "Zydus Lifesciences Limited",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -6145,16 +6160,16 @@
   ],
   "weekly_rs": {
     "group_0003": {
-      "above": 13,
+      "above": 12,
       "evaluated": 39,
       "unavailable": 5,
-      "pct": 33.333333333333336
+      "pct": 30.76923076923077
     },
     "group_0041": {
-      "above": 4,
+      "above": 5,
       "evaluated": 27,
       "unavailable": 2,
-      "pct": 14.814814814814815
+      "pct": 18.51851851851852
     },
     "group_0010": {
       "above": 10,
@@ -6169,22 +6184,22 @@
       "pct": 10.526315789473685
     },
     "group_0028": {
-      "above": 2,
+      "above": 8,
       "evaluated": 16,
       "unavailable": 0,
-      "pct": 12.5
+      "pct": 50.0
     },
     "group_0027": {
-      "above": 8,
+      "above": 7,
       "evaluated": 14,
       "unavailable": 1,
-      "pct": 57.142857142857146
+      "pct": 50.0
     },
     "group_0094": {
-      "above": 3,
+      "above": 4,
       "evaluated": 15,
       "unavailable": 0,
-      "pct": 20.0
+      "pct": 26.666666666666668
     },
     "group_0049": {
       "above": 4,
@@ -6199,10 +6214,10 @@
       "pct": null
     },
     "group_0052": {
-      "above": 5,
+      "above": 4,
       "evaluated": 11,
       "unavailable": 0,
-      "pct": 45.45454545454545
+      "pct": 36.36363636363637
     },
     "group_0001": {
       "above": 0,
@@ -6211,10 +6226,10 @@
       "pct": 0.0
     },
     "group_0008": {
-      "above": 5,
+      "above": 7,
       "evaluated": 10,
       "unavailable": 0,
-      "pct": 50.0
+      "pct": 70.0
     },
     "group_0026": {
       "above": 0,
@@ -6253,10 +6268,10 @@
       "pct": 80.0
     },
     "group_0023": {
-      "above": 2,
+      "above": 1,
       "evaluated": 5,
       "unavailable": 0,
-      "pct": 40.0
+      "pct": 20.0
     },
     "group_0087": {
       "above": 3,
@@ -6265,22 +6280,22 @@
       "pct": 60.0
     },
     "group_0043": {
-      "above": 1,
-      "evaluated": 5,
-      "unavailable": 0,
-      "pct": 20.0
-    },
-    "group_0051": {
-      "above": 1,
-      "evaluated": 5,
-      "unavailable": 0,
-      "pct": 20.0
-    },
-    "group_0102": {
       "above": 2,
       "evaluated": 5,
       "unavailable": 0,
       "pct": 40.0
+    },
+    "group_0051": {
+      "above": 0,
+      "evaluated": 5,
+      "unavailable": 0,
+      "pct": 0.0
+    },
+    "group_0102": {
+      "above": 1,
+      "evaluated": 5,
+      "unavailable": 0,
+      "pct": 20.0
     },
     "group_0133": {
       "above": 1,
@@ -6307,10 +6322,10 @@
       "pct": 0.0
     },
     "group_0080": {
-      "above": 2,
+      "above": 1,
       "evaluated": 4,
       "unavailable": 0,
-      "pct": 50.0
+      "pct": 25.0
     },
     "group_0093": {
       "above": 0,
@@ -6367,24 +6382,18 @@
       "pct": 33.333333333333336
     },
     "group_0016": {
-      "above": 2,
+      "above": 1,
       "evaluated": 2,
       "unavailable": 1,
-      "pct": 100.0
+      "pct": 50.0
     },
     "group_0018": {
-      "above": 3,
+      "above": 2,
       "evaluated": 3,
       "unavailable": 0,
-      "pct": 100.0
+      "pct": 66.66666666666667
     },
     "group_0029": {
-      "above": 0,
-      "evaluated": 3,
-      "unavailable": 0,
-      "pct": 0.0
-    },
-    "group_0031": {
       "above": 0,
       "evaluated": 3,
       "unavailable": 0,
@@ -6403,10 +6412,10 @@
       "pct": 33.333333333333336
     },
     "group_0048": {
-      "above": 0,
+      "above": 1,
       "evaluated": 3,
       "unavailable": 0,
-      "pct": 0.0
+      "pct": 33.333333333333336
     },
     "group_0127": {
       "above": 0,
@@ -6415,10 +6424,10 @@
       "pct": 0.0
     },
     "group_0056": {
-      "above": 1,
+      "above": 0,
       "evaluated": 2,
       "unavailable": 1,
-      "pct": 50.0
+      "pct": 0.0
     },
     "group_0053": {
       "above": 1,
