@@ -1,6 +1,6 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
-## RS High-Line Cross — 2026-12-15
-*Generated 2026-12-15 15:48 IST*
+## RS High-Line Cross — 2026-12-16
+*Generated 2026-12-16 15:49 IST*
 
 ### Scan definition
 | Filter | Value |
@@ -17,27 +17,24 @@
 
 ---
 
-**10 signals — RS high-line cross today**
+**7 signals — RS high-line cross today**
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:JAINREC,NSE:JUBLFOOD,NSE:GODREJIND,NSE:TVSMOTOR,NSE:AGARWALEYE,NSE:GLENMARK,NSE:ATHERENERG,NSE:BLUESTONE,NSE:RUBICON,NSE:SAILIFE
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:PVRINOX,NSE:CARTRADE,NSE:J&KBANK,NSE:PARADEEP,NSE:THELEELA,NSE:BLS,NSE:DATAPATTNS
 ```
 
 | Symbol | Name | Close | 1D% | RS-High | Above% | RS | ZL | ZL-days | ZL+% | Sqz | ATR% | Early | Liq |
 |--------|------|------:|----:|--------:|-------:|:--:|:--:|--------:|-----:|:---:|-----:|------:|-----|
-| [JAINREC](https://in.tradingview.com/chart/?symbol=NSE:JAINREC) [20%]<br><sub>↓CMF4d</sub> | Non-ferrous metal recycling, lead copper aluminium alloys | 288.55 | +3.79% | 285.65 | +1.02% | 🔄 | ↑1d | 1d | +3.8% | ● | 3.3% | 94 | ↗43Cr · 56Cr |
-| [JUBLFOOD](https://in.tradingview.com/chart/?symbol=NSE:JUBLFOOD) [20%]<br><sub>↑CMF0d</sub> | Domino's Pizza franchisee, quick-service restaurants, India urban consumers | 430.50 | +4.62% | 419.95 | +2.51% | 🔄 | ↑1d | 1d | +4.6% | ● | 3.1% | 89 | ↗83Cr · 280Cr |
-| [GODREJIND](https://in.tradingview.com/chart/?symbol=NSE:GODREJIND) [20%]<br><sub>↓CMF3d</sub> | Oleochemicals, real estate, agriculture, chemicals manufacturer | 1097.00 | +4.48% | 1073.60 | +2.18% | 🔄 | ↑1d | 1d | +4.5% | ● | 3.6% | 89 | ↗23Cr · 32Cr |
-| [TVSMOTOR](https://in.tradingview.com/chart/?symbol=NSE:TVSMOTOR) [20%]<br><sub>↑CMF30d</sub> | Two-wheeler manufacturer motorcycles scooters mopeds electric vehicles | 4481.00 | +2.16% | 4400.00 | +1.84% | 🔄 | ↑1d | 1d | +2.2% | — | 3.2% | 59 | ↘340Cr · 327Cr |
-| [AGARWALEYE](https://in.tradingview.com/chart/?symbol=NSE:AGARWALEYE) [20%]<br><sub>↓CMF10d</sub> | Eye care clinics cataract surgery optical retail India Africa | 583.05 | +4.10% | 561.65 | +3.81% | ↑ | ↑2d | 2d | +6.0% | ● | 3.3% | 58 | ↘16Cr · 28Cr |
-| [GLENMARK](https://in.tradingview.com/chart/?symbol=NSE:GLENMARK) [20%]<br><sub>↑CMF30d</sub> | Generic drugs, specialty pharmaceuticals, global markets | 3090.10 | +5.07% | 3082.50 | +0.25% | 🔄 | ↑35d | 35d | +38.8% | — | 3.5% | 30 | →258Cr · 381Cr |
-| [ATHERENERG](https://in.tradingview.com/chart/?symbol=NSE:ATHERENERG) [-%]<br><sub>↑CMF0d</sub> | Electric scooters, batteries, charging network, premium segment | 2054.20 | +1.87% | 2042.20 | +0.59% | ↑ | ↑6d | 6d | +6.4% | — | 3.1% | 19 | ↘285Cr · 204Cr |
-| [BLUESTONE](https://in.tradingview.com/chart/?symbol=NSE:BLUESTONE) [20%]<br><sub>↑CMF1d</sub> | Design jewellery retail omnichannel diamonds gold platinu | 745.00 | +6.58% | 719.00 | +3.62% | ↑ | ↑7d | 7d | +9.6% | — | 4.2% | 13 | →34Cr · 94Cr |
-| [RUBICON](https://in.tradingview.com/chart/?symbol=NSE:RUBICON) [20%]<br><sub>↑CMF30d</sub> | Complex generics and specialty formulations for Indian patients | 2068.20 | +3.46% | 2002.50 | +3.28% | ↑ | ↑15d | 15d | +23.4% | — | 3.3% | 5 | ↘34Cr · 54Cr |
-| [SAILIFE](https://in.tradingview.com/chart/?symbol=NSE:SAILIFE) [20%]<br><sub>↑CMF0d</sub> | CDMO for drug discovery development manufacturing pharma biotech | 2068.00 | +1.62% | 2050.00 | +0.88% | ↑ | ↑35d | 35d | +43.1% | — | 3.0% | 0 | ↗195Cr · 239Cr |
+| [PVRINOX](https://in.tradingview.com/chart/?symbol=NSE:PVRINOX) [20%]<br><sub>↓CMF11d</sub> | Cinema chains, multiplexes, theatrical film exhibition across India | 1720.00 | +3.30% | 1700.00 | +1.18% | 🔄 | ↑1d | 1d | +3.3% | ● | 3.0% | 94 | ↘107Cr · 191Cr |
+| [CARTRADE](https://in.tradingview.com/chart/?symbol=NSE:CARTRADE) [20%]<br><sub>↓CMF10d</sub> | Online automotive marketplace for new used vehicle trading | 2625.00 | +2.76% | 2585.90 | +1.51% | 🔄 | ↑1d | 1d | +2.8% | ● | 3.8% | 94 | ↗98Cr · 144Cr |
+| [J&KBANK](https://in.tradingview.com/chart/?symbol=NSE:J&KBANK) [20%]<br><sub>↑CMF17d</sub> | Retail corporate banking retail deposits lending treasury | 147.00 | +3.15% | 144.96 | +1.41% | 🔄 | ↑1d | 1d | +3.1% | — | 3.8% | 59 | ↘35Cr · 61Cr |
+| [PARADEEP](https://in.tradingview.com/chart/?symbol=NSE:PARADEEP) [20%]<br><sub>↑CMF2d</sub> | Phosphatic fertilizers manufacturer serving Indian agriculture sector | 151.23 | +3.94% | 147.95 | +2.22% | ↑ | ↑3d | 3d | +9.8% | ● | 4.4% | 57 | ↗150Cr · 273Cr |
+| [THELEELA](https://in.tradingview.com/chart/?symbol=NSE:THELEELA) [20%]<br><sub>↑CMF4d</sub> | Luxury five-star hotels resorts India premium hospitality | 770.90 | +2.19% | 765.00 | +0.77% | ↑ | ↑8d | 8d | +11.6% | — | 3.3% | 12 | ↘39Cr · 73Cr |
+| [BLS](https://in.tradingview.com/chart/?symbol=NSE:BLS) [20%]<br><sub>↑CMF0d</sub> | Visa passport consular processing government outsourcing services | 248.29 | +5.21% | 243.91 | +1.80% | ↑ | ↑13d | 13d | +14.5% | — | 3.9% | 7 | ↗119Cr · 884Cr |
+| [DATAPATTNS](https://in.tradingview.com/chart/?symbol=NSE:DATAPATTNS) [-%]<br><sub>↑CMF0d</sub> | Defense aerospace electronics systems manufacturing India | 5050.00 | +8.93% | 4707.90 | +7.27% | ↑ | ↑26d | 26d | +36.3% | — | 4.7% | 0 | ↗831Cr · 2136Cr |
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:JAINREC,NSE:JUBLFOOD,NSE:GODREJIND,NSE:TVSMOTOR,NSE:AGARWALEYE,NSE:GLENMARK,NSE:ATHERENERG,NSE:BLUESTONE,NSE:RUBICON,NSE:SAILIFE
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:PVRINOX,NSE:CARTRADE,NSE:J&KBANK,NSE:PARADEEP,NSE:THELEELA,NSE:BLS,NSE:DATAPATTNS
 ```
 
 ---
