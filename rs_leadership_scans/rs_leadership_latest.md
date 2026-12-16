@@ -1,6 +1,6 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
-## RS Leadership — 2026-12-15
-*Generated 2026-12-15 15:48 IST*
+## RS Leadership — 2026-12-16
+*Generated 2026-12-16 15:49 IST*
 
 ### Scan definition
 | Filter | Value |
@@ -18,29 +18,30 @@
 
 ---
 
-**12 signals — RS leadership combined cross today**
+**13 signals — RS leadership combined cross today**
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:SWIGGY,NSE:PPLPHARMA,NSE:SHAILY,NSE:CARBORUNIV,NSE:NYKAA,NSE:POONAWALLA,NSE:JAINREC,NSE:BALKRISIND,NSE:JUBLFOOD,NSE:GODREJIND,NSE:DLF,NSE:GODREJPROP
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:DATAPATTNS,NSE:RUBICON,NSE:BLS,NSE:DHOOTTRANS,NSE:CRAFTSMAN,NSE:GLENMARK,NSE:EIHOTEL,NSE:TONBO,NSE:PVRINOX,NSE:LOTUSDEV,NSE:TIMKEN,NSE:LODHA,NSE:J&KBANK
 ```
 
 | Symbol | Name | Close | 1D% | RelPerf% | PerfEMA | Score | RS | ZL | Sqz | Liq |
 |--------|------|------:|----:|---------:|--------:|------:|:--:|:--:|:---:|-----|
-| [SWIGGY](https://in.tradingview.com/chart/?symbol=NSE:SWIGGY) [20%]<br><sub>↑CMF3d</sub> | Food delivery, quick commerce, hyperlocal logistics platform | 216.20 | +5.67% | +11.55% | 8.93 | 5/5 | ↑ | ↑ | — | ↗1812Cr · 2995Cr |
-| [PPLPHARMA](https://in.tradingview.com/chart/?symbol=NSE:PPLPHARMA) [20%]<br><sub>↑CMF30d</sub> | CDMO services, hospital generics, pharma manufacturing solutions | 273.60 | +3.25% | +10.12% | 8.37 | 5/5 | ↑ | ↑ | — | ↘142Cr · 292Cr |
-| [SHAILY](https://in.tradingview.com/chart/?symbol=NSE:SHAILY) [20%]<br><sub>↑CMF13d</sub> | Precision injection molded plastic components for automotive OEMs | 3536.60 | +0.43% | +4.98% | 4.86 | 5/5 | ↑ | ↑ | — | ↘33Cr · 21Cr |
-| [CARBORUNIV](https://in.tradingview.com/chart/?symbol=NSE:CARBORUNIV) [20%]<br><sub>↓CMF18d</sub> | Abrasives ceramics refractories for manufacturing industrial applications | 1100.00 | +0.92% | +4.89% | 4.07 | 5/5 | ↑ | ↑ | — | ↗177Cr · 74Cr |
-| [NYKAA](https://in.tradingview.com/chart/?symbol=NSE:NYKAA) [20%]<br><sub>↑CMF30d</sub> | Beauty cosmetics fashion retail omni-channel platform India | 376.50 | +2.16% | +4.04% | 3.50 | 5/5 | ↑ | ↑ | — | ↘158Cr · 87Cr |
-| [POONAWALLA](https://in.tradingview.com/chart/?symbol=NSE:POONAWALLA) [20%]<br><sub>↑CMF30d</sub> | Consumer MSME loans general insurance non-banking finance | 525.00 | +1.74% | +3.76% | 0.77 | 5/5 | ↑ | ↑ | ● | ↘76Cr · 144Cr |
-| [JAINREC](https://in.tradingview.com/chart/?symbol=NSE:JAINREC) [20%]<br><sub>↓CMF4d</sub> | Non-ferrous metal recycling, lead copper aluminium alloys | 288.55 | +3.79% | +3.46% | 0.64 | 5/5 | 🔄 | ↑ | ● | ↗43Cr · 56Cr |
-| [BALKRISIND](https://in.tradingview.com/chart/?symbol=NSE:BALKRISIND) [20%]<br><sub>↑CMF3d</sub> | Off-highway tires for agriculture, construction, mining sectors | 2406.10 | +0.43% | +2.94% | 0.06 | 5/5 | ↑ | ↑ | ● | →32Cr · 37Cr |
-| [JUBLFOOD](https://in.tradingview.com/chart/?symbol=NSE:JUBLFOOD) [20%]<br><sub>↑CMF0d</sub> | Domino's Pizza franchisee, quick-service restaurants, India urban consumers | 430.50 | +4.62% | +2.08% | -1.84 | 5/5 | 🔄 | ↑ | ● | ↗83Cr · 280Cr |
-| [GODREJIND](https://in.tradingview.com/chart/?symbol=NSE:GODREJIND) [20%]<br><sub>↓CMF3d</sub> | Oleochemicals, real estate, agriculture, chemicals manufacturer | 1097.00 | +4.48% | +1.81% | -0.90 | 5/5 | 🔄 | ↑ | ● | ↗23Cr · 32Cr |
-| [DLF](https://in.tradingview.com/chart/?symbol=NSE:DLF) [20%]<br><sub>↑CMF29d</sub> | Real estate developer residential commercial retail projects India | 811.00 | +1.51% | +1.61% | -0.27 | 5/5 | ↑ | ↑ | — | ↘185Cr · 117Cr |
-| [GODREJPROP](https://in.tradingview.com/chart/?symbol=NSE:GODREJPROP) [20%]<br><sub>↓CMF6d</sub> | Residential commercial townships developer urban India | 1915.00 | +0.00% | +1.52% | -1.92 | 5/5 | ↑ | ↑ | ● | →161Cr · 108Cr |
+| [DATAPATTNS](https://in.tradingview.com/chart/?symbol=NSE:DATAPATTNS) [-%]<br><sub>↑CMF0d</sub> | Defense aerospace electronics systems manufacturing India | 5050.00 | +8.93% | +14.60% | 9.31 | 5/5 | ↑ | ↑ | — | ↗831Cr · 2136Cr |
+| [RUBICON](https://in.tradingview.com/chart/?symbol=NSE:RUBICON) [20%]<br><sub>↑CMF30d</sub> | Complex generics and specialty formulations for Indian patients | 2148.00 | +3.86% | +12.03% | 7.82 | 5/5 | ↑ | ↑ | — | →50Cr · 181Cr |
+| [BLS](https://in.tradingview.com/chart/?symbol=NSE:BLS) [20%]<br><sub>↑CMF0d</sub> | Visa passport consular processing government outsourcing services | 248.29 | +5.21% | +8.86% | 6.84 | 5/5 | ↑ | ↑ | — | ↗119Cr · 884Cr |
+| [DHOOTTRANS](https://in.tradingview.com/chart/?symbol=NSE:DHOOTTRANS) [20%]<br><sub>↑CMF0d</sub> | Wiring harnesses, electrical systems, automotive Tier-1 supplier | 1801.00 | +0.45% | +8.82% | 7.40 | 5/5 | ↑ | ↑ | — | ↗95Cr · 37Cr |
+| [CRAFTSMAN](https://in.tradingview.com/chart/?symbol=NSE:CRAFTSMAN) [20%]<br><sub>↑CMF30d</sub> | Precision components for automotive powertrains and engines | 13356.00 | +3.14% | +8.44% | 7.95 | 5/5 | ↑ | ↑ | — | →73Cr · 145Cr |
+| [GLENMARK](https://in.tradingview.com/chart/?symbol=NSE:GLENMARK) [20%]<br><sub>↑CMF30d</sub> | Generic drugs, specialty pharmaceuticals, global markets | 3129.90 | +1.29% | +7.20% | 6.30 | 5/5 | ↑ | ↑ | — | ↗290Cr · 547Cr |
+| [EIHOTEL](https://in.tradingview.com/chart/?symbol=NSE:EIHOTEL) [20%]<br><sub>↑CMF18d</sub> | Luxury hotels resorts cruises flight catering hospitality | 375.00 | +1.63% | +4.89% | 3.98 | 5/5 | ↑ | ↑ | — | ↘36Cr · 45Cr |
+| [TONBO](https://in.tradingview.com/chart/?symbol=NSE:TONBO) [20%]<br><sub>↓CMF12d</sub> | Defence electro-optical infrared sensing systems surveillance targeting | 1566.90 | +1.83% | +4.34% | 4.33 | 5/5 | ↑ | ↑ | — | →126Cr · 119Cr |
+| [PVRINOX](https://in.tradingview.com/chart/?symbol=NSE:PVRINOX) [20%]<br><sub>↓CMF11d</sub> | Cinema chains, multiplexes, theatrical film exhibition across India | 1720.00 | +3.30% | +3.70% | 1.29 | 5/5 | 🔄 | ↑ | ● | ↘107Cr · 191Cr |
+| [LOTUSDEV](https://in.tradingview.com/chart/?symbol=NSE:LOTUSDEV) [20%]<br><sub>↑CMF0d</sub> | Ultra-luxury residential redevelopment projects Mumbai | 239.29 | +2.66% | +2.45% | 2.21 | 5/5 | ↑ | ↑ | ● | ↗45Cr · 108Cr |
+| [TIMKEN](https://in.tradingview.com/chart/?symbol=NSE:TIMKEN) [20%]<br><sub>↓CMF8d</sub> | Tapered roller bearings, components for industrial machinery | 3080.00 | +1.32% | +0.31% | -1.85 | 5/5 | ↑ | ↑ | ● | ↗26Cr · 22Cr |
+| [LODHA](https://in.tradingview.com/chart/?symbol=NSE:LODHA) [20%]<br><sub>↓CMF7d</sub> | Mumbai residential developer, luxury flats and commercial spaces | 1242.10 | -0.81% | +0.19% | -1.54 | 5/5 | ↑ | ↑ | ● | ↘186Cr · 123Cr |
+| [J&KBANK](https://in.tradingview.com/chart/?symbol=NSE:J&KBANK) [20%]<br><sub>↑CMF17d</sub> | Retail corporate banking retail deposits lending treasury | 147.00 | +3.15% | +1.36% | -3.98 | 4/5 | 🔄 | ↑ | — | ↘35Cr · 61Cr |
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:SWIGGY,NSE:PPLPHARMA,NSE:SHAILY,NSE:CARBORUNIV,NSE:NYKAA,NSE:POONAWALLA,NSE:JAINREC,NSE:BALKRISIND,NSE:JUBLFOOD,NSE:GODREJIND,NSE:DLF,NSE:GODREJPROP
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:DATAPATTNS,NSE:RUBICON,NSE:BLS,NSE:DHOOTTRANS,NSE:CRAFTSMAN,NSE:GLENMARK,NSE:EIHOTEL,NSE:TONBO,NSE:PVRINOX,NSE:LOTUSDEV,NSE:TIMKEN,NSE:LODHA,NSE:J&KBANK
 ```
 
 ---
