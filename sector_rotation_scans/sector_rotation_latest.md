@@ -1,27 +1,37 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
 
-# Sector Rotation — 2026-12-16
+# Sector Rotation — 2026-12-17
 
-Universe: 383 stocks  |  Active groups: 55  |  Rotating In: 1  |  Rotating Out: 8
+Universe: 381 stocks  |  Active groups: 55  |  Rotating In: 2  |  Rotating Out: 9
+
+## High-Conviction (Rotating Group + Rising Leader)
+
+| Symbol | Label | Peer Group | RS Rank (now / 4w ago) | Group RS 4W |
+|--------|-------|-----------|------------------------|-------------|
+| **AUROPHARMA** | Generic drugs and APIs for global markets | Active Pharmaceutical | 4 / 5 of 20 | +9.1% |
+| **BAJAJHCARE** | APIs and formulations for pharma manufacturers | Active Pharmaceutical | 12 / 15 of 20 | +9.1% |
+| **SYNCOMF** |  | Active Pharmaceutical | 19 / 20 of 20 | +9.1% |
 
 ## Rotating In
 
 | Group | Size | RS Change (4W) | Leaders | Top by RS |
 |-------|------|----------------|---------|-----------|
-| Contract Research | 3 | +12.5% | — | SAILIFE, ANTHEM, SYNGENE |
+| Contract Research | 3 | +13.8% | — | SAILIFE, ANTHEM, SYNGENE |
+| Active Pharmaceutical | 20 | +9.1% | AUROPHARMA↑, BAJAJHCARE↑, SYNCOMF↑ | DIVISLAB, NGLFINE, LAURUSLABS, AUROPHARMA |
 
 ## Rotating Out
 
 | Group | Size | RS Change (4W) | Laggards |
 |-------|------|----------------|---------|
-| Microfinance Institution | 5 | -12.0% | — |
-| Power Distribution | 5 | -12.0% | — |
-| Largest Private | 3 | -10.1% | — |
-| Wind Energy | 3 | -9.7% | — |
-| Submerged Welded | 4 | -9.5% | — |
-| Government Enterprise | 4 | -9.1% | — |
+| Largest Private | 3 | -13.0% | — |
+| Power Distribution | 5 | -10.8% | — |
+| Microfinance Institution | 5 | -10.7% | — |
+| Quick Service | 3 | -10.0% | — |
+| Government Enterprise | 4 | -9.3% | — |
+| Fertilizers Prominent | 4 | -9.0% | — |
+| Housing Finance | 10 | -8.8% | — |
 | Small Finance | 8 | -8.2% | — |
-| Housing Finance | 10 | -8.2% | — |
+| Medium Density | 3 | -8.2% | — |
 
 ## ZL Breadth per Group
 
@@ -31,17 +41,17 @@ Weekly RS: developing week; stock / NIFTY MIDSML 400 × 1000 > its weekly EMA9 (
 
 | Group | ZL Rising | Breadth | Avg ZL Days | Avg ZL Chg% | Cluster | Members | RS > W EMA9 | RS Breadth% | RS Unavailable |
 |-------|-----------|---------|------------|-------------|---------|---------|-------------|-------------|----------------|
-| Real Estate | 7/10 | ▲ 70% | 6d | +11.7% | ⚡ LODHA, SUNTECK, LOTUSDEV, ARKADE, KALPATARU | ARKADE, HUBTOWN, KALPATARU, LODHA, LOTUSDEV, RUSTOMJEE, SUNTECK | 7/10 | 70.0% | 0 |
-| Active Pharmaceutical | 10/20 | ↑ 50% | 11d | +18.3% | ⚡ KOPRAN, BAJAJHCARE, GRANULES, APLLTD | APLLTD, BAJAJHCARE, CONCORDBIO, DIVISLAB, GRANULES, KOPRAN, LAURUSLABS, NGLFINE, SUPRIYA, SYNCOMF | 10/20 | 50.0% | 1 |
-| Original Equipment | 6/14 | ↑ 43% | 20d | +20.7% | ⚡ DYNAMATECH, SANSERA, UNOMINDA | AZAD, DYNAMATECH, ENDURANCE, ROLEXRINGS, SANSERA, UNOMINDA | 7/14 | 50.0% | 1 |
-| Paint Industry | 4/4 | ▲ 100% | 8d | +22.8% | ⚡ BERGEPAINT, KANSAINER | ASIANPAINT, BERGEPAINT, KANSAINER, SHALPAINTS | 2/4 | 50.0% | 0 |
-| Integrated Textile | 3/5 | ▲ 60% | 9d | +8.0% | ⚡ ARVIND, UNITEDPOLY | ARVIND, NITINSPIN, UNITEDPOLY | 4/5 | 80.0% | 0 |
-| Kirloskar Group | 3/5 | ▲ 60% | 3d | +5.5% | ⚡ KIRLOSBROS, KIRLPNU | KIRLOSBROS, KIRLOSENG, KIRLPNU | 1/5 | 20.0% | 0 |
-| Contract Research | 2/3 | ▲ 67% | 34d | +33.4% | — | ANTHEM, SAILIFE | 2/3 | 66.7% | 0 |
-| Steel Pipes | 2/3 | ▲ 67% | 9d | +9.0% | — | HITECH, SAMBHV | 2/3 | 66.7% | 0 |
-| Healthcare Provider | 3/6 | ↑ 50% | 20d | +16.7% | — | FORTIS, MAXHEALTH, SHALBY | 5/6 | 83.3% | 0 |
-| Ferrous Metals | 2/4 | ↑ 50% | 5d | +10.1% | — | JAINREC, NRL | 1/4 | 25.0% | 0 |
-| Development Manufacturing | 3/7 | ↑ 43% | 22d | +19.9% | — | AKUMS, COHANCE, NEULANDLAB | 3/7 | 42.9% | 0 |
+| Active Pharmaceutical | 14/20 | ▲ 70% | 9d | +15.8% | ⚡ ALEMBICLTD, AUROPHARMA, IPCALAB, UNICHEMLAB, KOPRAN, BAJAJHCARE, GRANULES, APLLTD | ALEMBICLTD, APLLTD, AUROPHARMA, BAJAJHCARE, CONCORDBIO, DIVISLAB, GRANULES, IPCALAB, KOPRAN, LAURUSLABS, NGLFINE, SUPRIYA, SYNCOMF, UNICHEMLAB | 12/20 | 60.0% | 1 |
+| Real Estate | 5/10 | ↑ 50% | 7d | +18.4% | ⚡ RUSTOMJEE, LODHA, SUNTECK | ARKADE, HUBTOWN, LODHA, RUSTOMJEE, SUNTECK | 6/10 | 60.0% | 0 |
+| Integrated Textile | 4/5 | ▲ 80% | 8d | +8.3% | ⚡ ARVIND, UNITEDPOLY | ARVIND, NAHARSPING, NITINSPIN, UNITEDPOLY | 4/5 | 80.0% | 0 |
+| Pharmaceuticals Research | 2/3 | ▲ 67% | 1d | +4.3% | ⚡ KPL, SENORES | KPL, SENORES | 1/3 | 33.3% | 1 |
+| Primarily Manufacture | 2/3 | ▲ 67% | 1d | +6.9% | ⚡ GHCL, MANALIPETC | GHCL, MANALIPETC | 2/3 | 66.7% | 0 |
+| Original Equipment | 6/14 | ↑ 43% | 16d | +16.4% | ⚡ ENDURANCE, ROLEXRINGS | AZAD, DYNAMATECH, ENDURANCE, ROLEXRINGS, SANSERA, UNIMECH | 8/14 | 57.1% | 1 |
+| Kirloskar Group | 2/5 | ↑ 40% | 6d | +12.3% | ⚡ KIRLOSBROS, KIRLPNU | KIRLOSBROS, KIRLPNU | 2/5 | 40.0% | 0 |
+| Wealth Management | 2/3 | ▲ 67% | 16d | +14.4% | — | 360ONE, ANANDRATHI | 2/3 | 66.7% | 0 |
+| Value Chain | 2/3 | ▲ 67% | 2d | +4.8% | — | ALKEM, ORCHPHARMA | 1/3 | 33.3% | 0 |
+| Contract Research | 2/3 | ▲ 67% | 35d | +37.3% | — | ANTHEM, SAILIFE | 3/3 | 100.0% | 0 |
+| Development Manufacturing | 3/7 | ↑ 43% | 23d | +23.3% | — | AKUMS, COHANCE, NEULANDLAB | 3/7 | 42.9% | 0 |
 
 ---
 
