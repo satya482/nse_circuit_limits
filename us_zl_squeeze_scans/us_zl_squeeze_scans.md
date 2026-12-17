@@ -1,6 +1,6 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
-# US ZL Squeeze Scan — 2026-12-16
-*Generated 2026-12-16 15:58 IST*
+# US ZL Squeeze Scan — 2026-12-17
+*Generated 2026-12-17 15:57 IST*
 
 ### Scan definition
 | Filter | Value |
@@ -18,22 +18,21 @@
 
 ---
 
-**12 stocks: ZLEMA25 Rising + Squeeze ON**
+**11 stocks: ZLEMA25 Rising + Squeeze ON**
 
 | Symbol | Close | Day Chg | Rel Vol | Sqz Days | ZL Days | ZL Chg% | RS_EMA9 | RS_EMA21 | Weekly-RS_EMA9 |
 |--------|------:|--------:|--------:|---------:|--------:|--------:|:-------:|:--------:|:--------------:|
-| [IRT](https://www.tradingview.com/chart/?symbol=IRT) | 15.17 | +3.76% | 1.8x | 43d | 0d | +3.8% | ✓ | ✓ | ✓ |
-| [JBTM](https://www.tradingview.com/chart/?symbol=JBTM) | 124.81 | +1.32% | 1.6x | 9d | 0d | +1.3% | ✓ | ✓ | ✓ |
-| [TRTX](https://www.tradingview.com/chart/?symbol=TRTX) | 6.73 | +5.65% | 1.6x | 7d | 0d | +5.7% | ✓ | ✓ | ✓ |
-| [KMTS](https://www.tradingview.com/chart/?symbol=KMTS) | 28.61 | +5.18% | 3.1x | 3d | 0d | +5.2% | ✓ | ✓ | ✓ |
-| [VSEC](https://www.tradingview.com/chart/?symbol=VSEC) | 186.03 | +1.93% | 1.7x | 2d | 0d | +1.9% | ✓ | ✓ | ✓ |
-| [FSS](https://www.tradingview.com/chart/?symbol=FSS) | 116.98 | -1.58% | 1.6x | 54d | 1d | +1.7% | ✓ | ✓ | ✓ |
-| [HNI](https://www.tradingview.com/chart/?symbol=HNI) | 50.08 | -0.44% | 1.5x | 1d | 1d | +0.8% | ✓ | ✓ | ✓ |
-| [CGBD](https://www.tradingview.com/chart/?symbol=CGBD) | 10.95 | +2.72% | 2.0x | 1d | 1d | +4.7% | ✓ | ✓ | ✓ |
-| [OPI](https://www.tradingview.com/chart/?symbol=OPI) | 14.53 | +0.21% | 3.0x | 1d | 1d | +17.5% | ✓ | ✓ | ✓ |
-| [CZR](https://www.tradingview.com/chart/?symbol=CZR) | 29.41 | +0.14% | 2.0x | 12d | 6d | +0.6% | ✓ | ✓ | ✓ |
-| [ACAD](https://www.tradingview.com/chart/?symbol=ACAD) | 19.00 | +6.03% | 2.7x | 6d | 0d | +6.0% | ✓ | ✓ | — |
-| [HXL](https://www.tradingview.com/chart/?symbol=HXL) | 77.45 | +1.93% | 2.0x | 2d | 0d | +1.9% | ✓ | ✓ | — |
+| [MG](https://www.tradingview.com/chart/?symbol=MG) | 20.29 | +0.20% | 1.5x | 16d | 0d | +0.2% | ✓ | ✓ | ✓ |
+| [TBI](https://www.tradingview.com/chart/?symbol=TBI) | 11.64 | +5.72% | 1.7x | 8d | 0d | +5.7% | ✓ | ✓ | ✓ |
+| [FIGS](https://www.tradingview.com/chart/?symbol=FIGS) | 22.51 | +3.07% | 1.6x | 3d | 0d | +3.1% | ✓ | ✓ | ✓ |
+| [CURB](https://www.tradingview.com/chart/?symbol=CURB) | 29.38 | -0.61% | 1.9x | 16d | 1d | +1.4% | ✓ | ✓ | ✓ |
+| [CGBD](https://www.tradingview.com/chart/?symbol=CGBD) | 10.73 | +0.37% | 1.6x | 3d | 3d | +2.6% | ✓ | ✓ | ✓ |
+| [NHP](https://www.tradingview.com/chart/?symbol=NHP) | 16.46 | +0.67% | 6.3x | 39d | 10d | +8.8% | ✓ | ✓ | ✓ |
+| [ETRA](https://www.tradingview.com/chart/?symbol=ETRA) | 10.92 | +26.68% | 1.9x | 35d | 0d | +26.7% | ✓ | ✓ | — |
+| [KARD](https://www.tradingview.com/chart/?symbol=KARD) | 13.44 | +4.51% | 1.5x | 5d | 1d | +4.6% | ✓ | ✓ | — |
+| [OFRM](https://www.tradingview.com/chart/?symbol=OFRM) | 13.12 | +6.15% | 1.9x | 3d | 2d | +14.8% | ✓ | ✓ | — |
+| [ILPT](https://www.tradingview.com/chart/?symbol=ILPT) | 5.89 | -0.67% | 1.5x | 2d | 2d | +8.1% | ✓ | ✓ | — |
+| [KBDC](https://www.tradingview.com/chart/?symbol=KBDC) | 12.00 | -1.32% | 1.6x | 1d | 2d | +1.8% | ✓ | ✓ | — |
 ---
 
 *⚠️ Disclaimer: I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.*
