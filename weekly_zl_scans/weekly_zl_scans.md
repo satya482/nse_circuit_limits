@@ -84,7 +84,7 @@
 | [JPOLYINVST](https://in.tradingview.com/chart/?symbol=NSE:JPOLYINVST)<br><sub>↑CMF1d</sub> |  | 1w | ABOVE | 1w | +14.2% | +7.14% | 1050.00 | 1w | 20%  |
 | [MADRASFERT](https://in.tradingview.com/chart/?symbol=NSE:MADRASFERT)<br><sub>↓CMF25d</sub> |  | 1w | ABOVE | 1w | +0.9% | +3.10% | 59.82 | — | 20%  |
 | [DHARMAJ](https://in.tradingview.com/chart/?symbol=NSE:DHARMAJ)<br><sub>↓CMF3d</sub> | Agrochemical manufacturer pesticides fungicides herbicides farmers crops | 1w | ABOVE | 1w | +7.7% | +2.45% | 271.48 | — | 20%  |
-| [APARINDS](https://in.tradingview.com/chart/?symbol=NSE:APARINDS)<br><sub>↑CMF1d</sub> | Electrical cables, transformers oils, specialty chemicals manufacturing | 1w | BELOW | 1w | +7.0% | +1.43% | 15762.00 | — | 20%  |
+| [APARINDS](https://in.tradingview.com/chart/?symbol=NSE:APARINDS)<br><sub>↑CMF1d · DEL53%</sub> | Electrical cables, transformers oils, specialty chemicals manufacturing | 1w | BELOW | 1w | +7.0% | +1.43% | 15762.00 | — | 20%  |
 | [WELCORP](https://in.tradingview.com/chart/?symbol=NSE:WELCORP)<br><sub>↓CMF30d</sub> | Large-diameter pipes, steel products, infrastructure sector | 1w | BELOW | 1w | +5.8% | +4.71% | 2331.80 | — | 20%  |
 | [AEROFLEX](https://in.tradingview.com/chart/?symbol=NSE:AEROFLEX)<br><sub>↓CMF30d</sub> | Stainless steel corrugated hoses assemblies fittings manufacturing | 1w | BELOW | 1w | +6.5% | +5.00% | 504.00 | 8w | 20% 🟦 |
 | [INDSWFTLAB](https://in.tradingview.com/chart/?symbol=NSE:INDSWFTLAB)<br><sub>↑CMF3d</sub> | Pharma manufacturer tablets capsules injectables global markets | 1w | BELOW | 1w | +3.6% | +1.80% | 339.00 | — | 20%  |
