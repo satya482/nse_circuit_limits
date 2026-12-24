@@ -1,6 +1,6 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
-## RS High-Line Cross — 2026-12-18
-*Generated 2026-12-18 15:47 IST*
+## RS High-Line Cross — 2026-12-24
+*Generated 2026-12-24 19:24 IST*
 
 ### Scan definition
 | Filter | Value |
@@ -17,47 +17,32 @@
 
 ---
 
-**30 signals — RS high-line cross today**
+**15 signals — RS high-line cross today**
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:FACT,NSE:MARKSANS,NSE:GRANULES,NSE:TECHNOE,NSE:BLACKBUCK,NSE:PFOCUS,NSE:JUBLFOOD,NSE:BSE,NSE:GRAPHITE,NSE:MEDANTA,NSE:CEMPRO,NSE:CROMPTON,NSE:SYMBIOTEC,NSE:MINDACORP,NSE:CGCL,NSE:NETWEB,NSE:ASTERDM,NSE:NATCOPHARM,NSE:MOTILALOFS,NSE:PPLPHARMA,NSE:AVALON,NSE:SHAILY,NSE:AEGISLOG,NSE:RUBICON,NSE:KALYANKJIL,NSE:URBANCO,NSE:DOMS,NSE:AARTIPHARM,NSE:PGIL,NSE:CYIENT
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:SHREEJISPG,NSE:VIJAYA,NSE:KIOCL,NSE:PFOCUS,NSE:GMDCLTD,NSE:SYNGENE,NSE:VINATIORGA,NSE:JUBLINGREA,NSE:ENGINERSIN,NSE:ESDS,NSE:ASTRAMICRO,NSE:SYMBIOTEC,NSE:AARTIPHARM,NSE:AETHER,NSE:DHOOTTRANS
 ```
 
 | Symbol | Name | Close | 1D% | RS-High | Above% | RS | ZL | ZL-days | ZL+% | Sqz | ATR% | Early | Liq |
 |--------|------|------:|----:|--------:|-------:|:--:|:--:|--------:|-----:|:---:|-----:|------:|-----|
-| [FACT](https://in.tradingview.com/chart/?symbol=NSE:FACT) [20%]<br><sub>↑CMF0d</sub> | Fertilizer manufacturing, ammonia production, agricultural chemicals | 817.00 | +4.41% | 792.65 | +3.07% | 🔄 | ↑1d | 1d | +4.4% | ● | 3.2% | 89 | →29Cr · 97Cr |
-| [MARKSANS](https://in.tradingview.com/chart/?symbol=NSE:MARKSANS) [20%]<br><sub>↓CMF30d</sub> | Generic pharma formulations for US UK Australia Europe markets | 291.70 | +2.03% | 290.00 | +0.59% | ↑ | ↑2d | 2d | +3.8% | ● | 3.4% | 63 | →28Cr · 31Cr |
-| [GRANULES](https://in.tradingview.com/chart/?symbol=NSE:GRANULES) [20%]<br><sub>↑CMF4d</sub> | APIs and finished pharmaceutical formulations manufacturer | 872.00 | +2.59% | 857.85 | +1.65% | ↑ | ↑5d | 5d | +5.4% | ● | 3.0% | 60 | ↗128Cr · 366Cr |
-| [TECHNOE](https://in.tradingview.com/chart/?symbol=NSE:TECHNOE) [20%]<br><sub>↑CMF12d</sub> | Power infrastructure EPC contractor for generation and transmission | 952.00 | +2.07% | 951.70 | +0.03% | 🔄 | ↑1d | 1d | +2.1% | — | 3.5% | 59 | ↘24Cr · 28Cr |
-| [BLACKBUCK](https://in.tradingview.com/chart/?symbol=NSE:BLACKBUCK) [20%]<br><sub>↓CMF30d</sub> | Digital trucking platform: loads marketplace, payments, financing | 537.50 | +3.38% | 529.00 | +1.61% | ↑ | ↑2d | 2d | +5.1% | ● | 3.3% | 58 | ↗28Cr · 29Cr |
-| [PFOCUS](https://in.tradingview.com/chart/?symbol=NSE:PFOCUS) [20%]<br><sub>↓CMF28d</sub> | VFX animation post-production services global media entertainment | 253.55 | +5.12% | 246.80 | +2.74% | ↑ | ↑3d | 3d | +5.4% | ● | 5.2% | 57 | ↗113Cr · 152Cr |
-| [JUBLFOOD](https://in.tradingview.com/chart/?symbol=NSE:JUBLFOOD) [20%]<br><sub>↑CMF3d</sub> | Domino's Pizza franchisee, quick-service restaurants, India urban consumers | 436.40 | +2.08% | 430.45 | +1.38% | ↑ | ↑4d | 4d | +6.0% | ● | 3.1% | 56 | ↗91Cr · 115Cr |
-| [BSE](https://in.tradingview.com/chart/?symbol=NSE:BSE) [20%]<br><sub>↑CMF2d</sub> | Stock exchange platform equity derivatives debt mutual funds | 4319.00 | +9.41% | 4037.00 | +6.99% | 🔄 | ↑1d | 1d | +9.4% | — | 3.5% | 49 | →1739Cr · 6555Cr |
-| [GRAPHITE](https://in.tradingview.com/chart/?symbol=NSE:GRAPHITE) [20%]<br><sub>↑CMF0d</sub> | Graphite electrodes for electric arc furnace steel production | 868.00 | +8.94% | 803.60 | +8.01% | 🔄 | ↑1d | 1d | +8.9% | — | 3.8% | 49 | ↗106Cr · 574Cr |
-| [MEDANTA](https://in.tradingview.com/chart/?symbol=NSE:MEDANTA) [20%]<br><sub>↑CMF1d</sub> | Multi-specialty hospital chain, cardiac oncology focus, urban patients | 1598.50 | +4.39% | 1562.90 | +2.28% | ↑ | ↑12d | 12d | +10.6% | ● | 3.5% | 48 | →53Cr · 171Cr |
-| [CEMPRO](https://in.tradingview.com/chart/?symbol=NSE:CEMPRO) [10% 🟩]<br><sub>↑CMF10d</sub> | Heavy civil engineering EPC for Indian infrastructure projects | 1406.60 | +7.29% | 1323.80 | +6.25% | ↑ | ↑4d | 4d | +9.9% | — | 3.8% | 16 | →37Cr · 163Cr |
-| [CROMPTON](https://in.tradingview.com/chart/?symbol=NSE:CROMPTON) [20%]<br><sub>↓CMF11d</sub> | Fans, geysers, lighting fixtures for Indian households | 216.45 | +3.44% | 211.78 | +2.21% | ↑ | ↑5d | 5d | +6.8% | — | 4.2% | 15 | ↗237Cr · 245Cr |
-| [SYMBIOTEC](https://in.tradingview.com/chart/?symbol=NSE:SYMBIOTEC) [20%]<br><sub>↓CMF4d</sub> | Corticosteroid APIs, steroids, global pharma supply | 1755.00 | +1.97% | 1751.90 | +0.18% | ↑ | ↑6d | 6d | +13.5% | — | 4.3% | 14 | ↗100Cr · 70Cr |
-| [MINDACORP](https://in.tradingview.com/chart/?symbol=NSE:MINDACORP) [20%]<br><sub>↑CMF4d</sub> | Automotive components, mechatronics, electronics for vehicles | 828.00 | +3.42% | 805.60 | +2.78% | ↑ | ↑6d | 6d | +16.9% | — | 3.7% | 14 | ↗112Cr · 61Cr |
-| [CGCL](https://in.tradingview.com/chart/?symbol=NSE:CGCL) [20%]<br><sub>↑CMF4d</sub> | NBFC lending MSMEs affordable housing construction finance | 256.51 | +4.63% | 247.00 | +3.85% | ↑ | ↑8d | 8d | +15.0% | — | 3.6% | 12 | →177Cr · 263Cr |
-| [NETWEB](https://in.tradingview.com/chart/?symbol=NSE:NETWEB) [20%]<br><sub>↓CMF2d</sub> | Supercomputing systems design, manufacture, AI computing hardware | 4512.00 | +2.48% | 4457.00 | +1.23% | ↑ | ↑16d | 16d | +11.2% | — | 3.1% | 9 | ↘255Cr · 597Cr |
-| [ASTERDM](https://in.tradingview.com/chart/?symbol=NSE:ASTERDM) [20%]<br><sub>↑CMF23d</sub> | Multi-specialty hospitals clinics diagnostics India healthcare services | 886.00 | +2.46% | 872.75 | +1.52% | ↑ | ↑12d | 12d | +19.7% | — | 3.4% | 8 | ↗164Cr · 472Cr |
-| [NATCOPHARM](https://in.tradingview.com/chart/?symbol=NSE:NATCOPHARM) [20%]<br><sub>↑CMF0d</sub> | Generic oncology drugs manufacturing for global markets | 885.00 | +5.36% | 856.25 | +3.36% | ↑ | ↑12d | 12d | +10.0% | — | 3.2% | 8 | ↗84Cr · 378Cr |
-| [MOTILALOFS](https://in.tradingview.com/chart/?symbol=NSE:MOTILALOFS) [20%]<br><sub>↑CMF30d</sub> | Broking, wealth management, home finance, retail-institutional | 1314.00 | +2.26% | 1300.00 | +1.08% | ↑ | ↑33d | 33d | +36.2% | — | 3.6% | 5 | ↗206Cr · 126Cr |
-| [PPLPHARMA](https://in.tradingview.com/chart/?symbol=NSE:PPLPHARMA) [20%]<br><sub>↑CMF30d</sub> | CDMO services, hospital generics, pharma manufacturing solutions | 275.25 | +2.96% | 269.79 | +2.02% | ↑ | ↑15d | 15d | +19.2% | — | 3.0% | 5 | ↘133Cr · 116Cr |
-| [AVALON](https://in.tradingview.com/chart/?symbol=NSE:AVALON) [20%]<br><sub>↑CMF9d</sub> | Electronics manufacturing services for complex precision products | 2233.00 | +3.80% | 2162.00 | +3.28% | ↑ | ↑15d | 15d | +21.5% | — | 4.5% | 5 | ↘60Cr · 74Cr |
-| [SHAILY](https://in.tradingview.com/chart/?symbol=NSE:SHAILY) [20%]<br><sub>↑CMF16d</sub> | Precision injection molded plastic components for automotive OEMs | 3821.00 | +7.36% | 3694.80 | +3.42% | ↑ | ↑17d | 17d | +31.5% | — | 4.3% | 3 | ↘73Cr · 279Cr |
-| [AEGISLOG](https://in.tradingview.com/chart/?symbol=NSE:AEGISLOG) [20% 🟦]<br><sub>↑CMF30d</sub> | Bulk liquid terminals oil gas chemicals logistics | 1471.00 | +5.63% | 1409.90 | +4.33% | ↑ | ↑17d | 17d | +23.8% | — | 4.1% | 3 | ↘86Cr · 182Cr |
-| [RUBICON](https://in.tradingview.com/chart/?symbol=NSE:RUBICON) [20%]<br><sub>↑CMF30d</sub> | Complex generics and specialty formulations for Indian patients | 2196.00 | +2.17% | 2169.80 | +1.21% | ↑ | ↑18d | 18d | +31.1% | — | 3.4% | 2 | →59Cr · 79Cr |
-| [KALYANKJIL](https://in.tradingview.com/chart/?symbol=NSE:KALYANKJIL) [20%]<br><sub>↑CMF29d</sub> | Gold jewelry retail, pan-India stores, mass-affluent consumers | 726.65 | +3.04% | 711.65 | +2.11% | ↑ | ↑32d | 32d | +43.0% | — | 3.6% | 0 | ↘667Cr · 997Cr |
-| [URBANCO](https://in.tradingview.com/chart/?symbol=NSE:URBANCO) [20%]<br><sub>↑CMF25d</sub> | Home services marketplace connecting customers with beauty plumbers electricians | 207.40 | +8.02% | 193.90 | +6.96% | ↑ | ↑35d | 35d | +41.9% | — | 4.1% | 0 | ↘178Cr · 646Cr |
-| [DOMS](https://in.tradingview.com/chart/?symbol=NSE:DOMS) [20%]<br><sub>↑CMF17d</sub> | Pencils pens erasers stationery kids students professionals | 2560.00 | +7.70% | 2394.00 | +6.93% | ↑ | ↑32d | 32d | +35.1% | — | 3.8% | 0 | →17Cr · 74Cr |
-| [AARTIPHARM](https://in.tradingview.com/chart/?symbol=NSE:AARTIPHARM) [20%]<br><sub>↑CMF4d</sub> | API manufacturer, advanced intermediates, global pharma supply | 1242.00 | +4.11% | 1195.00 | +3.93% | ↑ | ↑34d | 34d | +42.3% | — | 4.5% | 0 | →78Cr · 61Cr |
-| [PGIL](https://in.tradingview.com/chart/?symbol=NSE:PGIL) [20%]<br><sub>↑CMF30d</sub> | Apparel manufacturing and export, global fashion brands | 1699.50 | +3.06% | 1652.40 | +2.85% | ↑ | ↑34d | 34d | +42.5% | — | 3.8% | 0 | ↘30Cr · 42Cr |
-| [CYIENT](https://in.tradingview.com/chart/?symbol=NSE:CYIENT) [20%]<br><sub>↑CMF13d</sub> | Engineering services, product design, manufacturing digital transformation | 1473.80 | +1.99% | 1450.90 | +1.58% | ↑ | ↑20d | 20d | +32.7% | — | 3.6% | 0 | ↘100Cr · 39Cr |
+| [SHREEJISPG](https://in.tradingview.com/chart/?symbol=NSE:SHREEJISPG) [20%]<br><sub>↓CMF15d</sub> | Dry bulk shipping services maritime logistics operator | 940.70 | +3.23% | 933.95 | +0.72% | 🔄 | ↑1d | 1d | +3.2% | ● | 3.8% | 94 | ↗152Cr · 125Cr |
+| [VIJAYA](https://in.tradingview.com/chart/?symbol=NSE:VIJAYA) [20%]<br><sub>↑CMF0d · DEL63%(T-1)</sub> | Diagnostic imaging radiology labs southern India healthcare | 1615.90 | +3.31% | 1576.40 | +2.51% | 🔄 | ↑1d | 1d | +3.3% | ● | 3.2% | 94 | ↗21Cr · 22Cr |
+| [KIOCL](https://in.tradingview.com/chart/?symbol=NSE:KIOCL) [20%]<br><sub>↓CMF30d</sub> | Iron ore pellets and pig iron manufacturer for steelmakers | 319.90 | +6.03% | 306.90 | +4.24% | 🔄 | ↑1d | 1d | +6.0% | ● | 4.7% | 89 | ↗35Cr · 343Cr |
+| [PFOCUS](https://in.tradingview.com/chart/?symbol=NSE:PFOCUS) [20%]<br><sub>↓CMF30d</sub> | VFX animation post-production services global media entertainment | 254.50 | +4.82% | 250.00 | +1.80% | 🔄 | ↑7d | 7d | +5.8% | ● | 5.5% | 83 | →119Cr · 191Cr |
+| [GMDCLTD](https://in.tradingview.com/chart/?symbol=NSE:GMDCLTD) [20%]<br><sub>↓CMF16d</sub> | Lignite mining, thermal power generation, industrial minerals | 452.50 | +5.28% | 445.50 | +1.57% | 🔄 | ↑1d | 1d | +5.3% | — | 4.6% | 49 | ↗221Cr · 1955Cr |
+| [SYNGENE](https://in.tradingview.com/chart/?symbol=NSE:SYNGENE) [20%]<br><sub>↑CMF0d</sub> | Drug discovery development manufacturing services biotech | 448.05 | +1.62% | 443.00 | +1.14% | ↑ | ↑1d | 1d | +1.6% | — | 3.4% | 24 | ↗40Cr · 34Cr |
+| [VINATIORGA](https://in.tradingview.com/chart/?symbol=NSE:VINATIORGA) [20%]<br><sub>↑CMF0d</sub> | Specialty chemicals manufacturer for polymers, coatings, pharmaceuticals | 1174.00 | +5.92% | 1124.00 | +4.45% | ↑ | ↑1d | 1d | +5.9% | — | 3.3% | 19 | ↗6Cr · 24Cr |
+| [JUBLINGREA](https://in.tradingview.com/chart/?symbol=NSE:JUBLINGREA) [20%]<br><sub>↑CMF0d</sub> | Specialty chemicals, APIs, nutrition ingredients for pharma | 660.10 | +14.49% | 580.00 | +13.81% | ↑ | ↑2d | 2d | +18.0% | — | 4.8% | 18 | ↗241Cr · 2204Cr |
+| [ENGINERSIN](https://in.tradingview.com/chart/?symbol=NSE:ENGINERSIN) [20%]<br><sub>↓CMF17d</sub> | EPC contractor petroleum refineries chemicals plants infrastructure | 332.80 | +2.49% | 328.95 | +1.17% | ↑ | ↑4d | 4d | +9.6% | — | 4.0% | 16 | ↗174Cr · 533Cr |
+| [ESDS](https://in.tradingview.com/chart/?symbol=NSE:ESDS) [5% 🟥]<br><sub>↓CMF30d</sub> | Cloud infrastructure GPU computing managed services data centre AI | 1054.00 | +0.18% | 1052.90 | +0.10% | ↑ | ↑4d | 4d | +3.8% | — | 5.0% | 16 | →51Cr · 29Cr |
+| [ASTRAMICRO](https://in.tradingview.com/chart/?symbol=NSE:ASTRAMICRO) [20%]<br><sub>↑CMF6d</sub> | RF microwave modules defense space telecom systems | 1898.00 | +5.29% | 1826.70 | +3.90% | ↑ | ↑7d | 7d | +10.5% | — | 3.8% | 13 | ↗131Cr · 310Cr |
+| [SYMBIOTEC](https://in.tradingview.com/chart/?symbol=NSE:SYMBIOTEC) [20%]<br><sub>↑CMF0d</sub> | Corticosteroid APIs, steroids, global pharma supply | 1808.20 | +7.04% | 1728.00 | +4.64% | ↑ | ↑10d | 10d | +16.9% | — | 4.6% | 10 | ↗125Cr · 274Cr |
+| [AARTIPHARM](https://in.tradingview.com/chart/?symbol=NSE:AARTIPHARM) [20%]<br><sub>↑CMF8d</sub> | API manufacturer, advanced intermediates, global pharma supply | 1215.90 | +2.04% | 1205.00 | +0.90% | ↑ | ↑38d | 38d | +39.3% | — | 4.3% | 5 | ↘58Cr · 48Cr |
+| [AETHER](https://in.tradingview.com/chart/?symbol=NSE:AETHER) [20%]<br><sub>↑CMF25d</sub> | Specialty chemical intermediates for pharma agrochemical materials | 2090.00 | +3.75% | 2045.00 | +2.20% | ↑ | ↑22d | 22d | +30.9% | — | 3.7% | 0 | ↘73Cr · 149Cr |
+| [DHOOTTRANS](https://in.tradingview.com/chart/?symbol=NSE:DHOOTTRANS) [20%]<br><sub>↑CMF6d</sub> | Wiring harnesses, electrical systems, automotive Tier-1 supplier | 1911.20 | +2.91% | 1885.00 | +1.39% | ↑ | ↑21d | 21d | +23.5% | — | 3.5% | 0 | →81Cr · 49Cr |
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:FACT,NSE:MARKSANS,NSE:GRANULES,NSE:TECHNOE,NSE:BLACKBUCK,NSE:PFOCUS,NSE:JUBLFOOD,NSE:BSE,NSE:GRAPHITE,NSE:MEDANTA,NSE:CEMPRO,NSE:CROMPTON,NSE:SYMBIOTEC,NSE:MINDACORP,NSE:CGCL,NSE:NETWEB,NSE:ASTERDM,NSE:NATCOPHARM,NSE:MOTILALOFS,NSE:PPLPHARMA,NSE:AVALON,NSE:SHAILY,NSE:AEGISLOG,NSE:RUBICON,NSE:KALYANKJIL,NSE:URBANCO,NSE:DOMS,NSE:AARTIPHARM,NSE:PGIL,NSE:CYIENT
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:SHREEJISPG,NSE:VIJAYA,NSE:KIOCL,NSE:PFOCUS,NSE:GMDCLTD,NSE:SYNGENE,NSE:VINATIORGA,NSE:JUBLINGREA,NSE:ENGINERSIN,NSE:ESDS,NSE:ASTRAMICRO,NSE:SYMBIOTEC,NSE:AARTIPHARM,NSE:AETHER,NSE:DHOOTTRANS
 ```
 
 ---
