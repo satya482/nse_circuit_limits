@@ -1,8 +1,8 @@
 {
-  "version": "2026-12-14",
-  "n_stocks": 1487,
-  "n_groups": 1061,
-  "n_singletons": 909,
+  "version": "2026-12-24",
+  "n_stocks": 1479,
+  "n_groups": 1053,
+  "n_singletons": 897,
   "groups": {
     "group_0003": {
       "label": "Banking Financial",
@@ -50,9 +50,10 @@
         "TATACAP",
         "TATAINVEST",
         "TSFINV",
+        "VERITASFIN",
         "VHL"
       ],
-      "size": 44
+      "size": 45
     },
     "group_0041": {
       "label": "Solar Photovoltaic",
@@ -60,34 +61,28 @@
         "AFCONS",
         "ALPEXSOLAR",
         "ASHOKA",
-        "BLKASHYAP",
         "BORORENEW",
-        "CAPACITE",
         "CEIGALL",
         "CEMPRO",
         "DBL",
         "EMMVEE",
-        "GARUDA",
         "GKENERGY",
         "HGINFRA",
         "INA",
         "JKIL",
         "JNKINDIA",
-        "KPIL",
         "ONIXSOLAR",
         "ORIANA",
         "PREMIERENE",
         "SAATVIKGL",
         "SWSOLAR",
-        "TECHNOE",
-        "TRANSRAILL",
         "VIKRAMSOLR",
         "VINDHYATEL",
         "WAAREEENER",
         "WAAREERTL",
         "WEBELSOLAR"
       ],
-      "size": 29
+      "size": 23
     },
     "group_0010": {
       "label": "Active Pharmaceutical",
@@ -119,7 +114,6 @@
     "group_0032": {
       "label": "Public Enterprise",
       "members": [
-        "BEL",
         "COCHINSHIP",
         "CONCOR",
         "HEMIPROP",
@@ -129,7 +123,6 @@
         "IRCTC",
         "IREDA",
         "IRFC",
-        "MAZDOCK",
         "MOIL",
         "NATIONALUM",
         "NBCC",
@@ -139,7 +132,29 @@
         "RECLTD",
         "SJVN"
       ],
-      "size": 19
+      "size": 17
+    },
+    "group_0027": {
+      "label": "Original Equipment",
+      "members": [
+        "AMBER",
+        "AXISCADES",
+        "AZAD",
+        "DYNAMATECH",
+        "ENDURANCE",
+        "EPACK",
+        "GALAPREC",
+        "HAPPYFORGE",
+        "RACLGEAR",
+        "ROLEXRINGS",
+        "SANSERA",
+        "SPECTRUM",
+        "UNIMECH",
+        "UNOMINDA",
+        "VINYAS",
+        "VOEPL"
+      ],
+      "size": 16
     },
     "group_0028": {
       "label": "Consumer Goods",
@@ -163,27 +178,6 @@
       ],
       "size": 16
     },
-    "group_0027": {
-      "label": "Original Equipment",
-      "members": [
-        "AMBER",
-        "AXISCADES",
-        "AZAD",
-        "DYNAMATECH",
-        "ENDURANCE",
-        "EPACK",
-        "HAPPYFORGE",
-        "RACLGEAR",
-        "ROLEXRINGS",
-        "SANSERA",
-        "SPECTRUM",
-        "UNIMECH",
-        "UNOMINDA",
-        "VINYAS",
-        "VOEPL"
-      ],
-      "size": 15
-    },
     "group_0094": {
       "label": "Cement Manufacturer",
       "members": [
@@ -205,6 +199,25 @@
       ],
       "size": 15
     },
+    "group_0008": {
+      "label": "Real Estate",
+      "members": [
+        "AJMERA",
+        "ARKADE",
+        "DBREALTY",
+        "HUBTOWN",
+        "KALPATARU",
+        "LODHA",
+        "LOTUSDEV",
+        "MARATHON",
+        "OBEROIRLTY",
+        "OMAXE",
+        "RAYMONDREL",
+        "RUSTOMJEE",
+        "SUNTECK"
+      ],
+      "size": 13
+    },
     "group_0049": {
       "label": "Public Enterprise",
       "members": [
@@ -219,10 +232,9 @@
         "IOC",
         "MRPL",
         "OIL",
-        "ONGC",
-        "VOGL"
+        "ONGC"
       ],
-      "size": 13
+      "size": 12
     },
     "group_0019": {
       "label": "Infrastructure Investment",
@@ -233,7 +245,7 @@
         "CUBEINVIT",
         "INDIGRID",
         "INDUSINVIT",
-        "IRBIT",
+        "NDRINVIT",
         "NHIT",
         "RIIT",
         "SEITINVIT",
@@ -274,22 +286,6 @@
       ],
       "size": 10
     },
-    "group_0008": {
-      "label": "Real Estate",
-      "members": [
-        "AJMERA",
-        "ARKADE",
-        "HUBTOWN",
-        "KALPATARU",
-        "LODHA",
-        "LOTUSDEV",
-        "MARATHON",
-        "RAYMONDREL",
-        "RUSTOMJEE",
-        "SUNTECK"
-      ],
-      "size": 10
-    },
     "group_0026": {
       "label": "Small Finance",
       "members": [
@@ -325,8 +321,8 @@
         "DPEL",
         "INDOTECH",
         "MARSONS",
-        "RAMRAT",
-        "TARIL"
+        "TARIL",
+        "TMCINDIA"
       ],
       "size": 7
     },
@@ -354,17 +350,6 @@
       ],
       "size": 6
     },
-    "group_0136": {
-      "label": "Integrated Textile",
-      "members": [
-        "ARVIND",
-        "JINDWORLD",
-        "NAHARSPING",
-        "NITINSPIN",
-        "UNITEDPOLY"
-      ],
-      "size": 5
-    },
     "group_0023": {
       "label": "City Distribution",
       "members": [
@@ -382,8 +367,8 @@
         "BENARAS",
         "INDHOTEL",
         "JUNIPER",
-        "ORIENTHOT",
-        "TAJGVK"
+        "KRISHNAGVK",
+        "ORIENTHOT"
       ],
       "size": 5
     },
@@ -431,6 +416,16 @@
       ],
       "size": 5
     },
+    "group_0136": {
+      "label": "Integrated Textile",
+      "members": [
+        "ARVIND",
+        "JINDWORLD",
+        "NITINSPIN",
+        "UNITEDPOLY"
+      ],
+      "size": 4
+    },
     "group_0033": {
       "label": "Paint Industry",
       "members": [
@@ -451,6 +446,16 @@
       ],
       "size": 4
     },
+    "group_0007": {
+      "label": "Engineering Procurement",
+      "members": [
+        "BLKASHYAP",
+        "CAPACITE",
+        "GARUDA",
+        "TECHNOE"
+      ],
+      "size": 4
+    },
     "group_0111": {
       "label": "Fertilizers Prominent",
       "members": [
@@ -458,16 +463,6 @@
         "GSFC",
         "NFL",
         "RCF"
-      ],
-      "size": 4
-    },
-    "group_0080": {
-      "label": "Ferrous Metals",
-      "members": [
-        "GRAVITA",
-        "JAINREC",
-        "NRL",
-        "POCL"
       ],
       "size": 4
     },
@@ -541,8 +536,8 @@
       "label": "Sebi Category",
       "members": [
         "AKCAPIT",
-        "ARYAMAN",
-        "GCSL"
+        "GCSL",
+        "INCRDFIN"
       ],
       "size": 3
     },
@@ -579,15 +574,6 @@
         "BAJAJELEC",
         "HAVELLS",
         "POLYCAB"
-      ],
-      "size": 3
-    },
-    "group_0031": {
-      "label": "Steel Wire",
-      "members": [
-        "BANSALWIRE",
-        "BHARATWIRE",
-        "RAJRATAN"
       ],
       "size": 3
     },
@@ -636,12 +622,12 @@
       ],
       "size": 3
     },
-    "group_0053": {
-      "label": "Real Estate",
+    "group_0160": {
+      "label": "Private Bank",
       "members": [
-        "DBREALTY",
-        "OBEROIRLTY",
-        "OMAXE"
+        "CUB",
+        "DCBBANK",
+        "KTKBANK"
       ],
       "size": 3
     },
@@ -681,6 +667,15 @@
       ],
       "size": 3
     },
+    "group_0080": {
+      "label": "Ferrous Metals",
+      "members": [
+        "GUJVICTORY",
+        "JAINREC",
+        "NRL"
+      ],
+      "size": 3
+    },
     "group_0084": {
       "label": "Optical Fiber",
       "members": [
@@ -714,6 +709,15 @@
         "INOXGREEN",
         "INOXWIND",
         "SUZLON"
+      ],
+      "size": 3
+    },
+    "group_0105": {
+      "label": "Jewellery Retailer",
+      "members": [
+        "LALITHAA",
+        "SENCO",
+        "TBZ"
       ],
       "size": 3
     },
@@ -774,11 +778,11 @@
       ],
       "size": 2
     },
-    "group_0037": {
-      "label": "Real Estate",
+    "group_0014": {
+      "label": "Serves Diverse",
       "members": [
-        "ASHIANA",
-        "GANESHHOU"
+        "ARFIN",
+        "RICOAUTO"
       ],
       "size": 2
     },
@@ -787,6 +791,14 @@
       "members": [
         "ASHOKLEY",
         "SMLMAH"
+      ],
+      "size": 2
+    },
+    "group_0075": {
+      "label": "Gulf Cooperation",
+      "members": [
+        "ASTERDM",
+        "GEOJITFSL"
       ],
       "size": 2
     },
@@ -827,6 +839,22 @@
       "members": [
         "BAJEL",
         "VIKRAN"
+      ],
+      "size": 2
+    },
+    "group_0031": {
+      "label": "Steel Wire",
+      "members": [
+        "BANSALWIRE",
+        "RAJRATAN"
+      ],
+      "size": 2
+    },
+    "group_0081": {
+      "label": "Public Undertaking",
+      "members": [
+        "BEL",
+        "MAZDOCK"
       ],
       "size": 2
     },
@@ -947,14 +975,6 @@
       "members": [
         "DBOL",
         "DHAMPURSUG"
-      ],
-      "size": 2
-    },
-    "group_0160": {
-      "label": "Private Bank",
-      "members": [
-        "DCBBANK",
-        "KTKBANK"
       ],
       "size": 2
     },
@@ -1126,6 +1146,14 @@
       ],
       "size": 2
     },
+    "group_0131": {
+      "label": "Recycling Industry",
+      "members": [
+        "GRAVITA",
+        "POCL"
+      ],
+      "size": 2
+    },
     "group_0082": {
       "label": "Heritage Foods",
       "members": [
@@ -1150,19 +1178,19 @@
       ],
       "size": 2
     },
-    "group_0166": {
-      "label": "Consumer Appliances",
-      "members": [
-        "HINDWAREAP",
-        "IFBIND"
-      ],
-      "size": 2
-    },
     "group_0167": {
       "label": "Star Export",
       "members": [
         "HMAAGRO",
         "STYLAMIND"
+      ],
+      "size": 2
+    },
+    "group_0140": {
+      "label": "Flexible Packaging",
+      "members": [
+        "HUHTAMAKI",
+        "UFLEX"
       ],
       "size": 2
     },
@@ -1222,19 +1250,19 @@
       ],
       "size": 2
     },
+    "group_0143": {
+      "label": "Jindal Photo",
+      "members": [
+        "JINDALPHOT",
+        "JPOLYINVST"
+      ],
+      "size": 2
+    },
     "group_0097": {
       "label": "Computer Numerical",
       "members": [
         "JYOTICNC",
         "MACPOWER"
-      ],
-      "size": 2
-    },
-    "group_0083": {
-      "label": "Plastic Extrusion",
-      "members": [
-        "KABRAEXTRU",
-        "RAJOOENG"
       ],
       "size": 2
     },
@@ -1270,19 +1298,19 @@
       ],
       "size": 2
     },
+    "group_0144": {
+      "label": "Power Transmission",
+      "members": [
+        "KPIL",
+        "TRANSRAILL"
+      ],
+      "size": 2
+    },
     "group_0171": {
       "label": "Frozen Desserts",
       "members": [
         "KWIL",
         "VADILALIND"
-      ],
-      "size": 2
-    },
-    "group_0105": {
-      "label": "Jewellery Retailer",
-      "members": [
-        "LALITHAA",
-        "TBZ"
       ],
       "size": 2
     },
@@ -1299,6 +1327,14 @@
       "members": [
         "LUMAXIND",
         "LUMAXTECH"
+      ],
+      "size": 2
+    },
+    "group_0145": {
+      "label": "Laxmi Organic",
+      "members": [
+        "LXCHEM",
+        "VINATIORGA"
       ],
       "size": 2
     },
@@ -1406,19 +1442,19 @@
       ],
       "size": 2
     },
-    "group_0139": {
-      "label": "Fragrances Flavors",
-      "members": [
-        "SACHEEROME",
-        "SHK"
-      ],
-      "size": 2
-    },
     "group_0119": {
       "label": "Safari Industries",
       "members": [
         "SAFARI",
         "VIPIND"
+      ],
+      "size": 2
+    },
+    "group_0146": {
+      "label": "Prominent Manufacturer",
+      "members": [
+        "SANSTAR",
+        "SHILCTECH"
       ],
       "size": 2
     },
@@ -1483,14 +1519,6 @@
       "members": [
         "SURAKSHA",
         "THYROCARE"
-      ],
-      "size": 2
-    },
-    "group_0142": {
-      "label": "Consumer Durables",
-      "members": [
-        "TTKPRESTIG",
-        "WHIRLPOOL"
       ],
       "size": 2
     },
@@ -1844,6 +1872,13 @@
       ],
       "size": 1
     },
+    "singleton_0267": {
+      "label": "Apex Frozen Foods Ltd.",
+      "members": [
+        "APEX"
+      ],
+      "size": 1
+    },
     "singleton_0048": {
       "label": "APL Apollo Tubes Limited",
       "members": [
@@ -1893,17 +1928,17 @@
       ],
       "size": 1
     },
-    "singleton_0176": {
-      "label": "Arfin India Ltd",
-      "members": [
-        "ARFIN"
-      ],
-      "size": 1
-    },
     "singleton_0057": {
       "label": "ArisInfra Solutions Limited",
       "members": [
         "ARIS"
+      ],
+      "size": 1
+    },
+    "singleton_0329": {
+      "label": "ArMee Infotech Limited",
+      "members": [
+        "ARMEE"
       ],
       "size": 1
     },
@@ -1942,6 +1977,13 @@
       ],
       "size": 1
     },
+    "singleton_0378": {
+      "label": "Aryaman Financial Services Limited",
+      "members": [
+        "ARYAMAN"
+      ],
+      "size": 1
+    },
     "singleton_0064": {
       "label": "Asahi India Glass Limited",
       "members": [
@@ -1949,17 +1991,17 @@
       ],
       "size": 1
     },
-    "singleton_0214": {
-      "label": "Associated Alcohols & Breweries Ltd.",
-      "members": [
-        "ASALCBR"
-      ],
-      "size": 1
-    },
     "singleton_0066": {
       "label": "Ashapura Minechem Ltd",
       "members": [
         "ASHAPURMIN"
+      ],
+      "size": 1
+    },
+    "singleton_0394": {
+      "label": "Ashiana Housing Limited",
+      "members": [
+        "ASHIANA"
       ],
       "size": 1
     },
@@ -1991,24 +2033,10 @@
       ],
       "size": 1
     },
-    "singleton_0224": {
-      "label": "Asian Star Co. Ltd.",
-      "members": [
-        "ASTAR"
-      ],
-      "size": 1
-    },
     "singleton_0073": {
       "label": "Astec Lifesciences Limited",
       "members": [
         "ASTEC"
-      ],
-      "size": 1
-    },
-    "singleton_0319": {
-      "label": "Aster DM Quality Care Limited",
-      "members": [
-        "ASTERDM"
       ],
       "size": 1
     },
@@ -2425,6 +2453,13 @@
       ],
       "size": 1
     },
+    "singleton_0414": {
+      "label": "Borosil Scientific Limited",
+      "members": [
+        "BOROSCI"
+      ],
+      "size": 1
+    },
     "singleton_0526": {
       "label": "Bosch Limited",
       "members": [
@@ -2712,13 +2747,6 @@
       ],
       "size": 1
     },
-    "singleton_0162": {
-      "label": "Commercial Syn Bags Limited",
-      "members": [
-        "COMSYN"
-      ],
-      "size": 1
-    },
     "singleton_0163": {
       "label": "Confidence Petroleum India Limited",
       "members": [
@@ -2782,13 +2810,6 @@
       ],
       "size": 1
     },
-    "singleton_0596": {
-      "label": "City Union Bank Limited",
-      "members": [
-        "CUB"
-      ],
-      "size": 1
-    },
     "singleton_0597": {
       "label": "Cummins India Limited",
       "members": [
@@ -2828,13 +2849,6 @@
       "label": "Dalmia Bharat Sugar & Industries Ltd.",
       "members": [
         "DALMIASUG"
-      ],
-      "size": 1
-    },
-    "singleton_0180": {
-      "label": "DAM Capital Advisors Ltd.",
-      "members": [
-        "DAMCAPITAL"
       ],
       "size": 1
     },
@@ -3010,13 +3024,6 @@
       "label": "Dynacons Systems & Solutions Ltd.",
       "members": [
         "DSSL"
-      ],
-      "size": 1
-    },
-    "singleton_0646": {
-      "label": "Dhunseri Ventures Limited",
-      "members": [
-        "DVL"
       ],
       "size": 1
     },
@@ -3244,6 +3251,13 @@
       ],
       "size": 1
     },
+    "singleton_0422": {
+      "label": "Emkay Tools Limited",
+      "members": [
+        "ETL"
+      ],
+      "size": 1
+    },
     "singleton_0235": {
       "label": "Eureka Forbes Limited",
       "members": [
@@ -3370,13 +3384,6 @@
       ],
       "size": 1
     },
-    "singleton_0417": {
-      "label": "FlySBS Aviation Limited",
-      "members": [
-        "FLYSBS"
-      ],
-      "size": 1
-    },
     "singleton_0433": {
       "label": "Foodlink F&B Holdings (India) Limited",
       "members": [
@@ -3433,13 +3440,6 @@
       ],
       "size": 1
     },
-    "singleton_0467": {
-      "label": "Gala Precision Engineering Limited",
-      "members": [
-        "GALAPREC"
-      ],
-      "size": 1
-    },
     "singleton_0261": {
       "label": "Gallantt Ispat Limited",
       "members": [
@@ -3458,6 +3458,13 @@
       "label": "Gandhi Special Tubes Limited",
       "members": [
         "GANDHITUBE"
+      ],
+      "size": 1
+    },
+    "singleton_0450": {
+      "label": "Ganesh Housing Limited",
+      "members": [
+        "GANESHHOU"
       ],
       "size": 1
     },
@@ -3482,13 +3489,6 @@
       ],
       "size": 1
     },
-    "singleton_0771": {
-      "label": "Geojit Financial Services Ltd",
-      "members": [
-        "GEOJITFSL"
-      ],
-      "size": 1
-    },
     "singleton_0271": {
       "label": "Great Eastern Shipping Co. Ltd.",
       "members": [
@@ -3507,13 +3507,6 @@
       "label": "Gujarat Industries Power Co. Ltd.",
       "members": [
         "GIPCL"
-      ],
-      "size": 1
-    },
-    "singleton_0274": {
-      "label": "Gujarat Kidney & Super Speciality Ltd.",
-      "members": [
-        "GKSL"
       ],
       "size": 1
     },
@@ -3748,13 +3741,6 @@
       ],
       "size": 1
     },
-    "singleton_0469": {
-      "label": "Hariom Pipe Industries Ltd.",
-      "members": [
-        "HARIOMPIPE"
-      ],
-      "size": 1
-    },
     "singleton_0307": {
       "label": "Harsha Engineers International Ltd.",
       "members": [
@@ -3923,13 +3909,6 @@
       ],
       "size": 1
     },
-    "singleton_0911": {
-      "label": "Huhtamaki India Limited",
-      "members": [
-        "HUHTAMAKI"
-      ],
-      "size": 1
-    },
     "singleton_0912": {
       "label": "Hyundai Motor India Limited",
       "members": [
@@ -3983,6 +3962,13 @@
       "label": "Indian Energy Exchange Ltd.",
       "members": [
         "IEX"
+      ],
+      "size": 1
+    },
+    "singleton_0454": {
+      "label": "IFB Industries Ltd",
+      "members": [
+        "IFBIND"
       ],
       "size": 1
     },
@@ -4140,6 +4126,13 @@
       ],
       "size": 1
     },
+    "singleton_0491": {
+      "label": "Integris Medtech Limited",
+      "members": [
+        "INTEGRIS"
+      ],
+      "size": 1
+    },
     "singleton_0358": {
       "label": "Intellect Design Arena Ltd",
       "members": [
@@ -4287,24 +4280,10 @@
       ],
       "size": 1
     },
-    "singleton_0377": {
-      "label": "Jindal Photo Limited",
-      "members": [
-        "JINDALPHOT"
-      ],
-      "size": 1
-    },
     "singleton_0926": {
       "label": "Jio Financial Services Limited",
       "members": [
         "JIOFIN"
-      ],
-      "size": 1
-    },
-    "singleton_0927": {
-      "label": "Jain Irrigation Systems Limited",
-      "members": [
-        "JISLJALEQS"
       ],
       "size": 1
     },
@@ -4420,6 +4399,13 @@
       ],
       "size": 1
     },
+    "singleton_0492": {
+      "label": "Kabra ExtrusionTechnik Ltd.",
+      "members": [
+        "KABRAEXTRU"
+      ],
+      "size": 1
+    },
     "singleton_0395": {
       "label": "Kajaria Ceramics Limited",
       "members": [
@@ -4452,6 +4438,13 @@
       "label": "Karamtara Engineering Limited",
       "members": [
         "KARAMTARA"
+      ],
+      "size": 1
+    },
+    "singleton_0502": {
+      "label": "Karnika Industries Ltd.",
+      "members": [
+        "KARNIKA"
       ],
       "size": 1
     },
@@ -4651,6 +4644,13 @@
       ],
       "size": 1
     },
+    "singleton_0504": {
+      "label": "Lalbaba Engineering Limited",
+      "members": [
+        "LALBABA"
+      ],
+      "size": 1
+    },
     "singleton_0428": {
       "label": "Dr. Lal PathLabs Limited",
       "members": [
@@ -4795,13 +4795,6 @@
       "label": "Lupin Limited",
       "members": [
         "LUPIN"
-      ],
-      "size": 1
-    },
-    "singleton_0446": {
-      "label": "Laxmi Organic Industries Ltd.",
-      "members": [
-        "LXCHEM"
       ],
       "size": 1
     },
@@ -5029,13 +5022,6 @@
       ],
       "size": 1
     },
-    "singleton_0476": {
-      "label": "MIC Electronics Limited",
-      "members": [
-        "MICEL"
-      ],
-      "size": 1
-    },
     "singleton_0477": {
       "label": "Mishra Dhatu Nigam Ltd.",
       "members": [
@@ -5054,6 +5040,13 @@
       "label": "Meghna Infracon Infrastructure Limited",
       "members": [
         "MIIL"
+      ],
+      "size": 1
+    },
+    "singleton_0507": {
+      "label": "Milestone Gears Limited",
+      "members": [
+        "MILEGEARS"
       ],
       "size": 1
     },
@@ -5299,13 +5292,6 @@
       "label": "Nibe Ltd.",
       "members": [
         "NIBE"
-      ],
-      "size": 1
-    },
-    "singleton_0306": {
-      "label": "NIIT Limited",
-      "members": [
-        "NIITLTD"
       ],
       "size": 1
     },
@@ -5589,13 +5575,6 @@
       ],
       "size": 1
     },
-    "singleton_0956": {
-      "label": "Permanent Magnets Limited",
-      "members": [
-        "PERMAGN"
-      ],
-      "size": 1
-    },
     "singleton_0957": {
       "label": "Purple Style Labs Limited",
       "members": [
@@ -5799,13 +5778,6 @@
       ],
       "size": 1
     },
-    "singleton_0588": {
-      "label": "Pradeep Metals Limited",
-      "members": [
-        "PRADPME"
-      ],
-      "size": 1
-    },
     "singleton_0589": {
       "label": "PRAJ Industries Limited",
       "members": [
@@ -5817,13 +5789,6 @@
       "label": "Prasol Chemicals Limited",
       "members": [
         "PRASOLCHEM"
-      ],
-      "size": 1
-    },
-    "singleton_0331": {
-      "label": "Precision Camshafts Ltd.",
-      "members": [
-        "PRECAM"
       ],
       "size": 1
     },
@@ -5922,13 +5887,6 @@
       "label": "PTC Industries Ltd",
       "members": [
         "PTCIL"
-      ],
-      "size": 1
-    },
-    "singleton_0608": {
-      "label": "Punjab Chemicals & Crop Protection Ltd.",
-      "members": [
-        "PUNJABCHEM"
       ],
       "size": 1
     },
@@ -6037,6 +5995,13 @@
       ],
       "size": 1
     },
+    "singleton_0545": {
+      "label": "Ram Ratna Wires Limited",
+      "members": [
+        "RAMRAT"
+      ],
+      "size": 1
+    },
     "singleton_0628": {
       "label": "RateGain Travel Technologies Ltd.",
       "members": [
@@ -6069,13 +6034,6 @@
       "label": "Refex Industries Limited",
       "members": [
         "REFEX"
-      ],
-      "size": 1
-    },
-    "singleton_0348": {
-      "label": "Regaal Resources Limited",
-      "members": [
-        "REGAAL"
       ],
       "size": 1
     },
@@ -6132,20 +6090,6 @@
       "label": "RHI Magnesita India Limited",
       "members": [
         "RHIM"
-      ],
-      "size": 1
-    },
-    "singleton_0680": {
-      "label": "Rico Auto Industries Limited",
-      "members": [
-        "RICOAUTO"
-      ],
-      "size": 1
-    },
-    "singleton_0643": {
-      "label": "Reliance Industrial Infrastructure Limited",
-      "members": [
-        "RIIL"
       ],
       "size": 1
     },
@@ -6233,13 +6177,6 @@
       ],
       "size": 1
     },
-    "singleton_0703": {
-      "label": "RSWM Ltd",
-      "members": [
-        "RSWM"
-      ],
-      "size": 1
-    },
     "singleton_0660": {
       "label": "R Systems International Limited",
       "members": [
@@ -6272,6 +6209,13 @@
       "label": "Rail Vikas Nigam Ltd.",
       "members": [
         "RVNL"
+      ],
+      "size": 1
+    },
+    "singleton_0560": {
+      "label": "Sacheerome Limited",
+      "members": [
+        "SACHEEROME"
       ],
       "size": 1
     },
@@ -6366,13 +6310,6 @@
       ],
       "size": 1
     },
-    "singleton_0352": {
-      "label": "Sanstar Limited",
-      "members": [
-        "SANSTAR"
-      ],
-      "size": 1
-    },
     "singleton_0681": {
       "label": "Sapphire Foods India Ltd.",
       "members": [
@@ -6457,13 +6394,6 @@
       ],
       "size": 1
     },
-    "singleton_0354": {
-      "label": "Senco Gold Limited",
-      "members": [
-        "SENCO"
-      ],
-      "size": 1
-    },
     "singleton_0693": {
       "label": "Seshasayee Paper & Boards Ltd.",
       "members": [
@@ -6506,6 +6436,13 @@
       ],
       "size": 1
     },
+    "singleton_0562": {
+      "label": "Shree Ganesh Remedies Ltd.",
+      "members": [
+        "SGRL"
+      ],
+      "size": 1
+    },
     "singleton_0699": {
       "label": "Shadowfax Technologies Limited",
       "members": [
@@ -6517,13 +6454,6 @@
       "label": "Shaily Engineering Plastics Limited",
       "members": [
         "SHAILY"
-      ],
-      "size": 1
-    },
-    "singleton_0700": {
-      "label": "Shankesh Jewellers Limited",
-      "members": [
-        "SHANKESH"
       ],
       "size": 1
     },
@@ -6548,13 +6478,6 @@
       ],
       "size": 1
     },
-    "singleton_0385": {
-      "label": "Shilchar Technologies Limited",
-      "members": [
-        "SHILCTECH"
-      ],
-      "size": 1
-    },
     "singleton_0704": {
       "label": "Shilpa Medicare Limited",
       "members": [
@@ -6566,6 +6489,13 @@
       "label": "Shiprocket Limited",
       "members": [
         "SHIPROCKET"
+      ],
+      "size": 1
+    },
+    "singleton_0576": {
+      "label": "S H Kelkar and Company Ltd",
+      "members": [
+        "SHK"
       ],
       "size": 1
     },
@@ -6643,6 +6573,13 @@
       "label": "Sika Interplant Systems Limited",
       "members": [
         "SIKA"
+      ],
+      "size": 1
+    },
+    "singleton_0577": {
+      "label": "Sillverton Industries Limited",
+      "members": [
+        "SILLVERTON"
       ],
       "size": 1
     },
@@ -6905,13 +6842,6 @@
       ],
       "size": 1
     },
-    "singleton_0987": {
-      "label": "Sun Pharmaceutical Industries Limited",
-      "members": [
-        "SUNPHARMA"
-      ],
-      "size": 1
-    },
     "singleton_0988": {
       "label": "Sunrakshakk Industries India Ltd",
       "members": [
@@ -6958,6 +6888,13 @@
       "label": "Suven Life Sciences Limited",
       "members": [
         "SUVEN"
+      ],
+      "size": 1
+    },
+    "singleton_0580": {
+      "label": "Svatantra Microfin Limited",
+      "members": [
+        "SVATANTRA"
       ],
       "size": 1
     },
@@ -7031,6 +6968,13 @@
       ],
       "size": 1
     },
+    "singleton_0617": {
+      "label": "TANFAC Industries Limited",
+      "members": [
+        "TANFACIND"
+      ],
+      "size": 1
+    },
     "singleton_0724": {
       "label": "TARC Limited",
       "members": [
@@ -7094,6 +7038,13 @@
       ],
       "size": 1
     },
+    "singleton_0627": {
+      "label": "TCC Concept Ltd",
+      "members": [
+        "TCC"
+      ],
+      "size": 1
+    },
     "singleton_0993": {
       "label": "Transport Corporation of India Limited",
       "members": [
@@ -7154,13 +7105,6 @@
       "label": "Tejas Networks Ltd.",
       "members": [
         "TEJASNET"
-      ],
-      "size": 1
-    },
-    "singleton_0447": {
-      "label": "Tembo Global Industries Ltd.",
-      "members": [
-        "TEMBO"
       ],
       "size": 1
     },
@@ -7318,17 +7262,17 @@
       ],
       "size": 1
     },
+    "singleton_0630": {
+      "label": "Travelstack Tech Limited",
+      "members": [
+        "TRAVELPLUS"
+      ],
+      "size": 1
+    },
     "singleton_1001": {
       "label": "Trent Limited",
       "members": [
         "TRENT"
-      ],
-      "size": 1
-    },
-    "singleton_0453": {
-      "label": "Trident Limited",
-      "members": [
-        "TRIDENT"
       ],
       "size": 1
     },
@@ -7357,6 +7301,13 @@
       "label": "TTK Healthcare Limited",
       "members": [
         "TTKHLTCARE"
+      ],
+      "size": 1
+    },
+    "singleton_0649": {
+      "label": "TTK Prestige Limited",
+      "members": [
+        "TTKPRESTIG"
       ],
       "size": 1
     },
@@ -7406,13 +7357,6 @@
       "label": "United Foodbrands Limited",
       "members": [
         "UFBL"
-      ],
-      "size": 1
-    },
-    "singleton_1004": {
-      "label": "UFlex Limited",
-      "members": [
-        "UFLEX"
       ],
       "size": 1
     },
@@ -7612,13 +7556,6 @@
       ],
       "size": 1
     },
-    "singleton_0840": {
-      "label": "Vinati Organics Limited",
-      "members": [
-        "VINATIORGA"
-      ],
-      "size": 1
-    },
     "singleton_0485": {
       "label": "Vintage Coffee and Beverages Limited",
       "members": [
@@ -7735,6 +7672,13 @@
       "label": "Wheels India Limited",
       "members": [
         "WHEELS"
+      ],
+      "size": 1
+    },
+    "singleton_0658": {
+      "label": "Whirlpool Of India Limited",
+      "members": [
+        "WHIRLPOOL"
       ],
       "size": 1
     },
@@ -7902,31 +7846,26 @@
     "TATACAP": "group_0003",
     "TATAINVEST": "group_0003",
     "TSFINV": "group_0003",
+    "VERITASFIN": "group_0003",
     "VHL": "group_0003",
     "AFCONS": "group_0041",
     "ALPEXSOLAR": "group_0041",
     "ASHOKA": "group_0041",
-    "BLKASHYAP": "group_0041",
     "BORORENEW": "group_0041",
-    "CAPACITE": "group_0041",
     "CEIGALL": "group_0041",
     "CEMPRO": "group_0041",
     "DBL": "group_0041",
     "EMMVEE": "group_0041",
-    "GARUDA": "group_0041",
     "GKENERGY": "group_0041",
     "HGINFRA": "group_0041",
     "INA": "group_0041",
     "JKIL": "group_0041",
     "JNKINDIA": "group_0041",
-    "KPIL": "group_0041",
     "ONIXSOLAR": "group_0041",
     "ORIANA": "group_0041",
     "PREMIERENE": "group_0041",
     "SAATVIKGL": "group_0041",
     "SWSOLAR": "group_0041",
-    "TECHNOE": "group_0041",
-    "TRANSRAILL": "group_0041",
     "VIKRAMSOLR": "group_0041",
     "VINDHYATEL": "group_0041",
     "WAAREEENER": "group_0041",
@@ -7953,7 +7892,6 @@
     "SYNCOMF": "group_0010",
     "UNICHEMLAB": "group_0010",
     "VIYASH": "group_0010",
-    "BEL": "group_0032",
     "COCHINSHIP": "group_0032",
     "CONCOR": "group_0032",
     "HEMIPROP": "group_0032",
@@ -7963,7 +7901,6 @@
     "IRCTC": "group_0032",
     "IREDA": "group_0032",
     "IRFC": "group_0032",
-    "MAZDOCK": "group_0032",
     "MOIL": "group_0032",
     "NATIONALUM": "group_0032",
     "NBCC": "group_0032",
@@ -7972,6 +7909,22 @@
     "RAILTEL": "group_0032",
     "RECLTD": "group_0032",
     "SJVN": "group_0032",
+    "AMBER": "group_0027",
+    "AXISCADES": "group_0027",
+    "AZAD": "group_0027",
+    "DYNAMATECH": "group_0027",
+    "ENDURANCE": "group_0027",
+    "EPACK": "group_0027",
+    "GALAPREC": "group_0027",
+    "HAPPYFORGE": "group_0027",
+    "RACLGEAR": "group_0027",
+    "ROLEXRINGS": "group_0027",
+    "SANSERA": "group_0027",
+    "SPECTRUM": "group_0027",
+    "UNIMECH": "group_0027",
+    "UNOMINDA": "group_0027",
+    "VINYAS": "group_0027",
+    "VOEPL": "group_0027",
     "BAJAJCON": "group_0028",
     "BECTORFOOD": "group_0028",
     "COLPAL": "group_0028",
@@ -7988,21 +7941,6 @@
     "ORKLAINDIA": "group_0028",
     "PATANJALI": "group_0028",
     "SUNDROP": "group_0028",
-    "AMBER": "group_0027",
-    "AXISCADES": "group_0027",
-    "AZAD": "group_0027",
-    "DYNAMATECH": "group_0027",
-    "ENDURANCE": "group_0027",
-    "EPACK": "group_0027",
-    "HAPPYFORGE": "group_0027",
-    "RACLGEAR": "group_0027",
-    "ROLEXRINGS": "group_0027",
-    "SANSERA": "group_0027",
-    "SPECTRUM": "group_0027",
-    "UNIMECH": "group_0027",
-    "UNOMINDA": "group_0027",
-    "VINYAS": "group_0027",
-    "VOEPL": "group_0027",
     "GPIL": "group_0094",
     "JKCEMENT": "group_0094",
     "JKLAKSHMI": "group_0094",
@@ -8018,6 +7956,19 @@
     "TATAPOWER": "group_0094",
     "TORNTPHARM": "group_0094",
     "TORNTPOWER": "group_0094",
+    "AJMERA": "group_0008",
+    "ARKADE": "group_0008",
+    "DBREALTY": "group_0008",
+    "HUBTOWN": "group_0008",
+    "KALPATARU": "group_0008",
+    "LODHA": "group_0008",
+    "LOTUSDEV": "group_0008",
+    "MARATHON": "group_0008",
+    "OBEROIRLTY": "group_0008",
+    "OMAXE": "group_0008",
+    "RAYMONDREL": "group_0008",
+    "RUSTOMJEE": "group_0008",
+    "SUNTECK": "group_0008",
     "ANTELOPUS": "group_0049",
     "BALMLAWRIE": "group_0049",
     "BLIL": "group_0049",
@@ -8030,14 +7981,13 @@
     "MRPL": "group_0049",
     "OIL": "group_0049",
     "ONGC": "group_0049",
-    "VOGL": "group_0049",
     "ANANTAM": "group_0019",
     "ANZEN": "group_0019",
     "CAPINVIT": "group_0019",
     "CUBEINVIT": "group_0019",
     "INDIGRID": "group_0019",
     "INDUSINVIT": "group_0019",
-    "IRBIT": "group_0019",
+    "NDRINVIT": "group_0019",
     "NHIT": "group_0019",
     "RIIT": "group_0019",
     "SEITINVIT": "group_0019",
@@ -8063,16 +8013,6 @@
     "LICHSGFIN": "group_0001",
     "PNBHOUSING": "group_0001",
     "REPCOHOME": "group_0001",
-    "AJMERA": "group_0008",
-    "ARKADE": "group_0008",
-    "HUBTOWN": "group_0008",
-    "KALPATARU": "group_0008",
-    "LODHA": "group_0008",
-    "LOTUSDEV": "group_0008",
-    "MARATHON": "group_0008",
-    "RAYMONDREL": "group_0008",
-    "RUSTOMJEE": "group_0008",
-    "SUNTECK": "group_0008",
     "AUBANK": "group_0026",
     "BANDHANBNK": "group_0026",
     "CAPITALSFB": "group_0026",
@@ -8093,8 +8033,8 @@
     "DPEL": "group_0024",
     "INDOTECH": "group_0024",
     "MARSONS": "group_0024",
-    "RAMRAT": "group_0024",
     "TARIL": "group_0024",
+    "TMCINDIA": "group_0024",
     "ABDL": "group_0004",
     "GLOBUSSPR": "group_0004",
     "GMBREW": "group_0004",
@@ -8107,11 +8047,6 @@
     "MAXHEALTH": "group_0069",
     "SHALBY": "group_0069",
     "YATHARTH": "group_0069",
-    "ARVIND": "group_0136",
-    "JINDWORLD": "group_0136",
-    "NAHARSPING": "group_0136",
-    "NITINSPIN": "group_0136",
-    "UNITEDPOLY": "group_0136",
     "ATGL": "group_0023",
     "GAIL": "group_0023",
     "GUJENERGY": "group_0023",
@@ -8120,8 +8055,8 @@
     "BENARAS": "group_0087",
     "INDHOTEL": "group_0087",
     "JUNIPER": "group_0087",
+    "KRISHNAGVK": "group_0087",
     "ORIENTHOT": "group_0087",
-    "TAJGVK": "group_0087",
     "CANHLIFE": "group_0043",
     "CRAMC": "group_0043",
     "ICICIAMC": "group_0043",
@@ -8142,6 +8077,10 @@
     "TMCV": "group_0133",
     "TMPV": "group_0133",
     "TTML": "group_0133",
+    "ARVIND": "group_0136",
+    "JINDWORLD": "group_0136",
+    "NITINSPIN": "group_0136",
+    "UNITEDPOLY": "group_0136",
     "ASIANPAINT": "group_0033",
     "BERGEPAINT": "group_0033",
     "KANSAINER": "group_0033",
@@ -8150,14 +8089,14 @@
     "KPL": "group_0104",
     "SENORES": "group_0104",
     "STAR": "group_0104",
+    "BLKASHYAP": "group_0007",
+    "CAPACITE": "group_0007",
+    "GARUDA": "group_0007",
+    "TECHNOE": "group_0007",
     "GNFC": "group_0111",
     "GSFC": "group_0111",
     "NFL": "group_0111",
     "RCF": "group_0111",
-    "GRAVITA": "group_0080",
-    "JAINREC": "group_0080",
-    "NRL": "group_0080",
-    "POCL": "group_0080",
     "JINDALSAW": "group_0093",
     "JINDALSTEL": "group_0093",
     "MANINDS": "group_0093",
@@ -8183,8 +8122,8 @@
     "CLSEL": "group_0006",
     "KRBL": "group_0006",
     "AKCAPIT": "group_0089",
-    "ARYAMAN": "group_0089",
     "GCSL": "group_0089",
+    "INCRDFIN": "group_0089",
     "ALKEM": "group_0011",
     "INNOVACAP": "group_0011",
     "ORCHPHARMA": "group_0011",
@@ -8197,9 +8136,6 @@
     "BAJAJELEC": "group_0029",
     "HAVELLS": "group_0029",
     "POLYCAB": "group_0029",
-    "BANSALWIRE": "group_0031",
-    "BHARATWIRE": "group_0031",
-    "RAJRATAN": "group_0031",
     "BHAGCHEM": "group_0170",
     "INSECTICID": "group_0170",
     "IPL": "group_0170",
@@ -8215,9 +8151,9 @@
     "CRYSTALCP": "group_0056",
     "DHANUKA": "group_0056",
     "GSPCROP": "group_0056",
-    "DBREALTY": "group_0053",
-    "OBEROIRLTY": "group_0053",
-    "OMAXE": "group_0053",
+    "CUB": "group_0160",
+    "DCBBANK": "group_0160",
+    "KTKBANK": "group_0160",
     "DEVYANI": "group_0054",
     "RBA": "group_0054",
     "WESTLIFE": "group_0054",
@@ -8230,6 +8166,9 @@
     "GHCL": "group_0073",
     "GHCLTEXTIL": "group_0073",
     "MANALIPETC": "group_0073",
+    "GUJVICTORY": "group_0080",
+    "JAINREC": "group_0080",
+    "NRL": "group_0080",
     "HFCL": "group_0084",
     "STLNETWORK": "group_0084",
     "STLTECH": "group_0084",
@@ -8242,6 +8181,9 @@
     "INOXGREEN": "group_0090",
     "INOXWIND": "group_0090",
     "SUZLON": "group_0090",
+    "LALITHAA": "group_0105",
+    "SENCO": "group_0105",
+    "TBZ": "group_0105",
     "SHANTIGOLD": "group_0123",
     "SKYGOLD": "group_0123",
     "UTSSAV": "group_0123",
@@ -8257,10 +8199,12 @@
     "ORIENTCEM": "group_0012",
     "ARE&M": "group_0020",
     "EXIDEIND": "group_0020",
-    "ASHIANA": "group_0037",
-    "GANESHHOU": "group_0037",
+    "ARFIN": "group_0014",
+    "RICOAUTO": "group_0014",
     "ASHOKLEY": "group_0058",
     "SMLMAH": "group_0058",
+    "ASTERDM": "group_0075",
+    "GEOJITFSL": "group_0075",
     "ATUL": "group_0025",
     "ATULAUTO": "group_0025",
     "AUTOAXLES": "group_0013",
@@ -8271,6 +8215,10 @@
     "EDELWEISS": "group_0065",
     "BAJEL": "group_0099",
     "VIKRAN": "group_0099",
+    "BANSALWIRE": "group_0031",
+    "RAJRATAN": "group_0031",
+    "BEL": "group_0081",
+    "MAZDOCK": "group_0081",
     "BEML": "group_0151",
     "GRSE": "group_0151",
     "BEPL": "group_0086",
@@ -8301,8 +8249,6 @@
     "JAGRAN": "group_0159",
     "DBOL": "group_0055",
     "DHAMPURSUG": "group_0055",
-    "DCBBANK": "group_0160",
-    "KTKBANK": "group_0160",
     "DELTACORP": "group_0141",
     "PFOCUS": "group_0141",
     "DIACABS": "group_0057",
@@ -8345,16 +8291,18 @@
     "GODREJPROP": "group_0078",
     "GRAPHITE": "group_0079",
     "HEGAM": "group_0079",
+    "GRAVITA": "group_0131",
+    "POCL": "group_0131",
     "HERITGFOOD": "group_0082",
     "PARAGMILK": "group_0082",
     "HESTERBIO": "group_0030",
     "VENKEYS": "group_0030",
     "HEXT": "group_0165",
     "WIPRO": "group_0165",
-    "HINDWAREAP": "group_0166",
-    "IFBIND": "group_0166",
     "HMAAGRO": "group_0167",
     "STYLAMIND": "group_0167",
+    "HUHTAMAKI": "group_0140",
+    "UFLEX": "group_0140",
     "IFGLEXPOR": "group_0035",
     "MONOLITH": "group_0035",
     "IMAGICAA": "group_0064",
@@ -8369,10 +8317,10 @@
     "PETRONET": "group_0091",
     "JAIBALAJI": "group_0092",
     "JAICORPLTD": "group_0092",
+    "JINDALPHOT": "group_0143",
+    "JPOLYINVST": "group_0143",
     "JYOTICNC": "group_0097",
     "MACPOWER": "group_0097",
-    "KABRAEXTRU": "group_0083",
-    "RAJOOENG": "group_0083",
     "KALAMANDIR": "group_0098",
     "NYKAA": "group_0098",
     "KEI": "group_0100",
@@ -8381,14 +8329,16 @@
     "SPAL": "group_0130",
     "KPEL": "group_0134",
     "KPIGREEN": "group_0134",
+    "KPIL": "group_0144",
+    "TRANSRAILL": "group_0144",
     "KWIL": "group_0171",
     "VADILALIND": "group_0171",
-    "LALITHAA": "group_0105",
-    "TBZ": "group_0105",
     "LTTS": "group_0107",
     "TAALTECH": "group_0107",
     "LUMAXIND": "group_0108",
     "LUMAXTECH": "group_0108",
+    "LXCHEM": "group_0145",
+    "VINATIORGA": "group_0145",
     "MAHLIFE": "group_0109",
     "MAHLOG": "group_0109",
     "MANAKCOAT": "group_0106",
@@ -8415,10 +8365,10 @@
     "RAYMONDLSL": "group_0118",
     "ROUTE": "group_0175",
     "TANLA": "group_0175",
-    "SACHEEROME": "group_0139",
-    "SHK": "group_0139",
     "SAFARI": "group_0119",
     "VIPIND": "group_0119",
+    "SANSTAR": "group_0146",
+    "SHILCTECH": "group_0146",
     "SAREGAMA": "group_0120",
     "TIPSMUSIC": "group_0120",
     "SCI": "group_0121",
@@ -8435,8 +8385,6 @@
     "SWARAJ": "group_0022",
     "SURAKSHA": "group_0132",
     "THYROCARE": "group_0132",
-    "TTKPRESTIG": "group_0142",
-    "WHIRLPOOL": "group_0142",
     "3BBLACKBIO": "singleton_0000",
     "3MINDIA": "singleton_0001",
     "5PAISA": "singleton_0002",
@@ -8487,6 +8435,7 @@
     "AONESTEELS": "singleton_0294",
     "APARINDS": "singleton_0045",
     "APCOTEXIND": "singleton_0046",
+    "APEX": "singleton_0267",
     "APLAPOLLO": "singleton_0048",
     "APOLLO": "singleton_0049",
     "APOLLOHOSP": "singleton_0193",
@@ -8494,23 +8443,22 @@
     "APOLLOTYRE": "singleton_0051",
     "ARCIL": "singleton_0053",
     "ARDEE": "singleton_0054",
-    "ARFIN": "singleton_0176",
     "ARIS": "singleton_0057",
+    "ARMEE": "singleton_0329",
     "ARROWGREEN": "singleton_0197",
     "ARSSBL": "singleton_0177",
     "ARTEMISMED": "singleton_0202",
     "ARVINDFASN": "singleton_0208",
     "ARVSMART": "singleton_0063",
+    "ARYAMAN": "singleton_0378",
     "ASAHIINDIA": "singleton_0064",
-    "ASALCBR": "singleton_0214",
     "ASHAPURMIN": "singleton_0066",
+    "ASHIANA": "singleton_0394",
     "ASIANENE": "singleton_0069",
     "ASIANHOTNR": "singleton_0070",
     "ASIANTILES": "singleton_0071",
     "ASKAUTOLTD": "singleton_0072",
-    "ASTAR": "singleton_0224",
     "ASTEC": "singleton_0073",
-    "ASTERDM": "singleton_0319",
     "ASTRAL": "singleton_0074",
     "ASTRAMICRO": "singleton_0075",
     "ASTRAZEN": "singleton_0076",
@@ -8570,6 +8518,7 @@
     "BONDADA": "singleton_0356",
     "BONFIG": "singleton_0516",
     "BOROLTD": "singleton_0126",
+    "BOROSCI": "singleton_0414",
     "BOSCHLTD": "singleton_0526",
     "BPLPHARMA": "singleton_0879",
     "BRIGHOTEL": "singleton_0531",
@@ -8611,7 +8560,6 @@
     "CNL": "singleton_0158",
     "COCKERILL": "singleton_0159",
     "COFORGE": "singleton_0160",
-    "COMSYN": "singleton_0162",
     "CONFIPET": "singleton_0163",
     "CORDELIA": "singleton_0165",
     "COROMANDEL": "singleton_0166",
@@ -8621,14 +8569,12 @@
     "CRISIL": "singleton_0172",
     "CRIZAC": "singleton_0173",
     "CROMPTON": "singleton_0174",
-    "CUB": "singleton_0596",
     "CUMMINSIND": "singleton_0597",
     "CUPID": "singleton_0175",
     "CYIENT": "singleton_0233",
     "CYIENTDLM": "singleton_0237",
     "DALBHARAT": "singleton_0178",
     "DALMIASUG": "singleton_0179",
-    "DAMCAPITAL": "singleton_0180",
     "DATAMATICS": "singleton_0181",
     "DATAPATTNS": "singleton_0182",
     "DCMSHRIRAM": "singleton_0183",
@@ -8654,7 +8600,6 @@
     "DREDGECORP": "singleton_0203",
     "DRREDDY": "singleton_0204",
     "DSSL": "singleton_0205",
-    "DVL": "singleton_0646",
     "DYCL": "singleton_0207",
     "EBGNG": "singleton_0240",
     "ECLERX": "singleton_0209",
@@ -8687,6 +8632,7 @@
     "ESDS": "singleton_0232",
     "ETERNAL": "singleton_0672",
     "ETHOSLTD": "singleton_0234",
+    "ETL": "singleton_0422",
     "EUREKAFORB": "singleton_0235",
     "EUROPRATIK": "singleton_0236",
     "EVEREADY": "singleton_0679",
@@ -8705,7 +8651,6 @@
     "FINPIPE": "singleton_0249",
     "FIRSTCRY": "singleton_0250",
     "FLUOROCHEM": "singleton_0251",
-    "FLYSBS": "singleton_0417",
     "FOODLINK": "singleton_0433",
     "FORCEMOT": "singleton_0737",
     "FRACTAL": "singleton_0254",
@@ -8714,18 +8659,16 @@
     "GABRIEL": "singleton_0257",
     "GAEL": "singleton_0258",
     "GAJA": "singleton_0259",
-    "GALAPREC": "singleton_0467",
     "GALLANTT": "singleton_0261",
     "GANDHAR": "singleton_0262",
     "GANDHITUBE": "singleton_0767",
+    "GANESHHOU": "singleton_0450",
     "GARFIBRES": "singleton_0266",
     "GENESYS": "singleton_0269",
     "GENUSPOWER": "singleton_0270",
-    "GEOJITFSL": "singleton_0771",
     "GESHIP": "singleton_0271",
     "GICRE": "singleton_0272",
     "GIPCL": "singleton_0273",
-    "GKSL": "singleton_0274",
     "GLASSWALL": "singleton_0275",
     "GLAXO": "singleton_0276",
     "GLENMARK": "singleton_0778",
@@ -8759,7 +8702,6 @@
     "GVPIL": "singleton_0304",
     "GVT&D": "singleton_0837",
     "HAPPSTMNDS": "singleton_0305",
-    "HARIOMPIPE": "singleton_0469",
     "HARSHA": "singleton_0307",
     "HATSUN": "singleton_0308",
     "HAWKINCOOK": "singleton_0263",
@@ -8784,7 +8726,6 @@
     "HORIZONIND": "singleton_0324",
     "HPL": "singleton_0325",
     "HSCL": "singleton_0326",
-    "HUHTAMAKI": "singleton_0911",
     "HYUNDAI": "singleton_0912",
     "IBULLSLTD": "singleton_0913",
     "ICEMAKE": "singleton_0328",
@@ -8793,6 +8734,7 @@
     "IDEAFORGE": "singleton_0332",
     "IDFCFIRSTB": "singleton_0333",
     "IEX": "singleton_0334",
+    "IFBIND": "singleton_0454",
     "IGARASHI": "singleton_0337",
     "IGIL": "singleton_0338",
     "IGPL": "singleton_0339",
@@ -8815,6 +8757,7 @@
     "INDUSTOWER": "singleton_0355",
     "INFY": "singleton_0921",
     "INGERRAND": "singleton_0357",
+    "INTEGRIS": "singleton_0491",
     "INTELLECT": "singleton_0358",
     "INVPRECQ": "singleton_0923",
     "IOB": "singleton_0924",
@@ -8836,9 +8779,7 @@
     "JAYNECOIND": "singleton_0374",
     "JBMA": "singleton_0375",
     "JGCHEM": "singleton_0376",
-    "JINDALPHOT": "singleton_0377",
     "JIOFIN": "singleton_0926",
-    "JISLJALEQS": "singleton_0927",
     "JKPAPER": "singleton_0279",
     "JKSHAH": "singleton_0283",
     "JLHL": "singleton_0379",
@@ -8855,11 +8796,13 @@
     "JUSTDIAL": "singleton_0392",
     "JWL": "singleton_0393",
     "JYOTIRES": "singleton_0928",
+    "KABRAEXTRU": "singleton_0492",
     "KAJARIACER": "singleton_0395",
     "KAMDHENU": "singleton_0929",
     "KANOHAR": "singleton_0397",
     "KAPSTON": "singleton_0398",
     "KARAMTARA": "singleton_0399",
+    "KARNIKA": "singleton_0502",
     "KAYNES": "singleton_0400",
     "KCP": "singleton_0401",
     "KDDL": "singleton_0402",
@@ -8888,6 +8831,7 @@
     "KSHINTL": "singleton_0425",
     "KSL": "singleton_0426",
     "KUSUMGAR": "singleton_0427",
+    "LALBABA": "singleton_0504",
     "LALPATHLAB": "singleton_0428",
     "LANDMARK": "singleton_0429",
     "LAOPALA": "singleton_0430",
@@ -8909,7 +8853,6 @@
     "LTM": "singleton_0941",
     "LUMINO": "singleton_0444",
     "LUPIN": "singleton_0445",
-    "LXCHEM": "singleton_0446",
     "M&M": "singleton_0942",
     "M&MFIN": "singleton_0943",
     "MAHABANK": "singleton_0448",
@@ -8942,10 +8885,10 @@
     "METROBRAND": "singleton_0947",
     "MFSL": "singleton_0474",
     "MHRIL": "singleton_0475",
-    "MICEL": "singleton_0476",
     "MIDHANI": "singleton_0477",
     "MIDWESTLTD": "singleton_0478",
     "MIIL": "singleton_0479",
+    "MILEGEARS": "singleton_0507",
     "MILKYMIST": "singleton_0480",
     "MINDACORP": "singleton_0481",
     "MMFL": "singleton_0482",
@@ -8981,7 +8924,6 @@
     "NH": "singleton_0523",
     "NHPC": "singleton_0524",
     "NIBE": "singleton_0525",
-    "NIITLTD": "singleton_0306",
     "NIITMTS": "singleton_0527",
     "NILKAMAL": "singleton_0528",
     "NINSYS": "singleton_0949",
@@ -9022,7 +8964,6 @@
     "PCBL": "singleton_0563",
     "PDSL": "singleton_0564",
     "PENIND": "singleton_0565",
-    "PERMAGN": "singleton_0956",
     "PERNIASPOP": "singleton_0957",
     "PERSISTENT": "singleton_0321",
     "PFC": "singleton_0958",
@@ -9052,10 +8993,8 @@
     "POWERMECH": "singleton_0642",
     "PPLPHARMA": "singleton_0586",
     "PRABHA": "singleton_0587",
-    "PRADPME": "singleton_0588",
     "PRAJIND": "singleton_0589",
     "PRASOLCHEM": "singleton_0592",
-    "PRECAM": "singleton_0331",
     "PRECWIRE": "singleton_0594",
     "PREMEXPLN": "singleton_0595",
     "PRESTIGE": "singleton_0965",
@@ -9070,7 +9009,6 @@
     "PSPPROJECT": "singleton_0605",
     "PTC": "singleton_0606",
     "PTCIL": "singleton_0607",
-    "PUNJABCHEM": "singleton_0608",
     "PURVA": "singleton_0609",
     "PVP": "singleton_0610",
     "PVRINOX": "singleton_0611",
@@ -9086,12 +9024,12 @@
     "RAMBHAJO": "singleton_0624",
     "RAMCOSYS": "singleton_0625",
     "RAMKY": "singleton_0626",
+    "RAMRAT": "singleton_0545",
     "RATEGAIN": "singleton_0628",
     "RATNAVEER": "singleton_0629",
     "REDINGTON": "singleton_0631",
     "REDTAPE": "singleton_0632",
     "REFEX": "singleton_0633",
-    "REGAAL": "singleton_0348",
     "RELAXO": "singleton_0667",
     "RELIGARE": "singleton_0636",
     "RELINFRA": "singleton_0637",
@@ -9100,8 +9038,6 @@
     "RESPONIND": "singleton_0639",
     "RGL": "singleton_0640",
     "RHIM": "singleton_0641",
-    "RICOAUTO": "singleton_0680",
-    "RIIL": "singleton_0643",
     "RIR": "singleton_0644",
     "RISHABH": "singleton_0645",
     "RITES": "singleton_0895",
@@ -9114,12 +9050,12 @@
     "RPTECH": "singleton_0656",
     "RRKABEL": "singleton_0657",
     "RSL": "singleton_0692",
-    "RSWM": "singleton_0703",
     "RSYSTEMS": "singleton_0660",
     "RUBICON": "singleton_0661",
     "RUBYMILLS": "singleton_0970",
     "RUNWALENTR": "singleton_0971",
     "RVNL": "singleton_0662",
+    "SACHEEROME": "singleton_0560",
     "SAGILITY": "singleton_0972",
     "SAHANA": "singleton_0665",
     "SAIPARENT": "singleton_0668",
@@ -9133,7 +9069,6 @@
     "SANGHVIMOV": "singleton_0677",
     "SANOFI": "singleton_0678",
     "SANOFICONR": "singleton_0897",
-    "SANSTAR": "singleton_0352",
     "SAPPHIRE": "singleton_0681",
     "SARDAEN": "singleton_0682",
     "SASKEN": "singleton_0683",
@@ -9146,22 +9081,21 @@
     "SEAMECLTD": "singleton_0689",
     "SEDEMAC": "singleton_0690",
     "SEIL": "singleton_0691",
-    "SENCO": "singleton_0354",
     "SESHAPAPER": "singleton_0693",
     "SETL": "singleton_0694",
     "SFCTECH": "singleton_0974",
     "SFL": "singleton_0695",
     "SGFIN": "singleton_0696",
     "SGMART": "singleton_0698",
+    "SGRL": "singleton_0562",
     "SHADOWFAX": "singleton_0699",
     "SHAILY": "singleton_0899",
-    "SHANKESH": "singleton_0700",
     "SHANTIGEAR": "singleton_0975",
     "SHARDAMOTR": "singleton_0701",
     "SHAREINDIA": "singleton_0976",
-    "SHILCTECH": "singleton_0385",
     "SHILPAMED": "singleton_0704",
     "SHIPROCKET": "singleton_0705",
+    "SHK": "singleton_0576",
     "SHOPERSTOP": "singleton_0707",
     "SHREEJISPG": "singleton_0708",
     "SHREEPUSHK": "singleton_0709",
@@ -9173,6 +9107,7 @@
     "SIGNATURE": "singleton_0716",
     "SIGNPOST": "singleton_0717",
     "SIKA": "singleton_0718",
+    "SILLVERTON": "singleton_0577",
     "SILVERTUC": "singleton_0719",
     "SIMPLEXINF": "singleton_0720",
     "SIRCA": "singleton_0721",
@@ -9210,7 +9145,6 @@
     "SUNCLAY": "singleton_0986",
     "SUNDRMFAST": "singleton_0752",
     "SUNFLAG": "singleton_0753",
-    "SUNPHARMA": "singleton_0987",
     "SUNRAKSHAK": "singleton_0988",
     "SUNSHINE": "singleton_0754",
     "SUNTV": "singleton_0755",
@@ -9218,6 +9152,7 @@
     "SUPREMEIND": "singleton_0757",
     "SURYAROSNI": "singleton_0758",
     "SUVEN": "singleton_0989",
+    "SVATANTRA": "singleton_0580",
     "SWANCORP": "singleton_0760",
     "SWANDEF": "singleton_0761",
     "SWARA": "singleton_0436",
@@ -9228,6 +9163,7 @@
     "SYRMA": "singleton_0766",
     "SYSTMTXC": "singleton_0990",
     "TALBROAUTO": "singleton_0768",
+    "TANFACIND": "singleton_0617",
     "TARC": "singleton_0724",
     "TARSONS": "singleton_0991",
     "TASTYBITE": "singleton_0772",
@@ -9237,6 +9173,7 @@
     "TATASTEEL": "singleton_0992",
     "TATVA": "singleton_0776",
     "TBOTEK": "singleton_0777",
+    "TCC": "singleton_0627",
     "TCI": "singleton_0993",
     "TCPLPACK": "singleton_0994",
     "TDPOWERSYS": "singleton_0779",
@@ -9246,7 +9183,6 @@
     "TECHNVISN": "singleton_0996",
     "TEGA": "singleton_0783",
     "TEJASNET": "singleton_0784",
-    "TEMBO": "singleton_0447",
     "TEMPSENS": "singleton_0786",
     "TENNIND": "singleton_0787",
     "TEXINFRA": "singleton_0997",
@@ -9269,12 +9205,13 @@
     "TMB": "singleton_0802",
     "TONBO": "singleton_0903",
     "TRAVELFOOD": "singleton_0803",
+    "TRAVELPLUS": "singleton_0630",
     "TRENT": "singleton_1001",
-    "TRIDENT": "singleton_0453",
     "TRITURBINE": "singleton_0804",
     "TRIVENI": "singleton_0805",
     "TRUALT": "singleton_0806",
     "TTKHLTCARE": "singleton_0807",
+    "TTKPRESTIG": "singleton_0649",
     "TURTLEMINT": "singleton_0808",
     "TVSHLTD": "singleton_0810",
     "TVSMOTOR": "singleton_1003",
@@ -9282,7 +9219,6 @@
     "TVSSRICHAK": "singleton_0812",
     "UBL": "singleton_0728",
     "UFBL": "singleton_0813",
-    "UFLEX": "singleton_1004",
     "UGROCAP": "singleton_0815",
     "ULTRACEMCO": "singleton_0455",
     "ULTRAMAR": "singleton_0816",
@@ -9311,7 +9247,6 @@
     "VIDYAWIRES": "singleton_0836",
     "VIJAYA": "singleton_0838",
     "VIMTALABS": "singleton_0839",
-    "VINATIORGA": "singleton_0840",
     "VINCOFE": "singleton_0485",
     "VISHNU": "singleton_0843",
     "VMART": "singleton_0486",
@@ -9329,6 +9264,7 @@
     "WEL": "singleton_0858",
     "WENDT": "singleton_0859",
     "WHEELS": "singleton_0860",
+    "WHIRLPOOL": "singleton_0658",
     "WINDMACHIN": "singleton_0861",
     "WOCKPHARMA": "singleton_0862",
     "WPIL": "singleton_0863",
