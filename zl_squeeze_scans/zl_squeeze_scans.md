@@ -1,6 +1,6 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
-# NSE ZL Squeeze Scan — 2026-12-24
-*Generated 2026-12-24 19:07 IST*
+# NSE ZL Squeeze Scan — 2026-12-25
+*Generated 2026-12-25 21:28 IST*
 
 ### Scan definition
 | Filter | Value |
@@ -15,7 +15,7 @@
 
 ---
 
-**133 stocks: ZLEMA25 Rising + Squeeze ON**
+**134 stocks: ZLEMA25 Rising + Squeeze ON**
 
 | Symbol | Label | Sqz Days | ZL Days | ZL Chg% | Close | Day Chg | RS_EMA9 | RS_EMA21 | Weekly-RS_EMA9 | Circuit |
 |--------|-------|---------:|--------:|--------:|------:|--------:|:-------:|:--------:|:--------------:|:-------:|
@@ -77,6 +77,7 @@
 | [PRECAM](https://in.tradingview.com/chart/?symbol=NSE:PRECAM) | Camshaft manufacturer for autos tractors locomotives worldwide | 21d | 1d | +0.3% | 105.00 | +0.35% | ✓ | ✓ | — | 20%  |
 | [RANEHOLDIN](https://in.tradingview.com/chart/?symbol=NSE:RANEHOLDIN) | Automotive components holding company for OEMs and suppliers | 20d | 1d | +2.0% | 1528.40 | +2.00% | ✓ | ✓ | — | 20%  |
 | [JASH](https://in.tradingview.com/chart/?symbol=NSE:JASH) | Water infrastructure pumps and intake systems equipment manufacturer | 17d | 1d | +0.9% | 543.00 | +0.87% | ✓ | ✓ | — | 20%  |
+| [ROHLTD](https://in.tradingview.com/chart/?symbol=NSE:ROHLTD) |  | 17d | 1d | +3.0% | 295.30 | +2.95% | ✓ | ✓ | — | 20%  |
 | [INDOCO](https://in.tradingview.com/chart/?symbol=NSE:INDOCO) | Pharma formulations domestic international markets contract manufacturing | 14d | 1d | +12.0% | 249.00 | +12.03% | ✓ | ✓ | — | 20%  |
 | [MUKANDLTD](https://in.tradingview.com/chart/?symbol=NSE:MUKANDLTD) | Specialty steel bars, billets, industrial cranes manufacturing | 13d | 1d | +2.2% | 132.50 | +2.25% | ✓ | ✓ | — | 20%  |
 | [SIS](https://in.tradingview.com/chart/?symbol=NSE:SIS) | Security guarding, facility management, cash logistics services | 12d | 1d | +2.5% | 365.00 | +2.53% | ✓ | ✓ | — | 20%  |
