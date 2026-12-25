@@ -1,6 +1,6 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
-# NSE Inside Bar / Mini Coil Scan — 2026-12-24
-*Generated 2026-12-24 19:08 IST*
+# NSE Inside Bar / Mini Coil Scan — 2026-12-25
+*Generated 2026-12-25 21:28 IST*
 
 ### Scan definition
 | Filter | Value |
@@ -16,7 +16,7 @@
 
 ---
 
-**305 stocks in Inside Bar / Mini Coil**
+**306 stocks in Inside Bar / Mini Coil**
 
 | Symbol | Close | Day Chg% | Inside Bars | MB High | MB Low | Coil Width% | Circuit |
 |--------|------:|---------:|:-----------:|--------:|-------:|:-----------:|:-------:|
@@ -74,6 +74,7 @@
 | [IXIGO](https://in.tradingview.com/chart/?symbol=NSE:IXIGO) | 153.10 | +1.40% | 5d | 162.05 | 149.00 | 8.76% | 20%  |
 | [HARIOMPIPE](https://in.tradingview.com/chart/?symbol=NSE:HARIOMPIPE) | 314.95 | +1.08% | 5d | 334.80 | 306.75 | 9.14% | 20%  |
 | [FEDDERSHOL](https://in.tradingview.com/chart/?symbol=NSE:FEDDERSHOL) | 51.00 | -0.99% | 5d | 55.50 | 50.11 | 10.76% | 20%  |
+| [KECL](https://in.tradingview.com/chart/?symbol=NSE:KECL) | 115.04 | +0.24% | 5d | 123.80 | 111.34 | 11.19% | 20% 🟦 |
 | [SFL](https://in.tradingview.com/chart/?symbol=NSE:SFL) | 563.00 | -2.35% | 5d | 595.00 | 528.25 | 12.64% | 20%  |
 | [FERMENTA](https://in.tradingview.com/chart/?symbol=NSE:FERMENTA) | 448.00 | -3.49% | 5d | 477.25 | 423.20 | 12.77% | 20%  |
 | [INDOBORAX](https://in.tradingview.com/chart/?symbol=NSE:INDOBORAX) | 393.40 | +0.43% | 5d | 422.05 | 373.00 | 13.15% | 20%  |
@@ -139,6 +140,7 @@
 | [ACE](https://in.tradingview.com/chart/?symbol=NSE:ACE) | 1324.70 | -0.20% | 3d | 1386.60 | 1257.60 | 10.26% | 20%  |
 | [NAVNETEDUL](https://in.tradingview.com/chart/?symbol=NSE:NAVNETEDUL) | 124.00 | -2.63% | 3d | 130.00 | 117.64 | 10.51% | 20%  |
 | [MIDWESTLTD](https://in.tradingview.com/chart/?symbol=NSE:MIDWESTLTD) | 1052.30 | -1.04% | 3d | 1143.60 | 1031.00 | 10.92% | 5% 🟥 |
+| [BSHSL](https://in.tradingview.com/chart/?symbol=NSE:BSHSL) | 75.90 | +2.75% | 3d | 79.00 | 70.50 | 12.06% | 20% 🟦 |
 | [DIGITIDE](https://in.tradingview.com/chart/?symbol=NSE:DIGITIDE) | 56.50 | +1.27% | 3d | 60.33 | 53.80 | 12.14% | 20%  |
 | [BOROSCI](https://in.tradingview.com/chart/?symbol=NSE:BOROSCI) | 115.00 | -2.73% | 3d | 120.81 | 107.32 | 12.57% | 20%  |
 | [DALMIASUG](https://in.tradingview.com/chart/?symbol=NSE:DALMIASUG) | 510.30 | -1.52% | 3d | 545.00 | 481.20 | 13.26% | 20%  |
@@ -173,7 +175,6 @@
 | [NIACL](https://in.tradingview.com/chart/?symbol=NSE:NIACL) | 136.30 | -0.96% | 2d | 139.00 | 135.15 | 2.85% | 20%  |
 | [MEDIASSIST](https://in.tradingview.com/chart/?symbol=NSE:MEDIASSIST) | 244.20 | +0.06% | 2d | 247.00 | 240.10 | 2.87% | 20%  |
 | [GILLETTE](https://in.tradingview.com/chart/?symbol=NSE:GILLETTE) | 7356.50 | -0.34% | 2d | 7499.00 | 7287.00 | 2.91% | 20%  |
-| [SURAJEST](https://in.tradingview.com/chart/?symbol=NSE:SURAJEST) | 165.52 | -1.25% | 2d | 170.34 | 165.50 | 2.92% | 20%  |
 | [UTIAMC](https://in.tradingview.com/chart/?symbol=NSE:UTIAMC) | 805.00 | -1.14% | 2d | 819.60 | 796.05 | 2.96% | 20%  |
 | [EIHAHOTELS](https://in.tradingview.com/chart/?symbol=NSE:EIHAHOTELS) | 283.50 | +0.41% | 2d | 288.30 | 280.00 | 2.96% | 20%  |
 | [COCHINSHIP](https://in.tradingview.com/chart/?symbol=NSE:COCHINSHIP) | 1064.00 | -1.48% | 2d | 1090.00 | 1058.50 | 2.98% | 20%  |
