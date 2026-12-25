@@ -49,7 +49,7 @@
 | [CELLO](https://in.tradingview.com/chart/?symbol=NSE:CELLO)<br><sub>↑CMF24d</sub> | Housewares, writing instruments, stationery, molded furniture manufacturer | 1w | ABOVE | 1w | +2.5% | +1.62% | 360.15 | 10w | 20%  |
 | [NAVNETEDUL](https://in.tradingview.com/chart/?symbol=NSE:NAVNETEDUL)<br><sub>↓CMF30d</sub> | Educational books stationery publishing school supplies | 1w | ABOVE | 1w | +3.8% | -2.63% | 124.00 | 1w | 20%  |
 | [DIAMONDYD](https://in.tradingview.com/chart/?symbol=NSE:DIAMONDYD)<br><sub>↑CMF7d</sub> | Potato chips, namkeen, extruded snacks manufacturer for retail consumers | 1w | ABOVE | 1w | +2.6% | +1.73% | 1076.00 | — | 20%  |
-| [DODLA](https://in.tradingview.com/chart/?symbol=NSE:DODLA)<br><sub>↑CMF13d · DEL68%(T-1)</sub> | Milk curd ghee lassi South India retail branded | 1w | ABOVE | 1w | +7.0% | +0.11% | 1091.20 | 28w | 20%  |
+| [DODLA](https://in.tradingview.com/chart/?symbol=NSE:DODLA)<br><sub>↑CMF13d · DEL68%</sub> | Milk curd ghee lassi South India retail branded | 1w | ABOVE | 1w | +7.0% | +0.11% | 1091.20 | 28w | 20%  |
 | [VENTIVE](https://in.tradingview.com/chart/?symbol=NSE:VENTIVE)<br><sub>↓CMF24d</sub> | Luxury hotel owner developer upper-upscale segment India | 1w | ABOVE | 1w | +5.7% | +1.89% | 555.00 | 2w | 20%  |
 | [NDRAUTO](https://in.tradingview.com/chart/?symbol=NSE:NDRAUTO)<br><sub>↑CMF3d</sub> | Automotive seat frames and trims for passenger cars | 1w | ABOVE | 1w | +4.6% | +0.24% | 750.70 | 1w | 20%  |
 | [GREENPANEL](https://in.tradingview.com/chart/?symbol=NSE:GREENPANEL)<br><sub>↑CMF2d</sub> | MDF plywood panels for furniture construction applications | 1w | ABOVE | 1w | +2.5% | -0.66% | 155.56 | 1w | 20%  |
