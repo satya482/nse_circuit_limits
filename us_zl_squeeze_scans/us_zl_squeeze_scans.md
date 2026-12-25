@@ -1,6 +1,6 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
-# US ZL Squeeze Scan — 2026-12-24
-*Generated 2026-12-24 19:38 IST*
+# US ZL Squeeze Scan — 2026-12-25
+*Generated 2026-12-25 21:44 IST*
 
 ### Scan definition
 | Filter | Value |
@@ -18,14 +18,9 @@
 
 ---
 
-**4 stocks: ZLEMA25 Rising + Squeeze ON**
+**0 stocks: ZLEMA25 Rising + Squeeze ON**
 
-| Symbol | Close | Day Chg | Rel Vol | Sqz Days | ZL Days | ZL Chg% | RS_EMA9 | RS_EMA21 | Weekly-RS_EMA9 |
-|--------|------:|--------:|--------:|---------:|--------:|--------:|:-------:|:--------:|:--------------:|
-| [SIBN](https://www.tradingview.com/chart/?symbol=SIBN) | 25.40 | +3.17% | 3.1x | 6d | 0d | +3.2% | ✓ | ✓ | ✓ |
-| [NUAI](https://www.tradingview.com/chart/?symbol=NUAI) | 5.72 | +11.94% | 4.2x | 3d | 0d | +11.9% | ✓ | ✓ | ✓ |
-| [AVO](https://www.tradingview.com/chart/?symbol=AVO) | 11.61 | +3.75% | 1.6x | 8d | 4d | +5.8% | ✓ | ✓ | ✓ |
-| [MLTX](https://www.tradingview.com/chart/?symbol=MLTX) | 14.37 | -0.35% | 1.8x | 2d | 21d | +29.8% | — | ✓ | ✓ |
+*No signals today.*
 ---
 
 *⚠️ Disclaimer: I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.*
