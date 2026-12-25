@@ -4,14 +4,14 @@
 
 Price data: 2026-12-24. Current developing week included; signals can change before the week closes. NSE common equities; price > Rs50; market cap Rs1,000 crore to Rs5 lakh crore. Weekly RS = stock close / NIFTY MIDSML 400 close x 1000; EMA21 uses adjust=False. Weekly WT1 uses HLC3, EMA10 channel and EMA21 smoothing, matching the existing WaveTrend calculator. Both latest weekly values must be strictly greater than their previous weekly values. Minimum 22 weekly bars; all available history up to 1500 daily bars. Flat slopes do not qualify. No daily EMA200, 52-week-high, float, liquidity, WT1 zero-line or WT2 gate. No manual-list bypass. All qualifiers are shown.
 
-Universe: 1450 | Evaluated: 549 | Qualified: 210 | Excluded: 901
+Universe: 1456 | Evaluated: 559 | Qualified: 218 | Excluded: 897
 
 [Weekly chart dashboard](../dashboard/weekly_rs_wt.html)
 
 ## TradingView watchlist
 
 ```text
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WEEKLY RS21 WT1 UP,NSE:360ONE,NSE:AARTIDRUGS,NSE:ABB,NSE:ACI,NSE:ACUTAAS,NSE:AEGISLOG,NSE:AEGISVOPAK,NSE:AEQUS,NSE:AEROFLEX,NSE:AETHER,NSE:AGARWALEYE,NSE:AJAXENGG,NSE:AKUMS,NSE:ALKEM,NSE:AMAGI,NSE:ANANDRATHI,NSE:ANGELONE,NSE:ANTHEM,NSE:ANURAS,NSE:APEX,NSE:APLLTD,NSE:APOLLOHOSP,NSE:APOLLOTYRE,NSE:ARFIN,NSE:ARIS,NSE:ARVIND,NSE:ASTERDM,NSE:ASTRAMICRO,NSE:ATHERENERG,NSE:AUROPHARMA,NSE:AVALON,NSE:AZAD,NSE:BANKBARODA,NSE:BANKINDIA,NSE:BBOX,NSE:BECTORFOOD,NSE:BEL,NSE:BELRISE,NSE:BEML,NSE:BHEL,NSE:BIOCON,NSE:BLS,NSE:BLUESTONE,NSE:BSE,NSE:CARRARO,NSE:CEMPRO,NSE:CENTUM,NSE:CHALET,NSE:CHEMPLASTS,NSE:CIPLA,NSE:CMPDI,NSE:COHANCE,NSE:COROMANDEL,NSE:CRAFTSMAN,NSE:CYIENT,NSE:CYIENTDLM,NSE:DATAPATTNS,NSE:DELHIVERY,NSE:DODLA,NSE:DOMS,NSE:DYNAMATECH,NSE:EICHERMOT,NSE:EIHOTEL,NSE:EMUDHRA,NSE:ENDURANCE,NSE:ENGINERSIN,NSE:ENRIN,NSE:ETERNAL,NSE:EXIDEIND,NSE:FACT,NSE:FAZE3Q,NSE:FERMENTA,NSE:FIEMIND,NSE:FINEORG,NSE:FLUOROCHEM,NSE:FORTIS,NSE:FRACTAL,NSE:FSL,NSE:GALAPREC,NSE:GHCL,NSE:GLENMARK,NSE:GMMPFAUDLR,NSE:GOKEX,NSE:GRANDOAK,NSE:GRANULES,NSE:GREAVESCOT,NSE:GROWW,NSE:GSPCROP,NSE:HAL,NSE:HAWKINCOOK,NSE:HDFCAMC,NSE:HDFCLIFE,NSE:HINDPETRO,NSE:HLEGLAS,NSE:HONASA,NSE:HPL,NSE:IDEAFORGE,NSE:IGIL,NSE:INDGN,NSE:INDOCO,NSE:INDOMIM,NSE:INDUSINDBK,NSE:INOXINDIA,NSE:INVPRECQ,NSE:IOC,NSE:ITC,NSE:ITCHOTELS,NSE:IVALUE,NSE:JASH,NSE:JAYKAY,NSE:JAYNECOIND,NSE:JUBLPHARMA,NSE:JUNIPER,NSE:JYOTICNC,NSE:KALYANKJIL,NSE:KFINTECH,NSE:KITEX,NSE:KPRMILL,NSE:KRSNAA,NSE:KSHINTL,NSE:LAURUSLABS,NSE:LODHA,NSE:LTTS,NSE:LUMAXTECH,NSE:LUPIN,NSE:M&M,NSE:MANAKSTEEL,NSE:MANGLMCEM,NSE:MANKIND,NSE:MARICO,NSE:MARUTI,NSE:MAXHEALTH,NSE:MENONBE,NSE:METROPOLIS,NSE:MGL,NSE:MINDACORP,NSE:MMFL,NSE:MOTILALOFS,NSE:MRF,NSE:MTARTECH,NSE:NATCOPHARM,NSE:NAVINFLUOR,NSE:NELCAST,NSE:NEPHROPLUS,NSE:NEULANDLAB,NSE:NHPC,NSE:NIRLON,NSE:NRBBEARING,NSE:NYKAA,NSE:ONEPOINT,NSE:ORCHPHARMA,NSE:PARADEEP,NSE:PARAS,NSE:PDSL,NSE:PGIL,NSE:PIDILITIND,NSE:POLYMED,NSE:POONAWALLA,NSE:PPLPHARMA,NSE:PRIVISCL,NSE:PROTEAN,NSE:PWL,NSE:QPOWER,NSE:QUADFUTURE,NSE:QUICKHEAL,NSE:RBLBANK,NSE:RKFORGE,NSE:ROSSTECH,NSE:RUBICON,NSE:SAFARI,NSE:SAILIFE,NSE:SASKEN,NSE:SEDEMAC,NSE:SETL,NSE:SHAILY,NSE:SHANTIGEAR,NSE:SHARDAMOTR,NSE:SHILPAMED,NSE:SHOPERSTOP,NSE:SIEMENS,NSE:SIGNATURE,NSE:SJS,NSE:SKFINDUS,NSE:SOLARA,NSE:STUDDS,NSE:STYLEBAAZA,NSE:SUDARSCHEM,NSE:SUDEEPPHRM,NSE:SUNTECK,NSE:SUVEN,NSE:SYNGENE,NSE:SYRMA,NSE:TATACONSUM,NSE:TCPLPACK,NSE:TIMETECHNO,NSE:TINNARUBR,NSE:TITAN,NSE:TORNTPHARM,NSE:TRENT,NSE:UNICHEMLAB,NSE:UNIMECH,NSE:URBANCO,NSE:VADILALIND,NSE:VENUSPIPES,NSE:VSSL,NSE:WAKEFIT,NSE:XPROINDIA,NSE:ZENSARTECH,NSE:ZENTEC,NSE:ZYDUSLIFE
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WEEKLY RS21 WT1 UP,NSE:360ONE,NSE:AARTIDRUGS,NSE:ABB,NSE:ACI,NSE:ACUTAAS,NSE:AEGISLOG,NSE:AEGISVOPAK,NSE:AEQUS,NSE:AEROFLEX,NSE:AETHER,NSE:AGARWALEYE,NSE:AJAXENGG,NSE:AKUMS,NSE:ALKEM,NSE:AMAGI,NSE:ANANDRATHI,NSE:ANGELONE,NSE:ANTHEM,NSE:ANURAS,NSE:APEX,NSE:APLLTD,NSE:APOLLOHOSP,NSE:APOLLOTYRE,NSE:ARFIN,NSE:ARIS,NSE:ARVIND,NSE:ASTERDM,NSE:ASTRAMICRO,NSE:ATHERENERG,NSE:AUROPHARMA,NSE:AVALON,NSE:AZAD,NSE:BANKBARODA,NSE:BANKINDIA,NSE:BBL,NSE:BBOX,NSE:BECTORFOOD,NSE:BEL,NSE:BELRISE,NSE:BEML,NSE:BHEL,NSE:BIOCON,NSE:BLS,NSE:BLUESTONE,NSE:BSE,NSE:CARRARO,NSE:CEMPRO,NSE:CENTUM,NSE:CHALET,NSE:CHEMPLASTS,NSE:CIPLA,NSE:CMPDI,NSE:COHANCE,NSE:COROMANDEL,NSE:CRAFTSMAN,NSE:CYIENT,NSE:CYIENTDLM,NSE:DATAPATTNS,NSE:DELHIVERY,NSE:DODLA,NSE:DOMS,NSE:DYNAMATECH,NSE:EICHERMOT,NSE:EIHOTEL,NSE:EMUDHRA,NSE:ENDURANCE,NSE:ENGINERSIN,NSE:ENRIN,NSE:ETERNAL,NSE:EXIDEIND,NSE:FACT,NSE:FAZE3Q,NSE:FERMENTA,NSE:FIEMIND,NSE:FINEORG,NSE:FLUOROCHEM,NSE:FORTIS,NSE:FRACTAL,NSE:FSL,NSE:GALAPREC,NSE:GHCL,NSE:GLENMARK,NSE:GMMPFAUDLR,NSE:GOKEX,NSE:GRANDOAK,NSE:GRANULES,NSE:GREAVESCOT,NSE:GROWW,NSE:GSPCROP,NSE:HAL,NSE:HARSHA,NSE:HAWKINCOOK,NSE:HDFCAMC,NSE:HDFCLIFE,NSE:HINDPETRO,NSE:HINDUNILVR,NSE:HLEGLAS,NSE:HONASA,NSE:HPL,NSE:IDEAFORGE,NSE:IGIL,NSE:INDGN,NSE:INDOCO,NSE:INDOMIM,NSE:INDUSINDBK,NSE:INOXINDIA,NSE:INVPRECQ,NSE:IOC,NSE:ITC,NSE:ITCHOTELS,NSE:IVALUE,NSE:JASH,NSE:JAYKAY,NSE:JAYNECOIND,NSE:JSWHL,NSE:JUBLINGREA,NSE:JUBLPHARMA,NSE:JUNIPER,NSE:JYOTICNC,NSE:KALYANKJIL,NSE:KFINTECH,NSE:KITEX,NSE:KPRMILL,NSE:KRSNAA,NSE:KSHINTL,NSE:LAURUSLABS,NSE:LINCOLN,NSE:LMW,NSE:LODHA,NSE:LTTS,NSE:LUMAXTECH,NSE:LUPIN,NSE:M&M,NSE:MANAKSTEEL,NSE:MANGLMCEM,NSE:MANKIND,NSE:MARICO,NSE:MARUTI,NSE:MAXHEALTH,NSE:MENONBE,NSE:METROPOLIS,NSE:MGL,NSE:MINDACORP,NSE:MMFL,NSE:MOTILALOFS,NSE:MRF,NSE:MTARTECH,NSE:NATCOPHARM,NSE:NAVINFLUOR,NSE:NELCAST,NSE:NEPHROPLUS,NSE:NEULANDLAB,NSE:NHPC,NSE:NIRLON,NSE:NRAIL,NSE:NRBBEARING,NSE:NYKAA,NSE:ONEPOINT,NSE:ORCHPHARMA,NSE:PARADEEP,NSE:PARAS,NSE:PDSL,NSE:PGIL,NSE:PIDILITIND,NSE:POLYMED,NSE:POONAWALLA,NSE:PPLPHARMA,NSE:PRIVISCL,NSE:PROTEAN,NSE:PWL,NSE:QPOWER,NSE:QUADFUTURE,NSE:QUICKHEAL,NSE:RBLBANK,NSE:RKFORGE,NSE:ROSSTECH,NSE:RUBICON,NSE:SAFARI,NSE:SAILIFE,NSE:SASKEN,NSE:SEDEMAC,NSE:SETL,NSE:SHAILY,NSE:SHANTIGEAR,NSE:SHARDAMOTR,NSE:SHILPAMED,NSE:SHOPERSTOP,NSE:SIEMENS,NSE:SIGNATURE,NSE:SJS,NSE:SKFINDUS,NSE:SOLARA,NSE:STUDDS,NSE:STYLEBAAZA,NSE:SUDARSCHEM,NSE:SUDEEPPHRM,NSE:SUNTECK,NSE:SUVEN,NSE:SYNGENE,NSE:SYRMA,NSE:TATACONSUM,NSE:TCPLPACK,NSE:TIMETECHNO,NSE:TINNARUBR,NSE:TITAN,NSE:TORNTPHARM,NSE:TRENT,NSE:UNICHEMLAB,NSE:UNIMECH,NSE:URBANCO,NSE:VADILALIND,NSE:VENUSPIPES,NSE:VSSL,NSE:WAKEFIT,NSE:XPROINDIA,NSE:ZENSARTECH,NSE:ZENTEC,NSE:ZYDUSLIFE
 ```
 
 ## All qualifying stocks
@@ -52,6 +52,7 @@ Universe: 1450 | Evaluated: 549 | Qualified: 210 | Excluded: 901
 | [NSE:AZAD](https://in.tradingview.com/chart/?symbol=NSE:AZAD&interval=W) | 2783.00 | +2.51 | 123.5158 | 122.4329 | +1.0829 | 20.9970 | 14.1645 | +6.8325 | 157 |
 | [NSE:BANKBARODA](https://in.tradingview.com/chart/?symbol=NSE:BANKBARODA&interval=W) | 293.55 | -2.80 | 12.8725 | 12.7427 | +0.1298 | 33.0124 | 30.5345 | +2.4780 | 316 |
 | [NSE:BANKINDIA](https://in.tradingview.com/chart/?symbol=NSE:BANKINDIA&interval=W) | 162.40 | -5.63 | 7.3515 | 7.3027 | +0.0488 | 24.3546 | 23.7388 | +0.6159 | 316 |
+| [NSE:BBL](https://in.tradingview.com/chart/?symbol=NSE:BBL&interval=W) | 2818.00 | +15.49 | 119.9588 | 118.3513 | +1.6075 | 11.5031 | 1.8455 | +9.6576 | 316 |
 | [NSE:BBOX](https://in.tradingview.com/chart/?symbol=NSE:BBOX&interval=W) | 1019.20 | -7.35 | 42.9667 | 42.3434 | +0.6233 | 56.0329 | 53.0061 | +3.0269 | 316 |
 | [NSE:BECTORFOOD](https://in.tradingview.com/chart/?symbol=NSE:BECTORFOOD&interval=W) | 229.20 | +2.12 | 10.3899 | 10.3224 | +0.0674 | 18.9331 | 14.0506 | +4.8825 | 314 |
 | [NSE:BEL](https://in.tradingview.com/chart/?symbol=NSE:BEL&interval=W) | 411.40 | -2.74 | 19.4917 | 19.4550 | +0.0368 | 5.4675 | 1.4591 | +4.0084 | 316 |
@@ -107,10 +108,12 @@ Universe: 1450 | Evaluated: 549 | Qualified: 210 | Excluded: 901
 | [NSE:GROWW](https://in.tradingview.com/chart/?symbol=NSE:GROWW&interval=W) | 240.00 | -2.44 | 10.3074 | 10.1795 | +0.1278 | 46.8677 | 44.8265 | +2.0412 | 59 |
 | [NSE:GSPCROP](https://in.tradingview.com/chart/?symbol=NSE:GSPCROP&interval=W) | 541.00 | +8.20 | 23.3046 | 23.0235 | +0.2811 | 13.9846 | 6.2083 | +7.7763 | 40 |
 | [NSE:HAL](https://in.tradingview.com/chart/?symbol=NSE:HAL&interval=W) | 5668.00 | +2.26 | 241.8244 | 238.6455 | +3.1788 | 67.1997 | 61.9340 | +5.2657 | 316 |
+| [NSE:HARSHA](https://in.tradingview.com/chart/?symbol=NSE:HARSHA&interval=W) | 515.00 | +15.73 | 21.2705 | 20.9115 | +0.3590 | 26.4311 | 9.7037 | +16.7275 | 222 |
 | [NSE:HAWKINCOOK](https://in.tradingview.com/chart/?symbol=NSE:HAWKINCOOK&interval=W) | 8334.00 | +0.49 | 392.7440 | 391.7875 | +0.9565 | 9.6251 | 6.7334 | +2.8917 | 36 |
 | [NSE:HDFCAMC](https://in.tradingview.com/chart/?symbol=NSE:HDFCAMC&interval=W) | 2627.00 | -2.89 | 123.8059 | 123.5051 | +0.3008 | 10.6910 | 8.4762 | +2.2148 | 316 |
 | [NSE:HDFCLIFE](https://in.tradingview.com/chart/?symbol=NSE:HDFCLIFE&interval=W) | 586.30 | -2.57 | 27.6436 | 27.5776 | +0.0659 | 17.2169 | 15.1472 | +2.0696 | 316 |
 | [NSE:HINDPETRO](https://in.tradingview.com/chart/?symbol=NSE:HINDPETRO&interval=W) | 393.00 | -0.80 | 18.1746 | 18.0949 | +0.0797 | 10.8105 | 6.9110 | +3.8995 | 316 |
+| [NSE:HINDUNILVR](https://in.tradingview.com/chart/?symbol=NSE:HINDUNILVR&interval=W) | 2120.00 | -2.65 | 99.4770 | 99.1908 | +0.2862 | 5.6086 | 2.6090 | +2.9996 | 316 |
 | [NSE:HLEGLAS](https://in.tradingview.com/chart/?symbol=NSE:HLEGLAS&interval=W) | 518.00 | -1.98 | 20.3336 | 19.8664 | +0.4672 | 38.1194 | 27.1084 | +11.0111 | 305 |
 | [NSE:HONASA](https://in.tradingview.com/chart/?symbol=NSE:HONASA&interval=W) | 574.70 | -0.35 | 23.7014 | 23.2972 | +0.4041 | 56.7061 | 54.1180 | +2.5881 | 164 |
 | [NSE:HPL](https://in.tradingview.com/chart/?symbol=NSE:HPL&interval=W) | 294.05 | -3.13 | 13.7480 | 13.7033 | +0.0447 | -20.0842 | -28.4725 | +8.3883 | 316 |
@@ -129,6 +132,8 @@ Universe: 1450 | Evaluated: 549 | Qualified: 210 | Excluded: 901
 | [NSE:JASH](https://in.tradingview.com/chart/?symbol=NSE:JASH&interval=W) | 543.00 | +1.42 | 25.2381 | 25.1407 | +0.0974 | 28.6041 | 27.3659 | +1.2382 | 316 |
 | [NSE:JAYKAY](https://in.tradingview.com/chart/?symbol=NSE:JAYKAY&interval=W) | 210.40 | -5.65 | 9.3461 | 9.2650 | +0.0811 | 29.1298 | 25.2805 | +3.8494 | 56 |
 | [NSE:JAYNECOIND](https://in.tradingview.com/chart/?symbol=NSE:JAYNECOIND&interval=W) | 96.09 | +0.52 | 4.4485 | 4.4295 | +0.0190 | 18.2684 | 12.9789 | +5.2895 | 316 |
+| [NSE:JSWHL](https://in.tradingview.com/chart/?symbol=NSE:JSWHL&interval=W) | 13501.00 | +27.84 | 557.1006 | 547.6369 | +9.4637 | -26.1485 | -50.6771 | +24.5287 | 316 |
+| [NSE:JUBLINGREA](https://in.tradingview.com/chart/?symbol=NSE:JUBLINGREA&interval=W) | 660.10 | +14.80 | 30.0283 | 29.8446 | +0.1837 | -30.2723 | -41.1819 | +10.9096 | 302 |
 | [NSE:JUBLPHARMA](https://in.tradingview.com/chart/?symbol=NSE:JUBLPHARMA&interval=W) | 1174.55 | -0.88 | 48.5342 | 47.7176 | +0.8165 | 33.8531 | 24.1639 | +9.6892 | 316 |
 | [NSE:JUNIPER](https://in.tradingview.com/chart/?symbol=NSE:JUNIPER&interval=W) | 216.90 | -0.96 | 9.9768 | 9.9274 | +0.0494 | -1.7085 | -12.8727 | +11.1642 | 148 |
 | [NSE:JYOTICNC](https://in.tradingview.com/chart/?symbol=NSE:JYOTICNC&interval=W) | 1162.50 | -1.23 | 49.3094 | 48.6285 | +0.6808 | 52.6798 | 51.6270 | +1.0528 | 154 |
@@ -139,6 +144,8 @@ Universe: 1450 | Evaluated: 549 | Qualified: 210 | Excluded: 901
 | [NSE:KRSNAA](https://in.tradingview.com/chart/?symbol=NSE:KRSNAA&interval=W) | 563.90 | -3.60 | 26.0758 | 25.9613 | +0.1145 | -19.9174 | -33.2197 | +13.3023 | 280 |
 | [NSE:KSHINTL](https://in.tradingview.com/chart/?symbol=NSE:KSHINTL&interval=W) | 1163.00 | +10.75 | 48.0208 | 47.2087 | +0.8121 | 47.4278 | 43.0697 | +4.3581 | 53 |
 | [NSE:LAURUSLABS](https://in.tradingview.com/chart/?symbol=NSE:LAURUSLABS&interval=W) | 2923.00 | +6.85 | 108.1928 | 104.9018 | +3.2910 | 77.4329 | 76.7329 | +0.7000 | 316 |
+| [NSE:LINCOLN](https://in.tradingview.com/chart/?symbol=NSE:LINCOLN&interval=W) | 655.00 | +15.17 | 27.1305 | 26.6817 | +0.4488 | -24.8788 | -41.9170 | +17.0383 | 316 |
+| [NSE:LMW](https://in.tradingview.com/chart/?symbol=NSE:LMW&interval=W) | 18600.00 | -0.33 | 836.0142 | 829.8273 | +6.1869 | 37.7582 | 33.8403 | +3.9180 | 316 |
 | [NSE:LODHA](https://in.tradingview.com/chart/?symbol=NSE:LODHA&interval=W) | 1187.00 | -3.89 | 55.6580 | 55.4938 | +0.1642 | 25.4807 | 25.1943 | +0.2864 | 297 |
 | [NSE:LTTS](https://in.tradingview.com/chart/?symbol=NSE:LTTS&interval=W) | 4538.90 | +0.86 | 192.3252 | 189.6470 | +2.6782 | 46.4487 | 43.8998 | +2.5489 | 316 |
 | [NSE:LUMAXTECH](https://in.tradingview.com/chart/?symbol=NSE:LUMAXTECH&interval=W) | 2582.00 | +5.69 | 103.0351 | 100.8745 | +2.1606 | 56.9355 | 55.0674 | +1.8681 | 316 |
@@ -165,6 +172,7 @@ Universe: 1450 | Evaluated: 549 | Qualified: 210 | Excluded: 901
 | [NSE:NEULANDLAB](https://in.tradingview.com/chart/?symbol=NSE:NEULANDLAB&interval=W) | 23705.00 | +2.71 | 1014.8030 | 1001.8516 | +12.9515 | 34.8367 | 28.4634 | +6.3733 | 316 |
 | [NSE:NHPC](https://in.tradingview.com/chart/?symbol=NSE:NHPC&interval=W) | 76.54 | -0.49 | 3.6904 | 3.6900 | +0.0004 | -2.1832 | -2.4306 | +0.2474 | 316 |
 | [NSE:NIRLON](https://in.tradingview.com/chart/?symbol=NSE:NIRLON&interval=W) | 641.00 | +0.16 | 30.2977 | 30.2332 | +0.0645 | 43.1656 | 43.0582 | +0.1074 | 36 |
+| [NSE:NRAIL](https://in.tradingview.com/chart/?symbol=NSE:NRAIL&interval=W) | 728.95 | +10.45 | 29.8937 | 29.3642 | +0.5295 | 34.9401 | 24.2943 | +10.6457 | 316 |
 | [NSE:NRBBEARING](https://in.tradingview.com/chart/?symbol=NSE:NRBBEARING&interval=W) | 512.00 | -3.58 | 22.4492 | 22.2225 | +0.2267 | 26.8078 | 23.1940 | +3.6137 | 316 |
 | [NSE:NYKAA](https://in.tradingview.com/chart/?symbol=NSE:NYKAA&interval=W) | 375.55 | -2.95 | 16.7020 | 16.5593 | +0.1427 | 64.3725 | 63.6226 | +0.7499 | 268 |
 | [NSE:ONEPOINT](https://in.tradingview.com/chart/?symbol=NSE:ONEPOINT&interval=W) | 93.35 | -1.18 | 3.5996 | 3.5089 | +0.0907 | 69.2659 | 67.0579 | +2.2080 | 316 |
@@ -276,6 +284,7 @@ Universe: 1450 | Evaluated: 549 | Qualified: 210 | Excluded: 901
 - AONESTEELS: insufficient history: need 22 weekly bars
 - APLAPOLLO: missing sessions or benchmark history mismatch
 - APOLLOPIPE: missing sessions or benchmark history mismatch
+- APPLCONTNR: insufficient history: need 22 weekly bars
 - APTUS: missing sessions or benchmark history mismatch
 - ARCIL: insufficient history: need 22 weekly bars
 - ARE&M: missing sessions or benchmark history mismatch
@@ -328,7 +337,6 @@ Universe: 1450 | Evaluated: 549 | Qualified: 210 | Excluded: 901
 - BASF: missing sessions or benchmark history mismatch
 - BATAINDIA: missing sessions or benchmark history mismatch
 - BAYERCROP: missing sessions or benchmark history mismatch
-- BBL: missing sessions or benchmark history mismatch
 - BBTC: missing sessions or benchmark history mismatch
 - BDL: missing sessions or benchmark history mismatch
 - BELDING: insufficient history: need 22 weekly bars
@@ -356,7 +364,7 @@ Universe: 1450 | Evaluated: 549 | Qualified: 210 | Excluded: 901
 - BLUEDART: missing sessions or benchmark history mismatch
 - BLUEJET: missing sessions or benchmark history mismatch
 - BLUSPRING: missing sessions or benchmark history mismatch
-- BODALCHEM: missing latest benchmark session
+- BODALCHEM: missing sessions or benchmark history mismatch
 - BOMDYEING: missing sessions or benchmark history mismatch
 - BONDADA: insufficient history: need 22 weekly bars
 - BONFIG: insufficient history: need 22 weekly bars
@@ -381,6 +389,7 @@ Universe: 1450 | Evaluated: 549 | Qualified: 210 | Excluded: 901
 - CAPITALSFB: missing sessions or benchmark history mismatch
 - CAPLIPOINT: missing sessions or benchmark history mismatch
 - CARERATING: missing sessions or benchmark history mismatch
+- CARLINDIA: insufficient history: need 22 weekly bars
 - CARYSIL: missing sessions or benchmark history mismatch
 - CCAVENUE: missing sessions or benchmark history mismatch
 - CCL: missing sessions or benchmark history mismatch
@@ -402,7 +411,7 @@ Universe: 1450 | Evaluated: 549 | Qualified: 210 | Excluded: 901
 - CONCOR: missing sessions or benchmark history mismatch
 - CONCORDBIO: missing sessions or benchmark history mismatch
 - CONFIPET: missing sessions or benchmark history mismatch
-- CONSOFINVT: missing sessions or benchmark history mismatch
+- CONTROLPR: missing sessions or benchmark history mismatch
 - CORONA: missing sessions or benchmark history mismatch
 - COSMOFIRST: missing sessions or benchmark history mismatch
 - CRAMC: missing sessions or benchmark history mismatch
@@ -440,6 +449,7 @@ Universe: 1450 | Evaluated: 549 | Qualified: 210 | Excluded: 901
 - DPABHUSHAN: missing latest benchmark session
 - DPEL: missing OHLC history
 - DREDGECORP: missing sessions or benchmark history mismatch
+- DVL: missing sessions or benchmark history mismatch
 - DYCL: missing sessions or benchmark history mismatch
 - E2E: missing sessions or benchmark history mismatch
 - EBGNG: missing sessions or benchmark history mismatch
@@ -547,7 +557,6 @@ Universe: 1450 | Evaluated: 549 | Qualified: 210 | Excluded: 901
 - GULFOILLUB: missing sessions or benchmark history mismatch
 - GVPIL: missing sessions or benchmark history mismatch
 - HAPPSTMNDS: missing sessions or benchmark history mismatch
-- HARSHA: missing sessions or benchmark history mismatch
 - HAVELLS: missing sessions or benchmark history mismatch
 - HBLENGINE: missing sessions or benchmark history mismatch
 - HCG: missing sessions or benchmark history mismatch
@@ -570,6 +579,7 @@ Universe: 1450 | Evaluated: 549 | Qualified: 210 | Excluded: 901
 - HOMEFIRST: missing sessions or benchmark history mismatch
 - HONAUT: missing sessions or benchmark history mismatch
 - HONDAPOWER: missing sessions or benchmark history mismatch
+- HOTELPOLO: insufficient history: need 22 weekly bars
 - HUDCO: missing sessions or benchmark history mismatch
 - HUHTAMAKI: missing sessions or benchmark history mismatch
 - ICEMAKE: missing sessions or benchmark history mismatch
@@ -603,7 +613,6 @@ Universe: 1450 | Evaluated: 549 | Qualified: 210 | Excluded: 901
 - INDORAMA: missing sessions or benchmark history mismatch
 - INDOSTAR: missing sessions or benchmark history mismatch
 - INDOTECH: missing sessions or benchmark history mismatch
-- INDPRUD: missing sessions or benchmark history mismatch
 - INDRAMEDCO: missing sessions or benchmark history mismatch
 - INDUSINVIT: missing OHLC history
 - INDUSTOWER: missing sessions or benchmark history mismatch
@@ -649,12 +658,10 @@ Universe: 1450 | Evaluated: 549 | Qualified: 210 | Excluded: 901
 - JSLL: missing sessions or benchmark history mismatch
 - JSWDULUX: missing sessions or benchmark history mismatch
 - JSWENERGY: missing sessions or benchmark history mismatch
-- JSWHL: missing sessions or benchmark history mismatch
 - JTEKTINDIA: missing sessions or benchmark history mismatch
 - JTLIND: missing sessions or benchmark history mismatch
 - JUBLCPL: missing sessions or benchmark history mismatch
 - JUBLFOOD: missing sessions or benchmark history mismatch
-- JUBLINGREA: missing sessions or benchmark history mismatch
 - JWL: missing sessions or benchmark history mismatch
 - JYOTHYLAB: missing sessions or benchmark history mismatch
 - JYOTIRES: insufficient history: need 22 weekly bars
@@ -708,11 +715,9 @@ Universe: 1450 | Evaluated: 549 | Qualified: 210 | Excluded: 901
 - LEAPIND: insufficient history: need 22 weekly bars
 - LGBBROSLTD: missing sessions or benchmark history mismatch
 - LGHL: missing latest benchmark session
-- LINCOLN: missing sessions or benchmark history mismatch
 - LINDEINDIA: missing sessions or benchmark history mismatch
 - LLOYDSENT: missing sessions or benchmark history mismatch
 - LLOYDSME: missing sessions or benchmark history mismatch
-- LMW: missing sessions or benchmark history mismatch
 - LTF: missing sessions or benchmark history mismatch
 - LUMAXIND: missing sessions or benchmark history mismatch
 - LUMINO: insufficient history: need 22 weekly bars
@@ -752,6 +757,7 @@ Universe: 1450 | Evaluated: 549 | Qualified: 210 | Excluded: 901
 - MILEGEARS: insufficient history: need 22 weekly bars
 - MILKYMIST: insufficient history: need 22 weekly bars
 - MINDSPACE.RR: missing OHLC history
+- MKJEWELS: insufficient history: need 22 weekly bars
 - MMP: missing sessions or benchmark history mismatch
 - MMTC: missing sessions or benchmark history mismatch
 - MOIL: missing sessions or benchmark history mismatch
@@ -797,7 +803,6 @@ Universe: 1450 | Evaluated: 549 | Qualified: 210 | Excluded: 901
 - NOCIL: missing sessions or benchmark history mismatch
 - NORTHARC: missing sessions or benchmark history mismatch
 - NPST: missing sessions or benchmark history mismatch
-- NRAIL: missing sessions or benchmark history mismatch
 - NRL: missing sessions or benchmark history mismatch
 - NSIL: missing sessions or benchmark history mismatch
 - NTPCGREEN: missing sessions or benchmark history mismatch
@@ -885,6 +890,7 @@ Universe: 1450 | Evaluated: 549 | Qualified: 210 | Excluded: 901
 - RECLTD: missing sessions or benchmark history mismatch
 - REDTAPE: missing sessions or benchmark history mismatch
 - REFEX: missing sessions or benchmark history mismatch
+- REGAAL: missing sessions or benchmark history mismatch
 - RELAXO: missing sessions or benchmark history mismatch
 - RELIGARE: missing sessions or benchmark history mismatch
 - RELINFRA: missing OHLC history
@@ -898,7 +904,6 @@ Universe: 1450 | Evaluated: 549 | Qualified: 210 | Excluded: 901
 - RIIT: missing OHLC history
 - RISHABH: inconsistent OHLC prices
 - RITES: missing sessions or benchmark history mismatch
-- RML: missing sessions or benchmark history mismatch
 - ROSSARI: missing sessions or benchmark history mismatch
 - ROTO: missing sessions or benchmark history mismatch
 - ROUTE: missing sessions or benchmark history mismatch
@@ -943,6 +948,7 @@ Universe: 1450 | Evaluated: 549 | Qualified: 210 | Excluded: 901
 - SGRL: insufficient history: need 22 weekly bars
 - SHAKTIPUMP: missing sessions or benchmark history mismatch
 - SHALBY: missing sessions or benchmark history mismatch
+- SHANKESH: insufficient history: need 22 weekly bars
 - SHANTIGOLD: missing sessions or benchmark history mismatch
 - SHARDACROP: missing sessions or benchmark history mismatch
 - SHAREINDIA: missing sessions or benchmark history mismatch
@@ -950,7 +956,6 @@ Universe: 1450 | Evaluated: 549 | Qualified: 210 | Excluded: 901
 - SHIPROCKET: insufficient history: need 22 weekly bars
 - SHK: missing sessions or benchmark history mismatch
 - SHREEPUSHK: missing sessions or benchmark history mismatch
-- SHREMINVIT: missing OHLC history
 - SHRIAHIMSA: missing OHLC history
 - SHRIPISTON: missing sessions or benchmark history mismatch
 - SHRIRAMPPS: missing sessions or benchmark history mismatch
@@ -1069,6 +1074,7 @@ Universe: 1450 | Evaluated: 549 | Qualified: 210 | Excluded: 901
 - UFBL: missing sessions or benchmark history mismatch
 - UFLEX: missing sessions or benchmark history mismatch
 - UGROCAP: inconsistent OHLC prices
+- UJINPHARMA: insufficient history: need 22 weekly bars
 - UJJIVANSFB: missing sessions or benchmark history mismatch
 - UNIPARTS: missing sessions or benchmark history mismatch
 - UNITEDPOLY: missing sessions or benchmark history mismatch
@@ -1114,9 +1120,7 @@ Universe: 1450 | Evaluated: 549 | Qualified: 210 | Excluded: 901
 - WALCHANNAG: missing sessions or benchmark history mismatch
 - WEBELSOLAR: missing sessions or benchmark history mismatch
 - WEL: missing sessions or benchmark history mismatch
-- WELENT: missing sessions or benchmark history mismatch
 - WENDT: missing sessions or benchmark history mismatch
-- WESTLIFE: missing sessions or benchmark history mismatch
 - WEWORK: missing sessions or benchmark history mismatch
 - WHEELS: missing sessions or benchmark history mismatch
 - WHIRLPOOL: missing sessions or benchmark history mismatch
