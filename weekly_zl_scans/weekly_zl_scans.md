@@ -1,6 +1,6 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
-# NSE Weekly ZL Scan — 2026-12-24
-*Generated 2026-12-24 19:11 IST*
+# NSE Weekly ZL Scan — 2026-12-25
+*Generated 2026-12-25 21:29 IST*
 
 ### Scan definition
 | Filter | Value |
@@ -18,10 +18,10 @@
 
 ---
 
-## UPTREND START — 32 stocks
+## UPTREND START — 33 stocks
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:JUBLINGREA,NSE:INDOCO,NSE:SJVN,NSE:PANACEABIO,NSE:JSWHL,NSE:MANGLMCEM,NSE:FIRSTCRY,NSE:JAINREC,NSE:KSCL,NSE:AMAGI,NSE:VINATIORGA,NSE:TCPLPACK,NSE:ENTERO,NSE:HCG,NSE:SJS,NSE:BLUEDART,NSE:TALBROAUTO,NSE:YASHO,NSE:ASKAUTOLTD,NSE:LUMAXIND,NSE:IGL,NSE:CELLO,NSE:NAVNETEDUL,NSE:DIAMONDYD,NSE:FOSECOIND,NSE:DODLA,NSE:VENTIVE,NSE:JAGSNPHARM,NSE:WONDERLA,NSE:NDRAUTO,NSE:GREENPANEL,NSE:BOROSCI
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:JUBLINGREA,NSE:INDOCO,NSE:SJVN,NSE:PANACEABIO,NSE:JSWHL,NSE:MANGLMCEM,NSE:FIRSTCRY,NSE:JAINREC,NSE:KSCL,NSE:AMAGI,NSE:VINATIORGA,NSE:TCPLPACK,NSE:ENTERO,NSE:HCG,NSE:SJS,NSE:BLUEDART,NSE:TALBROAUTO,NSE:YASHO,NSE:ASKAUTOLTD,NSE:LUMAXIND,NSE:IGL,NSE:CELLO,NSE:NAVNETEDUL,NSE:DIAMONDYD,NSE:FOSECOIND,NSE:DODLA,NSE:VENTIVE,NSE:JAGSNPHARM,NSE:WONDERLA,NSE:NDRAUTO,NSE:GREENPANEL,NSE:ROHLTD,NSE:BOROSCI
 ```
 
 | Symbol | Company | Consec | Price vs ZL | ZL Weeks | ZL Chg% | Day Chg | Close | Sqz | Circuit |
@@ -53,6 +53,7 @@
 | [VENTIVE](https://in.tradingview.com/chart/?symbol=NSE:VENTIVE)<br><sub>↓CMF24d</sub> | Luxury hotel owner developer upper-upscale segment India | 1w | ABOVE | 1w | +5.7% | +1.89% | 555.00 | 2w | 20%  |
 | [NDRAUTO](https://in.tradingview.com/chart/?symbol=NSE:NDRAUTO)<br><sub>↑CMF3d</sub> | Automotive seat frames and trims for passenger cars | 1w | ABOVE | 1w | +4.6% | +0.24% | 750.70 | 1w | 20%  |
 | [GREENPANEL](https://in.tradingview.com/chart/?symbol=NSE:GREENPANEL)<br><sub>↑CMF2d</sub> | MDF plywood panels for furniture construction applications | 1w | ABOVE | 1w | +2.5% | -0.66% | 155.56 | 1w | 20%  |
+| [ROHLTD](https://in.tradingview.com/chart/?symbol=NSE:ROHLTD)<br><sub>↓CMF30d</sub> |  | 1w | ABOVE | 1w | +1.8% | +2.95% | 295.30 | 1w | 20%  |
 | [BOROSCI](https://in.tradingview.com/chart/?symbol=NSE:BOROSCI)<br><sub>↑CMF3d</sub> | Laboratory glassware manufacturer for pharma QC and biotech | 1w | ABOVE | 1w | +2.7% | -2.73% | 115.00 | — | 20%  |
 | [AMAGI](https://in.tradingview.com/chart/?symbol=NSE:AMAGI)<br><sub>↑CMF2d</sub> | Cloud TV platform for broadcast and streaming monetization | 1w | BELOW | 1w | +6.7% | -2.94% | 576.00 | 9w | 20%  |
 | [ENTERO](https://in.tradingview.com/chart/?symbol=NSE:ENTERO)<br><sub>↓CMF11d</sub> | Pharma surgical products distributor hospitals clinics retailers | 1w | BELOW | 1w | +1.6% | +1.79% | 1752.10 | — | 20%  |
@@ -60,7 +61,7 @@
 | [ASKAUTOLTD](https://in.tradingview.com/chart/?symbol=NSE:ASKAUTOLTD)<br><sub>↓CMF8d</sub> | Advanced braking systems manufacturer two-wheeler automotive components | 1w | BELOW | 1w | +1.0% | -2.05% | 611.00 | 3w | 20%  |
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:JUBLINGREA,NSE:INDOCO,NSE:SJVN,NSE:PANACEABIO,NSE:JSWHL,NSE:MANGLMCEM,NSE:FIRSTCRY,NSE:JAINREC,NSE:KSCL,NSE:AMAGI,NSE:VINATIORGA,NSE:TCPLPACK,NSE:ENTERO,NSE:HCG,NSE:SJS,NSE:BLUEDART,NSE:TALBROAUTO,NSE:YASHO,NSE:ASKAUTOLTD,NSE:LUMAXIND,NSE:IGL,NSE:CELLO,NSE:NAVNETEDUL,NSE:DIAMONDYD,NSE:FOSECOIND,NSE:DODLA,NSE:VENTIVE,NSE:JAGSNPHARM,NSE:WONDERLA,NSE:NDRAUTO,NSE:GREENPANEL,NSE:BOROSCI
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:JUBLINGREA,NSE:INDOCO,NSE:SJVN,NSE:PANACEABIO,NSE:JSWHL,NSE:MANGLMCEM,NSE:FIRSTCRY,NSE:JAINREC,NSE:KSCL,NSE:AMAGI,NSE:VINATIORGA,NSE:TCPLPACK,NSE:ENTERO,NSE:HCG,NSE:SJS,NSE:BLUEDART,NSE:TALBROAUTO,NSE:YASHO,NSE:ASKAUTOLTD,NSE:LUMAXIND,NSE:IGL,NSE:CELLO,NSE:NAVNETEDUL,NSE:DIAMONDYD,NSE:FOSECOIND,NSE:DODLA,NSE:VENTIVE,NSE:JAGSNPHARM,NSE:WONDERLA,NSE:NDRAUTO,NSE:GREENPANEL,NSE:ROHLTD,NSE:BOROSCI
 ```
 ---
 
