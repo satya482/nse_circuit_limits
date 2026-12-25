@@ -1,8 +1,8 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
 
-# Sector Rotation — 2026-12-24
+# Sector Rotation — 2026-12-25
 
-Universe: 384 stocks  |  Active groups: 57  |  Rotating In: 3  |  Rotating Out: 4
+Universe: 381 stocks  |  Active groups: 57  |  Rotating In: 3  |  Rotating Out: 4
 
 ## High-Conviction (Rotating Group + Rising Leader)
 

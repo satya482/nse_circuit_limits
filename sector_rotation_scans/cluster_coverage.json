@@ -1,9 +1,9 @@
 {
-  "discovered_at": "2026-12-24T13:19:04.131420+00:00",
+  "discovered_at": "2026-12-25T15:53:25.644704+00:00",
   "groups_updated": "2026-12-24",
   "price_date": "2026-12-24",
-  "eligible": 1492,
-  "ready": 340,
+  "eligible": 1496,
+  "ready": 338,
   "pending": [
     {
       "symbol": "3BBLACKBIO",
@@ -346,6 +346,11 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
+      "symbol": "APPLCONTNR",
+      "name": "Appl Containers Limited",
+      "reason": "Awaiting company description"
+    },
+    {
       "symbol": "ARCIL",
       "name": "Asset Reconstruction Company (India) Limited",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -433,11 +438,6 @@
     {
       "symbol": "ASIANHOTNR",
       "name": "Asian Hotels (North) Limited",
-      "reason": "No suitable peer group (minimum 3 members)"
-    },
-    {
-      "symbol": "ASIANTILES",
-      "name": "Asian Granito India Limited",
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
@@ -946,6 +946,11 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
+      "symbol": "CARLINDIA",
+      "name": "Carlsberg India Limited",
+      "reason": "Awaiting company description"
+    },
+    {
       "symbol": "CARRARO",
       "name": "Carraro India Ltd.",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -1104,6 +1109,11 @@
       "symbol": "CONFIPET",
       "name": "Confidence Petroleum India Limited",
       "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
+      "symbol": "CONTROLPR",
+      "name": "Control Print Limited",
+      "reason": "Awaiting weekly group assignment"
     },
     {
       "symbol": "CORDELIA",
@@ -1379,6 +1389,11 @@
       "symbol": "DSSL",
       "name": "Dynacons Systems & Solutions Ltd.",
       "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
+      "symbol": "DVL",
+      "name": "Dhunseri Ventures Limited",
+      "reason": "Awaiting weekly group assignment"
     },
     {
       "symbol": "DYCL",
@@ -2141,6 +2156,11 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
+      "symbol": "HINDUNILVR",
+      "name": "Hindustan Unilever Limited",
+      "reason": "Awaiting weekly group assignment"
+    },
+    {
       "symbol": "HINDZINC",
       "name": "Hindustan Zinc Limited",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -2184,6 +2204,11 @@
       "symbol": "HORIZONIND",
       "name": "Horizon Industrial Parks Limited",
       "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
+      "symbol": "HOTELPOLO",
+      "name": "Hotel Polo Towers Limited",
+      "reason": "Awaiting company description"
     },
     {
       "symbol": "HPL",
@@ -3306,6 +3331,11 @@
       "reason": "Awaiting company description"
     },
     {
+      "symbol": "MKJEWELS",
+      "name": "M. K. Sons Fine Jewels Limited",
+      "reason": "Awaiting company description"
+    },
+    {
       "symbol": "MMFL",
       "name": "MM Forgings Limited",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -4041,11 +4071,6 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
-      "symbol": "PVP",
-      "name": "PVP Ventures Limited",
-      "reason": "No suitable peer group (minimum 3 members)"
-    },
-    {
       "symbol": "PVRINOX",
       "name": "PVR Inox Limited",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -4176,6 +4201,11 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
+      "symbol": "REGAAL",
+      "name": "Regaal Resources Limited",
+      "reason": "Awaiting weekly group assignment"
+    },
+    {
       "symbol": "RELAXO",
       "name": "Relaxo Footwears Limited",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -4224,11 +4254,6 @@
       "symbol": "RIIT",
       "name": "Raajmarg Infra Investment Trust",
       "reason": "Missing price history"
-    },
-    {
-      "symbol": "RIR",
-      "name": "RIR Power Electronics Limited",
-      "reason": "No suitable peer group (minimum 3 members)"
     },
     {
       "symbol": "RISHABH",
@@ -4551,6 +4576,11 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
+      "symbol": "SHANKESH",
+      "name": "Shankesh Jewellers Limited",
+      "reason": "Awaiting weekly group assignment"
+    },
+    {
       "symbol": "SHANTIGEAR",
       "name": "Shanthi Gears Limited",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -4614,11 +4644,6 @@
       "symbol": "SHREEPUSHK",
       "name": "Shree Pushkar Chemicals & Fertilisers Ltd.",
       "reason": "No suitable peer group (minimum 3 members)"
-    },
-    {
-      "symbol": "SHREMINVIT",
-      "name": "Shrem Infra Invest Private Limited",
-      "reason": "Missing price history"
     },
     {
       "symbol": "SHRIAHIMSA",
@@ -5376,6 +5401,11 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
+      "symbol": "UJINPHARMA",
+      "name": "Ujin Pharma Limited",
+      "reason": "Awaiting company description"
+    },
+    {
       "symbol": "ULTRACEMCO",
       "name": "UltraTech Cement Limited",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -6028,9 +6058,9 @@
   "weekly_rs": {
     "group_0003": {
       "above": 9,
-      "evaluated": 39,
-      "unavailable": 6,
-      "pct": 23.076923076923077
+      "evaluated": 38,
+      "unavailable": 5,
+      "pct": 23.68421052631579
     },
     "group_0041": {
       "above": 3,
@@ -6083,7 +6113,7 @@
     "group_0019": {
       "above": 0,
       "evaluated": 0,
-      "unavailable": 11,
+      "unavailable": 10,
       "pct": null
     },
     "group_0052": {
