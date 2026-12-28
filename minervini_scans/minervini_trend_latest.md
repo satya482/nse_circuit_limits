@@ -1,11 +1,35 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
-# Minervini Trend Template Scan - 2026-12-25
-*Generated 2026-12-25 21:34 IST*
+# Minervini Trend Template Scan - 2026-12-28
+*Generated 2026-12-28 15:49 IST*
 
 ### Additions / Deletions vs previous run
 | Additions | Deletions |
 |-----------|-----------|
-| [REGAAL](https://in.tradingview.com/chart/?symbol=NSE:REGAAL) |  |
+| [ARIS](https://in.tradingview.com/chart/?symbol=NSE:ARIS) | [ABDL](https://in.tradingview.com/chart/?symbol=NSE:ABDL) |
+| [BAJAJHLDNG](https://in.tradingview.com/chart/?symbol=NSE:BAJAJHLDNG) | [AJAXENGG](https://in.tradingview.com/chart/?symbol=NSE:AJAXENGG) |
+| [CEMPRO](https://in.tradingview.com/chart/?symbol=NSE:CEMPRO) | [ASAHIINDIA](https://in.tradingview.com/chart/?symbol=NSE:ASAHIINDIA) |
+| [EMCURE](https://in.tradingview.com/chart/?symbol=NSE:EMCURE) | [CUPID](https://in.tradingview.com/chart/?symbol=NSE:CUPID) |
+| [FILATEX](https://in.tradingview.com/chart/?symbol=NSE:FILATEX) | [GCSL](https://in.tradingview.com/chart/?symbol=NSE:GCSL) |
+| [GLAXO](https://in.tradingview.com/chart/?symbol=NSE:GLAXO) | [HINDOILEXP](https://in.tradingview.com/chart/?symbol=NSE:HINDOILEXP) |
+| [ICIL](https://in.tradingview.com/chart/?symbol=NSE:ICIL) | [LMW](https://in.tradingview.com/chart/?symbol=NSE:LMW) |
+| [IGIL](https://in.tradingview.com/chart/?symbol=NSE:IGIL) | [MARINE](https://in.tradingview.com/chart/?symbol=NSE:MARINE) |
+| [INDGN](https://in.tradingview.com/chart/?symbol=NSE:INDGN) | [MINDACORP](https://in.tradingview.com/chart/?symbol=NSE:MINDACORP) |
+| [KRISHNADEF](https://in.tradingview.com/chart/?symbol=NSE:KRISHNADEF) | [NRAIL](https://in.tradingview.com/chart/?symbol=NSE:NRAIL) |
+| [METROPOLIS](https://in.tradingview.com/chart/?symbol=NSE:METROPOLIS) | [ONEPOINT](https://in.tradingview.com/chart/?symbol=NSE:ONEPOINT) |
+| [NELCAST](https://in.tradingview.com/chart/?symbol=NSE:NELCAST) | [PTCIL](https://in.tradingview.com/chart/?symbol=NSE:PTCIL) |
+| [NRBBEARING](https://in.tradingview.com/chart/?symbol=NSE:NRBBEARING) | [PVRINOX](https://in.tradingview.com/chart/?symbol=NSE:PVRINOX) |
+| [PERSISTENT](https://in.tradingview.com/chart/?symbol=NSE:PERSISTENT) | [RPEL](https://in.tradingview.com/chart/?symbol=NSE:RPEL) |
+| [PROTEAN](https://in.tradingview.com/chart/?symbol=NSE:PROTEAN) | [SETL](https://in.tradingview.com/chart/?symbol=NSE:SETL) |
+| [QPOWER](https://in.tradingview.com/chart/?symbol=NSE:QPOWER) | [SHREEJISPG](https://in.tradingview.com/chart/?symbol=NSE:SHREEJISPG) |
+| [QUADFUTURE](https://in.tradingview.com/chart/?symbol=NSE:QUADFUTURE) | [SUDARSCHEM](https://in.tradingview.com/chart/?symbol=NSE:SUDARSCHEM) |
+| [ROLEXRINGS](https://in.tradingview.com/chart/?symbol=NSE:ROLEXRINGS) | [TCPLPACK](https://in.tradingview.com/chart/?symbol=NSE:TCPLPACK) |
+| [ROSSTECH](https://in.tradingview.com/chart/?symbol=NSE:ROSSTECH) | [THOMASCOOK](https://in.tradingview.com/chart/?symbol=NSE:THOMASCOOK) |
+| [SHILPAMED](https://in.tradingview.com/chart/?symbol=NSE:SHILPAMED) | [VENUSPIPES](https://in.tradingview.com/chart/?symbol=NSE:VENUSPIPES) |
+| [SHRIPISTON](https://in.tradingview.com/chart/?symbol=NSE:SHRIPISTON) | [VIJAYA](https://in.tradingview.com/chart/?symbol=NSE:VIJAYA) |
+| [SOLARA](https://in.tradingview.com/chart/?symbol=NSE:SOLARA) |  |
+| [SOLARINDS](https://in.tradingview.com/chart/?symbol=NSE:SOLARINDS) |  |
+| [SSWL](https://in.tradingview.com/chart/?symbol=NSE:SSWL) |  |
+| [SUDEEPPHRM](https://in.tradingview.com/chart/?symbol=NSE:SUDEEPPHRM) |  |
 
 ### Scan definition
 | Filter | Value |
@@ -21,164 +45,168 @@
 
 ---
 
-**Qualifying: 121**
+**Qualifying: 125**
 
 ### Trend Template Qualifiers
 
 **TradingView watchlist** *(sectioned by trend age — paste into TV import)*
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###<2 WEEKS,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:360ONE,NSE:ABCAPITAL,NSE:AEROFLEX,NSE:APOLLOHOSP,NSE:AVALON,NSE:BAJAJHCARE,NSE:BLUESTONE,NSE:BSE,NSE:CENTUM,NSE:GALAPREC,NSE:GOKEX,NSE:HARSHA,NSE:JAYNECOIND,NSE:LENSKART,NSE:LODHA,NSE:MARINE,NSE:MINDACORP,NSE:MOTHERSON,NSE:NRAIL,NSE:NYKAA,NSE:PRESTIGE,NSE:PTCIL,NSE:RPEL,NSE:STARHEALTH,NSE:SUDARSCHEM,NSE:TCPLPACK,NSE:TIMETECHNO,NSE:TORNTPHARM,NSE:VENUSPIPES,NSE:ZENTEC,NSE:ZYDUSLIFE,###2-4 WEEKS,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:AEGISLOG,NSE:AETHER,NSE:AKUMS,NSE:ANGELONE,NSE:ARFIN,NSE:ASTRAMICRO,NSE:AZAD,NSE:BBOX,NSE:BHEL,NSE:CPPLUS,NSE:CYIENT,NSE:DIACABS,NSE:GMMPFAUDLR,NSE:HAL,NSE:ITCHOTELS,NSE:LMW,NSE:MARICO,NSE:NEULANDLAB,NSE:ONEPOINT,NSE:PARAS,NSE:PNB,NSE:PRIVISCL,NSE:PWL,NSE:RBLBANK,NSE:SETL,NSE:SHAILY,NSE:SYRMA,NSE:THOMASCOOK,###1-2 MONTHS,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:AARTIPHARM,NSE:ACE,NSE:AEGISVOPAK,NSE:AJAXENGG,NSE:ANTHEM,NSE:APLLTD,NSE:ASAHIINDIA,NSE:AUROPHARMA,NSE:BEML,NSE:COHANCE,NSE:CRAFTSMAN,NSE:DIVISLAB,NSE:DLF,NSE:ENGINERSIN,NSE:FINEORG,NSE:FLUOROCHEM,NSE:GLAND,NSE:GLENMARK,NSE:GREAVESCOT,NSE:GROWW,NSE:HINDOILEXP,NSE:HONASA,NSE:INOXINDIA,NSE:JYOTICNC,NSE:KALYANKJIL,NSE:LTTS,NSE:LUMAXTECH,NSE:MANKIND,NSE:MCX,NSE:MEDANTA,NSE:MOTILALOFS,NSE:NAVINFLUOR,NSE:PARAGMILK,NSE:PETRONET,NSE:PHOENIXLTD,NSE:POONAWALLA,NSE:PPLPHARMA,NSE:REGAAL,NSE:RKFORGE,NSE:RUBICON,NSE:SAILIFE,NSE:SANSERA,NSE:SONACOMS,NSE:STYLEBAAZA,NSE:UNOMINDA,NSE:URBANCO,NSE:VIJAYA,NSE:WOCKPHARMA,###2-3 MONTHS,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:ABDL,NSE:ACUTAAS,NSE:ATHERENERG,NSE:COFORGE,NSE:ETERNAL,NSE:INDHOTEL,NSE:PVRINOX,###3-6 MONTHS,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:CUPID,NSE:GCSL,NSE:SBC,NSE:SHREEJISPG,NSE:THELEELA,NSE:WELSPUNLIV,###6+ MONTHS,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:LAURUSLABS
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###<2 WEEKS,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:ABCAPITAL,NSE:AEROFLEX,NSE:APOLLOHOSP,NSE:AVALON,NSE:BAJAJHCARE,NSE:BAJAJHLDNG,NSE:BLUESTONE,NSE:BSE,NSE:CEMPRO,NSE:CENTUM,NSE:EMCURE,NSE:FILATEX,NSE:GALAPREC,NSE:GLAXO,NSE:GOKEX,NSE:HARSHA,NSE:JAYNECOIND,NSE:LENSKART,NSE:LODHA,NSE:MOTHERSON,NSE:NYKAA,NSE:PERSISTENT,NSE:PRESTIGE,NSE:PROTEAN,NSE:QUADFUTURE,NSE:ROLEXRINGS,NSE:SHILPAMED,NSE:SHRIPISTON,NSE:SOLARA,NSE:SOLARINDS,NSE:SSWL,NSE:STARHEALTH,NSE:TIMETECHNO,NSE:TORNTPHARM,NSE:ZENTEC,NSE:ZYDUSLIFE,###2-4 WEEKS,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:360ONE,NSE:AEGISLOG,NSE:AETHER,NSE:AKUMS,NSE:ANGELONE,NSE:ARFIN,NSE:ASTRAMICRO,NSE:AZAD,NSE:BBOX,NSE:BHEL,NSE:CPPLUS,NSE:CYIENT,NSE:DIACABS,NSE:GMMPFAUDLR,NSE:HAL,NSE:ITCHOTELS,NSE:KRISHNADEF,NSE:MARICO,NSE:METROPOLIS,NSE:NEULANDLAB,NSE:NRBBEARING,NSE:PARAS,NSE:PNB,NSE:PRIVISCL,NSE:PWL,NSE:QPOWER,NSE:RBLBANK,NSE:ROSSTECH,NSE:SHAILY,NSE:SUDEEPPHRM,NSE:SYRMA,###1-2 MONTHS,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:ACE,NSE:AEGISVOPAK,NSE:ANTHEM,NSE:APLLTD,NSE:AUROPHARMA,NSE:BEML,NSE:COHANCE,NSE:CRAFTSMAN,NSE:DLF,NSE:ENGINERSIN,NSE:FINEORG,NSE:FLUOROCHEM,NSE:GLENMARK,NSE:GREAVESCOT,NSE:GROWW,NSE:HONASA,NSE:ICIL,NSE:IGIL,NSE:INDGN,NSE:INOXINDIA,NSE:JYOTICNC,NSE:KALYANKJIL,NSE:LTTS,NSE:LUMAXTECH,NSE:MANKIND,NSE:MCX,NSE:MEDANTA,NSE:MOTILALOFS,NSE:NAVINFLUOR,NSE:NELCAST,NSE:PARAGMILK,NSE:PETRONET,NSE:PHOENIXLTD,NSE:POONAWALLA,NSE:PPLPHARMA,NSE:REGAAL,NSE:RKFORGE,NSE:RUBICON,NSE:SAILIFE,NSE:SANSERA,NSE:STYLEBAAZA,NSE:UNOMINDA,NSE:URBANCO,NSE:WOCKPHARMA,###2-3 MONTHS,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:AARTIPHARM,NSE:ACUTAAS,NSE:ARIS,NSE:ATHERENERG,NSE:COFORGE,NSE:DIVISLAB,NSE:ETERNAL,NSE:GLAND,NSE:INDHOTEL,NSE:SONACOMS,###3-6 MONTHS,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:SBC,NSE:THELEELA,NSE:WELSPUNLIV,###6+ MONTHS,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,NSE:LAURUSLABS
 ```
 
 | Symbol | Close | %off 52wk-high | %above 52wk-low | Age | SMA stack | RS gate | Day chg% |
 |--------|------:|----------------:|------------------:|----:|:---------:|:-------:|--------:|
-| [PRESTIGE](https://in.tradingview.com/chart/?symbol=NSE:PRESTIGE)<br><sub>✓ SAFE . →119Cr · 53Cr . ↓CMF0d</sub> | 1660.70 | -12.2% | +47.4% | 0d | SMA-OK | RS-OK | -1.00% |
-| [ABCAPITAL](https://in.tradingview.com/chart/?symbol=NSE:ABCAPITAL)<br><sub>✓ SAFE . ↘65Cr · 44Cr . ↑CMF0d</sub> | 404.00 | -5.4% | +38.2% | 0d | SMA-OK | RS-OK | +0.52% |
-| [RPEL](https://in.tradingview.com/chart/?symbol=NSE:RPEL)<br><sub>✓ SAFE . ↗64Cr · 41Cr . ↑CMF1d</sub> | 2019.00 | -6.4% | +256.5% | 0d | SMA-OK | RS-OK | +0.97% |
-| [VENUSPIPES](https://in.tradingview.com/chart/?symbol=NSE:VENUSPIPES)<br><sub>✓ SAFE . →20Cr · 31Cr . ↓CMF0d</sub> | 1801.00 | -21.1% | +101.5% | 0d | SMA-OK | RS-OK | +1.71% |
-| [MARINE](https://in.tradingview.com/chart/?symbol=NSE:MARINE)<br><sub>↗70Cr · 27Cr . ↓CMF6d</sub> | 435.00 | -9.2% | +186.8% | 0d | SMA-OK | RS-OK | +0.13% |
-| [TCPLPACK](https://in.tradingview.com/chart/?symbol=NSE:TCPLPACK)<br><sub>✓ SAFE . →6Cr · 20Cr . ↑CMF13d</sub> | 4845.00 | 0.0% | +118.8% | 0d | SMA-OK | RS-OK | +3.38% |
-| [TIMETECHNO](https://in.tradingview.com/chart/?symbol=NSE:TIMETECHNO)<br><sub>✓ SAFE . →66Cr · 112Cr . ↑CMF9d</sub> | 205.01 | -5.2% | +32.0% | 1d | SMA-OK | RS-OK | +3.56% |
-| [GOKEX](https://in.tradingview.com/chart/?symbol=NSE:GOKEX)<br><sub>✓ SAFE . ↗171Cr · 38Cr . ↓CMF7d</sub> | 936.00 | -1.6% | +72.7% | 1d | SMA-OK | RS-OK | +0.76% |
-| [ZENTEC](https://in.tradingview.com/chart/?symbol=NSE:ZENTEC)<br><sub>✓ SAFE . ↘95Cr · 54Cr . ↓CMF0d</sub> | 1894.60 | -6.9% | +54.3% | 3d | SMA-OK | RS-OK | -4.08% |
-| [JAYNECOIND](https://in.tradingview.com/chart/?symbol=NSE:JAYNECOIND)<br><sub>✓ SAFE . ↘20Cr · 26Cr . ↓CMF30d</sub> | 96.09 | -16.6% | +39.5% | 3d | SMA-OK | RS-OK | +1.39% |
-| [AEROFLEX](https://in.tradingview.com/chart/?symbol=NSE:AEROFLEX)<br><sub>✓ SAFE . ↗148Cr · 663Cr . ↓CMF30d</sub> | 532.50 | -7.1% | +235.3% | 4d | SMA-OK | RS-OK | +6.05% |
-| [LENSKART](https://in.tradingview.com/chart/?symbol=NSE:LENSKART)<br><sub>✓ SAFE . ↘290Cr · 148Cr . ↓CMF22d</sub> | 711.50 | -4.4% | +73.5% | 4d | SMA-OK | RS-OK | -0.69% |
-| [LODHA](https://in.tradingview.com/chart/?symbol=NSE:LODHA)<br><sub>✓ SAFE . ↘174Cr · 126Cr . ↓CMF13d</sub> | 1187.00 | -9.8% | +75.3% | 4d | SMA-OK | RS-OK | -4.89% |
-| [SUDARSCHEM](https://in.tradingview.com/chart/?symbol=NSE:SUDARSCHEM)<br><sub>✓ SAFE . →27Cr · 62Cr . ↑CMF2d</sub> | 1169.00 | -8.0% | +56.4% | 4d | SMA-OK | RS-OK | +0.03% |
-| [HARSHA](https://in.tradingview.com/chart/?symbol=NSE:HARSHA)<br><sub>✓ SAFE . ↗120Cr · 58Cr . ↑CMF2d</sub> | 515.00 | 0.0% | +63.9% | 4d | SMA-OK | RS-OK | +2.71% |
-| [PTCIL](https://in.tradingview.com/chart/?symbol=NSE:PTCIL)<br><sub>✓ SAFE . ↘94Cr · 44Cr . ↑CMF10d</sub> | 25465.00 | -7.8% | +72.9% | 4d | SMA-OK | RS-OK | -3.61% |
-| [NRAIL](https://in.tradingview.com/chart/?symbol=NSE:NRAIL)<br><sub>✓ SAFE . ↗7Cr · 40Cr . ↓CMF0d</sub> | 728.95 | -5.8% | +87.4% | 4d | SMA-OK | RS-OK | +4.76% |
-| [BLUESTONE](https://in.tradingview.com/chart/?symbol=NSE:BLUESTONE)<br><sub>✓ SAFE . →33Cr · 25Cr . ↑CMF8d</sub> | 775.50 | -16.6% | +92.2% | 4d | SMA-OK | RS-OK | +1.46% |
-| [APOLLOHOSP](https://in.tradingview.com/chart/?symbol=NSE:APOLLOHOSP)<br><sub>✓ SAFE . →314Cr · 252Cr . ↓CMF10d</sub> | 9489.00 | -2.4% | +39.7% | 5d | SMA-OK | RS-OK | +0.05% |
-| [BAJAJHCARE](https://in.tradingview.com/chart/?symbol=NSE:BAJAJHCARE)<br><sub>✓ SAFE . ↗230Cr · 24Cr . ↑CMF21d</sub> | 474.50 | -2.5% | +72.6% | 6d | SMA-OK | RS-OK | +0.02% |
-| [STARHEALTH](https://in.tradingview.com/chart/?symbol=NSE:STARHEALTH)<br><sub>✓ SAFE . →35Cr · 21Cr . ↑CMF20d</sub> | 636.85 | 0.0% | +49.8% | 7d | SMA-OK | RS-OK | +0.15% |
-| [TORNTPHARM](https://in.tradingview.com/chart/?symbol=NSE:TORNTPHARM)<br><sub>⚠ CAUTION . ↘138Cr · 93Cr . ↑CMF30d</sub> | 5108.50 | -3.8% | +35.9% | 8d | SMA-OK | RS-OK | -0.66% |
-| [BSE](https://in.tradingview.com/chart/?symbol=NSE:BSE)<br><sub>✓ SAFE . →1684Cr · 633Cr . ↑CMF6d</sub> | 4246.00 | -3.6% | +64.7% | 9d | SMA-OK | RS-OK | -1.53% |
-| [NYKAA](https://in.tradingview.com/chart/?symbol=NSE:NYKAA)<br><sub>✓ SAFE . ↘144Cr · 99Cr . ↑CMF30d</sub> | 375.55 | -2.9% | +60.0% | 9d | SMA-OK | RS-OK | -0.58% |
-| [MOTHERSON](https://in.tradingview.com/chart/?symbol=NSE:MOTHERSON)<br><sub>✓ SAFE . →357Cr · 77Cr . ↓CMF10d</sub> | 163.88 | -5.2% | +56.0% | 9d | SMA-OK | RS-OK | -1.04% |
-| [GALAPREC](https://in.tradingview.com/chart/?symbol=NSE:GALAPREC)<br><sub>✓ SAFE . ↗111Cr · 49Cr . ↑CMF7d</sub> | 1412.00 | -1.6% | +104.8% | 9d | SMA-OK | RS-OK | +3.95% |
-| [ZYDUSLIFE](https://in.tradingview.com/chart/?symbol=NSE:ZYDUSLIFE)<br><sub>✓ SAFE . →164Cr · 36Cr . ↑CMF11d</sub> | 1315.00 | -1.4% | +52.8% | 9d | SMA-OK | RS-OK | -1.24% |
-| [CENTUM](https://in.tradingview.com/chart/?symbol=NSE:CENTUM)<br><sub>✓ SAFE . ↘106Cr · 29Cr . ↑CMF2d</sub> | 5332.50 | -2.1% | +154.8% | 9d | SMA-OK | RS-OK | -2.08% |
-| [MINDACORP](https://in.tradingview.com/chart/?symbol=NSE:MINDACORP)<br><sub>✓ SAFE . ↗112Cr · 27Cr . ↑CMF8d</sub> | 819.00 | -1.1% | +70.3% | 9d | SMA-OK | RS-OK | +0.56% |
-| [AVALON](https://in.tradingview.com/chart/?symbol=NSE:AVALON)<br><sub>✓ SAFE . ↘61Cr · 25Cr . ↑CMF13d</sub> | 2380.90 | -6.2% | +199.9% | 9d | SMA-OK | RS-OK | -1.44% |
-| [360ONE](https://in.tradingview.com/chart/?symbol=NSE:360ONE)<br><sub>⚠ CAUTION . →87Cr · 63Cr . ↑CMF27d</sub> | 1233.50 | -3.6% | +32.7% | 10d | SMA-OK | RS-OK | -2.26% |
-| [AZAD](https://in.tradingview.com/chart/?symbol=NSE:AZAD)<br><sub>✓ SAFE . →161Cr · 61Cr . ↑CMF9d</sub> | 2783.00 | -9.1% | +103.7% | 13d | SMA-OK | RS-OK | -2.04% |
-| [THOMASCOOK](https://in.tradingview.com/chart/?symbol=NSE:THOMASCOOK)<br><sub>✓ SAFE . ↘22Cr · 34Cr . ↓CMF1d . DEL56%</sub> | 120.98 | -19.1% | +41.5% | 13d | SMA-OK | RS-OK | -2.97% |
-| [BHEL](https://in.tradingview.com/chart/?symbol=NSE:BHEL)<br><sub>✓ SAFE . →365Cr · 333Cr . ↑CMF7d</sub> | 451.30 | -2.7% | +86.1% | 14d | SMA-OK | RS-OK | -0.27% |
-| [RBLBANK](https://in.tradingview.com/chart/?symbol=NSE:RBLBANK)<br><sub>✓ SAFE . →175Cr · 154Cr . ↑CMF28d</sub> | 416.00 | -2.8% | +44.1% | 14d | SMA-OK | RS-OK | +1.61% |
-| [SYRMA](https://in.tradingview.com/chart/?symbol=NSE:SYRMA)<br><sub>✓ SAFE . ↘166Cr · 97Cr . ↑CMF17d</sub> | 1683.00 | -5.6% | +162.9% | 14d | SMA-OK | RS-OK | -0.88% |
-| [BBOX](https://in.tradingview.com/chart/?symbol=NSE:BBOX)<br><sub>✓ SAFE . →270Cr · 89Cr . ↑CMF4d</sub> | 1019.20 | -9.3% | +127.9% | 14d | SMA-OK | RS-OK | -5.94% |
-| [ITCHOTELS](https://in.tradingview.com/chart/?symbol=NSE:ITCHOTELS)<br><sub>✓ SAFE . ↘74Cr · 42Cr . ↓CMF30d</sub> | 196.32 | -4.2% | +42.4% | 14d | SMA-OK | RS-OK | -0.61% |
-| [PRIVISCL](https://in.tradingview.com/chart/?symbol=NSE:PRIVISCL)<br><sub>✓ SAFE . ↗65Cr · 39Cr . ↑CMF19d</sub> | 4110.00 | -1.7% | +57.1% | 14d | SMA-OK | RS-OK | -1.07% |
-| [SETL](https://in.tradingview.com/chart/?symbol=NSE:SETL)<br><sub>✓ SAFE . ↗67Cr · 36Cr . ↑CMF14d</sub> | 559.30 | -0.9% | +429.4% | 14d | SMA-OK | RS-OK | -0.35% |
-| [GMMPFAUDLR](https://in.tradingview.com/chart/?symbol=NSE:GMMPFAUDLR)<br><sub>✓ SAFE . ↘52Cr · 31Cr . ↑CMF17d</sub> | 1612.00 | -1.0% | +118.4% | 14d | SMA-OK | RS-OK | -1.03% |
-| [PWL](https://in.tradingview.com/chart/?symbol=NSE:PWL)<br><sub>✓ SAFE . ↘68Cr · 30Cr . ↑CMF11d</sub> | 143.10 | -7.1% | +79.9% | 14d | SMA-OK | RS-OK | -3.03% |
-| [DIACABS](https://in.tradingview.com/chart/?symbol=NSE:DIACABS)<br><sub>✓ SAFE . ↘73Cr · 28Cr . ↑CMF1d</sub> | 397.10 | -5.5% | +236.7% | 14d | SMA-OK | RS-OK | -0.87% |
-| [ARFIN](https://in.tradingview.com/chart/?symbol=NSE:ARFIN)<br><sub>✓ SAFE . →33Cr · 23Cr . ↑CMF24d</sub> | 116.75 | -5.5% | +81.9% | 14d | SMA-OK | RS-OK | -0.15% |
-| [LMW](https://in.tradingview.com/chart/?symbol=NSE:LMW)<br><sub>⚠ CAUTION . →11Cr · 20Cr . ↓CMF0d</sub> | 18600.00 | -7.2% | +55.0% | 14d | SMA-OK | RS-OK | +0.76% |
-| [PNB](https://in.tradingview.com/chart/?symbol=NSE:PNB)<br><sub>✓ SAFE . ↘277Cr · 226Cr . ↑CMF2d</sub> | 142.45 | -8.3% | +47.3% | 15d | SMA-OK | RS-OK | -0.12% |
-| [ANGELONE](https://in.tradingview.com/chart/?symbol=NSE:ANGELONE)<br><sub>✓ SAFE . ↘323Cr · 159Cr . ↑CMF6d</sub> | 375.50 | -7.5% | +76.2% | 16d | SMA-OK | RS-OK | -0.92% |
-| [CYIENT](https://in.tradingview.com/chart/?symbol=NSE:CYIENT)<br><sub>✓ SAFE . ↘77Cr · 71Cr . ↑CMF17d</sub> | 1468.00 | -3.6% | +95.0% | 16d | SMA-OK | RS-OK | -3.62% |
-| [AEGISLOG](https://in.tradingview.com/chart/?symbol=NSE:AEGISLOG)<br><sub>✓ SAFE . →133Cr · 152Cr . ↑CMF30d</sub> | 1573.00 | -0.1% | +167.5% | 17d | SMA-OK | RS-OK | -0.07% |
-| [MARICO](https://in.tradingview.com/chart/?symbol=NSE:MARICO)<br><sub>✓ SAFE . ↘112Cr · 43Cr . ↓CMF0d</sub> | 953.40 | -0.9% | +32.3% | 18d | SMA-OK | RS-OK | -0.81% |
-| [AKUMS](https://in.tradingview.com/chart/?symbol=NSE:AKUMS)<br><sub>✓ SAFE . →46Cr · 30Cr . ↑CMF14d</sub> | 953.10 | -1.1% | +127.1% | 18d | SMA-OK | RS-OK | -1.12% |
-| [HAL](https://in.tradingview.com/chart/?symbol=NSE:HAL)<br><sub>✓ SAFE . ↘525Cr · 365Cr . ↑CMF30d</sub> | 5668.00 | -1.6% | +62.5% | 19d | SMA-OK | RS-OK | -1.03% |
-| [ASTRAMICRO](https://in.tradingview.com/chart/?symbol=NSE:ASTRAMICRO)<br><sub>✓ SAFE . ↗131Cr · 310Cr . ↑CMF6d</sub> | 1898.00 | 0.0% | +121.8% | 19d | SMA-OK | RS-OK | +5.29% |
-| [PARAS](https://in.tradingview.com/chart/?symbol=NSE:PARAS)<br><sub>✓ SAFE . ↘280Cr · 157Cr . ↓CMF14d</sub> | 1576.20 | -4.0% | +169.6% | 19d | SMA-OK | RS-OK | -2.82% |
-| [AETHER](https://in.tradingview.com/chart/?symbol=NSE:AETHER)<br><sub>✓ SAFE . ↘73Cr · 149Cr . ↑CMF25d</sub> | 2090.00 | 0.0% | +151.0% | 19d | SMA-OK | RS-OK | +3.75% |
-| [CPPLUS](https://in.tradingview.com/chart/?symbol=NSE:CPPLUS)<br><sub>✓ SAFE . →76Cr · 59Cr . ↑CMF12d</sub> | 4395.00 | -3.1% | +220.5% | 19d | SMA-OK | RS-OK | -0.88% |
-| [NEULANDLAB](https://in.tradingview.com/chart/?symbol=NSE:NEULANDLAB)<br><sub>✓ SAFE . →105Cr · 45Cr . ↑CMF30d</sub> | 23705.00 | -1.2% | +105.1% | 19d | SMA-OK | RS-OK | -0.67% |
-| [SHAILY](https://in.tradingview.com/chart/?symbol=NSE:SHAILY)<br><sub>✓ SAFE . ↗78Cr · 39Cr . ↑CMF20d . DEL61%</sub> | 3870.00 | 0.0% | +112.5% | 19d | SMA-OK | RS-OK | +0.41% |
-| [ONEPOINT](https://in.tradingview.com/chart/?symbol=NSE:ONEPOINT)<br><sub>✓ SAFE . ↗44Cr · 32Cr . ↑CMF2d</sub> | 93.35 | -2.8% | +125.5% | 19d | SMA-OK | RS-OK | -2.77% |
-| [COHANCE](https://in.tradingview.com/chart/?symbol=NSE:COHANCE)<br><sub>✓ SAFE . ↘104Cr · 181Cr . ↑CMF15d</sub> | 600.00 | -0.0% | +114.4% | 23d | SMA-OK | RS-OK | -0.03% |
-| [FINEORG](https://in.tradingview.com/chart/?symbol=NSE:FINEORG)<br><sub>✓ SAFE . →30Cr · 172Cr . ↑CMF16d</sub> | 7133.00 | 0.0% | +83.5% | 23d | SMA-OK | RS-OK | +7.93% |
-| [WOCKPHARMA](https://in.tradingview.com/chart/?symbol=NSE:WOCKPHARMA)<br><sub>✓ SAFE . ↘170Cr · 138Cr . ↓CMF0d</sub> | 2281.00 | -8.4% | +107.3% | 23d | SMA-OK | RS-OK | +0.08% |
-| [INOXINDIA](https://in.tradingview.com/chart/?symbol=NSE:INOXINDIA)<br><sub>✓ SAFE . ↗204Cr · 42Cr . ↑CMF25d</sub> | 2706.00 | -0.8% | +152.1% | 23d | SMA-OK | RS-OK | -0.79% |
-| [AJAXENGG](https://in.tradingview.com/chart/?symbol=NSE:AJAXENGG)<br><sub>✓ SAFE . ↗31Cr · 39Cr . ↑CMF2d</sub> | 753.00 | 0.0% | +86.3% | 23d | SMA-OK | RS-OK | +0.55% |
-| [VIJAYA](https://in.tradingview.com/chart/?symbol=NSE:VIJAYA)<br><sub>⚠ CAUTION . ↗21Cr · 22Cr . ↑CMF0d</sub> | 1615.90 | -1.6% | +87.6% | 23d | SMA-OK | RS-OK | +3.31% |
-| [GROWW](https://in.tradingview.com/chart/?symbol=NSE:GROWW)<br><sub>✓ SAFE . ↘554Cr · 180Cr . ↑CMF5d</sub> | 240.00 | -2.4% | +66.5% | 25d | SMA-OK | RS-OK | -1.10% |
-| [UNOMINDA](https://in.tradingview.com/chart/?symbol=NSE:UNOMINDA)<br><sub>✓ SAFE . →102Cr · 116Cr . ↓CMF0d</sub> | 1336.70 | -7.5% | +31.9% | 26d | SMA-OK | RS-OK | -0.34% |
-| [POONAWALLA](https://in.tradingview.com/chart/?symbol=NSE:POONAWALLA)<br><sub>✓ SAFE . →86Cr · 85Cr . ↑CMF30d</sub> | 531.10 | -1.9% | +44.2% | 26d | SMA-OK | RS-OK | -1.86% |
-| [PETRONET](https://in.tradingview.com/chart/?symbol=NSE:PETRONET)<br><sub>✓ SAFE . ↘74Cr · 37Cr . ↑CMF30d</sub> | 340.40 | -1.8% | +43.0% | 26d | SMA-OK | RS-OK | +0.31% |
-| [LTTS](https://in.tradingview.com/chart/?symbol=NSE:LTTS)<br><sub>✓ SAFE . ↘49Cr · 21Cr . ↑CMF17d</sub> | 4538.90 | -3.6% | +48.9% | 26d | SMA-OK | RS-OK | -3.31% |
-| [GREAVESCOT](https://in.tradingview.com/chart/?symbol=NSE:GREAVESCOT)<br><sub>✓ SAFE . ↘137Cr · 109Cr . ↑CMF30d</sub> | 372.00 | -2.4% | +208.4% | 28d | SMA-OK | RS-OK | +0.28% |
-| [AEGISVOPAK](https://in.tradingview.com/chart/?symbol=NSE:AEGISVOPAK)<br><sub>✓ SAFE . ↗36Cr · 69Cr . ↓CMF0d</sub> | 319.75 | -0.1% | +97.8% | 28d | SMA-OK | RS-OK | -0.08% |
-| [BEML](https://in.tradingview.com/chart/?symbol=NSE:BEML)<br><sub>✓ SAFE . ↘128Cr · 59Cr . ↑CMF19d</sub> | 2380.00 | -3.3% | +73.8% | 28d | SMA-OK | RS-OK | -2.01% |
-| [PARAGMILK](https://in.tradingview.com/chart/?symbol=NSE:PARAGMILK)<br><sub>✓ SAFE . →106Cr · 51Cr . ↑CMF4d</sub> | 354.60 | -9.5% | +97.2% | 28d | SMA-OK | RS-OK | -1.84% |
-| [CRAFTSMAN](https://in.tradingview.com/chart/?symbol=NSE:CRAFTSMAN)<br><sub>✓ SAFE . ↗75Cr · 35Cr . ↑CMF30d</sub> | 13347.00 | -1.9% | +103.9% | 28d | SMA-OK | RS-OK | +0.50% |
-| [HINDOILEXP](https://in.tradingview.com/chart/?symbol=NSE:HINDOILEXP)<br><sub>✓ SAFE . →14Cr · 23Cr . ↑CMF4d</sub> | 209.30 | -12.8% | +76.9% | 28d | SMA-OK | RS-OK | +4.57% |
-| [ASAHIINDIA](https://in.tradingview.com/chart/?symbol=NSE:ASAHIINDIA)<br><sub>⚠ CAUTION . →11Cr · 20Cr . ↓CMF1d</sub> | 1141.20 | -8.6% | +45.5% | 29d | SMA-OK | RS-OK | -2.44% |
-| [URBANCO](https://in.tradingview.com/chart/?symbol=NSE:URBANCO)<br><sub>✓ SAFE . ↘192Cr · 55Cr . ↑CMF29d</sub> | 200.60 | -3.3% | +94.7% | 31d | SMA-OK | RS-OK | -3.00% |
-| [APLLTD](https://in.tradingview.com/chart/?symbol=NSE:APLLTD)<br><sub>✓ SAFE . ↗98Cr · 23Cr . ↑CMF5d</sub> | 1171.00 | -2.3% | +81.1% | 32d | SMA-OK | RS-OK | -2.33% |
-| [ENGINERSIN](https://in.tradingview.com/chart/?symbol=NSE:ENGINERSIN)<br><sub>✓ SAFE . ↗174Cr · 533Cr . ↓CMF17d</sub> | 332.80 | 0.0% | +102.2% | 33d | SMA-OK | RS-OK | +2.49% |
-| [KALYANKJIL](https://in.tradingview.com/chart/?symbol=NSE:KALYANKJIL)<br><sub>✓ SAFE . →674Cr · 468Cr . ↑CMF30d</sub> | 718.70 | -1.1% | +117.3% | 33d | SMA-OK | RS-OK | +0.39% |
-| [STYLEBAAZA](https://in.tradingview.com/chart/?symbol=NSE:STYLEBAAZA)<br><sub>✓ SAFE . ↗193Cr · 173Cr . ↑CMF30d</sub> | 645.20 | -10.0% | +172.1% | 33d | SMA-OK | RS-OK | +1.81% |
-| [MOTILALOFS](https://in.tradingview.com/chart/?symbol=NSE:MOTILALOFS)<br><sub>✓ SAFE . →159Cr · 102Cr . ↑CMF30d</sub> | 1297.00 | -1.3% | +106.5% | 33d | SMA-OK | RS-OK | -0.76% |
-| [DLF](https://in.tradingview.com/chart/?symbol=NSE:DLF)<br><sub>✓ SAFE . →171Cr · 77Cr . ↑CMF30d</sub> | 780.65 | -3.7% | +54.9% | 33d | SMA-OK | RS-OK | -1.13% |
-| [JYOTICNC](https://in.tradingview.com/chart/?symbol=NSE:JYOTICNC)<br><sub>✓ SAFE . ↘48Cr · 54Cr . ↑CMF30d</sub> | 1162.50 | -2.4% | +98.5% | 33d | SMA-OK | RS-OK | -2.22% |
-| [MEDANTA](https://in.tradingview.com/chart/?symbol=NSE:MEDANTA)<br><sub>✓ SAFE . →61Cr · 26Cr . ↑CMF5d</sub> | 1564.00 | -2.2% | +62.7% | 33d | SMA-OK | RS-OK | -1.14% |
-| [RKFORGE](https://in.tradingview.com/chart/?symbol=NSE:RKFORGE)<br><sub>✓ SAFE . ↗96Cr · 24Cr . ↑CMF8d</sub> | 877.05 | -5.4% | +89.6% | 33d | SMA-OK | RS-OK | -1.27% |
-| [RUBICON](https://in.tradingview.com/chart/?symbol=NSE:RUBICON)<br><sub>✓ SAFE . ↗56Cr · 22Cr . ↑CMF30d</sub> | 2097.80 | -4.5% | +223.3% | 33d | SMA-OK | RS-OK | -2.30% |
-| [ACE](https://in.tradingview.com/chart/?symbol=NSE:ACE)<br><sub>✓ SAFE . →54Cr · 21Cr . ↑CMF20d</sub> | 1324.70 | -4.2% | +76.9% | 33d | SMA-OK | RS-OK | -0.20% |
-| [REGAAL](https://in.tradingview.com/chart/?symbol=NSE:REGAAL)<br><sub>✓ SAFE . ↗34Cr · 300Cr . ↓CMF11d</sub> | 101.25 | -4.3% | +72.5% | 35d | SMA-OK | RS-OK | +6.89% |
-| [HONASA](https://in.tradingview.com/chart/?symbol=NSE:HONASA)<br><sub>✓ SAFE . ↗214Cr · 32Cr . ↑CMF29d</sub> | 574.70 | -0.3% | +122.2% | 35d | SMA-OK | RS-OK | -0.29% |
-| [FLUOROCHEM](https://in.tradingview.com/chart/?symbol=NSE:FLUOROCHEM)<br><sub>✓ SAFE . ↘69Cr · 49Cr . ↑CMF30d</sub> | 5590.00 | -1.3% | +88.2% | 36d | SMA-OK | RS-OK | -0.43% |
-| [MANKIND](https://in.tradingview.com/chart/?symbol=NSE:MANKIND)<br><sub>✓ SAFE . →110Cr · 46Cr . ↑CMF20d</sub> | 2824.00 | -0.7% | +46.5% | 36d | SMA-OK | RS-OK | -0.56% |
-| [ANTHEM](https://in.tradingview.com/chart/?symbol=NSE:ANTHEM)<br><sub>✓ SAFE . ↘53Cr · 31Cr . ↓CMF12d</sub> | 1066.50 | -3.4% | +81.4% | 36d | SMA-OK | RS-OK | -0.42% |
-| [MCX](https://in.tradingview.com/chart/?symbol=NSE:MCX)<br><sub>✓ SAFE . →771Cr · 298Cr . ↑CMF30d</sub> | 3940.00 | -4.5% | +93.7% | 37d | SMA-OK | RS-OK | -1.38% |
-| [SANSERA](https://in.tradingview.com/chart/?symbol=NSE:SANSERA)<br><sub>✓ SAFE . ↗141Cr · 123Cr . ↑CMF30d</sub> | 5400.00 | -0.4% | +228.0% | 38d | SMA-OK | RS-OK | +0.98% |
-| [GLENMARK](https://in.tradingview.com/chart/?symbol=NSE:GLENMARK)<br><sub>✓ SAFE . ↗442Cr · 101Cr . ↑CMF30d</sub> | 3290.10 | -1.2% | +71.3% | 38d | SMA-OK | RS-OK | -1.18% |
-| [AUROPHARMA](https://in.tradingview.com/chart/?symbol=NSE:AUROPHARMA)<br><sub>✓ SAFE . ↘201Cr · 219Cr . ↑CMF30d</sub> | 1924.90 | -1.9% | +71.6% | 39d | SMA-OK | RS-OK | -0.68% |
-| [SAILIFE](https://in.tradingview.com/chart/?symbol=NSE:SAILIFE)<br><sub>✓ SAFE . →203Cr · 177Cr . ↑CMF7d</sub> | 2249.00 | 0.0% | +182.9% | 39d | SMA-OK | RS-OK | +1.40% |
-| [NAVINFLUOR](https://in.tradingview.com/chart/?symbol=NSE:NAVINFLUOR)<br><sub>✓ SAFE . ↘179Cr · 122Cr . ↑CMF30d</sub> | 12000.00 | -0.7% | +110.6% | 39d | SMA-OK | RS-OK | +1.88% |
-| [PHOENIXLTD](https://in.tradingview.com/chart/?symbol=NSE:PHOENIXLTD)<br><sub>✓ SAFE . ↘143Cr · 122Cr . ↑CMF1d</sub> | 2299.70 | -1.4% | +55.7% | 40d | SMA-OK | RS-OK | -0.01% |
-| [PPLPHARMA](https://in.tradingview.com/chart/?symbol=NSE:PPLPHARMA)<br><sub>✓ SAFE . ↘109Cr · 58Cr . ↑CMF30d</sub> | 271.00 | -1.5% | +103.3% | 41d | SMA-OK | RS-OK | -0.03% |
-| [LUMAXTECH](https://in.tradingview.com/chart/?symbol=NSE:LUMAXTECH)<br><sub>✓ SAFE . ↗36Cr · 37Cr . ↑CMF5d</sub> | 2582.00 | 0.0% | +100.6% | 41d | SMA-OK | RS-OK | +0.06% |
-| [DIVISLAB](https://in.tradingview.com/chart/?symbol=NSE:DIVISLAB)<br><sub>✓ SAFE . ↘554Cr · 497Cr . ↑CMF30d</sub> | 12950.00 | 0.0% | +122.5% | 42d | SMA-OK | RS-OK | +0.49% |
-| [SONACOMS](https://in.tradingview.com/chart/?symbol=NSE:SONACOMS)<br><sub>✓ SAFE . →164Cr · 118Cr . ↑CMF30d</sub> | 971.75 | -3.1% | +118.6% | 42d | SMA-OK | RS-OK | -0.72% |
-| [GLAND](https://in.tradingview.com/chart/?symbol=NSE:GLAND)<br><sub>✓ SAFE . →98Cr · 108Cr . ↓CMF9d</sub> | 3363.30 | -4.1% | +110.6% | 42d | SMA-OK | RS-OK | +0.24% |
-| [AARTIPHARM](https://in.tradingview.com/chart/?symbol=NSE:AARTIPHARM)<br><sub>✓ SAFE . ↘58Cr · 48Cr . ↑CMF8d</sub> | 1215.90 | -2.1% | +105.4% | 42d | SMA-OK | RS-OK | +2.04% |
-| [ETERNAL](https://in.tradingview.com/chart/?symbol=NSE:ETERNAL)<br><sub>⚠ CAUTION . →831Cr · 442Cr . ↑CMF30d</sub> | 406.80 | -1.4% | +88.6% | 43d | SMA-OK | RS-OK | -0.90% |
-| [ACUTAAS](https://in.tradingview.com/chart/?symbol=NSE:ACUTAAS)<br><sub>✓ SAFE . →201Cr · 163Cr . ↑CMF17d</sub> | 4539.00 | 0.0% | +183.2% | 43d | SMA-OK | RS-OK | +0.31% |
-| [ATHERENERG](https://in.tradingview.com/chart/?symbol=NSE:ATHERENERG)<br><sub>✓ SAFE . →368Cr · 159Cr . ↑CMF7d</sub> | 2160.00 | -2.0% | +259.2% | 43d | SMA-OK | RS-OK | +0.00% |
-| [COFORGE](https://in.tradingview.com/chart/?symbol=NSE:COFORGE)<br><sub>✓ SAFE . ↘361Cr · 400Cr . ↑CMF30d</sub> | 2185.00 | -5.4% | +103.5% | 45d | SMA-OK | RS-OK | -4.50% |
-| [INDHOTEL](https://in.tradingview.com/chart/?symbol=NSE:INDHOTEL)<br><sub>✓ SAFE . →243Cr · 183Cr . ↑CMF2d</sub> | 879.00 | -4.6% | +54.0% | 45d | SMA-OK | RS-OK | -0.68% |
-| [PVRINOX](https://in.tradingview.com/chart/?symbol=NSE:PVRINOX)<br><sub>✓ SAFE . →103Cr · 88Cr . ↓CMF2d</sub> | 1635.00 | -6.0% | +78.0% | 59d | SMA-OK | RS-OK | -2.42% |
-| [ABDL](https://in.tradingview.com/chart/?symbol=NSE:ABDL)<br><sub>✓ SAFE . ↘33Cr · 20Cr . ↑CMF6d</sub> | 846.80 | -5.7% | +120.4% | 60d | SMA-OK | RS-OK | +0.65% |
-| [CUPID](https://in.tradingview.com/chart/?symbol=NSE:CUPID)<br><sub>✓ SAFE . ↘582Cr · 338Cr . ↑CMF29d</sub> | 405.60 | -13.8% | +438.6% | 64d | SMA-OK | RS-OK | -0.65% |
-| [GCSL](https://in.tradingview.com/chart/?symbol=NSE:GCSL)<br><sub>✓ SAFE . ↗42Cr · 37Cr . ↑CMF14d</sub> | 879.00 | -4.0% | +212.1% | 72d | SMA-OK | RS-OK | +2.81% |
-| [SHREEJISPG](https://in.tradingview.com/chart/?symbol=NSE:SHREEJISPG)<br><sub>✓ SAFE . ↗152Cr · 125Cr . ↓CMF15d</sub> | 940.70 | -1.9% | +207.1% | 79d | SMA-OK | RS-OK | +3.23% |
-| [SBC](https://in.tradingview.com/chart/?symbol=NSE:SBC)<br><sub>✓ SAFE . ↗122Cr · 93Cr . ↑CMF8d</sub> | 79.25 | -4.9% | +181.1% | 80d | SMA-OK | RS-OK | +0.44% |
-| [THELEELA](https://in.tradingview.com/chart/?symbol=NSE:THELEELA)<br><sub>✓ SAFE . →51Cr · 23Cr . ↑CMF10d</sub> | 752.00 | -5.7% | +91.0% | 89d | SMA-OK | RS-OK | -1.62% |
-| [WELSPUNLIV](https://in.tradingview.com/chart/?symbol=NSE:WELSPUNLIV)<br><sub>✓ SAFE . ↗121Cr · 30Cr . ↓CMF3d</sub> | 266.20 | -8.7% | +145.8% | 95d | SMA-OK | RS-OK | -2.37% |
-| [LAURUSLABS](https://in.tradingview.com/chart/?symbol=NSE:LAURUSLABS)<br><sub>✓ SAFE . →690Cr · 579Cr . ↑CMF30d</sub> | 2923.00 | 0.0% | +214.2% | 149d | SMA-OK | RS-OK | +1.45% |
+| [PERSISTENT](https://in.tradingview.com/chart/?symbol=NSE:PERSISTENT)<br><sub>✓ SAFE . ↘159Cr · 118Cr . ↑CMF30d</sub> | 6113.50 | -6.9% | +42.2% | 0d | SMA-OK | RS-OK | +1.59% |
+| [SOLARINDS](https://in.tradingview.com/chart/?symbol=NSE:SOLARINDS)<br><sub>✓ SAFE . ↘184Cr · 106Cr . ↓CMF5d</sub> | 19605.00 | -12.7% | +64.6% | 0d | SMA-OK | RS-OK | +1.11% |
+| [GLAXO](https://in.tradingview.com/chart/?symbol=NSE:GLAXO)<br><sub>⚠ CAUTION . →26Cr · 34Cr . ↓CMF12d</sub> | 2816.10 | -9.3% | +33.9% | 0d | SMA-OK | RS-OK | +2.89% |
+| [ROLEXRINGS](https://in.tradingview.com/chart/?symbol=NSE:ROLEXRINGS)<br><sub>✓ SAFE . →41Cr · 33Cr . ↓CMF15d</sub> | 191.04 | -12.5% | +72.1% | 0d | SMA-OK | RS-OK | +0.62% |
+| [BAJAJHLDNG](https://in.tradingview.com/chart/?symbol=NSE:BAJAJHLDNG)<br><sub>⚠ CAUTION . ↘43Cr · 29Cr . ↓CMF8d</sub> | 11650.00 | -7.9% | +33.2% | 0d | SMA-OK | RS-OK | +2.42% |
+| [FILATEX](https://in.tradingview.com/chart/?symbol=NSE:FILATEX)<br><sub>✓ SAFE . ↘20Cr · 27Cr . ↓CMF27d</sub> | 106.83 | -10.2% | +189.5% | 0d | SMA-OK | RS-OK | +3.67% |
+| [ABCAPITAL](https://in.tradingview.com/chart/?symbol=NSE:ABCAPITAL)<br><sub>✓ SAFE . ↘61Cr · 52Cr . ↑CMF1d</sub> | 404.25 | -5.4% | +38.3% | 1d | SMA-OK | RS-OK | +0.06% |
+| [SSWL](https://in.tradingview.com/chart/?symbol=NSE:SSWL)<br><sub>✓ SAFE . →40Cr · 40Cr . ↓CMF18d</sub> | 488.00 | -14.8% | +186.3% | 1d | SMA-OK | RS-OK | +2.52% |
+| [PRESTIGE](https://in.tradingview.com/chart/?symbol=NSE:PRESTIGE)<br><sub>✓ SAFE . →115Cr · 34Cr . ↑CMF0d</sub> | 1668.80 | -11.8% | +48.1% | 1d | SMA-OK | RS-OK | +0.49% |
+| [TIMETECHNO](https://in.tradingview.com/chart/?symbol=NSE:TIMETECHNO)<br><sub>✓ SAFE . →68Cr · 90Cr . ↑CMF10d</sub> | 205.66 | -4.9% | +32.5% | 2d | SMA-OK | RS-OK | +0.32% |
+| [GOKEX](https://in.tradingview.com/chart/?symbol=NSE:GOKEX)<br><sub>✓ SAFE . ↗160Cr · 25Cr . ↓CMF8d</sub> | 920.35 | -3.2% | +69.8% | 2d | SMA-OK | RS-OK | -1.67% |
+| [ZENTEC](https://in.tradingview.com/chart/?symbol=NSE:ZENTEC)<br><sub>✓ SAFE . ↘89Cr · 39Cr . ↓CMF1d</sub> | 1865.00 | -8.4% | +51.9% | 4d | SMA-OK | RS-OK | -1.56% |
+| [JAYNECOIND](https://in.tradingview.com/chart/?symbol=NSE:JAYNECOIND)<br><sub>✓ SAFE . →21Cr · 25Cr . ↓CMF30d</sub> | 94.00 | -18.4% | +36.4% | 4d | SMA-OK | RS-OK | -2.18% |
+| [HARSHA](https://in.tradingview.com/chart/?symbol=NSE:HARSHA)<br><sub>✓ SAFE . ↗164Cr · 396Cr . ↑CMF3d</sub> | 534.00 | 0.0% | +69.9% | 5d | SMA-OK | RS-OK | +3.69% |
+| [LENSKART](https://in.tradingview.com/chart/?symbol=NSE:LENSKART)<br><sub>✓ SAFE . ↘301Cr · 241Cr . ↑CMF0d</sub> | 719.30 | -3.4% | +69.7% | 5d | SMA-OK | RS-OK | +1.10% |
+| [LODHA](https://in.tradingview.com/chart/?symbol=NSE:LODHA)<br><sub>✓ SAFE . →174Cr · 92Cr . ↓CMF14d</sub> | 1203.00 | -8.6% | +77.7% | 5d | SMA-OK | RS-OK | +1.35% |
+| [SHILPAMED](https://in.tradingview.com/chart/?symbol=NSE:SHILPAMED)<br><sub>✓ SAFE . →76Cr · 74Cr . ↑CMF6d</sub> | 989.00 | -7.9% | +270.4% | 5d | SMA-OK | RS-OK | +3.24% |
+| [AEROFLEX](https://in.tradingview.com/chart/?symbol=NSE:AEROFLEX)<br><sub>✓ SAFE . ↗143Cr · 71Cr . ↓CMF30d</sub> | 512.45 | -10.6% | +222.7% | 5d | SMA-OK | RS-OK | -3.77% |
+| [PROTEAN](https://in.tradingview.com/chart/?symbol=NSE:PROTEAN)<br><sub>✓ SAFE . ↗66Cr · 55Cr . ↓CMF16d</sub> | 724.00 | -7.4% | +62.2% | 5d | SMA-OK | RS-OK | +2.19% |
+| [BLUESTONE](https://in.tradingview.com/chart/?symbol=NSE:BLUESTONE)<br><sub>✓ SAFE . →34Cr · 35Cr . ↑CMF9d</sub> | 790.00 | -15.1% | +95.8% | 5d | SMA-OK | RS-OK | +1.87% |
+| [SHRIPISTON](https://in.tradingview.com/chart/?symbol=NSE:SHRIPISTON)<br><sub>✓ SAFE . ↗75Cr · 34Cr . ↑CMF18d</sub> | 4620.20 | -2.7% | +73.9% | 5d | SMA-OK | RS-OK | +1.54% |
+| [EMCURE](https://in.tradingview.com/chart/?symbol=NSE:EMCURE)<br><sub>✓ SAFE . ↘45Cr · 21Cr . ↓CMF17d</sub> | 2216.10 | -6.2% | +62.4% | 5d | SMA-OK | RS-OK | -0.93% |
+| [CEMPRO](https://in.tradingview.com/chart/?symbol=NSE:CEMPRO)<br><sub>⚠ CAUTION . ↗37Cr · 21Cr . ↑CMF15d</sub> | 1374.00 | -16.2% | +169.6% | 5d | SMA-OK | RS-OK | -0.65% |
+| [APOLLOHOSP](https://in.tradingview.com/chart/?symbol=NSE:APOLLOHOSP)<br><sub>✓ SAFE . →306Cr · 135Cr . ↓CMF11d</sub> | 9480.00 | -2.5% | +39.5% | 6d | SMA-OK | RS-OK | -0.09% |
+| [BAJAJHCARE](https://in.tradingview.com/chart/?symbol=NSE:BAJAJHCARE)<br><sub>✓ SAFE . ↗239Cr · 35Cr . ↑CMF22d</sub> | 487.10 | 0.0% | +77.2% | 7d | SMA-OK | RS-OK | +2.66% |
+| [STARHEALTH](https://in.tradingview.com/chart/?symbol=NSE:STARHEALTH)<br><sub>✓ SAFE . →37Cr · 38Cr . ↑CMF21d</sub> | 648.00 | 0.0% | +52.4% | 8d | SMA-OK | RS-OK | +1.75% |
+| [TORNTPHARM](https://in.tradingview.com/chart/?symbol=NSE:TORNTPHARM)<br><sub>⚠ CAUTION . ↘143Cr · 110Cr . ↑CMF30d</sub> | 5169.00 | -2.6% | +36.3% | 9d | SMA-OK | RS-OK | +1.18% |
+| [BSE](https://in.tradingview.com/chart/?symbol=NSE:BSE)<br><sub>✓ SAFE . →1619Cr · 882Cr . ↑CMF7d</sub> | 4215.00 | -4.3% | +63.5% | 10d | SMA-OK | RS-OK | -0.73% |
+| [MOTHERSON](https://in.tradingview.com/chart/?symbol=NSE:MOTHERSON)<br><sub>✓ SAFE . →363Cr · 182Cr . ↓CMF11d</sub> | 165.75 | -4.2% | +57.7% | 10d | SMA-OK | RS-OK | +1.14% |
+| [GALAPREC](https://in.tradingview.com/chart/?symbol=NSE:GALAPREC)<br><sub>✓ SAFE . ↗134Cr · 145Cr . ↑CMF8d</sub> | 1530.00 | 0.0% | +121.9% | 10d | SMA-OK | RS-OK | +8.36% |
+| [NYKAA](https://in.tradingview.com/chart/?symbol=NSE:NYKAA)<br><sub>✓ SAFE . ↘141Cr · 120Cr . ↑CMF30d</sub> | 376.55 | -2.7% | +60.4% | 10d | SMA-OK | RS-OK | +0.27% |
+| [QUADFUTURE](https://in.tradingview.com/chart/?symbol=NSE:QUADFUTURE)<br><sub>✓ SAFE . ↘37Cr · 90Cr . ↑CMF12d</sub> | 473.20 | -13.6% | +76.5% | 10d | SMA-OK | RS-OK | +3.54% |
+| [AVALON](https://in.tradingview.com/chart/?symbol=NSE:AVALON)<br><sub>✓ SAFE . →62Cr · 74Cr . ↑CMF14d</sub> | 2210.00 | -12.9% | +178.4% | 10d | SMA-OK | RS-OK | -7.18% |
+| [ZYDUSLIFE](https://in.tradingview.com/chart/?symbol=NSE:ZYDUSLIFE)<br><sub>✓ SAFE . →149Cr · 65Cr . ↑CMF12d</sub> | 1295.60 | -2.9% | +50.5% | 10d | SMA-OK | RS-OK | -1.48% |
+| [CENTUM](https://in.tradingview.com/chart/?symbol=NSE:CENTUM)<br><sub>✓ SAFE . ↘103Cr · 33Cr . ↑CMF3d</sub> | 5175.80 | -5.0% | +147.3% | 10d | SMA-OK | RS-OK | -2.94% |
+| [SOLARA](https://in.tradingview.com/chart/?symbol=NSE:SOLARA)<br><sub>✓ SAFE . ↗42Cr · 21Cr . ↑CMF8d</sub> | 760.05 | -4.6% | +78.6% | 10d | SMA-OK | RS-OK | -0.20% |
+| [360ONE](https://in.tradingview.com/chart/?symbol=NSE:360ONE)<br><sub>⚠ CAUTION . →86Cr · 54Cr . ↑CMF28d</sub> | 1269.50 | -0.8% | +36.6% | 11d | SMA-OK | RS-OK | +2.92% |
+| [AZAD](https://in.tradingview.com/chart/?symbol=NSE:AZAD)<br><sub>✓ SAFE . →154Cr · 81Cr . ↑CMF10d</sub> | 2667.20 | -12.9% | +95.2% | 14d | SMA-OK | RS-OK | -4.16% |
+| [SYRMA](https://in.tradingview.com/chart/?symbol=NSE:SYRMA)<br><sub>✓ SAFE . →203Cr · 558Cr . ↑CMF18d</sub> | 1620.00 | -9.1% | +153.1% | 15d | SMA-OK | RS-OK | -3.74% |
+| [BHEL](https://in.tradingview.com/chart/?symbol=NSE:BHEL)<br><sub>✓ SAFE . →356Cr · 339Cr . ↑CMF8d</sub> | 450.00 | -3.0% | +85.6% | 15d | SMA-OK | RS-OK | -0.29% |
+| [RBLBANK](https://in.tradingview.com/chart/?symbol=NSE:RBLBANK)<br><sub>✓ SAFE . ↘158Cr · 139Cr . ↑CMF29d</sub> | 411.20 | -3.9% | +42.5% | 15d | SMA-OK | RS-OK | -1.15% |
+| [BBOX](https://in.tradingview.com/chart/?symbol=NSE:BBOX)<br><sub>✓ SAFE . ↘256Cr · 130Cr . ↑CMF5d</sub> | 988.00 | -12.1% | +121.0% | 15d | SMA-OK | RS-OK | -3.06% |
+| [GMMPFAUDLR](https://in.tradingview.com/chart/?symbol=NSE:GMMPFAUDLR)<br><sub>✓ SAFE . ↘52Cr · 81Cr . ↑CMF18d</sub> | 1442.00 | -11.5% | +95.3% | 15d | SMA-OK | RS-OK | -10.55% |
+| [PRIVISCL](https://in.tradingview.com/chart/?symbol=NSE:PRIVISCL)<br><sub>✓ SAFE . ↗68Cr · 55Cr . ↑CMF20d</sub> | 4168.90 | -0.3% | +59.4% | 15d | SMA-OK | RS-OK | +1.43% |
+| [DIACABS](https://in.tradingview.com/chart/?symbol=NSE:DIACABS)<br><sub>✓ SAFE . ↘64Cr · 44Cr . ↑CMF2d</sub> | 399.40 | -4.9% | +238.6% | 15d | SMA-OK | RS-OK | +0.58% |
+| [ITCHOTELS](https://in.tradingview.com/chart/?symbol=NSE:ITCHOTELS)<br><sub>✓ SAFE . ↘71Cr · 36Cr . ↓CMF30d</sub> | 196.50 | -4.1% | +42.5% | 15d | SMA-OK | RS-OK | +0.09% |
+| [PWL](https://in.tradingview.com/chart/?symbol=NSE:PWL)<br><sub>✓ SAFE . ↘63Cr · 28Cr . ↑CMF12d</sub> | 140.66 | -8.7% | +76.8% | 15d | SMA-OK | RS-OK | -1.71% |
+| [NRBBEARING](https://in.tradingview.com/chart/?symbol=NSE:NRBBEARING)<br><sub>✓ SAFE . ↘17Cr · 26Cr . ↑CMF15d</sub> | 510.50 | -5.9% | +136.1% | 15d | SMA-OK | RS-OK | -0.29% |
+| [ARFIN](https://in.tradingview.com/chart/?symbol=NSE:ARFIN)<br><sub>✓ SAFE . →33Cr · 21Cr . ↑CMF25d</sub> | 116.31 | -5.9% | +81.3% | 15d | SMA-OK | RS-OK | -0.38% |
+| [PNB](https://in.tradingview.com/chart/?symbol=NSE:PNB)<br><sub>✓ SAFE . ↘267Cr · 216Cr . ↑CMF3d</sub> | 143.46 | -7.6% | +48.4% | 16d | SMA-OK | RS-OK | +0.71% |
+| [SUDEEPPHRM](https://in.tradingview.com/chart/?symbol=NSE:SUDEEPPHRM)<br><sub>✓ SAFE . →49Cr · 184Cr . ↑CMF30d</sub> | 1600.50 | -1.1% | +202.0% | 16d | SMA-OK | RS-OK | +7.42% |
+| [CYIENT](https://in.tradingview.com/chart/?symbol=NSE:CYIENT)<br><sub>✓ SAFE . ↘105Cr · 381Cr . ↑CMF18d</sub> | 1379.40 | -9.4% | +83.2% | 17d | SMA-OK | RS-OK | -6.04% |
+| [ANGELONE](https://in.tradingview.com/chart/?symbol=NSE:ANGELONE)<br><sub>✓ SAFE . →317Cr · 171Cr . ↓CMF0d</sub> | 380.00 | -6.4% | +78.3% | 17d | SMA-OK | RS-OK | +1.20% |
+| [AEGISLOG](https://in.tradingview.com/chart/?symbol=NSE:AEGISLOG)<br><sub>✓ SAFE . →139Cr · 146Cr . ↑CMF30d</sub> | 1540.40 | -2.1% | +162.0% | 18d | SMA-OK | RS-OK | -2.07% |
+| [MARICO](https://in.tradingview.com/chart/?symbol=NSE:MARICO)<br><sub>✓ SAFE . ↘100Cr · 59Cr . ↑CMF0d</sub> | 956.10 | -0.6% | +32.7% | 19d | SMA-OK | RS-OK | +0.28% |
+| [AKUMS](https://in.tradingview.com/chart/?symbol=NSE:AKUMS)<br><sub>✓ SAFE . →45Cr · 25Cr . ↑CMF15d</sub> | 936.80 | -2.8% | +123.2% | 19d | SMA-OK | RS-OK | -1.71% |
+| [HAL](https://in.tradingview.com/chart/?symbol=NSE:HAL)<br><sub>✓ SAFE . ↘519Cr · 299Cr . ↑CMF30d</sub> | 5614.00 | -2.6% | +61.0% | 20d | SMA-OK | RS-OK | -0.95% |
+| [ASTRAMICRO](https://in.tradingview.com/chart/?symbol=NSE:ASTRAMICRO)<br><sub>✓ SAFE . ↗136Cr · 107Cr . ↑CMF7d</sub> | 1889.00 | -0.5% | +120.8% | 20d | SMA-OK | RS-OK | -0.47% |
+| [PARAS](https://in.tradingview.com/chart/?symbol=NSE:PARAS)<br><sub>✓ SAFE . ↘260Cr · 107Cr . ↓CMF15d</sub> | 1513.00 | -7.9% | +158.8% | 20d | SMA-OK | RS-OK | -4.01% |
+| [CPPLUS](https://in.tradingview.com/chart/?symbol=NSE:CPPLUS)<br><sub>✓ SAFE . →78Cr · 63Cr . ↑CMF13d</sub> | 4403.40 | -2.9% | +221.2% | 20d | SMA-OK | RS-OK | +0.19% |
+| [SHAILY](https://in.tradingview.com/chart/?symbol=NSE:SHAILY)<br><sub>✓ SAFE . ↗78Cr · 43Cr . ↑CMF21d . DEL61%(T-1)</sub> | 3786.00 | -2.2% | +107.8% | 20d | SMA-OK | RS-OK | -2.17% |
+| [AETHER](https://in.tradingview.com/chart/?symbol=NSE:AETHER)<br><sub>✓ SAFE . ↘71Cr · 40Cr . ↑CMF26d</sub> | 2045.00 | -2.2% | +145.6% | 20d | SMA-OK | RS-OK | -2.15% |
+| [NEULANDLAB](https://in.tradingview.com/chart/?symbol=NSE:NEULANDLAB)<br><sub>✓ SAFE . →99Cr · 38Cr . ↑CMF30d</sub> | 23400.00 | -2.5% | +102.5% | 20d | SMA-OK | RS-OK | -1.29% |
+| [METROPOLIS](https://in.tradingview.com/chart/?symbol=NSE:METROPOLIS)<br><sub>✓ SAFE . →25Cr · 32Cr . ↑CMF4d</sub> | 660.45 | -0.4% | +56.6% | 20d | SMA-OK | RS-OK | +4.83% |
+| [ROSSTECH](https://in.tradingview.com/chart/?symbol=NSE:ROSSTECH)<br><sub>✓ SAFE . →27Cr · 27Cr . ↑CMF26d</sub> | 1597.50 | -9.0% | +178.4% | 20d | SMA-OK | RS-OK | -4.35% |
+| [KRISHNADEF](https://in.tradingview.com/chart/?symbol=NSE:KRISHNADEF)<br><sub>✓ SAFE . ↘17Cr · 20Cr . ↑CMF18d</sub> | 1436.00 | -9.2% | +97.5% | 20d | SMA-OK | RS-OK | -3.62% |
+| [QPOWER](https://in.tradingview.com/chart/?symbol=NSE:QPOWER)<br><sub>✓ SAFE . ↘33Cr · 45Cr . ↑CMF3d</sub> | 1750.00 | 0.0% | +194.1% | 21d | SMA-OK | RS-OK | +3.50% |
+| [FINEORG](https://in.tradingview.com/chart/?symbol=NSE:FINEORG)<br><sub>✓ SAFE . ↗45Cr · 144Cr . ↑CMF17d</sub> | 7620.00 | 0.0% | +96.0% | 24d | SMA-OK | RS-OK | +6.83% |
+| [WOCKPHARMA](https://in.tradingview.com/chart/?symbol=NSE:WOCKPHARMA)<br><sub>✓ SAFE . ↘168Cr · 125Cr . ↓CMF1d</sub> | 2270.70 | -8.8% | +106.4% | 24d | SMA-OK | RS-OK | -0.45% |
+| [COHANCE](https://in.tradingview.com/chart/?symbol=NSE:COHANCE)<br><sub>✓ SAFE . ↘104Cr · 45Cr . ↑CMF16d</sub> | 600.00 | -0.0% | +114.4% | 24d | SMA-OK | RS-OK | +0.00% |
+| [INOXINDIA](https://in.tradingview.com/chart/?symbol=NSE:INOXINDIA)<br><sub>✓ SAFE . ↗203Cr · 35Cr . ↑CMF26d</sub> | 2678.00 | -1.8% | +149.5% | 24d | SMA-OK | RS-OK | -1.03% |
+| [NELCAST](https://in.tradingview.com/chart/?symbol=NSE:NELCAST)<br><sub>✓ SAFE . →59Cr · 22Cr . ↑CMF12d . DEL47%(T-1)</sub> | 194.50 | -9.4% | +120.5% | 24d | SMA-OK | RS-OK | -6.24% |
+| [GROWW](https://in.tradingview.com/chart/?symbol=NSE:GROWW)<br><sub>✓ SAFE . ↘531Cr · 223Cr . ↑CMF6d</sub> | 240.50 | -2.2% | +61.2% | 26d | SMA-OK | RS-OK | +0.21% |
+| [UNOMINDA](https://in.tradingview.com/chart/?symbol=NSE:UNOMINDA)<br><sub>✓ SAFE . →115Cr · 188Cr . ↑CMF0d</sub> | 1390.00 | -3.9% | +37.2% | 27d | SMA-OK | RS-OK | +3.99% |
+| [PETRONET](https://in.tradingview.com/chart/?symbol=NSE:PETRONET)<br><sub>✓ SAFE . ↘71Cr · 47Cr . ↑CMF30d</sub> | 343.45 | -0.9% | +44.3% | 27d | SMA-OK | RS-OK | +0.90% |
+| [POONAWALLA](https://in.tradingview.com/chart/?symbol=NSE:POONAWALLA)<br><sub>✓ SAFE . →84Cr · 34Cr . ↑CMF30d</sub> | 524.00 | -3.2% | +42.2% | 27d | SMA-OK | RS-OK | -1.34% |
+| [LTTS](https://in.tradingview.com/chart/?symbol=NSE:LTTS)<br><sub>✓ SAFE . ↘48Cr · 24Cr . ↑CMF18d</sub> | 4493.00 | -4.6% | +47.4% | 27d | SMA-OK | RS-OK | -1.01% |
+| [IGIL](https://in.tradingview.com/chart/?symbol=NSE:IGIL)<br><sub>✓ SAFE . ↘45Cr · 23Cr . ↑CMF12d</sub> | 459.20 | -8.2% | +57.8% | 28d | SMA-OK | RS-OK | -1.12% |
+| [BEML](https://in.tradingview.com/chart/?symbol=NSE:BEML)<br><sub>✓ SAFE . ↘130Cr · 99Cr . ↓CMF0d</sub> | 2410.10 | -2.1% | +76.0% | 29d | SMA-OK | RS-OK | +1.26% |
+| [GREAVESCOT](https://in.tradingview.com/chart/?symbol=NSE:GREAVESCOT)<br><sub>✓ SAFE . ↘127Cr · 65Cr . ↑CMF30d</sub> | 365.85 | -4.0% | +203.3% | 29d | SMA-OK | RS-OK | -1.65% |
+| [AEGISVOPAK](https://in.tradingview.com/chart/?symbol=NSE:AEGISVOPAK)<br><sub>✓ SAFE . ↗40Cr · 54Cr . ↑CMF0d</sub> | 325.10 | 0.0% | +101.1% | 29d | SMA-OK | RS-OK | +1.67% |
+| [PARAGMILK](https://in.tradingview.com/chart/?symbol=NSE:PARAGMILK)<br><sub>✓ SAFE . →103Cr · 35Cr . ↑CMF5d</sub> | 346.50 | -11.6% | +92.6% | 29d | SMA-OK | RS-OK | -2.28% |
+| [CRAFTSMAN](https://in.tradingview.com/chart/?symbol=NSE:CRAFTSMAN)<br><sub>✓ SAFE . ↘50Cr · 23Cr . ↑CMF30d</sub> | 13400.00 | -1.5% | +104.7% | 29d | SMA-OK | RS-OK | +0.40% |
+| [URBANCO](https://in.tradingview.com/chart/?symbol=NSE:URBANCO)<br><sub>✓ SAFE . ↘184Cr · 82Cr . ↑CMF30d</sub> | 201.85 | -2.7% | +95.9% | 32d | SMA-OK | RS-OK | +0.62% |
+| [APLLTD](https://in.tradingview.com/chart/?symbol=NSE:APLLTD)<br><sub>✓ SAFE . ↗97Cr · 30Cr . ↑CMF6d</sub> | 1166.10 | -2.7% | +80.4% | 33d | SMA-OK | RS-OK | -0.42% |
+| [ENGINERSIN](https://in.tradingview.com/chart/?symbol=NSE:ENGINERSIN)<br><sub>✓ SAFE . ↗198Cr · 262Cr . ↓CMF18d</sub> | 339.45 | 0.0% | +106.3% | 34d | SMA-OK | RS-OK | +2.00% |
+| [KALYANKJIL](https://in.tradingview.com/chart/?symbol=NSE:KALYANKJIL)<br><sub>✓ SAFE . ↘577Cr · 246Cr . ↑CMF30d</sub> | 710.95 | -2.2% | +114.9% | 34d | SMA-OK | RS-OK | -1.08% |
+| [STYLEBAAZA](https://in.tradingview.com/chart/?symbol=NSE:STYLEBAAZA)<br><sub>✓ SAFE . ↗192Cr · 204Cr . ↑CMF30d</sub> | 628.50 | -12.3% | +165.0% | 34d | SMA-OK | RS-OK | -2.59% |
+| [RKFORGE](https://in.tradingview.com/chart/?symbol=NSE:RKFORGE)<br><sub>✓ SAFE . ↗103Cr · 100Cr . ↑CMF9d</sub> | 916.00 | -1.2% | +98.0% | 34d | SMA-OK | RS-OK | +4.44% |
+| [DLF](https://in.tradingview.com/chart/?symbol=NSE:DLF)<br><sub>✓ SAFE . →160Cr · 83Cr . ↑CMF30d</sub> | 784.15 | -3.3% | +55.6% | 34d | SMA-OK | RS-OK | +0.45% |
+| [MOTILALOFS](https://in.tradingview.com/chart/?symbol=NSE:MOTILALOFS)<br><sub>✓ SAFE . →151Cr · 81Cr . ↑CMF30d</sub> | 1292.00 | -1.7% | +105.7% | 34d | SMA-OK | RS-OK | -0.39% |
+| [JYOTICNC](https://in.tradingview.com/chart/?symbol=NSE:JYOTICNC)<br><sub>✓ SAFE . ↘47Cr · 43Cr . ↑CMF30d</sub> | 1185.00 | -0.5% | +102.4% | 34d | SMA-OK | RS-OK | +1.94% |
+| [MEDANTA](https://in.tradingview.com/chart/?symbol=NSE:MEDANTA)<br><sub>✓ SAFE . →64Cr · 39Cr . ↑CMF6d</sub> | 1588.50 | -0.6% | +65.3% | 34d | SMA-OK | RS-OK | +1.57% |
+| [ACE](https://in.tradingview.com/chart/?symbol=NSE:ACE)<br><sub>✓ SAFE . ↗54Cr · 27Cr . ↑CMF21d</sub> | 1322.30 | -4.4% | +76.6% | 34d | SMA-OK | RS-OK | -0.18% |
+| [RUBICON](https://in.tradingview.com/chart/?symbol=NSE:RUBICON)<br><sub>✓ SAFE . ↗55Cr · 23Cr . ↑CMF30d</sub> | 2041.00 | -7.1% | +214.0% | 34d | SMA-OK | RS-OK | -2.71% |
+| [HONASA](https://in.tradingview.com/chart/?symbol=NSE:HONASA)<br><sub>✓ SAFE . ↗215Cr · 44Cr . ↑CMF30d</sub> | 575.00 | -0.3% | +117.8% | 36d | SMA-OK | RS-OK | +0.05% |
+| [REGAAL](https://in.tradingview.com/chart/?symbol=NSE:REGAAL)<br><sub>✓ SAFE . ↗35Cr · 20Cr . ↓CMF12d</sub> | 99.60 | -5.8% | +69.7% | 36d | SMA-OK | RS-OK | -1.63% |
+| [FLUOROCHEM](https://in.tradingview.com/chart/?symbol=NSE:FLUOROCHEM)<br><sub>✓ SAFE . ↘63Cr · 55Cr . ↑CMF30d</sub> | 5509.00 | -2.7% | +85.5% | 37d | SMA-OK | RS-OK | -1.45% |
+| [MANKIND](https://in.tradingview.com/chart/?symbol=NSE:MANKIND)<br><sub>✓ SAFE . ↘100Cr · 50Cr . ↑CMF21d</sub> | 2827.00 | -0.6% | +46.7% | 37d | SMA-OK | RS-OK | +0.11% |
+| [ANTHEM](https://in.tradingview.com/chart/?symbol=NSE:ANTHEM)<br><sub>✓ SAFE . ↘50Cr · 25Cr . ↓CMF13d</sub> | 1063.00 | -3.7% | +80.8% | 37d | SMA-OK | RS-OK | -0.33% |
+| [MCX](https://in.tradingview.com/chart/?symbol=NSE:MCX)<br><sub>✓ SAFE . →747Cr · 598Cr . ↑CMF30d</sub> | 3823.00 | -7.3% | +85.5% | 38d | SMA-OK | RS-OK | -2.97% |
+| [GLENMARK](https://in.tradingview.com/chart/?symbol=NSE:GLENMARK)<br><sub>✓ SAFE . ↗435Cr · 233Cr . ↑CMF30d</sub> | 3260.90 | -2.1% | +69.8% | 39d | SMA-OK | RS-OK | -0.89% |
+| [SANSERA](https://in.tradingview.com/chart/?symbol=NSE:SANSERA)<br><sub>✓ SAFE . →133Cr · 40Cr . ↑CMF30d</sub> | 5345.00 | -1.4% | +224.6% | 39d | SMA-OK | RS-OK | -1.02% |
+| [ICIL](https://in.tradingview.com/chart/?symbol=NSE:ICIL)<br><sub>✓ SAFE . ↘28Cr · 22Cr . ↑CMF30d</sub> | 683.10 | -3.5% | +204.3% | 39d | SMA-OK | RS-OK | +0.46% |
+| [INDGN](https://in.tradingview.com/chart/?symbol=NSE:INDGN)<br><sub>✓ SAFE . ↘32Cr · 20Cr . ↑CMF6d</sub> | 714.60 | -1.4% | +68.7% | 39d | SMA-OK | RS-OK | +0.63% |
+| [AUROPHARMA](https://in.tradingview.com/chart/?symbol=NSE:AUROPHARMA)<br><sub>✓ SAFE . ↘200Cr · 166Cr . ↑CMF30d</sub> | 1932.20 | -1.5% | +72.3% | 40d | SMA-OK | RS-OK | +0.38% |
+| [SAILIFE](https://in.tradingview.com/chart/?symbol=NSE:SAILIFE)<br><sub>✓ SAFE . →181Cr · 111Cr . ↑CMF8d</sub> | 2219.90 | -1.3% | +179.2% | 40d | SMA-OK | RS-OK | -1.29% |
+| [NAVINFLUOR](https://in.tradingview.com/chart/?symbol=NSE:NAVINFLUOR)<br><sub>✓ SAFE . ↘161Cr · 105Cr . ↑CMF30d</sub> | 11875.00 | -1.8% | +108.4% | 40d | SMA-OK | RS-OK | -1.04% |
+| [PHOENIXLTD](https://in.tradingview.com/chart/?symbol=NSE:PHOENIXLTD)<br><sub>✓ SAFE . →159Cr · 204Cr . ↑CMF2d</sub> | 2345.00 | 0.0% | +58.7% | 41d | SMA-OK | RS-OK | +1.97% |
+| [LUMAXTECH](https://in.tradingview.com/chart/?symbol=NSE:LUMAXTECH)<br><sub>✓ SAFE . ↗51Cr · 176Cr . ↑CMF6d</sub> | 2710.00 | 0.0% | +110.5% | 42d | SMA-OK | RS-OK | +4.96% |
+| [PPLPHARMA](https://in.tradingview.com/chart/?symbol=NSE:PPLPHARMA)<br><sub>✓ SAFE . ↘106Cr · 55Cr . ↑CMF30d</sub> | 270.00 | -1.9% | +102.6% | 42d | SMA-OK | RS-OK | -0.37% |
+| [SONACOMS](https://in.tradingview.com/chart/?symbol=NSE:SONACOMS)<br><sub>✓ SAFE . →195Cr · 400Cr . ↑CMF30d</sub> | 1002.00 | -0.1% | +125.4% | 43d | SMA-OK | RS-OK | +3.11% |
+| [DIVISLAB](https://in.tradingview.com/chart/?symbol=NSE:DIVISLAB)<br><sub>✓ SAFE . ↘542Cr · 375Cr . ↑CMF30d</sub> | 12947.00 | -0.0% | +122.4% | 43d | SMA-OK | RS-OK | -0.02% |
+| [GLAND](https://in.tradingview.com/chart/?symbol=NSE:GLAND)<br><sub>✓ SAFE . →93Cr · 70Cr . ↓CMF10d</sub> | 3340.00 | -4.8% | +109.2% | 43d | SMA-OK | RS-OK | -0.69% |
+| [ARIS](https://in.tradingview.com/chart/?symbol=NSE:ARIS)<br><sub>✓ SAFE . →35Cr · 61Cr . ↑CMF1d</sub> | 193.00 | -11.7% | +129.3% | 43d | SMA-OK | RS-OK | -7.87% |
+| [AARTIPHARM](https://in.tradingview.com/chart/?symbol=NSE:AARTIPHARM)<br><sub>✓ SAFE . ↘52Cr · 38Cr . ↑CMF9d</sub> | 1190.00 | -4.2% | +101.0% | 43d | SMA-OK | RS-OK | -2.13% |
+| [ETERNAL](https://in.tradingview.com/chart/?symbol=NSE:ETERNAL)<br><sub>⚠ CAUTION . →831Cr · 706Cr . ↑CMF30d</sub> | 411.00 | -0.3% | +90.6% | 44d | SMA-OK | RS-OK | +1.03% |
+| [ATHERENERG](https://in.tradingview.com/chart/?symbol=NSE:ATHERENERG)<br><sub>✓ SAFE . →366Cr · 218Cr . ↑CMF8d</sub> | 2159.90 | -2.0% | +259.2% | 44d | SMA-OK | RS-OK | -0.00% |
+| [ACUTAAS](https://in.tradingview.com/chart/?symbol=NSE:ACUTAAS)<br><sub>✓ SAFE . →204Cr · 195Cr . ↑CMF18d</sub> | 4480.00 | -1.3% | +179.6% | 44d | SMA-OK | RS-OK | -1.30% |
+| [COFORGE](https://in.tradingview.com/chart/?symbol=NSE:COFORGE)<br><sub>✓ SAFE . ↘347Cr · 267Cr . ↑CMF30d</sub> | 2215.80 | -4.1% | +106.3% | 46d | SMA-OK | RS-OK | +1.41% |
+| [INDHOTEL](https://in.tradingview.com/chart/?symbol=NSE:INDHOTEL)<br><sub>✓ SAFE . →251Cr · 258Cr . ↑CMF3d</sub> | 900.85 | -2.2% | +57.8% | 46d | SMA-OK | RS-OK | +2.49% |
+| [SBC](https://in.tradingview.com/chart/?symbol=NSE:SBC)<br><sub>✓ SAFE . →120Cr · 106Cr . ↑CMF9d</sub> | 77.38 | -7.1% | +174.5% | 81d | SMA-OK | RS-OK | -2.36% |
+| [THELEELA](https://in.tradingview.com/chart/?symbol=NSE:THELEELA)<br><sub>✓ SAFE . →51Cr · 21Cr . ↑CMF11d</sub> | 772.65 | -3.1% | +96.2% | 90d | SMA-OK | RS-OK | +2.75% |
+| [WELSPUNLIV](https://in.tradingview.com/chart/?symbol=NSE:WELSPUNLIV)<br><sub>✓ SAFE . ↗119Cr · 27Cr . ↓CMF4d</sub> | 265.25 | -9.1% | +144.9% | 96d | SMA-OK | RS-OK | -0.36% |
+| [LAURUSLABS](https://in.tradingview.com/chart/?symbol=NSE:LAURUSLABS)<br><sub>✓ SAFE . →687Cr · 552Cr . ↑CMF30d</sub> | 2829.40 | -3.2% | +204.2% | 149d | SMA-OK | RS-OK | -3.20% |
 
 ### By Trend Age
 
-**<2 WEEKS** (31)
+**<2 WEEKS** (36)
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:360ONE,NSE:ABCAPITAL,NSE:AEROFLEX,NSE:APOLLOHOSP,NSE:AVALON,NSE:BAJAJHCARE,NSE:BLUESTONE,NSE:BSE,NSE:CENTUM,NSE:GALAPREC,NSE:GOKEX,NSE:HARSHA,NSE:JAYNECOIND,NSE:LENSKART,NSE:LODHA,NSE:MARINE,NSE:MINDACORP,NSE:MOTHERSON,NSE:NRAIL,NSE:NYKAA,NSE:PRESTIGE,NSE:PTCIL,NSE:RPEL,NSE:STARHEALTH,NSE:SUDARSCHEM,NSE:TCPLPACK,NSE:TIMETECHNO,NSE:TORNTPHARM,NSE:VENUSPIPES,NSE:ZENTEC,NSE:ZYDUSLIFE
-```
-
-**2-4 WEEKS** (28)
-```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:AEGISLOG,NSE:AETHER,NSE:AKUMS,NSE:ANGELONE,NSE:ARFIN,NSE:ASTRAMICRO,NSE:AZAD,NSE:BBOX,NSE:BHEL,NSE:CPPLUS,NSE:CYIENT,NSE:DIACABS,NSE:GMMPFAUDLR,NSE:HAL,NSE:ITCHOTELS,NSE:LMW,NSE:MARICO,NSE:NEULANDLAB,NSE:ONEPOINT,NSE:PARAS,NSE:PNB,NSE:PRIVISCL,NSE:PWL,NSE:RBLBANK,NSE:SETL,NSE:SHAILY,NSE:SYRMA,NSE:THOMASCOOK
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:ABCAPITAL,NSE:AEROFLEX,NSE:APOLLOHOSP,NSE:AVALON,NSE:BAJAJHCARE,NSE:BAJAJHLDNG,NSE:BLUESTONE,NSE:BSE,NSE:CEMPRO,NSE:CENTUM,NSE:EMCURE,NSE:FILATEX,NSE:GALAPREC,NSE:GLAXO,NSE:GOKEX,NSE:HARSHA,NSE:JAYNECOIND,NSE:LENSKART,NSE:LODHA,NSE:MOTHERSON,NSE:NYKAA,NSE:PERSISTENT,NSE:PRESTIGE,NSE:PROTEAN,NSE:QUADFUTURE,NSE:ROLEXRINGS,NSE:SHILPAMED,NSE:SHRIPISTON,NSE:SOLARA,NSE:SOLARINDS,NSE:SSWL,NSE:STARHEALTH,NSE:TIMETECHNO,NSE:TORNTPHARM,NSE:ZENTEC,NSE:ZYDUSLIFE
 ```
 
-**1-2 MONTHS** (48)
+**2-4 WEEKS** (31)
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:AARTIPHARM,NSE:ACE,NSE:AEGISVOPAK,NSE:AJAXENGG,NSE:ANTHEM,NSE:APLLTD,NSE:ASAHIINDIA,NSE:AUROPHARMA,NSE:BEML,NSE:COHANCE,NSE:CRAFTSMAN,NSE:DIVISLAB,NSE:DLF,NSE:ENGINERSIN,NSE:FINEORG,NSE:FLUOROCHEM,NSE:GLAND,NSE:GLENMARK,NSE:GREAVESCOT,NSE:GROWW,NSE:HINDOILEXP,NSE:HONASA,NSE:INOXINDIA,NSE:JYOTICNC,NSE:KALYANKJIL,NSE:LTTS,NSE:LUMAXTECH,NSE:MANKIND,NSE:MCX,NSE:MEDANTA,NSE:MOTILALOFS,NSE:NAVINFLUOR,NSE:PARAGMILK,NSE:PETRONET,NSE:PHOENIXLTD,NSE:POONAWALLA,NSE:PPLPHARMA,NSE:REGAAL,NSE:RKFORGE,NSE:RUBICON,NSE:SAILIFE,NSE:SANSERA,NSE:SONACOMS,NSE:STYLEBAAZA,NSE:UNOMINDA,NSE:URBANCO,NSE:VIJAYA,NSE:WOCKPHARMA
-```
-
-**2-3 MONTHS** (7)
-```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:ABDL,NSE:ACUTAAS,NSE:ATHERENERG,NSE:COFORGE,NSE:ETERNAL,NSE:INDHOTEL,NSE:PVRINOX
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:360ONE,NSE:AEGISLOG,NSE:AETHER,NSE:AKUMS,NSE:ANGELONE,NSE:ARFIN,NSE:ASTRAMICRO,NSE:AZAD,NSE:BBOX,NSE:BHEL,NSE:CPPLUS,NSE:CYIENT,NSE:DIACABS,NSE:GMMPFAUDLR,NSE:HAL,NSE:ITCHOTELS,NSE:KRISHNADEF,NSE:MARICO,NSE:METROPOLIS,NSE:NEULANDLAB,NSE:NRBBEARING,NSE:PARAS,NSE:PNB,NSE:PRIVISCL,NSE:PWL,NSE:QPOWER,NSE:RBLBANK,NSE:ROSSTECH,NSE:SHAILY,NSE:SUDEEPPHRM,NSE:SYRMA
 ```
 
-**3-6 MONTHS** (6)
+**1-2 MONTHS** (44)
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:CUPID,NSE:GCSL,NSE:SBC,NSE:SHREEJISPG,NSE:THELEELA,NSE:WELSPUNLIV
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:ACE,NSE:AEGISVOPAK,NSE:ANTHEM,NSE:APLLTD,NSE:AUROPHARMA,NSE:BEML,NSE:COHANCE,NSE:CRAFTSMAN,NSE:DLF,NSE:ENGINERSIN,NSE:FINEORG,NSE:FLUOROCHEM,NSE:GLENMARK,NSE:GREAVESCOT,NSE:GROWW,NSE:HONASA,NSE:ICIL,NSE:IGIL,NSE:INDGN,NSE:INOXINDIA,NSE:JYOTICNC,NSE:KALYANKJIL,NSE:LTTS,NSE:LUMAXTECH,NSE:MANKIND,NSE:MCX,NSE:MEDANTA,NSE:MOTILALOFS,NSE:NAVINFLUOR,NSE:NELCAST,NSE:PARAGMILK,NSE:PETRONET,NSE:PHOENIXLTD,NSE:POONAWALLA,NSE:PPLPHARMA,NSE:REGAAL,NSE:RKFORGE,NSE:RUBICON,NSE:SAILIFE,NSE:SANSERA,NSE:STYLEBAAZA,NSE:UNOMINDA,NSE:URBANCO,NSE:WOCKPHARMA
+```
+
+**2-3 MONTHS** (10)
+```
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:AARTIPHARM,NSE:ACUTAAS,NSE:ARIS,NSE:ATHERENERG,NSE:COFORGE,NSE:DIVISLAB,NSE:ETERNAL,NSE:GLAND,NSE:INDHOTEL,NSE:SONACOMS
+```
+
+**3-6 MONTHS** (3)
+```
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:SBC,NSE:THELEELA,NSE:WELSPUNLIV
 ```
 
 **6+ MONTHS** (1)
