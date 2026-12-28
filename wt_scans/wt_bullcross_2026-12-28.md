@@ -37,7 +37,7 @@
 ### 📶 WEEKLY RS GATE — RS ≥ Weekly RS EMA9 (rising) vs NIFTY MIDSML 400 (29)
 | Symbol | Trap | Label | Signal | Erly | RS | C/AvgC | ZL | Flags | ZL Chg% | WT | Day Chg | Circuit |
 |--------|:----:|-------|--------|-----:|:--:|-------:|:--:|:-----:|--------:|:--:|--------:|:-------:|
-| [IZMO](https://in.tradingview.com/chart/?symbol=NSE:IZMO)<br><sub>📶W9 · W↑1d · RVOL53x · ↑CMF0d · DEL52%(T-1)</sub> | ✓ SAFE | Automotive digital retail and visual content solutions provider | ⚡ BULL_ANY_PPV | 89 | 🔄44 | ↑1.046 | ↑1d | SQ·PV | +8.9% | -21.36/-25.57 | +8.91% | 20% 🟦 |
+| [IZMO](https://in.tradingview.com/chart/?symbol=NSE:IZMO)<br><sub>📶W9 · W↑1d · RVOL53x · ↑CMF0d</sub> | ✓ SAFE | Automotive digital retail and visual content solutions provider | ⚡ BULL_ANY_PPV | 89 | 🔄44 | ↑1.046 | ↑1d | SQ·PV | +8.9% | -21.36/-25.57 | +8.91% | 20% 🟦 |
 | [IGL](https://in.tradingview.com/chart/?symbol=NSE:IGL)<br><sub>📶W9 · W↑34d · ↑CMF2d</sub> | ⚠ CAUTION | Natural gas distribution Delhi NCR transport domestic industrial | ⚡ BULL_ANY_PPV | 69 | ↑42 | ↑1.007 | ↑1d | SQ·PV | +1.3% | -13.21/-17.0 | +1.27% | 20% |
 | [CANFINHOME](https://in.tradingview.com/chart/?symbol=NSE:CANFINHOME)<br><sub>📶W9 · W↑1d · 🚀SS · ↓CMF12d</sub> | ⚠ CAUTION | Housing finance for middle-income first-time homebuyers | ⚡ BULL_ANY_PPV | 64 | ↑44 | ↑1.016 | ↑1d | SQ·PV | +2.3% | -24.51/-31.5 | +2.32% | 20% |
 | [GUJENERGY](https://in.tradingview.com/chart/?symbol=NSE:GUJENERGY)<br><sub>📶W9 · W↑40d · 🚀SS · ↓CMF12d</sub> | ⚠ CAUTION | Piped natural gas distribution across six Indian states | ⚡ BULL_ANY_PPV | 59 | 🔄13 | ↑1.012 | ↑1d | PV | +3.0% | -27.0/-30.36 | +3.02% | 20% |
@@ -76,7 +76,7 @@
 ### 📶 RS-CONFIRMED — RS strong (↑) or transitioning (🔄) vs NIFTY MIDSML 400 (71)
 | Symbol | Trap | Label | Signal | Erly | RS | C/AvgC | ZL | Flags | ZL Chg% | WT | Day Chg | Circuit |
 |--------|:----:|-------|--------|-----:|:--:|-------:|:--:|:-----:|--------:|:--:|--------:|:-------:|
-| [IZMO](https://in.tradingview.com/chart/?symbol=NSE:IZMO)<br><sub>📶W9 · W↑1d · RVOL53x · ↑CMF0d · DEL52%(T-1)</sub> | ✓ SAFE | Automotive digital retail and visual content solutions provider | ⚡ BULL_ANY_PPV | 89 | 🔄44 | ↑1.046 | ↑1d | SQ·PV | +8.9% | -21.36/-25.57 | +8.91% | 20% 🟦 |
+| [IZMO](https://in.tradingview.com/chart/?symbol=NSE:IZMO)<br><sub>📶W9 · W↑1d · RVOL53x · ↑CMF0d</sub> | ✓ SAFE | Automotive digital retail and visual content solutions provider | ⚡ BULL_ANY_PPV | 89 | 🔄44 | ↑1.046 | ↑1d | SQ·PV | +8.9% | -21.36/-25.57 | +8.91% | 20% 🟦 |
 | [IGL](https://in.tradingview.com/chart/?symbol=NSE:IGL)<br><sub>📶W9 · W↑34d · ↑CMF2d</sub> | ⚠ CAUTION | Natural gas distribution Delhi NCR transport domestic industrial | ⚡ BULL_ANY_PPV | 69 | ↑42 | ↑1.007 | ↑1d | SQ·PV | +1.3% | -13.21/-17.0 | +1.27% | 20% |
 | [CANFINHOME](https://in.tradingview.com/chart/?symbol=NSE:CANFINHOME)<br><sub>📶W9 · W↑1d · 🚀SS · ↓CMF12d</sub> | ⚠ CAUTION | Housing finance for middle-income first-time homebuyers | ⚡ BULL_ANY_PPV | 64 | ↑44 | ↑1.016 | ↑1d | SQ·PV | +2.3% | -24.51/-31.5 | +2.32% | 20% |
 | [GUJENERGY](https://in.tradingview.com/chart/?symbol=NSE:GUJENERGY)<br><sub>📶W9 · W↑40d · 🚀SS · ↓CMF12d</sub> | ⚠ CAUTION | Piped natural gas distribution across six Indian states | ⚡ BULL_ANY_PPV | 59 | 🔄13 | ↑1.012 | ↑1d | PV | +3.0% | -27.0/-30.36 | +3.02% | 20% |
@@ -157,7 +157,7 @@
 ### 🎯 SQUEEZE BREAKOUT — WT cross inside active BB-KC squeeze (34)
 | Symbol | Trap | Label | Signal | Erly | RS | C/AvgC | ZL | Flags | ZL Chg% | WT | Day Chg | Circuit |
 |--------|:----:|-------|--------|-----:|:--:|-------:|:--:|:-----:|--------:|:--:|--------:|:-------:|
-| [IZMO](https://in.tradingview.com/chart/?symbol=NSE:IZMO)<br><sub>📶W9 · W↑1d · RVOL53x · ↑CMF0d · DEL52%(T-1)</sub> | ✓ SAFE | Automotive digital retail and visual content solutions provider | ⚡ BULL_ANY_PPV | 89 | 🔄44 | ↑1.046 | ↑1d | SQ·PV | +8.9% | -21.36/-25.57 | +8.91% | 20% 🟦 |
+| [IZMO](https://in.tradingview.com/chart/?symbol=NSE:IZMO)<br><sub>📶W9 · W↑1d · RVOL53x · ↑CMF0d</sub> | ✓ SAFE | Automotive digital retail and visual content solutions provider | ⚡ BULL_ANY_PPV | 89 | 🔄44 | ↑1.046 | ↑1d | SQ·PV | +8.9% | -21.36/-25.57 | +8.91% | 20% 🟦 |
 | [IGL](https://in.tradingview.com/chart/?symbol=NSE:IGL)<br><sub>📶W9 · W↑34d · ↑CMF2d</sub> | ⚠ CAUTION | Natural gas distribution Delhi NCR transport domestic industrial | ⚡ BULL_ANY_PPV | 69 | ↑42 | ↑1.007 | ↑1d | SQ·PV | +1.3% | -13.21/-17.0 | +1.27% | 20% |
 | [CANFINHOME](https://in.tradingview.com/chart/?symbol=NSE:CANFINHOME)<br><sub>📶W9 · W↑1d · 🚀SS · ↓CMF12d</sub> | ⚠ CAUTION | Housing finance for middle-income first-time homebuyers | ⚡ BULL_ANY_PPV | 64 | ↑44 | ↑1.016 | ↑1d | SQ·PV | +2.3% | -24.51/-31.5 | +2.32% | 20% |
 | [TATACAP](https://in.tradingview.com/chart/?symbol=NSE:TATACAP)<br><sub>📶W9 · W↑1d · ↑CMF0d</sub> | ⚠ CAUTION | NBFC retail lending corporate advisory Tata Group | 📈 BULL_ANY_MID | 69 | ↑58 | ↑1.012 | ↑1d | SQ | +1.4% | -19.84/-26.09 | +1.44% | 20% |

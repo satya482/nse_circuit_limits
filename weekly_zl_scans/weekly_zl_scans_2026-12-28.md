@@ -36,7 +36,7 @@
 | [MANYAVAR](https://in.tradingview.com/chart/?symbol=NSE:MANYAVAR)<br><sub>↑CMF18d</sub> | Ethnic celebration wear brands for Indian weddings | 1w | TOUCH | 1w | +1.6% | +1.55% | 484.40 | — | 20%  |
 | [TENNIND](https://in.tradingview.com/chart/?symbol=NSE:TENNIND)<br><sub>↑CMF0d</sub> | Exhaust emission control systems for Indian automobile manufacturers | 1w | ABOVE | 1w | +12.1% | +12.12% | 518.80 | — | 20%  |
 | [SWIGGY](https://in.tradingview.com/chart/?symbol=NSE:SWIGGY)<br><sub>↑CMF11d</sub> | Food delivery, quick commerce, hyperlocal logistics platform | 1w | ABOVE | 1w | +2.1% | +2.13% | 210.90 | — | 20%  |
-| [HEGAM](https://in.tradingview.com/chart/?symbol=NSE:HEGAM)<br><sub>↑CMF30d · DEL39%(T-1)</sub> | Graphite electrodes for electric arc furnace steel production | 1w | ABOVE | 1w | +5.8% | +5.77% | 343.00 | — | 20%  |
+| [HEGAM](https://in.tradingview.com/chart/?symbol=NSE:HEGAM)<br><sub>↑CMF30d</sub> | Graphite electrodes for electric arc furnace steel production | 1w | ABOVE | 1w | +5.8% | +5.77% | 343.00 | — | 20%  |
 | [GUJENERGY](https://in.tradingview.com/chart/?symbol=NSE:GUJENERGY)<br><sub>↓CMF12d</sub> | Piped natural gas distribution across six Indian states | 1w | ABOVE | 1w | +3.0% | +3.02% | 232.30 | — | 20%  |
 | [GODIGIT](https://in.tradingview.com/chart/?symbol=NSE:GODIGIT)<br><sub>↑CMF9d</sub> | Digital-first non-life insurance, motor and health products | 1w | ABOVE | 1w | +4.7% | +4.74% | 261.00 | 6w | 20%  |
 | [CANFINHOME](https://in.tradingview.com/chart/?symbol=NSE:CANFINHOME)<br><sub>↓CMF12d</sub> | Housing finance for middle-income first-time homebuyers | 1w | ABOVE | 1w | +2.3% | +2.32% | 775.05 | — | 20%  |
