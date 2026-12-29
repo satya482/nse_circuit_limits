@@ -1,6 +1,6 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
-# NSE Weekly ZL Scan — 2026-12-28
-*Generated 2026-12-28 15:43 IST*
+# NSE Weekly ZL Scan — 2026-12-29
+*Generated 2026-12-29 15:44 IST*
 
 ### Scan definition
 | Filter | Value |
@@ -18,39 +18,43 @@
 
 ---
 
-## UPTREND START — 22 stocks
+## UPTREND START — 26 stocks
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:TENNIND,NSE:SWIGGY,NSE:HEGAM,NSE:PGEL,NSE:BLUESTARCO,NSE:GUJENERGY,NSE:GODIGIT,NSE:CANFINHOME,NSE:AFFLE,NSE:ECLERX,NSE:KIMS,NSE:NEOGEN,NSE:GMBREW,NSE:UBL,NSE:JLHL,NSE:ETHOSLTD,NSE:SURAKSHA,NSE:CAPITALSFB,NSE:MANYAVAR,NSE:SWELECTES,NSE:SANOFICONR,NSE:GREENLAM
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:IREDA,NSE:TENNIND,NSE:HEGAM,NSE:WELCORP,NSE:NUVAMA,NSE:AFFLE,NSE:GABRIEL,NSE:CMSINFO,NSE:NIVABUPA,NSE:VENUSPIPES,NSE:ASIANHOTNR,NSE:LUXIND,NSE:STYLAMIND,NSE:ASTRAZEN,NSE:INGERRAND,NSE:GODIGIT,NSE:SKMEGGPROD,NSE:GMBREW,NSE:SATIN,NSE:SURAKSHA,NSE:CAPITALSFB,NSE:SWARAJENG,NSE:MMP,NSE:GREENLAM,NSE:WCIL,NSE:SWELECTES
 ```
 
 | Symbol | Company | Consec | Price vs ZL | ZL Weeks | ZL Chg% | Day Chg | Close | Sqz | Circuit |
 |--------|---------|-------:|:-----------:|---------:|--------:|--------:|------:|:---:|:-------:|
-| [PGEL](https://in.tradingview.com/chart/?symbol=NSE:PGEL)<br><sub>↓CMF5d</sub> | Plastic injection molding EMS electronics consumer appliances | 1w | TOUCH | 1w | +1.8% | +1.83% | 550.90 | — | 20%  |
-| [BLUESTARCO](https://in.tradingview.com/chart/?symbol=NSE:BLUESTARCO)<br><sub>↓CMF5d</sub> | AC systems, refrigeration, MEP projects for commercial buildings | 1w | TOUCH | 1w | +1.9% | +1.92% | 1643.90 | — | 20%  |
-| [AFFLE](https://in.tradingview.com/chart/?symbol=NSE:AFFLE)<br><sub>↑CMF5d</sub> | Mobile advertising platform, consumer intelligence, app monetization | 1w | TOUCH | 1w | +1.5% | +1.48% | 1540.40 | — | 20%  |
-| [KIMS](https://in.tradingview.com/chart/?symbol=NSE:KIMS)<br><sub>↓CMF8d</sub> | Multi-specialty hospital chain, South India, tertiary care | 1w | TOUCH | 1w | +1.6% | +1.56% | 756.80 | — | 20%  |
-| [ETHOSLTD](https://in.tradingview.com/chart/?symbol=NSE:ETHOSLTD)<br><sub>↓CMF25d</sub> | Luxury watch retailer, multi-brand, affluent Indian consumers | 1w | TOUCH | 1w | +2.3% | +2.27% | 2714.00 | 11w | 20%  |
-| [SURAKSHA](https://in.tradingview.com/chart/?symbol=NSE:SURAKSHA)<br><sub>↓CMF26d</sub> | Pathology radiology diagnostic chain East India healthcare | 1w | TOUCH | 1w | +1.4% | +1.40% | 314.50 | 3w | 20%  |
-| [CAPITALSFB](https://in.tradingview.com/chart/?symbol=NSE:CAPITALSFB)<br><sub>↓CMF27d</sub> | Retail banking, microfinance, small loans middle-income customers | 1w | TOUCH | 1w | +6.6% | +6.59% | 278.20 | 20w | 20%  |
-| [MANYAVAR](https://in.tradingview.com/chart/?symbol=NSE:MANYAVAR)<br><sub>↑CMF18d</sub> | Ethnic celebration wear brands for Indian weddings | 1w | TOUCH | 1w | +1.6% | +1.55% | 484.40 | — | 20%  |
-| [TENNIND](https://in.tradingview.com/chart/?symbol=NSE:TENNIND)<br><sub>↑CMF0d</sub> | Exhaust emission control systems for Indian automobile manufacturers | 1w | ABOVE | 1w | +12.1% | +12.12% | 518.80 | — | 20%  |
-| [SWIGGY](https://in.tradingview.com/chart/?symbol=NSE:SWIGGY)<br><sub>↑CMF11d</sub> | Food delivery, quick commerce, hyperlocal logistics platform | 1w | ABOVE | 1w | +2.1% | +2.13% | 210.90 | — | 20%  |
-| [HEGAM](https://in.tradingview.com/chart/?symbol=NSE:HEGAM)<br><sub>↑CMF30d</sub> | Graphite electrodes for electric arc furnace steel production | 1w | ABOVE | 1w | +5.8% | +5.77% | 343.00 | — | 20%  |
-| [GUJENERGY](https://in.tradingview.com/chart/?symbol=NSE:GUJENERGY)<br><sub>↓CMF12d</sub> | Piped natural gas distribution across six Indian states | 1w | ABOVE | 1w | +3.0% | +3.02% | 232.30 | — | 20%  |
-| [GODIGIT](https://in.tradingview.com/chart/?symbol=NSE:GODIGIT)<br><sub>↑CMF9d</sub> | Digital-first non-life insurance, motor and health products | 1w | ABOVE | 1w | +4.7% | +4.74% | 261.00 | 6w | 20%  |
-| [CANFINHOME](https://in.tradingview.com/chart/?symbol=NSE:CANFINHOME)<br><sub>↓CMF12d</sub> | Housing finance for middle-income first-time homebuyers | 1w | ABOVE | 1w | +2.3% | +2.32% | 775.05 | — | 20%  |
-| [ECLERX](https://in.tradingview.com/chart/?symbol=NSE:ECLERX)<br><sub>↑CMF5d</sub> | BPM automation analytics services Fortune 2000 enterprises | 1w | ABOVE | 1w | +2.5% | +2.45% | 1672.00 | — | 20%  |
-| [GMBREW](https://in.tradingview.com/chart/?symbol=NSE:GMBREW)<br><sub>↑CMF0d</sub> | Country liquor and IMFL manufacturer, Maharashtra-based spirits producer | 1w | ABOVE | 1w | +4.1% | +4.14% | 890.90 | — | 20%  |
-| [UBL](https://in.tradingview.com/chart/?symbol=NSE:UBL)<br><sub>↑CMF15d</sub> | Beer manufacturer selling to Indian retail and hospitality markets | 1w | ABOVE | 1w | +1.7% | +1.70% | 1239.00 | 1w | 20%  |
-| [JLHL](https://in.tradingview.com/chart/?symbol=NSE:JLHL)<br><sub>↓CMF0d</sub> | Multi-specialty tertiary quaternary hospital chain western India | 1w | ABOVE | 1w | -0.5% | -0.49% | 312.45 | — | 20%  |
-| [SWELECTES](https://in.tradingview.com/chart/?symbol=NSE:SWELECTES)<br><sub>↓CMF24d</sub> | Solar EPC and power conditioning solutions provider | 1w | ABOVE | 1w | +2.4% | +2.35% | 583.40 | 21w | 20%  |
-| [SANOFICONR](https://in.tradingview.com/chart/?symbol=NSE:SANOFICONR)<br><sub>↑CMF21d</sub> | OTC medicines allergy digestive cold cough India | 1w | ABOVE | 1w | +0.6% | +0.55% | 3685.00 | — | 20%  |
-| [GREENLAM](https://in.tradingview.com/chart/?symbol=NSE:GREENLAM)<br><sub>↑CMF4d</sub> | Laminates and veneers for furniture and construction surfaces | 1w | ABOVE | 1w | +3.2% | +3.20% | 231.90 | — | 20%  |
-| [NEOGEN](https://in.tradingview.com/chart/?symbol=NSE:NEOGEN)<br><sub>↓CMF6d</sub> | Bromine lithium specialty chemicals pharma agrichemicals manufacturing | 1w | BELOW | 1w | +0.3% | +0.35% | 2615.00 | — | 20%  |
+| [SKMEGGPROD](https://in.tradingview.com/chart/?symbol=NSE:SKMEGGPROD)<br><sub>↑CMF17d · DEL57%(T-1)</sub> | Egg powder processing, poultry, global food ingredients export | 1w | TOUCH | 1w | +3.2% | +3.85% | 231.60 | — | 20%  |
+| [SURAKSHA](https://in.tradingview.com/chart/?symbol=NSE:SURAKSHA)<br><sub>↓CMF27d</sub> | Pathology radiology diagnostic chain East India healthcare | 1w | TOUCH | 1w | +0.3% | -1.05% | 311.20 | 3w | 20%  |
+| [CAPITALSFB](https://in.tradingview.com/chart/?symbol=NSE:CAPITALSFB)<br><sub>↓CMF28d</sub> | Retail banking, microfinance, small loans middle-income customers | 1w | TOUCH | 1w | +6.5% | -0.07% | 278.00 | 20w | 20%  |
+| [SWARAJENG](https://in.tradingview.com/chart/?symbol=NSE:SWARAJENG)<br><sub>↓CMF2d</sub> | Diesel engine manufacturer for agricultural tractors 22-65 HP | 1w | TOUCH | 1w | +0.1% | +0.61% | 3508.00 | 8w | 20%  |
+| [IREDA](https://in.tradingview.com/chart/?symbol=NSE:IREDA)<br><sub>↓CMF2d</sub> | Renewable energy financing for solar wind power projects | 1w | ABOVE | 1w | +1.7% | +2.84% | 117.34 | — | 20%  |
+| [TENNIND](https://in.tradingview.com/chart/?symbol=NSE:TENNIND)<br><sub>↑CMF1d</sub> | Exhaust emission control systems for Indian automobile manufacturers | 1w | ABOVE | 1w | +10.3% | -1.64% | 510.30 | — | 20%  |
+| [HEGAM](https://in.tradingview.com/chart/?symbol=NSE:HEGAM)<br><sub>↑CMF30d</sub> | Graphite electrodes for electric arc furnace steel production | 1w | ABOVE | 1w | +3.8% | -1.88% | 336.55 | — | 20%  |
+| [AFFLE](https://in.tradingview.com/chart/?symbol=NSE:AFFLE)<br><sub>↑CMF6d</sub> | Mobile advertising platform, consumer intelligence, app monetization | 1w | ABOVE | 1w | +4.4% | +2.90% | 1585.00 | — | 20%  |
+| [CMSINFO](https://in.tradingview.com/chart/?symbol=NSE:CMSINFO)<br><sub>↓CMF30d</sub> | Cash management ATM operations banking retail logistics | 1w | ABOVE | 1w | +4.2% | +1.17% | 215.28 | — | 20%  |
+| [NIVABUPA](https://in.tradingview.com/chart/?symbol=NSE:NIVABUPA)<br><sub>↑CMF21d</sub> | Health insurance policies individual corporate retail segments | 1w | ABOVE | 1w | +3.8% | +4.96% | 76.88 | 2w | 20%  |
+| [ASIANHOTNR](https://in.tradingview.com/chart/?symbol=NSE:ASIANHOTNR)<br><sub>↑CMF0d</sub> | Luxury hotel operator, Delhi Hyatt Regency, high-end hospitality | 1w | ABOVE | 1w | +10.2% | +9.45% | 328.35 | — | 20%  |
+| [LUXIND](https://in.tradingview.com/chart/?symbol=NSE:LUXIND)<br><sub>↓CMF30d</sub> | Innerwear hosiery manufacturer mid-segment men's thermal clothing | 1w | ABOVE | 1w | +3.5% | +5.34% | 1164.00 | 10w | 20%  |
+| [ASTRAZEN](https://in.tradingview.com/chart/?symbol=NSE:ASTRAZEN)<br><sub>↑CMF0d</sub> | Prescription drugs oncology cardiovascular respiratory gastroenterology for Indian patients | 1w | ABOVE | 1w | +3.5% | +1.67% | 6314.00 | — | 20%  |
+| [INGERRAND](https://in.tradingview.com/chart/?symbol=NSE:INGERRAND)<br><sub>↑CMF8d</sub> | Industrial air compressors manufacturing and aftermarket services | 1w | ABOVE | 1w | +5.7% | +4.20% | 4240.00 | — | 20%  |
+| [GODIGIT](https://in.tradingview.com/chart/?symbol=NSE:GODIGIT)<br><sub>↑CMF10d</sub> | Digital-first non-life insurance, motor and health products | 1w | ABOVE | 1w | +1.4% | -3.16% | 252.75 | 6w | 20%  |
+| [GMBREW](https://in.tradingview.com/chart/?symbol=NSE:GMBREW)<br><sub>↓CMF0d</sub> | Country liquor and IMFL manufacturer, Maharashtra-based spirits producer | 1w | ABOVE | 1w | +2.5% | -1.56% | 877.00 | — | 20%  |
+| [GREENLAM](https://in.tradingview.com/chart/?symbol=NSE:GREENLAM)<br><sub>↑CMF5d</sub> | Laminates and veneers for furniture and construction surfaces | 1w | ABOVE | 1w | +3.1% | -0.12% | 231.63 | — | 20%  |
+| [WCIL](https://in.tradingview.com/chart/?symbol=NSE:WCIL)<br><sub>↑CMF5d</sub> |  | 1w | ABOVE | 1w | +4.8% | +6.78% | 87.99 | — | 20%  |
+| [SWELECTES](https://in.tradingview.com/chart/?symbol=NSE:SWELECTES)<br><sub>↓CMF25d</sub> | Solar EPC and power conditioning solutions provider | 1w | ABOVE | 1w | +1.4% | -0.93% | 578.00 | 21w | 20%  |
+| [WELCORP](https://in.tradingview.com/chart/?symbol=NSE:WELCORP)<br><sub>↓CMF2d</sub> | Large-diameter pipes, steel products, infrastructure sector | 1w | BELOW | 1w | +3.0% | +2.40% | 2351.00 | 1w | 20%  |
+| [NUVAMA](https://in.tradingview.com/chart/?symbol=NSE:NUVAMA)<br><sub>↓CMF27d</sub> | Wealth management advisory, trading, broking for UHNIs HNIs | 1w | BELOW | 1w | +2.1% | +2.50% | 1790.20 | 12w | 20%  |
+| [GABRIEL](https://in.tradingview.com/chart/?symbol=NSE:GABRIEL)<br><sub>↓CMF2d</sub> | Shock absorbers struts two-wheeler four-wheeler automotive OEM aftermarket | 1w | BELOW | 1w | +4.8% | +3.06% | 1482.00 | 10w | 20%  |
+| [VENUSPIPES](https://in.tradingview.com/chart/?symbol=NSE:VENUSPIPES)<br><sub>↑CMF0d</sub> | Stainless steel pipes tubes seamless welded chemical pharma sectors | 1w | BELOW | 1w | +2.0% | +1.55% | 1837.00 | — | 20%  |
+| [STYLAMIND](https://in.tradingview.com/chart/?symbol=NSE:STYLAMIND)<br><sub>↑CMF0d</sub> | Decorative laminates solid surfaces residential commercial | 1w | BELOW | 1w | +1.6% | +0.83% | 3279.90 | 1w | 20%  |
+| [SATIN](https://in.tradingview.com/chart/?symbol=NSE:SATIN)<br><sub>↑CMF10d</sub> | Microfinance loans for rural underserved borrowers across India | 1w | BELOW | 1w | +0.9% | +0.33% | 244.50 | — | 20%  |
+| [MMP](https://in.tradingview.com/chart/?symbol=NSE:MMP)<br><sub>↓CMF0d</sub> | Aluminium powder manufacturing for industrial and paint applications | 1w | BELOW | 1w | +2.8% | +1.76% | 445.00 | 2w | 20%  |
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:TENNIND,NSE:SWIGGY,NSE:HEGAM,NSE:PGEL,NSE:BLUESTARCO,NSE:GUJENERGY,NSE:GODIGIT,NSE:CANFINHOME,NSE:AFFLE,NSE:ECLERX,NSE:KIMS,NSE:NEOGEN,NSE:GMBREW,NSE:UBL,NSE:JLHL,NSE:ETHOSLTD,NSE:SURAKSHA,NSE:CAPITALSFB,NSE:MANYAVAR,NSE:SWELECTES,NSE:SANOFICONR,NSE:GREENLAM
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:IREDA,NSE:TENNIND,NSE:HEGAM,NSE:WELCORP,NSE:NUVAMA,NSE:AFFLE,NSE:GABRIEL,NSE:CMSINFO,NSE:NIVABUPA,NSE:VENUSPIPES,NSE:ASIANHOTNR,NSE:LUXIND,NSE:STYLAMIND,NSE:ASTRAZEN,NSE:INGERRAND,NSE:GODIGIT,NSE:SKMEGGPROD,NSE:GMBREW,NSE:SATIN,NSE:SURAKSHA,NSE:CAPITALSFB,NSE:SWARAJENG,NSE:MMP,NSE:GREENLAM,NSE:WCIL,NSE:SWELECTES
 ```
 ---
 
