@@ -26,7 +26,7 @@
 
 | Symbol | Company | Consec | Price vs ZL | ZL Weeks | ZL Chg% | Day Chg | Close | Sqz | Circuit |
 |--------|---------|-------:|:-----------:|---------:|--------:|--------:|------:|:---:|:-------:|
-| [SKMEGGPROD](https://in.tradingview.com/chart/?symbol=NSE:SKMEGGPROD)<br><sub>↑CMF17d · DEL57%(T-1)</sub> | Egg powder processing, poultry, global food ingredients export | 1w | TOUCH | 1w | +3.2% | +3.85% | 231.60 | — | 20%  |
+| [SKMEGGPROD](https://in.tradingview.com/chart/?symbol=NSE:SKMEGGPROD)<br><sub>↑CMF17d</sub> | Egg powder processing, poultry, global food ingredients export | 1w | TOUCH | 1w | +3.2% | +3.85% | 231.60 | — | 20%  |
 | [SURAKSHA](https://in.tradingview.com/chart/?symbol=NSE:SURAKSHA)<br><sub>↓CMF27d</sub> | Pathology radiology diagnostic chain East India healthcare | 1w | TOUCH | 1w | +0.3% | -1.05% | 311.20 | 3w | 20%  |
 | [CAPITALSFB](https://in.tradingview.com/chart/?symbol=NSE:CAPITALSFB)<br><sub>↓CMF28d</sub> | Retail banking, microfinance, small loans middle-income customers | 1w | TOUCH | 1w | +6.5% | -0.07% | 278.00 | 20w | 20%  |
 | [SWARAJENG](https://in.tradingview.com/chart/?symbol=NSE:SWARAJENG)<br><sub>↓CMF2d</sub> | Diesel engine manufacturer for agricultural tractors 22-65 HP | 1w | TOUCH | 1w | +0.1% | +0.61% | 3508.00 | 8w | 20%  |
