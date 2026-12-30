@@ -2,6 +2,45 @@
 
 # Repo Handoff
 
+Updated 2026-12-25 by Codex, local breadth recovery:
+
+- Inserted and verified 5,743 missing EQ candles for 1,167 symbols across
+  December 4-24 using official unadjusted NSE daily files. Delivery volumes
+  matched throughout. Eleven sampled candles matched NSE Bhavcopy MCP.
+  Local insert record and source files are in logs/dec26_recovery/.
+- Updated affected manifest entries and rebuilt 15 breadth sessions and
+  dashboard/breadth.html. December 24 eligibility rose from 1,555 to 2,687.
+  December 21-23 have no historical live WT composition. Separate raw estimates
+  are in data/wt_composition_estimates_2026-12-21_to_23.csv. Recovery outputs
+  published and verified on origin/main at 628cad71. SQLite remains local.
+
+Updated 2026-12-25 by Codex, missed scheduled-job recovery:
+
+- December 24 AllScanners completed 39/39; BreadthMonitor also completed.
+  Disabled individual tasks are covered by the orchestrator, not missed jobs.
+- Separate FNO_ZLEMA25, FetchDelivery and KGPipeline launch attempts failed
+  before logs on December 24; their last existing logs were December 18.
+- Reran F&O scanner against December 24 OHLC; live NSE universe endpoint
+  returned 404, so the scanner used its existing 209-symbol cached fallback.
+- Recovered December 21-24 delivery data: 11,271 rows, four dates completed,
+  zero pending/failed. Rebuilt Institutional Footprint and December 24 delivery
+  markers/dashboards; generated reports carry the SEBI registered disclaimer.
+- KGPipeline rerun remains unsuccessful: Neo4j localhost:7687 refuses connections.
+  Its runner ignores native Python failures and misleadingly exits zero/prints
+  DONE; inspect logs/kg_pipeline_2026-12-25.log before claiming recovery.
+  No scheduler settings changed. Unrelated pre-existing edits remain intact.
+
+Updated 2026-12-18 by Codex, OCI webhook application planning:
+
+- User created an OCI account and requested a complete next-session plan:
+  `docs/superpowers/plans/2026-12-18-oci-dhan-webhook-implementation.md`.
+- Proposed standalone service receives TradingView alerts and executes Dhan
+  CNC/MTF orders on a Mumbai E4 VM, weekdays 08:00-18:00 IST. Plan only:
+  no service code, cloud resources, schedules, credentials or orders created.
+- Keep it separate from scanner workflows. Local dry-run development is the
+  next step; billable provisioning, public deployment, pushing and live orders
+  require the user's relevant authorization. Preserve existing unrelated edits.
+
 Updated 2026-12-06 by Codex, monthly Darvas chart support:
 
 - `pine_scripts/Monthly_Darvas_Box.pine` accepts standard 1D and 1W charts.

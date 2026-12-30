@@ -35,13 +35,13 @@ getMonthlyBox() =>
 
 [monthlyTop, monthlyBottom] = getMonthlyBox()
 
-plot(monthlyTop, title="Monthly box top", color=color.olive, linewidth=1, style=plot.style_stepline)
-plot(monthlyBottom, title="Monthly box bottom", color=color.purple, linewidth=1, style=plot.style_stepline)
+plot(monthlyTop, title="Monthly box top", color=color.aqua, linewidth=1, style=plot.style_stepline)
+plot(monthlyBottom, title="Monthly box bottom", color=color.orange, linewidth=1, style=plot.style_stepline)
 
 // Reuse exactly two lines. Projections span 15 chart bars: daily bars on 1D, weekly bars on 1W.
 // Levels stay na until the first monthly box has been confirmed.
-var line topProjection = line.new(na, na, na, na, xloc=xloc.bar_index, color=color.olive, width=1)
-var line bottomProjection = line.new(na, na, na, na, xloc=xloc.bar_index, color=color.purple, width=1)
+var line topProjection = line.new(na, na, na, na, xloc=xloc.bar_index, color=color.aqua, width=1)
+var line bottomProjection = line.new(na, na, na, na, xloc=xloc.bar_index, color=color.orange, width=1)
 if barstate.islast
     line.set_xy1(topProjection, bar_index, monthlyTop)
     line.set_xy2(topProjection, bar_index + 15, monthlyTop)
