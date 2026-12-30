@@ -1,6 +1,6 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
-## RS Leadership — 2026-12-29
-*Generated 2026-12-29 15:49 IST*
+## RS Leadership — 2026-12-30
+*Generated 2026-12-30 15:49 IST*
 
 ### Scan definition
 | Filter | Value |
@@ -18,24 +18,23 @@
 
 ---
 
-**7 signals — RS leadership combined cross today**
+**6 signals — RS leadership combined cross today**
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:CRAFTSMAN,NSE:FORTIS,NSE:TORNTPOWER,NSE:KWIL,NSE:HUDCO,NSE:IREDA,NSE:SYNGENE
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:JAINREC,NSE:SANSERA,NSE:TBOTEK,NSE:ETERNAL,NSE:CAPLIPOINT,NSE:UNOMINDA
 ```
 
 | Symbol | Name | Close | 1D% | RelPerf% | PerfEMA | Score | RS | ZL | Sqz | Liq |
 |--------|------|------:|----:|---------:|--------:|------:|:--:|:--:|:---:|-----|
-| [CRAFTSMAN](https://in.tradingview.com/chart/?symbol=NSE:CRAFTSMAN) [20%]<br><sub>↑CMF30d</sub> | Precision components for automotive powertrains and engines | 13577.00 | +1.32% | +7.01% | 4.82 | 5/5 | ↑ | ↑ | — | ↘48Cr · 31Cr |
-| [FORTIS](https://in.tradingview.com/chart/?symbol=NSE:FORTIS) [20%]<br><sub>↓CMF0d</sub> | Multi-specialty hospitals, diagnostics, quaternary care services, India | 922.00 | +1.01% | +6.94% | 5.36 | 5/5 | ↑ | ↑ | — | ↘117Cr · 194Cr |
-| [TORNTPOWER](https://in.tradingview.com/chart/?symbol=NSE:TORNTPOWER) [20%]<br><sub>↑CMF3d</sub> | Power generation transmission distribution utilities Gujarat Maharashtra | 1205.00 | +2.99% | +6.68% | 1.92 | 5/5 | ↑ | ↑ | ● | →21Cr · 47Cr |
-| [KWIL](https://in.tradingview.com/chart/?symbol=NSE:KWIL) [20%]<br><sub>↓CMF9d</sub> | Frozen desserts ice cream retail consumer food | 43.25 | +5.21% | +6.50% | 3.13 | 5/5 | ↑ | ↑ | ● | →42Cr · 104Cr |
-| [HUDCO](https://in.tradingview.com/chart/?symbol=NSE:HUDCO) [20%]<br><sub>↑CMF0d</sub> | Housing finance and urban infrastructure development CPSE | 154.23 | +6.03% | +2.55% | 0.16 | 5/5 | 🔄 | ↑ | ● | ↗61Cr · 392Cr |
-| [IREDA](https://in.tradingview.com/chart/?symbol=NSE:IREDA) [20%]<br><sub>↓CMF2d</sub> | Renewable energy financing for solar wind power projects | 117.34 | +2.84% | +0.61% | -2.28 | 5/5 | 🔄 | ↓ | — | ↗130Cr · 235Cr |
-| [SYNGENE](https://in.tradingview.com/chart/?symbol=NSE:SYNGENE) [20%]<br><sub>↑CMF2d</sub> | Drug discovery development manufacturing services biotech | 445.00 | +0.07% | +0.17% | -0.65 | 5/5 | ↑ | ↑ | — | →38Cr · 22Cr |
+| [JAINREC](https://in.tradingview.com/chart/?symbol=NSE:JAINREC) [20%]<br><sub>↑CMF2d</sub> | Non-ferrous metal recycling, lead copper aluminium alloys | 301.45 | +2.33% | +8.31% | 6.19 | 5/5 | ↑ | ↑ | — | ↘26Cr · 42Cr |
+| [SANSERA](https://in.tradingview.com/chart/?symbol=NSE:SANSERA) [20%]<br><sub>↑CMF30d</sub> | Precision forged components for automobiles and industrial equipment | 5543.00 | +4.84% | +7.07% | 2.96 | 5/5 | ↑ | ↑ | — | ↗193Cr · 768Cr |
+| [TBOTEK](https://in.tradingview.com/chart/?symbol=NSE:TBOTEK) [20%]<br><sub>↓CMF20d</sub> | B2B travel tech platform connecting hotels airlines travel buyers | 1561.00 | +5.76% | +5.74% | 1.74 | 5/5 | 🔄 | ↑ | ● | ↗12Cr · 47Cr |
+| [ETERNAL](https://in.tradingview.com/chart/?symbol=NSE:ETERNAL) [20%]<br><sub>↑CMF30d</sub> | Food delivery and quick commerce platform connecting consumers restaurants | 412.80 | +0.46% | +3.46% | 3.31 | 5/5 | ↑ | ↑ | — | →879Cr · 970Cr |
+| [CAPLIPOINT](https://in.tradingview.com/chart/?symbol=NSE:CAPLIPOINT) [20%]<br><sub>↑CMF0d</sub> | Export pharma APIs finished formulations regulated markets | 2060.00 | +5.27% | +3.41% | -0.17 | 5/5 | 🔄 | ↑ | ● | ↗21Cr · 72Cr |
+| [UNOMINDA](https://in.tradingview.com/chart/?symbol=NSE:UNOMINDA) [20%]<br><sub>↑CMF2d</sub> | Automotive components supplier to OEM vehicle manufacturers | 1430.00 | +1.42% | +1.19% | -0.83 | 5/5 | ↑ | ↑ | — | →127Cr · 191Cr |
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:CRAFTSMAN,NSE:FORTIS,NSE:TORNTPOWER,NSE:KWIL,NSE:HUDCO,NSE:IREDA,NSE:SYNGENE
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:JAINREC,NSE:SANSERA,NSE:TBOTEK,NSE:ETERNAL,NSE:CAPLIPOINT,NSE:UNOMINDA
 ```
 
 ---
