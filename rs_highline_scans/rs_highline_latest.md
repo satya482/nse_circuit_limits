@@ -1,6 +1,6 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
-## RS High-Line Cross — 2026-12-29
-*Generated 2026-12-29 15:49 IST*
+## RS High-Line Cross — 2026-12-30
+*Generated 2026-12-30 15:49 IST*
 
 ### Scan definition
 | Filter | Value |
@@ -17,24 +17,25 @@
 
 ---
 
-**7 signals — RS high-line cross today**
+**8 signals — RS high-line cross today**
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:KALYANKJIL,NSE:AMAGI,NSE:KWIL,NSE:NIVABUPA,NSE:IREDA,NSE:EMAMILTD,NSE:AETHER
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:CAPLIPOINT,NSE:TBOTEK,NSE:RUBICON,NSE:TENNIND,NSE:CPPLUS,NSE:YESBANK,NSE:SANSERA,NSE:AEGISLOG
 ```
 
 | Symbol | Name | Close | 1D% | RS-High | Above% | RS | ZL | ZL-days | ZL+% | Sqz | ATR% | Early | Liq |
 |--------|------|------:|----:|--------:|-------:|:--:|:--:|--------:|-----:|:---:|-----:|------:|-----|
-| [KALYANKJIL](https://in.tradingview.com/chart/?symbol=NSE:KALYANKJIL) [20%]<br><sub>↑CMF30d</sub> | Gold jewelry retail, pan-India stores, mass-affluent consumers | 725.25 | +2.01% | 717.15 | +1.13% | ↑ | ↑5d | 5d | +6.0% | ● | 3.3% | 60 | ↘600Cr · 464Cr |
-| [AMAGI](https://in.tradingview.com/chart/?symbol=NSE:AMAGI) [20%]<br><sub>↑CMF4d</sub> | Cloud TV platform for broadcast and streaming monetization | 585.55 | +2.23% | 579.95 | +0.97% | ↑ | ↑5d | 5d | +7.1% | ● | 4.0% | 60 | ↗49Cr · 42Cr |
-| [KWIL](https://in.tradingview.com/chart/?symbol=NSE:KWIL) [20%]<br><sub>↓CMF9d</sub> | Frozen desserts ice cream retail consumer food | 43.25 | +5.21% | 41.23 | +4.90% | ↑ | ↑2d | 2d | +6.4% | ● | 4.2% | 58 | →42Cr · 104Cr |
-| [NIVABUPA](https://in.tradingview.com/chart/?symbol=NSE:NIVABUPA) [20%]<br><sub>↑CMF21d</sub> | Health insurance policies individual corporate retail segments | 76.88 | +4.96% | 74.35 | +3.40% | ↑ | ↑5d | 5d | +6.5% | ● | 3.0% | 55 | ↗9Cr · 31Cr |
-| [IREDA](https://in.tradingview.com/chart/?symbol=NSE:IREDA) [20%]<br><sub>↓CMF2d</sub> | Renewable energy financing for solar wind power projects | 117.34 | +2.84% | 115.05 | +1.99% | 🔄 | ↓17d | 17d | -3.3% | — | 4.0% | 43 | ↗130Cr · 235Cr |
-| [EMAMILTD](https://in.tradingview.com/chart/?symbol=NSE:EMAMILTD) [20%]<br><sub>↑CMF0d</sub> | Personal care healthcare FMCG products for Indian households | 430.25 | +5.73% | 408.35 | +5.36% | ↑ | ↑1d | 1d | +5.7% | — | 3.1% | 19 | ↗87Cr · 716Cr |
-| [AETHER](https://in.tradingview.com/chart/?symbol=NSE:AETHER) [20%]<br><sub>↑CMF27d</sub> | Specialty chemical intermediates for pharma agrochemical materials | 2102.00 | +2.79% | 2092.90 | +0.43% | ↑ | ↑24d | 24d | +31.6% | — | 3.5% | 0 | →75Cr · 57Cr |
+| [CAPLIPOINT](https://in.tradingview.com/chart/?symbol=NSE:CAPLIPOINT) [20%]<br><sub>↑CMF0d</sub> | Export pharma APIs finished formulations regulated markets | 2060.00 | +5.27% | 2037.10 | +1.12% | 🔄 | ↑1d | 1d | +5.3% | ● | 3.6% | 94 | ↗21Cr · 72Cr |
+| [TBOTEK](https://in.tradingview.com/chart/?symbol=NSE:TBOTEK) [20%]<br><sub>↓CMF20d</sub> | B2B travel tech platform connecting hotels airlines travel buyers | 1561.00 | +5.76% | 1508.70 | +3.47% | 🔄 | ↑1d | 1d | +5.8% | ● | 3.8% | 89 | ↗12Cr · 47Cr |
+| [RUBICON](https://in.tradingview.com/chart/?symbol=NSE:RUBICON) [20%]<br><sub>↑CMF30d</sub> | Complex generics and specialty formulations for Indian patients | 2199.00 | +4.71% | 2114.30 | +4.01% | ↑ | ↑2d | 2d | +7.7% | — | 5.3% | 18 | ↗68Cr · 146Cr |
+| [TENNIND](https://in.tradingview.com/chart/?symbol=NSE:TENNIND) [20%]<br><sub>↑CMF2d</sub> | Exhaust emission control systems for Indian automobile manufacturers | 526.00 | +3.08% | 521.30 | +0.90% | ↑ | ↑3d | 3d | +13.7% | — | 4.8% | 17 | ↗279Cr · 150Cr |
+| [CPPLUS](https://in.tradingview.com/chart/?symbol=NSE:CPPLUS) [10% 🟩]<br><sub>↑CMF15d</sub> | Video surveillance hardware and software solutions manufacturer | 4785.00 | +8.75% | 4476.90 | +6.88% | ↑ | ↑5d | 5d | +14.1% | — | 4.0% | 15 | ↗144Cr · 715Cr |
+| [YESBANK](https://in.tradingview.com/chart/?symbol=NSE:YESBANK) [20%]<br><sub>↑CMF7d</sub> |  | 21.55 | +1.84% | 21.38 | +0.80% | ↑ | ↑8d | 8d | +22.0% | — | 4.1% | 12 | ↗581Cr · 638Cr |
+| [SANSERA](https://in.tradingview.com/chart/?symbol=NSE:SANSERA) [20%]<br><sub>↑CMF30d</sub> | Precision forged components for automobiles and industrial equipment | 5543.00 | +4.84% | 5410.00 | +2.46% | ↑ | ↑40d | 40d | +33.3% | — | 3.3% | 0 | ↗193Cr · 768Cr |
+| [AEGISLOG](https://in.tradingview.com/chart/?symbol=NSE:AEGISLOG) [20% 🟦]<br><sub>↑CMF30d</sub> | Bulk liquid terminals oil gas chemicals logistics | 1614.00 | +3.93% | 1586.00 | +1.77% | ↑ | ↑24d | 24d | +35.8% | — | 4.1% | 0 | ↗169Cr · 283Cr |
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:KALYANKJIL,NSE:AMAGI,NSE:KWIL,NSE:NIVABUPA,NSE:IREDA,NSE:EMAMILTD,NSE:AETHER
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:CAPLIPOINT,NSE:TBOTEK,NSE:RUBICON,NSE:TENNIND,NSE:CPPLUS,NSE:YESBANK,NSE:SANSERA,NSE:AEGISLOG
 ```
 
 ---
