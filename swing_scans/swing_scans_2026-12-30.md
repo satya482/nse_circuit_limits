@@ -1,0 +1,78 @@
+> ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
+# NSE Swing Scan — 2026-12-30
+*Generated 2026-12-30 15:40 IST*
+
+**Entry Opportunities: 49**
+*(Leader filter: ≥70% of 52W high · RS filter: RS > EMA9 & EMA21 + weekly RS EMA9 rising)*
+
+```
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:KSHINTL,NSE:TALBROAUTO,NSE:SURAKSHA,NSE:KABRAEXTRU,NSE:SETL,NSE:VINYAS,NSE:MINDACORP,NSE:ZIMLAB,NSE:CHALET,NSE:SONACOMS,NSE:MODIS,NSE:360ONE,NSE:ASKAUTOLTD,NSE:AIMTRON,NSE:GABRIEL,NSE:ABDL,NSE:NUVAMA,NSE:SKYGOLD,NSE:ACMESOLAR,NSE:GLAXO,NSE:PHOENIXLTD,NSE:PRIZOR,NSE:EIMCOELECO,NSE:BELRISE,NSE:TCPLPACK,NSE:KWIL,NSE:AMAGI,NSE:ENGINERSIN,NSE:WSTCSTPAPR,NSE:SAHANA,NSE:NEULANDLAB,NSE:DPABHUSHAN,NSE:STEELCAS,NSE:METROPOLIS,NSE:PRUDENT,NSE:POLYMED,NSE:AETHER,NSE:CRAFTSMAN,NSE:MEDANTA,NSE:GLOBAL,NSE:SAILIFE,NSE:SHAILY,NSE:NGLFINE,NSE:WELCORP,NSE:BAJAJHCARE,NSE:SJS,NSE:JLHL,NSE:RUBICON,NSE:KIMS
+```
+
+| Symbol | Trap | ZL Days | ZL Chg% | Label | 52W% | Vol | Day Chg | Signal | Circuit |
+|--------|:----:|--------:|--------:|-------|-----:|:---:|--------:|--------|:-------:|
+| [KSHINTL](https://in.tradingview.com/chart/?symbol=NSE:KSHINTL) | ✓ SAFE | 6d | +6.0% | Magnet winding wires, electrical infrastructure, automotive sectors | 95% | 🔵0.24x | -3.05% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [TALBROAUTO](https://in.tradingview.com/chart/?symbol=NSE:TALBROAUTO) | ✓ SAFE | 5d | +12.7% | Gaskets forgings chassis systems for Indian automobile manufacturers | 92% | 🔵0.26x | -1.99% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [SURAKSHA](https://in.tradingview.com/chart/?symbol=NSE:SURAKSHA) | ✓ SAFE | 8d | +6.4% | Pathology radiology diagnostic chain East India healthcare | 87% | 🔵0.10x | -0.61% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [KABRAEXTRU](https://in.tradingview.com/chart/?symbol=NSE:KABRAEXTRU) | ✓ SAFE | 3d | +5.9% | Plastic extrusion machinery lithium battery packs manufacturing equipment | 90% | 🔵0.44x | +0.43% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [KABRAEXTRU](https://in.tradingview.com/chart/?symbol=NSE:KABRAEXTRU) | ✓ SAFE | 3d | +5.9% | Plastic extrusion machinery lithium battery packs manufacturing equipment | 90% | 🔵0.44x | +0.43% | **DEEP PULLBACK** — Bounce from EMA50 | 20%  |
+| [SETL](https://in.tradingview.com/chart/?symbol=NSE:SETL) | ✓ SAFE | 22d | +54.8% | Glass-lined equipment manufacturer pharma chemical processing | 94% | 🔵0.30x | -5.00% | **STRONG** — ZLEMA25 touch + EMA20 rising | 5% 🟥 |
+| [VINYAS](https://in.tradingview.com/chart/?symbol=NSE:VINYAS) | ⚠ CAUTION | 2d | +3.1% | Electronics manufacturing services for OEM ODM clients | 92% | 0.68x | +2.33% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [VINYAS](https://in.tradingview.com/chart/?symbol=NSE:VINYAS) | ⚠ CAUTION | 2d | +3.1% | Electronics manufacturing services for OEM ODM clients | 92% | 0.68x | +2.33% | **DEEP PULLBACK** — Bounce from EMA50 | 20%  |
+| [MINDACORP](https://in.tradingview.com/chart/?symbol=NSE:MINDACORP) | ✓ SAFE | 12d | +14.9% | Automotive components, mechatronics, electronics for vehicles | 98% | 🔵0.41x | -0.20% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [ZIMLAB](https://in.tradingview.com/chart/?symbol=NSE:ZIMLAB) | ✓ SAFE | 6d | +11.1% |  | 97% | 0.71x | +0.73% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [CHALET](https://in.tradingview.com/chart/?symbol=NSE:CHALET) | ⚠ CAUTION | 31d | +16.5% | Luxury hotel owner operator metro India resorts | 100% | 🔵0.59x | +0.04% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [SONACOMS](https://in.tradingview.com/chart/?symbol=NSE:SONACOMS) | ✓ SAFE | 2d | +5.1% | Precision forged automotive components, EV drivetrain systems | 100% | 1.86x | +1.39% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [MODIS](https://in.tradingview.com/chart/?symbol=NSE:MODIS) | ✓ SAFE | 7d | +9.0% |  | 98% | 0.72x | -0.01% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [360ONE](https://in.tradingview.com/chart/?symbol=NSE:360ONE) | ⚠ CAUTION | 2d | +4.0% | Wealth management advisory distribution lending ultra-high-net-worth individuals | 99% | 1.05x | -0.95% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [ASKAUTOLTD](https://in.tradingview.com/chart/?symbol=NSE:ASKAUTOLTD) | ✓ SAFE | 2d | +2.8% | Advanced braking systems manufacturer two-wheeler automotive components | 92% | 0.90x | -0.01% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [AIMTRON](https://in.tradingview.com/chart/?symbol=NSE:AIMTRON) | ✓ SAFE | 3d | +10.1% | PCBA manufacturing and design services for electronics | 100% | 1.44x | +4.85% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [GABRIEL](https://in.tradingview.com/chart/?symbol=NSE:GABRIEL) | ✓ SAFE | 1d | +5.4% | Shock absorbers struts two-wheeler four-wheeler automotive OEM aftermarket | 94% | 2.70x | +3.80% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [GABRIEL](https://in.tradingview.com/chart/?symbol=NSE:GABRIEL) | ✓ SAFE | 1d | +5.4% | Shock absorbers struts two-wheeler four-wheeler automotive OEM aftermarket | 94% | 2.70x | +3.80% | **DEEP PULLBACK** — Bounce from EMA50 | 20%  |
+| [ABDL](https://in.tradingview.com/chart/?symbol=NSE:ABDL) | ✓ SAFE | 4d | +5.8% | Spirits distiller, domestic and export markets, IMFL focus | 95% | 0.87x | -0.16% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [NUVAMA](https://in.tradingview.com/chart/?symbol=NSE:NUVAMA) | ⚠ CAUTION | 1d | +2.1% | Wealth management advisory, trading, broking for UHNIs HNIs | 90% | 0.95x | -0.03% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [SKYGOLD](https://in.tradingview.com/chart/?symbol=NSE:SKYGOLD) | ✓ SAFE | 6d | +2.3% | Gold jewelry manufacturer serving retail jewelers B2B | 86% | 🔵0.63x | +0.15% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [ACMESOLAR](https://in.tradingview.com/chart/?symbol=NSE:ACMESOLAR) | ✓ SAFE | 0d | +1.9% | Solar and wind energy projects for utilities | 90% | 1.49x | +1.86% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [ACMESOLAR](https://in.tradingview.com/chart/?symbol=NSE:ACMESOLAR) | ✓ SAFE | 0d | +1.9% | Solar and wind energy projects for utilities | 90% | 1.49x | +1.86% | **DEEP PULLBACK** — Bounce from EMA50 | 20%  |
+| [ACMESOLAR](https://in.tradingview.com/chart/?symbol=NSE:ACMESOLAR) | ✓ SAFE | 0d | +1.9% | Solar and wind energy projects for utilities | 90% | 1.49x | +1.86% | **DEEP PULLBACK** — Bounce from EMA100 | 20%  |
+| [GLAXO](https://in.tradingview.com/chart/?symbol=NSE:GLAXO) | ✓ SAFE | 1d | +2.4% | Pharmaceutical medicines vaccines respiratory gastrointestinal antibiotics India | 93% | 3.16x | -0.53% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [PHOENIXLTD](https://in.tradingview.com/chart/?symbol=NSE:PHOENIXLTD) | ✓ SAFE | 4d | +10.5% | Retail malls, mixed-use real estate, tier-1 cities | 100% | 2.05x | +4.11% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [PRIZOR](https://in.tradingview.com/chart/?symbol=NSE:PRIZOR) | n/a | 3d | +12.2% | CCTV cameras, surveillance equipment, security sector | 97% | 1.29x | -0.07% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [EIMCOELECO](https://in.tradingview.com/chart/?symbol=NSE:EIMCOELECO) | ✓ SAFE | 4d | +6.3% | Underground mining machinery manufacturer coal sector India | 98% | 1.50x | -1.99% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [BELRISE](https://in.tradingview.com/chart/?symbol=NSE:BELRISE) | ✓ SAFE | 10d | +17.3% | Automotive sheet metal casting polymer suspension components manufacturer | 94% | 🔵0.64x | -3.73% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [TCPLPACK](https://in.tradingview.com/chart/?symbol=NSE:TCPLPACK) | ✓ SAFE | 5d | +19.2% | Paperboard and flexible packaging converter for FMCG companies | 100% | 1.14x | +3.52% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [KWIL](https://in.tradingview.com/chart/?symbol=NSE:KWIL) | ✓ SAFE | 1d | +3.9% | Frozen desserts ice cream retail consumer food | 87% | 1.39x | -1.78% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [AMAGI](https://in.tradingview.com/chart/?symbol=NSE:AMAGI) | ✓ SAFE | 5d | +7.3% | Cloud TV platform for broadcast and streaming monetization | 87% | 0.83x | +0.10% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [ENGINERSIN](https://in.tradingview.com/chart/?symbol=NSE:ENGINERSIN) | ✓ SAFE | 6d | +11.7% | EPC contractor petroleum refineries chemicals plants infrastructure | 99% | 1.05x | -1.21% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [WSTCSTPAPR](https://in.tradingview.com/chart/?symbol=NSE:WSTCSTPAPR) | ✓ SAFE | 3d | +2.5% | Paper and paperboard production, packaging sector | 71% | 0.65x | -1.01% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [SAHANA](https://in.tradingview.com/chart/?symbol=NSE:SAHANA) | ✓ SAFE | 4d | +7.3% | Web mobile apps development IT consulting services | 90% | 1.12x | +1.37% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [NEULANDLAB](https://in.tradingview.com/chart/?symbol=NSE:NEULANDLAB) | ✓ SAFE | 36d | +19.4% | Pharmaceutical APIs and CDMO services for global markets | 97% | 0.85x | +0.39% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [DPABHUSHAN](https://in.tradingview.com/chart/?symbol=NSE:DPABHUSHAN) | ⚠ CAUTION | 5d | +7.2% | Gold diamond platinum silver jewellery retail Central India | 86% | 0.92x | -0.16% | **STRONG** — ZLEMA25 touch + EMA20 rising | 5% 🟥 |
+| [STEELCAS](https://in.tradingview.com/chart/?symbol=NSE:STEELCAS) | ⚠ CAUTION | 7d | +5.9% | Steel alloy castings for heavy engineering OEMs | 94% | 1.33x | +0.12% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [STEELCAS](https://in.tradingview.com/chart/?symbol=NSE:STEELCAS) | ⚠ CAUTION | 7d | +5.9% | Steel alloy castings for heavy engineering OEMs | 94% | 1.33x | +0.12% | **DEEP PULLBACK** — Bounce from EMA50 | 20%  |
+| [METROPOLIS](https://in.tradingview.com/chart/?symbol=NSE:METROPOLIS) | ✓ SAFE | 26d | +17.2% | Diagnostic lab tests pathology nationwide | 98% | 0.95x | -1.81% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [PRUDENT](https://in.tradingview.com/chart/?symbol=NSE:PRUDENT) | ⚠ CAUTION | 12d | +5.2% | Retail wealth management, mutual funds, insurance distribution platform | 79% | 🔵0.62x | -0.66% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [PRUDENT](https://in.tradingview.com/chart/?symbol=NSE:PRUDENT) | ⚠ CAUTION | 12d | +5.2% | Retail wealth management, mutual funds, insurance distribution platform | 79% | 🔵0.62x | -0.66% | **DEEP PULLBACK** — Bounce from EMA200 | 20%  |
+| [POLYMED](https://in.tradingview.com/chart/?symbol=NSE:POLYMED) | ✓ SAFE | 11d | +22.5% | Plastic medical disposables manufacturer for hospitals and clinics | 95% | 0.90x | -4.29% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [AETHER](https://in.tradingview.com/chart/?symbol=NSE:AETHER) | ✓ SAFE | 24d | +32.6% | Specialty chemical intermediates for pharma agrochemical materials | 100% | 1.35x | +1.01% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [CRAFTSMAN](https://in.tradingview.com/chart/?symbol=NSE:CRAFTSMAN) | ✓ SAFE | 33d | +33.6% | Precision components for automotive powertrains and engines | 100% | 1.23x | +2.78% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [MEDANTA](https://in.tradingview.com/chart/?symbol=NSE:MEDANTA) | ✓ SAFE | 18d | +11.1% | Multi-specialty hospital chain, cardiac oncology focus, urban patients | 100% | 1.21x | -0.07% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [GLOBAL](https://in.tradingview.com/chart/?symbol=NSE:GLOBAL) | ✓ SAFE | 16d | +34.3% |  | 100% | 1.05x | +2.63% | **STRONG** — ZLEMA25 touch + EMA20 rising | 5%  |
+| [SAILIFE](https://in.tradingview.com/chart/?symbol=NSE:SAILIFE) | ✓ SAFE | 43d | +54.3% | CDMO for drug discovery development manufacturing pharma biotech | 99% | 1.15x | -0.43% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [SHAILY](https://in.tradingview.com/chart/?symbol=NSE:SHAILY) | ✓ SAFE | 23d | +31.3% | Precision injection molded plastic components for automotive OEMs | 97% | 1.01x | -2.80% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [NGLFINE](https://in.tradingview.com/chart/?symbol=NSE:NGLFINE) | ✓ SAFE | 16d | +20.4% | Veterinary APIs and animal health pharmaceuticals manufacturer | 94% | 3.31x | +5.59% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [WELCORP](https://in.tradingview.com/chart/?symbol=NSE:WELCORP) | ✓ SAFE | 7d | +6.4% | Large-diameter pipes, steel products, infrastructure sector | 83% | 1.02x | +0.77% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [WELCORP](https://in.tradingview.com/chart/?symbol=NSE:WELCORP) | ✓ SAFE | 7d | +6.4% | Large-diameter pipes, steel products, infrastructure sector | 83% | 1.02x | +0.77% | **DEEP PULLBACK** — Bounce from EMA50 | 20%  |
+| [BAJAJHCARE](https://in.tradingview.com/chart/?symbol=NSE:BAJAJHCARE) | ✓ SAFE | 11d | +43.2% | APIs and formulations for pharma manufacturers | 90% | 2.50x | -10.02% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [SJS](https://in.tradingview.com/chart/?symbol=NSE:SJS) | ✓ SAFE | 14d | +7.4% | Decorative graphics films manufacturing for automotive appliances | 87% | 1.10x | +0.71% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [JLHL](https://in.tradingview.com/chart/?symbol=NSE:JLHL) | ⚠ CAUTION | 0d | +0.4% | Multi-specialty tertiary quaternary hospital chain western India | 90% | 🔵0.50x | +0.42% | **DEEP PULLBACK** — Bounce from EMA50 | 20%  |
+| [RUBICON](https://in.tradingview.com/chart/?symbol=NSE:RUBICON) | ✓ SAFE | 1d | +7.7% | Complex generics and specialty formulations for Indian patients | 100% | 1.37x | +5.65% | **DEEP PULLBACK** — Bounce from EMA50 | 20%  |
+| [KIMS](https://in.tradingview.com/chart/?symbol=NSE:KIMS) | ⚠ CAUTION | 0d | +2.1% | Multi-specialty hospital chain, South India, tertiary care | 90% | 2.70x | +2.13% | **DEEP PULLBACK** — Bounce from EMA50 | 20%  |
+| [KIMS](https://in.tradingview.com/chart/?symbol=NSE:KIMS) | ⚠ CAUTION | 0d | +2.1% | Multi-specialty hospital chain, South India, tertiary care | 90% | 2.70x | +2.13% | **DEEP PULLBACK** — Bounce from EMA100 | 20%  |
+
+```
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:KSHINTL,NSE:TALBROAUTO,NSE:SURAKSHA,NSE:KABRAEXTRU,NSE:SETL,NSE:VINYAS,NSE:MINDACORP,NSE:ZIMLAB,NSE:CHALET,NSE:SONACOMS,NSE:MODIS,NSE:360ONE,NSE:ASKAUTOLTD,NSE:AIMTRON,NSE:GABRIEL,NSE:ABDL,NSE:NUVAMA,NSE:SKYGOLD,NSE:ACMESOLAR,NSE:GLAXO,NSE:PHOENIXLTD,NSE:PRIZOR,NSE:EIMCOELECO,NSE:BELRISE,NSE:TCPLPACK,NSE:KWIL,NSE:AMAGI,NSE:ENGINERSIN,NSE:WSTCSTPAPR,NSE:SAHANA,NSE:NEULANDLAB,NSE:DPABHUSHAN,NSE:STEELCAS,NSE:METROPOLIS,NSE:PRUDENT,NSE:POLYMED,NSE:AETHER,NSE:CRAFTSMAN,NSE:MEDANTA,NSE:GLOBAL,NSE:SAILIFE,NSE:SHAILY,NSE:NGLFINE,NSE:WELCORP,NSE:BAJAJHCARE,NSE:SJS,NSE:JLHL,NSE:RUBICON,NSE:KIMS
+```
+---
+
+*⚠️ Disclaimer: I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.*
