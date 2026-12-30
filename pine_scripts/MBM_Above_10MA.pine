@@ -1,0 +1,53 @@
+//@version=6
+indicator("Satya MBM Magnitude • Abv 10MA", overlay=false, precision=2)
+// https://chartink.com/dashboard/433568 • MBM 2.0 (magnitude)
+raw = input.text_area("2612:301725,292374,282469,242545,232674,222100,212773,183444,173175,162832,153385,143359,113573,103710,094312,084485,074408,044172,034336,024542,015425\n2611:304674,273966,263131,252734,232817,203561,194032,183554,174628,164734,136756,127600,117628,096856,087669,066066,057260,046634,034567,024079\n2610:302566,293743,282992,272459,261279,230696,221158,211308,192615,164093,153456,144671,133706,123016,092419,081776,073854,063825,052381,012156\n2609:303095,292795,282652,254077,243863,235689,224509,214422,184208,172825,161933,151912,113413,103723,094012,084366,074277,044626,034283", "MBM data", tooltip="One line per month, newest first. YYMM:DDbbbb,DDbbbb where bbbb is percent × 100. Use 10000 for 100%.")
+window = input.int(252, "Plot sessions", minval=30, maxval=1260)
+show = input.bool(true, "Show latest 30 sessions")
+var dates = array.new_string()
+var vals = array.new_float()
+var seriesByDate = map.new<string, float>()
+if barstate.isfirst
+    if not (timeframe.isdaily and timeframe.multiplier == 1)
+        runtime.error("Use a 1D NSE chart.")
+    int previous = 1000000
+    for line in str.split(str.trim(raw), "\n")
+        parts = str.split(str.trim(line), ":")
+        if array.size(parts) != 2
+            runtime.error("Expected YYMM:DDbbbb,DDbbbb")
+        ym = array.get(parts, 0)
+        if str.length(ym) != 4
+            runtime.error("Expected YYMM")
+        for token in str.split(array.get(parts, 1), ",")
+            if str.length(token) != 6 and str.length(token) != 7
+                runtime.error("Expected day and basis points")
+            key = ym + str.substring(token, 0, 2)
+            n = int(str.tonumber(key))
+            bp = str.tonumber(str.substring(token, 2))
+            if na(n) or n >= previous or na(bp) or bp < 0 or bp > 10000
+                runtime.error("Check percentages and newest-first dates")
+            previous := n
+            if map.size(seriesByDate) < window
+                map.put(seriesByDate, key, bp / 100.0)
+            if array.size(dates) < 30
+                array.push(dates, "20" + key)
+                array.push(vals, bp / 100.0)
+    if array.size(dates) < 30
+        runtime.error("Paste at least 30 sessions.")
+float value = map.get(seriesByDate, str.format_time(time, "yyMMdd", "Asia/Kolkata"))
+hline(80, "Upper level (80%)", color=#EF5350, linestyle=hline.style_dashed)
+hline(15, "Lower level (15%)", color=#43A047, linestyle=hline.style_dashed)
+plot(value, "Abv 10MA (%)", color=#12B8AE, linewidth=1, style=plot.style_linebr)
+plot(value, "Daily points", color=#12B8AE, linewidth=1, style=plot.style_line, display=display.pane)
+var t = table.new(position.top_right, 4, 16, border_width=1, border_color=#324258)
+if barstate.islast and show
+    for j = 0 to 3
+        table.cell(t,j,0,j % 2 == 0 ? "Date" : "Abv 10MA", bgcolor=#18546B,text_color=color.white,text_size=size.tiny)
+    for i = 0 to 29
+        col = i < 15 ? 0 : 2
+        row = i % 15 + 1
+        d = array.get(dates,i)
+        labelDate = str.substring(d,6,8) + "/" + str.substring(d,4,6) + "/" + str.substring(d,2,4)
+        bg = i == 0 ? #135957 : row % 2 == 0 ? #172537 : #101D2C
+        table.cell(t,col,row,labelDate,bgcolor=bg,text_color=#D2E1ED,text_size=size.tiny)
+        table.cell(t,col+1,row,str.tostring(array.get(vals,i),"0"),bgcolor=bg,text_color=color.white,text_size=size.tiny)
