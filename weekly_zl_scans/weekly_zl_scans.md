@@ -28,7 +28,7 @@
 |--------|---------|-------:|:-----------:|---------:|--------:|--------:|------:|:---:|:-------:|
 | [GABRIEL](https://in.tradingview.com/chart/?symbol=NSE:GABRIEL)<br><sub>↑CMF0d</sub> | Shock absorbers struts two-wheeler four-wheeler automotive OEM aftermarket | 1w | TOUCH | 1w | +8.7% | +3.71% | 1537.00 | 10w | 20%  |
 | [TBOTEK](https://in.tradingview.com/chart/?symbol=NSE:TBOTEK)<br><sub>↓CMF20d</sub> | B2B travel tech platform connecting hotels airlines travel buyers | 1w | TOUCH | 1w | +5.7% | +5.76% | 1561.00 | — | 20%  |
-| [KIMS](https://in.tradingview.com/chart/?symbol=NSE:KIMS)<br><sub>↓CMF10d · DEL90%(T-1)</sub> | Multi-specialty hospital chain, South India, tertiary care | 1w | TOUCH | 1w | +3.2% | +2.12% | 769.00 | — | 20%  |
+| [KIMS](https://in.tradingview.com/chart/?symbol=NSE:KIMS)<br><sub>↓CMF10d</sub> | Multi-specialty hospital chain, South India, tertiary care | 1w | TOUCH | 1w | +3.2% | +2.12% | 769.00 | — | 20%  |
 | [GODREJAGRO](https://in.tradingview.com/chart/?symbol=NSE:GODREJAGRO)<br><sub>↑CMF30d</sub> | Animal feed, crop protection, oil palm for farmers | 1w | TOUCH | 1w | +2.8% | +0.25% | 591.50 | — | 20%  |
 | [SUPRAJIT](https://in.tradingview.com/chart/?symbol=NSE:SUPRAJIT)<br><sub>↑CMF1d</sub> | Automotive cables, halogen lamps, mechanical components manufacturer | 1w | TOUCH | 1w | +1.7% | +0.65% | 468.00 | 1w | 20%  |
 | [CAPITALSFB](https://in.tradingview.com/chart/?symbol=NSE:CAPITALSFB)<br><sub>↑CMF0d</sub> | Retail banking, microfinance, small loans middle-income customers | 1w | TOUCH | 1w | +6.9% | +0.36% | 279.00 | 20w | 20%  |
@@ -44,7 +44,7 @@
 | [ASTAR](https://in.tradingview.com/chart/?symbol=NSE:ASTAR)<br><sub>↑CMF30d</sub> |  | 1w | ABOVE | 1w | +8.8% | +9.98% | 654.90 | 18w | 20% 🟦 |
 | [AXISCADES](https://in.tradingview.com/chart/?symbol=NSE:AXISCADES)<br><sub>↑CMF0d</sub> | Engineering CAD solutions for automotive OEM suppliers globally | 1w | BELOW | 1w | +7.8% | +10.62% | 1875.00 | — | 20%  |
 | [WELCORP](https://in.tradingview.com/chart/?symbol=NSE:WELCORP)<br><sub>↓CMF3d</sub> | Large-diameter pipes, steel products, infrastructure sector | 1w | BELOW | 1w | +3.9% | +0.86% | 2371.20 | 1w | 20%  |
-| [AEQUS](https://in.tradingview.com/chart/?symbol=NSE:AEQUS)<br><sub>↑CMF7d · DEL82%(T-1)</sub> | Aerospace precision components, defense, civil aviation OEMs | 1w | BELOW | 1w | +1.4% | +3.51% | 238.80 | 10w | 20%  |
+| [AEQUS](https://in.tradingview.com/chart/?symbol=NSE:AEQUS)<br><sub>↑CMF7d</sub> | Aerospace precision components, defense, civil aviation OEMs | 1w | BELOW | 1w | +1.4% | +3.51% | 238.80 | 10w | 20%  |
 | [CLEANMAX](https://in.tradingview.com/chart/?symbol=NSE:CLEANMAX)<br><sub>↓CMF0d</sub> | Commercial Industrial rooftop solar power solutions provider | 1w | BELOW | 1w | +3.2% | +2.05% | 1296.00 | 18w | 20%  |
 | [ACMESOLAR](https://in.tradingview.com/chart/?symbol=NSE:ACMESOLAR)<br><sub>↑CMF21d</sub> | Solar and wind energy projects for utilities | 1w | BELOW | 1w | +1.1% | +2.12% | 411.65 | 9w | 20%  |
 | [LALPATHLAB](https://in.tradingview.com/chart/?symbol=NSE:LALPATHLAB)<br><sub>↓CMF25d</sub> | Diagnostic lab tests pathology healthcare consumer services | 1w | BELOW | 1w | +1.6% | +1.59% | 1972.00 | 6w | 20%  |

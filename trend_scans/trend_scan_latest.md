@@ -29,7 +29,7 @@
 | [TALBROAUTO](https://in.tradingview.com/chart/?symbol=NSE:TALBROAUTO)<br><sub>↑CMF5d</sub> | ✓ SAFE | Gaskets forgings chassis systems for Indian automobile manufacturers | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 70 | ↑63 | ↓1.021 | 92% | 96% ↑ | ✅7/8 | 🔵0.26x | ↑6d | +12.7% | -1.57% | 20%  |
 | [SKYGOLD](https://in.tradingview.com/chart/?symbol=NSE:SKYGOLD)<br><sub>↓CMF26d</sub> | ✓ SAFE | Gold jewelry manufacturer serving retail jewelers B2B | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 69 | ↑95 | ↓1.010 | 86% | 202% ↑ | ✅7/8 | 🔵0.63x | ↑7d | +2.5% | -0.02% | 20%  |
 | [MINDACORP](https://in.tradingview.com/chart/?symbol=NSE:MINDACORP)<br><sub>↑CMF11d</sub> | ✓ SAFE | Automotive components, mechatronics, electronics for vehicles | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 68 | ↑64 | ↓1.011 | 98% | 70% ↑ | ✅8/8 | 🔵0.41x | ↑13d | +15.1% | -0.24% | 20%  |
-| [BELRISE](https://in.tradingview.com/chart/?symbol=NSE:BELRISE)<br><sub>↑CMF6d</sub> | ✓ SAFE | Automotive sheet metal casting polymer suspension components manufacturer | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 62 | ↑67 | ↓1.013 | 95% | 75% ↑ | ✅8/8 | 🔵0.64x | ↑11d | +17.4% | -3.81% | 20%  |
+| [BELRISE](https://in.tradingview.com/chart/?symbol=NSE:BELRISE)<br><sub>↑CMF6d · DEL51%</sub> | ✓ SAFE | Automotive sheet metal casting polymer suspension components manufacturer | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 62 | ↑67 | ↓1.013 | 95% | 75% ↑ | ✅8/8 | 🔵0.64x | ↑11d | +17.4% | -3.81% | 20%  |
 
 ```
 ###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:SETL,NSE:TALBROAUTO,NSE:SKYGOLD,NSE:MINDACORP,NSE:BELRISE
@@ -74,7 +74,7 @@
 | [RUBICON](https://in.tradingview.com/chart/?symbol=NSE:RUBICON)<br><sub>↑CMF30d</sub> | ✓ SAFE | Complex generics and specialty formulations for Indian patients | 🔵 Bounce EMA50 · RS holds | 77 | ↑98 | ↑1.046 | 100% | 238% ↑ | ✅8/8 | 1.37x | ↑2d | +7.7% | +4.71% | 20%  |
 | [PTCIL](https://in.tradingview.com/chart/?symbol=NSE:PTCIL)<br><sub>↑CMF13d</sub> | ✓ SAFE | Precision metal castings for aerospace defense oil gas | 🔵 Bounce EMA50 · RS holds | 70 | 🔄70 | ↑1.004 | 93% | 74% ↑ | ✅8/8 | 0.67x | ↑1d | +4.0% | +3.99% | 20%  |
 | [ACMESOLAR](https://in.tradingview.com/chart/?symbol=NSE:ACMESOLAR)<br><sub>↑CMF21d</sub> | ✓ SAFE | Solar and wind energy projects for utilities | 🔵 Bounce EMA50 · RS holds | 58 | ↑60 | ↑1.016 | 90% | 107% ↑ | ✅8/8 | 1.49x | ↑1d | +2.1% | +2.12% | 20%  |
-| [AEQUS](https://in.tradingview.com/chart/?symbol=NSE:AEQUS)<br><sub>↑CMF7d · DEL82%(T-1)</sub> | ✓ SAFE | Aerospace precision components, defense, civil aviation OEMs | 🔵 Bounce EMA50 · RS holds | 54 | 🔄62 | ↑1.022 | 83% | 108% ↑ | ✅7/8 | 1.33x | ↑1d | +3.5% | +3.51% | 20%  |
+| [AEQUS](https://in.tradingview.com/chart/?symbol=NSE:AEQUS)<br><sub>↑CMF7d</sub> | ✓ SAFE | Aerospace precision components, defense, civil aviation OEMs | 🔵 Bounce EMA50 · RS holds | 54 | 🔄62 | ↑1.022 | 83% | 108% ↑ | ✅7/8 | 1.33x | ↑1d | +3.5% | +3.51% | 20%  |
 
 ```
 ###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:RUBICON,NSE:PTCIL,NSE:ACMESOLAR,NSE:AEQUS
