@@ -1,31 +1,36 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
-# NSE Momentum Scan — 2026-12-29
-*Generated 2026-12-29 15:40 IST*
+# NSE Momentum Scan — 2026-12-30
+*Generated 2026-12-30 15:40 IST*
 
-**Entry Opportunities: 11**
+**Entry Opportunities: 13**
 *(Price > ₹50 · 1W change > 5% · Price > EMA25 · RS filter)*
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:IVALUE,NSE:PHOENIXLTD,NSE:ENDURANCE,NSE:AMAGI,NSE:AIMTRON,NSE:ASKAUTOLTD,NSE:ALICON,NSE:SAHANA,NSE:DPABHUSHAN,NSE:PRIZOR,NSE:KABRAEXTRU
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:PHOENIXLTD,NSE:SONACOMS,NSE:AETHER,NSE:CRAFTSMAN,NSE:GABRIEL,NSE:ABDL,NSE:NGLFINE,NSE:AIMTRON,NSE:ASKAUTOLTD,NSE:TCPLPACK,NSE:EIMCOELECO,NSE:PRIZOR,NSE:CAPITALSFB
 ```
 
 | Symbol | ZL Days | ZL Chg% | Label | Day Chg | Signal | Circuit |
 |--------|--------:|--------:|-------|--------:|--------|:-------:|
-| [IVALUE](https://in.tradingview.com/chart/?symbol=NSE:IVALUE) | 30d | +64.6% | IT distributor, cloud solutions, enterprise digital transformation | +4.92% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [PHOENIXLTD](https://in.tradingview.com/chart/?symbol=NSE:PHOENIXLTD) | 3d | +6.1% | Retail malls, mixed-use real estate, tier-1 cities | -0.93% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [ENDURANCE](https://in.tradingview.com/chart/?symbol=NSE:ENDURANCE) | 13d | +21.6% | Aluminium castings, suspension, braking systems for automobiles | +2.32% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [AMAGI](https://in.tradingview.com/chart/?symbol=NSE:AMAGI) | 4d | +7.1% | Cloud TV platform for broadcast and streaming monetization | +2.27% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [AIMTRON](https://in.tradingview.com/chart/?symbol=NSE:AIMTRON) | 2d | +5.0% | PCBA manufacturing and design services for electronics | -1.57% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [ASKAUTOLTD](https://in.tradingview.com/chart/?symbol=NSE:ASKAUTOLTD) | 1d | +2.7% | Advanced braking systems manufacturer two-wheeler automotive components | +1.63% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [ASKAUTOLTD](https://in.tradingview.com/chart/?symbol=NSE:ASKAUTOLTD) | 1d | +2.7% | Advanced braking systems manufacturer two-wheeler automotive components | +1.63% | **DEEP PULLBACK** — Bounce from EMA50 | 20%  |
-| [ALICON](https://in.tradingview.com/chart/?symbol=NSE:ALICON) | 2d | +4.6% | Aluminum castings for automotive engines and components | -0.03% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [SAHANA](https://in.tradingview.com/chart/?symbol=NSE:SAHANA) | 3d | +5.8% | Web mobile apps development IT consulting services | -0.68% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [DPABHUSHAN](https://in.tradingview.com/chart/?symbol=NSE:DPABHUSHAN) | 4d | +7.7% | Gold diamond platinum silver jewellery retail Central India | +4.54% | **STRONG** — ZLEMA25 touch + EMA20 rising | 5% 🟥 |
-| [PRIZOR](https://in.tradingview.com/chart/?symbol=NSE:PRIZOR) | 2d | +12.3% | CCTV cameras, surveillance equipment, security sector | +2.10% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
-| [KABRAEXTRU](https://in.tradingview.com/chart/?symbol=NSE:KABRAEXTRU) | 2d | +5.2% | Plastic extrusion machinery lithium battery packs manufacturing equipment | +0.52% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [PHOENIXLTD](https://in.tradingview.com/chart/?symbol=NSE:PHOENIXLTD) | 4d | +7.9% | Retail malls, mixed-use real estate, tier-1 cities | +1.67% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [SONACOMS](https://in.tradingview.com/chart/?symbol=NSE:SONACOMS) | 2d | +6.2% | Precision forged automotive components, EV drivetrain systems | +2.38% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [AETHER](https://in.tradingview.com/chart/?symbol=NSE:AETHER) | 24d | +32.6% | Specialty chemical intermediates for pharma agrochemical materials | +1.01% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [CRAFTSMAN](https://in.tradingview.com/chart/?symbol=NSE:CRAFTSMAN) | 33d | +33.6% | Precision components for automotive powertrains and engines | +2.78% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [GABRIEL](https://in.tradingview.com/chart/?symbol=NSE:GABRIEL) | 1d | +5.4% | Shock absorbers struts two-wheeler four-wheeler automotive OEM aftermarket | +3.80% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [GABRIEL](https://in.tradingview.com/chart/?symbol=NSE:GABRIEL) | 1d | +5.4% | Shock absorbers struts two-wheeler four-wheeler automotive OEM aftermarket | +3.80% | **DEEP PULLBACK** — Bounce from EMA50 | 20%  |
+| [ABDL](https://in.tradingview.com/chart/?symbol=NSE:ABDL) | 4d | +5.8% | Spirits distiller, domestic and export markets, IMFL focus | -0.16% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [NGLFINE](https://in.tradingview.com/chart/?symbol=NSE:NGLFINE) | 16d | +20.4% | Veterinary APIs and animal health pharmaceuticals manufacturer | +5.59% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [AIMTRON](https://in.tradingview.com/chart/?symbol=NSE:AIMTRON) | 3d | +10.1% | PCBA manufacturing and design services for electronics | +4.85% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [ASKAUTOLTD](https://in.tradingview.com/chart/?symbol=NSE:ASKAUTOLTD) | 2d | +2.8% | Advanced braking systems manufacturer two-wheeler automotive components | -0.01% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [TCPLPACK](https://in.tradingview.com/chart/?symbol=NSE:TCPLPACK) | 5d | +19.2% | Paperboard and flexible packaging converter for FMCG companies | +3.52% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [EIMCOELECO](https://in.tradingview.com/chart/?symbol=NSE:EIMCOELECO) | 4d | +6.3% | Underground mining machinery manufacturer coal sector India | -1.99% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [PRIZOR](https://in.tradingview.com/chart/?symbol=NSE:PRIZOR) | 3d | +12.2% | CCTV cameras, surveillance equipment, security sector | -0.07% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [CAPITALSFB](https://in.tradingview.com/chart/?symbol=NSE:CAPITALSFB) | 2d | +6.4% | Retail banking, microfinance, small loans middle-income customers | +0.87% | **STRONG** — ZLEMA25 touch + EMA20 rising | 20%  |
+| [CAPITALSFB](https://in.tradingview.com/chart/?symbol=NSE:CAPITALSFB) | 2d | +6.4% | Retail banking, microfinance, small loans middle-income customers | +0.87% | **DEEP PULLBACK** — Bounce from EMA50 | 20%  |
+| [CAPITALSFB](https://in.tradingview.com/chart/?symbol=NSE:CAPITALSFB) | 2d | +6.4% | Retail banking, microfinance, small loans middle-income customers | +0.87% | **DEEP PULLBACK** — Bounce from EMA100 | 20%  |
+| [CAPITALSFB](https://in.tradingview.com/chart/?symbol=NSE:CAPITALSFB) | 2d | +6.4% | Retail banking, microfinance, small loans middle-income customers | +0.87% | **DEEP PULLBACK** — Bounce from EMA200 | 20%  |
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:IVALUE,NSE:PHOENIXLTD,NSE:ENDURANCE,NSE:AMAGI,NSE:AIMTRON,NSE:ASKAUTOLTD,NSE:ALICON,NSE:SAHANA,NSE:DPABHUSHAN,NSE:PRIZOR,NSE:KABRAEXTRU
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:PHOENIXLTD,NSE:SONACOMS,NSE:AETHER,NSE:CRAFTSMAN,NSE:GABRIEL,NSE:ABDL,NSE:NGLFINE,NSE:AIMTRON,NSE:ASKAUTOLTD,NSE:TCPLPACK,NSE:EIMCOELECO,NSE:PRIZOR,NSE:CAPITALSFB
 ```
 ---
 
