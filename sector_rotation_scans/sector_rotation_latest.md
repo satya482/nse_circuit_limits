@@ -1,36 +1,40 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
 
-# Sector Rotation — 2026-12-29
+# Sector Rotation — 2026-12-30
 
-Universe: 384 stocks  |  Active groups: 57  |  Rotating In: 3  |  Rotating Out: 6
+Universe: 384 stocks  |  Active groups: 57  |  Rotating In: 3  |  Rotating Out: 10
 
 ## High-Conviction (Rotating Group + Rising Leader)
 
 | Symbol | Label | Peer Group | RS Rank (now / 4w ago) | Group RS 4W |
 |--------|-------|-----------|------------------------|-------------|
-| **AKUMS** | Pharmaceutical CDMO formulations development manufacturing for Indian companies | Development Manufacturing | 3 / 4 of 7 | +10.6% |
-| **COHANCE** | Pharma CDMO drug development manufacturing lifecycle solutions | Development Manufacturing | 5 / 6 of 7 | +10.6% |
-| **BAJAJHCARE** | APIs and formulations for pharma manufacturers | Active Pharmaceutical | 10 / 14 of 20 | +10.5% |
-| **SYNCOMF** |  | Active Pharmaceutical | 19 / 20 of 20 | +10.5% |
+| **AKUMS** | Pharmaceutical CDMO formulations development manufacturing for Indian companies | Development Manufacturing | 3 / 4 of 7 | +11.2% |
+| **COHANCE** | Pharma CDMO drug development manufacturing lifecycle solutions | Development Manufacturing | 5 / 6 of 7 | +11.2% |
+| **UNICHEMLAB** | Pharma generics APIs contract manufacturing formulations | Active Pharmaceutical | 10 / 11 of 20 | +10.8% |
+| **BAJAJHCARE** | APIs and formulations for pharma manufacturers | Active Pharmaceutical | 11 / 14 of 20 | +10.8% |
 
 ## Rotating In
 
 | Group | Size | RS Change (4W) | Leaders | Top by RS |
 |-------|------|----------------|---------|-----------|
-| Contract Research | 3 | +16.1% | — | SAILIFE, ANTHEM, SYNGENE |
-| Development Manufacturing | 7 | +10.6% | AKUMS↑, COHANCE↑ | NEULANDLAB, ONESOURCE, AKUMS, WINDLAS |
-| Active Pharmaceutical | 20 | +10.5% | BAJAJHCARE↑, SYNCOMF↑ | DIVISLAB, NGLFINE, LAURUSLABS, AUROPHARMA |
+| Contract Research | 3 | +15.6% | — | SAILIFE, ANTHEM, SYNGENE |
+| Development Manufacturing | 7 | +11.2% | AKUMS↑, COHANCE↑ | NEULANDLAB, ONESOURCE, AKUMS, WINDLAS |
+| Active Pharmaceutical | 20 | +10.8% | UNICHEMLAB↑, BAJAJHCARE↑ | DIVISLAB, NGLFINE, LAURUSLABS, AUROPHARMA |
 
 ## Rotating Out
 
 | Group | Size | RS Change (4W) | Laggards |
 |-------|------|----------------|---------|
-| Ferrous Metals | 5 | -15.6% | — |
-| Solar Energy | 13 | -13.7% | JNKINDIA↓ |
-| Private Bank | 3 | -12.9% | CUB↓ |
-| Power Distribution | 5 | -10.5% | MARSONS↓, TARIL↓ |
-| Largest Private | 3 | -9.6% | — |
-| Electric Vehicle | 3 | -9.1% | UEL↓ |
+| Ferrous Metals | 5 | -17.0% | — |
+| Power Distribution | 5 | -14.5% | MARSONS↓, TARIL↓ |
+| Solar Energy | 13 | -13.8% | — |
+| Private Bank | 3 | -13.4% | CUB↓ |
+| Electric Vehicle | 3 | -12.1% | UEL↓ |
+| Largest Private | 3 | -9.8% | — |
+| Headquartered Thrissur | 5 | -9.3% | — |
+| Pharmaceuticals Research | 3 | -9.0% | — |
+| Enterprises Global | 3 | -8.6% | — |
+| Microfinance Institution | 5 | -8.1% | — |
 
 ## ZL Breadth per Group
 
@@ -40,15 +44,13 @@ Weekly RS: developing week; stock / NIFTY MIDSML 400 × 1000 > its weekly EMA9 (
 
 | Group | ZL Rising | Breadth | Avg ZL Days | Avg ZL Chg% | Cluster | Members | RS > W EMA9 | RS Breadth% | RS Unavailable |
 |-------|-----------|---------|------------|-------------|---------|---------|-------------|-------------|----------------|
-| Active Pharmaceutical | 11/20 | ↑ 55% | 12d | +16.7% | ⚡ GRANULES, SYNCOMF, FDC | AHCL, APLLTD, AUROPHARMA, BAJAJHCARE, DIVISLAB, FDC, GRANULES, LAURUSLABS, NGLFINE, SYNCOMF, UNICHEMLAB | 12/20 | 60.0% | 1 |
-| Wealth Management | 3/3 | ▲ 100% | 4d | +3.4% | ⚡ NUVAMA, 360ONE | 360ONE, ANANDRATHI, NUVAMA | 3/3 | 100.0% | 0 |
-| Ferrous Metals | 3/4 | ▲ 75% | 8d | +8.2% | ⚡ POCL, JAINREC | JAINREC, NRL, POCL | 2/4 | 50.0% | 1 |
-| Specializing Manufacturing | 2/3 | ▲ 67% | 4d | +4.5% | ⚡ PNGSREVA, KALYANKJIL | KALYANKJIL, PNGSREVA | 1/3 | 33.3% | 1 |
-| Hotels Ihcl | 3/5 | ▲ 60% | 5d | +4.6% | ⚡ INDHOTEL, ORIENTHOT | INDHOTEL, JUNIPER, ORIENTHOT | 4/5 | 80.0% | 0 |
-| Power Distribution | 2/4 | ↑ 50% | 4d | +8.7% | ⚡ INDOTECH, ATLANTAELE | ATLANTAELE, INDOTECH | 0/4 | 0.0% | 3 |
-| Value Chain | 2/3 | ▲ 67% | 8d | +4.2% | — | ALKEM, INNOVACAP | 2/3 | 66.7% | 0 |
-| Contract Research | 2/3 | ▲ 67% | 24d | +29.1% | — | ANTHEM, SAILIFE | 3/3 | 100.0% | 0 |
-| Development Manufacturing | 3/7 | ↑ 43% | 30d | +27.1% | — | AKUMS, COHANCE, NEULANDLAB | 3/7 | 42.9% | 0 |
+| Original Equipment | 6/15 | ↑ 40% | 10d | +12.8% | ⚡ AXISCADES, DYNAMATECH, SPECTRUM, UNOMINDA | AXISCADES, DYNAMATECH, ENDURANCE, SANSERA, SPECTRUM, UNOMINDA | 9/15 | 60.0% | 1 |
+| Wealth Management | 3/3 | ▲ 100% | 5d | +3.4% | ⚡ NUVAMA, 360ONE | 360ONE, ANANDRATHI, NUVAMA | 3/3 | 100.0% | 0 |
+| Specializing Manufacturing | 2/3 | ▲ 67% | 5d | +4.2% | ⚡ PNGSREVA, KALYANKJIL | KALYANKJIL, PNGSREVA | 1/3 | 33.3% | 1 |
+| Hotels Ihcl | 3/5 | ▲ 60% | 6d | +4.4% | ⚡ INDHOTEL, ORIENTHOT | INDHOTEL, JUNIPER, ORIENTHOT | 4/5 | 80.0% | 0 |
+| Healthcare Provider | 3/7 | ↑ 43% | 7d | +4.3% | ⚡ APOLLOHOSP, MAXHEALTH | APOLLOHOSP, FORTIS, MAXHEALTH | 4/7 | 57.1% | 0 |
+| Contract Research | 2/3 | ▲ 67% | 26d | +32.4% | — | ANTHEM, SAILIFE | 3/3 | 100.0% | 0 |
+| Ferrous Metals | 2/4 | ↑ 50% | 11d | +12.4% | — | JAINREC, NRL | 2/4 | 50.0% | 1 |
 
 ---
 
