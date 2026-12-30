@@ -2,6 +2,17 @@
 
 # Repo Handoff
 
+Updated 2026-12-30 by Codex, circuit revision workflow repair:
+
+- GitHub Actions now installs only requests, beautifulsoup4 and python-dateutil;
+  the broad scanner requirements remain unchanged. Five focused unittest tests
+  run before the generator. Invalid watchlist or NSE CSV fails closed;
+  generated Markdown and HTML include the existing SEBI disclaimer.
+- Python 3.10.22 isolated test fetched 191 watchlist symbols and 1,215 NSE
+  revision rows; 22 matched the existing four circuit-change patterns.
+  The workflow stages both generated reports, never raw nse.csv.
+
+
 Updated 2026-12-25 by Codex, local breadth recovery:
 
 - Inserted and verified 5,743 missing EQ candles for 1,167 symbols across

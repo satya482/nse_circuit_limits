@@ -2,6 +2,8 @@
 import datetime
 from dateutil.relativedelta import relativedelta
 import csv
+import re
+from disclaimer import SEBI_MD_HEADER, SEBI_MD_FOOTER, SEBI_HTML_BANNER, SEBI_HTML_FOOTER
 from bs4 import BeautifulSoup
 
 
@@ -10,20 +12,21 @@ def get_tv_watchlist(url):
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0.0.0 Safari/537.36"
     }
-    response = requests.get(url, headers=headers)
-    if response.status_code != 200:
-        print("Failed to fetch TradingView watchlist")
-        return []
+    response = requests.get(url, headers=headers, timeout=20)
+    response.raise_for_status()
     soup = BeautifulSoup(response.text, "html.parser")
     meta = soup.find("meta", property="og:description")
     if not meta:
-        print("No og:description found")
-        return []
-
+        raise ValueError("TradingView watchlist metadata missing")
     content = meta.get("content", "")
-    # Tickers are usually comma separated
     tickers = [t.strip() for t in content.split(",")]
-    return tickers
+    # Public watchlists currently expose bare symbols; also accept explicit NSE prefixes.
+    if not all(re.fullmatch(r"(?:[A-Z0-9]+:)?[A-Z0-9][A-Z0-9&._-]*", t) for t in tickers):
+        raise ValueError("TradingView watchlist metadata is empty or malformed")
+    symbols = {t.removeprefix("NSE:") for t in tickers if ":" not in t or t.startswith("NSE:")}
+    if not symbols:
+        raise ValueError("TradingView watchlist contains no NSE symbols")
+    return symbols
 
 
 def fetch_nse_data(from_date_str, to_date_str):
@@ -53,15 +56,23 @@ def fetch_nse_data(from_date_str, to_date_str):
 
 def parse_nse_csv(filepath):
     results = []
-    try:
-        with open(filepath, "r", encoding="utf-8-sig") as f:
-            reader = csv.DictReader(f)
-            for row in reader:
-                # Clean up keys which might have trailing spaces like 'SYMBOL '
-                clean_row = {k.strip(): v.strip() for k, v in row.items()}
-                results.append(clean_row)
-    except Exception as e:
-        print(f"Error parsing CSV: {e}")
+    required = {"SYMBOL", "FROM", "TO", "EFFECTIVE DATE", "SECURITY NAME"}
+    with open(filepath, "r", encoding="utf-8-sig", newline="") as f:
+        reader = csv.DictReader(f, strict=True)
+        fields = [k.strip() for k in reader.fieldnames or []]
+        if not required.issubset(fields) or len(fields) != len(set(fields)):
+            raise ValueError("NSE CSV missing or has ambiguous required columns")
+        for row in reader:
+            if None in row or any(v is None for v in row.values()):
+                raise ValueError("Malformed NSE CSV row")
+            clean_row = {k.strip(): v.strip() for k, v in row.items()}
+            if any(not clean_row[k] for k in required):
+                raise ValueError("Incomplete NSE CSV row")
+            # An invalid response must not be reported as zero matches.
+            datetime.datetime.strptime(clean_row["EFFECTIVE DATE"], "%d-%b-%Y")
+            results.append(clean_row)
+    if not results:
+        raise ValueError("NSE CSV has no revision rows for the three-month window")
     return results
 
 
@@ -91,6 +102,7 @@ def main():
 
     if fetch_nse_data(from_date_str, to_date_str):
         nse_data = parse_nse_csv("nse.csv")
+        print(f"Validated {len(nse_data)} NSE revision rows.")
         matches = []
 
         for item in nse_data:
@@ -118,7 +130,7 @@ def main():
         print(f"Found {len(matches)} matching circuit limit changes.")
 
         # Generate markdown
-        md_content = f"# NSE Circuit Limit Dashboard\n\n_Last updated: {datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S')}_\n\n"
+        md_content = SEBI_MD_HEADER + f"\n# NSE Circuit Limit Dashboard\n\n_Last updated: {datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S')}_\n\n"
         md_content += "Changes in your TradingView watchlist:\n\n"
         md_content += "| Date | Symbol | Name | From | To |\n"
         md_content += "|---|---|---|---|---|\n"
@@ -141,8 +153,7 @@ def main():
             tv = f"https://in.tradingview.com/chart/?symbol=NSE:{m['symbol']}"
             md_content += f"| {m['date']} | [**{m['symbol']}**]({tv}) | {m['name']} | {m['from']}% | {m['to']}% {color_name} |\n"
 
-        with open("NSE_Circuit_Limits.md", "w", encoding="utf-8") as f:
-            f.write(md_content)
+        md_content += SEBI_MD_FOOTER
 
         # Generate HTML Dashboard
         html_content = f"""<!DOCTYPE html>
@@ -300,6 +311,7 @@ def main():
         <p>Tracking Watchlist Limit Changes • Last updated: {datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S')}</p>
     </div>
     
+    {SEBI_HTML_BANNER}
     <div class="controls">
         <label for="sortSelect">Sort By: </label>
         <select id="sortSelect" onchange="sortCards()">
@@ -375,16 +387,18 @@ def main():
         // Initial sort
         sortCards();
     </script>
-{SEBI_HTML_FOOTER}
+""" + SEBI_HTML_FOOTER + """
 </body>
 </html>"""
 
+        with open("NSE_Circuit_Limits.md", "w", encoding="utf-8") as f:
+            f.write(md_content)
         with open("index.html", "w", encoding="utf-8") as f:
             f.write(html_content)
 
         print("Dashboard generated successfully.")
     else:
-        print("Failed to download or parse NSE data.")
+        raise RuntimeError("Failed to download NSE revision data; keeping existing reports")
 
 
 if __name__ == "__main__":
