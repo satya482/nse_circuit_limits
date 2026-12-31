@@ -1,6 +1,6 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
-## RS Leadership — 2026-12-30
-*Generated 2026-12-30 15:49 IST*
+## RS Leadership — 2026-12-31
+*Generated 2026-12-31 15:48 IST*
 
 ### Scan definition
 | Filter | Value |
@@ -18,23 +18,22 @@
 
 ---
 
-**6 signals — RS leadership combined cross today**
+**5 signals — RS leadership combined cross today**
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:JAINREC,NSE:SANSERA,NSE:TBOTEK,NSE:ETERNAL,NSE:CAPLIPOINT,NSE:UNOMINDA
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:ENDURANCE,NSE:SHRIPISTON,NSE:CGCL,NSE:KEI,NSE:VEDPOWER
 ```
 
 | Symbol | Name | Close | 1D% | RelPerf% | PerfEMA | Score | RS | ZL | Sqz | Liq |
 |--------|------|------:|----:|---------:|--------:|------:|:--:|:--:|:---:|-----|
-| [JAINREC](https://in.tradingview.com/chart/?symbol=NSE:JAINREC) [20%]<br><sub>↑CMF2d</sub> | Non-ferrous metal recycling, lead copper aluminium alloys | 301.45 | +2.33% | +8.31% | 6.19 | 5/5 | ↑ | ↑ | — | ↘26Cr · 42Cr |
-| [SANSERA](https://in.tradingview.com/chart/?symbol=NSE:SANSERA) [20%]<br><sub>↑CMF30d</sub> | Precision forged components for automobiles and industrial equipment | 5543.00 | +4.84% | +7.07% | 2.96 | 5/5 | ↑ | ↑ | — | ↗193Cr · 768Cr |
-| [TBOTEK](https://in.tradingview.com/chart/?symbol=NSE:TBOTEK) [20%]<br><sub>↓CMF20d</sub> | B2B travel tech platform connecting hotels airlines travel buyers | 1561.00 | +5.76% | +5.74% | 1.74 | 5/5 | 🔄 | ↑ | ● | ↗12Cr · 47Cr |
-| [ETERNAL](https://in.tradingview.com/chart/?symbol=NSE:ETERNAL) [20%]<br><sub>↑CMF30d</sub> | Food delivery and quick commerce platform connecting consumers restaurants | 412.80 | +0.46% | +3.46% | 3.31 | 5/5 | ↑ | ↑ | — | →879Cr · 970Cr |
-| [CAPLIPOINT](https://in.tradingview.com/chart/?symbol=NSE:CAPLIPOINT) [20%]<br><sub>↑CMF0d</sub> | Export pharma APIs finished formulations regulated markets | 2060.00 | +5.27% | +3.41% | -0.17 | 5/5 | 🔄 | ↑ | ● | ↗21Cr · 72Cr |
-| [UNOMINDA](https://in.tradingview.com/chart/?symbol=NSE:UNOMINDA) [20%]<br><sub>↑CMF2d</sub> | Automotive components supplier to OEM vehicle manufacturers | 1430.00 | +1.42% | +1.19% | -0.83 | 5/5 | ↑ | ↑ | — | →127Cr · 191Cr |
+| [ENDURANCE](https://in.tradingview.com/chart/?symbol=NSE:ENDURANCE) [20%]<br><sub>↑CMF2d</sub> | Aluminium castings, suspension, braking systems for automobiles | 3135.00 | +1.79% | +9.84% | 7.26 | 5/5 | ↑ | ↑ | — | ↘51Cr · 55Cr |
+| [SHRIPISTON](https://in.tradingview.com/chart/?symbol=NSE:SHRIPISTON) [20%]<br><sub>↑CMF21d</sub> | Piston rings, pistons, valves for auto engines | 4777.10 | +1.00% | +8.80% | 6.38 | 5/5 | ↑ | ↑ | — | ↘40Cr · 26Cr |
+| [CGCL](https://in.tradingview.com/chart/?symbol=NSE:CGCL) [20%]<br><sub>↑CMF5d</sub> | NBFC lending MSMEs affordable housing construction finance | 248.00 | +15.17% | +3.37% | -4.96 | 5/5 | 🔄 | ↑ | — | ↗642Cr · 354Cr |
+| [KEI](https://in.tradingview.com/chart/?symbol=NSE:KEI) [20%]<br><sub>↓CMF30d · DEL63%(T-1)</sub> | Electrical wires cables manufacturer power distribution infrastructure | 3690.00 | +5.13% | +1.35% | -2.21 | 5/5 | 🔄 | ↑ | — | ↗212Cr · 768Cr |
+| [VEDPOWER](https://in.tradingview.com/chart/?symbol=NSE:VEDPOWER) [20%]<br><sub>↓CMF22d</sub> | Thermal power generation and supply to industries utilities | 33.48 | +3.08% | +0.31% | -3.07 | 5/5 | ↑ | ↑ | — | ↗71Cr · 46Cr |
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:JAINREC,NSE:SANSERA,NSE:TBOTEK,NSE:ETERNAL,NSE:CAPLIPOINT,NSE:UNOMINDA
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:ENDURANCE,NSE:SHRIPISTON,NSE:CGCL,NSE:KEI,NSE:VEDPOWER
 ```
 
 ---
