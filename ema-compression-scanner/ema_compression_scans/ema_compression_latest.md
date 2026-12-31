@@ -1,32 +1,33 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
-# EMA Compression + BB Squeeze — 2026-12-30
+# EMA Compression + BB Squeeze — 2026-12-31
 
-**Scanned:** 958 &nbsp;|&nbsp; **Compressed (>=10d):** 142 &nbsp;|&nbsp; **BB Squeeze:** 34 &nbsp;|&nbsp; **Signals:** 18 &nbsp;|&nbsp; **Run time:** 30s
+**Scanned:** 958 &nbsp;|&nbsp; **Compressed (>=10d):** 140 &nbsp;|&nbsp; **BB Squeeze:** 35 &nbsp;|&nbsp; **Signals:** 19 &nbsp;|&nbsp; **Run time:** 25s
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:TATACAP,NSE:JINDALPHOT,NSE:SUPRAJIT,NSE:M&M,NSE:HDFCAMC,NSE:TBOTEK,NSE:STAR,NSE:GRASIM,NSE:CASTROLIND,NSE:FIEMIND,NSE:KIMS,NSE:BECTORFOOD,NSE:HBLENGINE,NSE:IOC,NSE:DELHIVERY,NSE:NESTLEIND,NSE:KFINTECH,NSE:AUBANK
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:TATACAP,NSE:JINDALPHOT,NSE:SUPRAJIT,NSE:HDFCAMC,NSE:M&M,NSE:GRASIM,NSE:KIMS,NSE:STAR,NSE:CASTROLIND,NSE:BECTORFOOD,NSE:FIEMIND,NSE:DELHIVERY,NSE:IOC,NSE:TBOTEK,NSE:NESTLEIND,NSE:AUBANK,NSE:KFINTECH,NSE:CHOLAFIN,NSE:ENRIN
 ```
 
 | # | Symbol | ZL Days | ZL Chg% | Label | Day Chg | Sector | Close | Comp Days | Sqz Days | ZL | Score |
 |---|--------|--------:|---------:|-------|--------:|--------|-------|-----------|----------|----|-------|
-| 1 | [TATACAP](https://www.tradingview.com/chart/?symbol=NSE:TATACAP) | 2d | -1.1% | NBFC retail lending corporate advisory Tata Group | -0.89% | Banking and Finance | ₹339.0 | 62d | 13d | dn | **61.6** |
-| 2 | [JINDALPHOT](https://www.tradingview.com/chart/?symbol=NSE:JINDALPHOT) | 4d | +0.8% | Photo products investment holding company India | -0.17% | General Industrials | ₹1,121.1 | 40d | 29d | up | **59.7** |
-| 3 | [SUPRAJIT](https://www.tradingview.com/chart/?symbol=NSE:SUPRAJIT) | 4d | +1.4% | Automotive cables, halogen lamps, mechanical components manufacturer | +0.65% | Automobiles & Auto Components | ₹468.0 | 54d | 18d | up | **45.5** |
-| 4 | [M&M](https://www.tradingview.com/chart/?symbol=NSE:M&M) | 12d | -1.7% | Tractors, SUVs, commercial vehicles, farm equipment manufacturing | -0.52% | Automobiles & Auto Components | ₹3,422.1 | 30d | 15d | dn | **41.6** |
-| 5 | [HDFCAMC](https://www.tradingview.com/chart/?symbol=NSE:HDFCAMC) | 14d | -1.0% | Mutual funds equity debt hybrid portfolio management | -1.13% | Banking and Finance | ₹2,637.8 | 32d | 20d | dn | **41.0** |
-| 6 | [TBOTEK](https://www.tradingview.com/chart/?symbol=NSE:TBOTEK) | 0d | +0.0% | B2B travel tech platform connecting hotels airlines travel buyers | +5.76% | Diversified Consumer Services | ₹1,561.0 | 13d | 16d | up | **39.7** |
-| 7 | [STAR](https://www.tradingview.com/chart/?symbol=NSE:STAR) | 4d | -0.3% | Niche pharma formulations, 100+ countries, global distribution | +0.10% | Pharmaceuticals & Biotechnology | ₹976.0 | 33d | 21d | up | **38.7** |
-| 8 | [GRASIM](https://www.tradingview.com/chart/?symbol=NSE:GRASIM) | 3d | -0.8% | Viscose fiber, caustic soda, chlor-alkali chemicals producer | -0.19% | Cement and Construction | ₹3,099.0 | 52d | 16d | dn | **38.0** |
-| 9 | [CASTROLIND](https://www.tradingview.com/chart/?symbol=NSE:CASTROLIND) | 9d | -1.6% | Automotive and industrial lubricants manufacturing, distribution | -0.08% | Oil & Gas | ₹189.4 | 133d | 21d | dn | **37.3** |
-| 10 | [FIEMIND](https://www.tradingview.com/chart/?symbol=NSE:FIEMIND) | 2d | +0.8% | Automotive lighting, mirrors, plastic parts for two and four wheeler | -0.19% | Automobiles & Auto Components | ₹2,121.0 | 10d | 13d | up | **36.9** |
-| 11 | [KIMS](https://www.tradingview.com/chart/?symbol=NSE:KIMS) | 0d | +0.0% | Multi-specialty hospital chain, South India, tertiary care | +2.12% | Healthcare | ₹769.0 | 56d | 6d | up | **36.6** |
-| 12 | [BECTORFOOD](https://www.tradingview.com/chart/?symbol=NSE:BECTORFOOD) | 4d | -5.7% | Biscuits bakery products FMCG consumer retail branded | -0.71% | FMCG | ₹219.9 | 33d | 13d | dn | **34.2** |
-| 13 | [HBLENGINE](https://www.tradingview.com/chart/?symbol=NSE:HBLENGINE) | 1d | +0.4% | Defense batteries, railway safety systems, critical infrastructure | +0.44% | Consumer Durables | ₹745.5 | 69d | 10d | up | **34.1** |
-| 14 | [IOC](https://www.tradingview.com/chart/?symbol=NSE:IOC) | 4d | -0.2% | Crude refining, pipelines, fuel distribution, energy | -0.76% | Oil & Gas | ₹145.9 | 30d | 14d | dn | **33.5** |
-| 15 | [DELHIVERY](https://www.tradingview.com/chart/?symbol=NSE:DELHIVERY) | 40d | +12.9% | E-commerce parcel and freight logistics network India | +0.72% | Transportation | ₹461.3 | 30d | 14d | dn | **33.1** |
-| 16 | [NESTLEIND](https://www.tradingview.com/chart/?symbol=NSE:NESTLEIND) | 10d | -0.8% | FMCG foods beverages packaged consumer staples manufacturer distributor | -0.07% | FMCG | ₹1,284.1 | 61d | 12d | dn | **31.3** |
-| 17 | [KFINTECH](https://www.tradingview.com/chart/?symbol=NSE:KFINTECH) | 1d | +0.1% | Registrar transfer agent technology capital markets India | +0.05% | Banking and Finance | ₹991.5 | 27d | 7d | up | **30.2** |
-| 18 | [AUBANK](https://www.tradingview.com/chart/?symbol=NSE:AUBANK) | 38d | +1.0% | Retail banking, microfinance, underserved urban population | -0.63% | Banking and Finance | ₹950.0 | 49d | 18d | dn | **25.5** |
+| 1 | [TATACAP](https://www.tradingview.com/chart/?symbol=NSE:TATACAP) | 0d | +0.0% | NBFC retail lending corporate advisory Tata Group | +1.03% | Banking and Finance | ₹342.5 | 63d | 14d | up | **63.0** |
+| 2 | [JINDALPHOT](https://www.tradingview.com/chart/?symbol=NSE:JINDALPHOT) | 5d | +0.9% | Photo products investment holding company India | +0.07% | General Industrials | ₹1,121.9 | 41d | 30d | up | **56.7** |
+| 3 | [SUPRAJIT](https://www.tradingview.com/chart/?symbol=NSE:SUPRAJIT) | 5d | +2.0% | Automotive cables, halogen lamps, mechanical components manufacturer | +0.53% | Automobiles & Auto Components | ₹470.5 | 55d | 19d | up | **45.0** |
+| 4 | [HDFCAMC](https://www.tradingview.com/chart/?symbol=NSE:HDFCAMC) | 0d | +0.0% | Mutual funds equity debt hybrid portfolio management | +1.52% | Banking and Finance | ₹2,678.0 | 33d | 21d | up | **42.0** |
+| 5 | [M&M](https://www.tradingview.com/chart/?symbol=NSE:M&M) | 13d | -0.6% | Tractors, SUVs, commercial vehicles, farm equipment manufacturing | +1.04% | Automobiles & Auto Components | ₹3,457.8 | 31d | 16d | dn | **41.1** |
+| 6 | [GRASIM](https://www.tradingview.com/chart/?symbol=NSE:GRASIM) | 0d | +0.0% | Viscose fiber, caustic soda, chlor-alkali chemicals producer | +1.02% | Cement and Construction | ₹3,130.6 | 53d | 17d | up | **39.8** |
+| 7 | [KIMS](https://www.tradingview.com/chart/?symbol=NSE:KIMS) | 1d | +2.6% | Multi-specialty hospital chain, South India, tertiary care | +2.60% | Healthcare | ₹789.0 | 57d | 7d | up | **39.6** |
+| 8 | [STAR](https://www.tradingview.com/chart/?symbol=NSE:STAR) | 5d | +0.8% | Niche pharma formulations, 100+ countries, global distribution | +1.02% | Pharmaceuticals & Biotechnology | ₹986.0 | 33d | 22d | up | **39.1** |
+| 9 | [CASTROLIND](https://www.tradingview.com/chart/?symbol=NSE:CASTROLIND) | 0d | +0.0% | Automotive and industrial lubricants manufacturing, distribution | +0.88% | Oil & Gas | ₹191.1 | 134d | 22d | up | **37.9** |
+| 10 | [BECTORFOOD](https://www.tradingview.com/chart/?symbol=NSE:BECTORFOOD) | 5d | -4.9% | Biscuits bakery products FMCG consumer retail branded | +0.93% | FMCG | ₹222.0 | 34d | 14d | dn | **36.1** |
+| 11 | [FIEMIND](https://www.tradingview.com/chart/?symbol=NSE:FIEMIND) | 3d | +2.0% | Automotive lighting, mirrors, plastic parts for two and four wheeler | +1.27% | Automobiles & Auto Components | ₹2,148.0 | 11d | 14d | up | **35.6** |
+| 12 | [DELHIVERY](https://www.tradingview.com/chart/?symbol=NSE:DELHIVERY) | 41d | +13.2% | E-commerce parcel and freight logistics network India | +0.28% | Transportation | ₹462.6 | 30d | 15d | dn | **35.1** |
+| 13 | [IOC](https://www.tradingview.com/chart/?symbol=NSE:IOC) | 0d | +0.0% | Crude refining, pipelines, fuel distribution, energy | +0.51% | Oil & Gas | ₹146.6 | 31d | 15d | up | **33.8** |
+| 14 | [TBOTEK](https://www.tradingview.com/chart/?symbol=NSE:TBOTEK) | 1d | +6.3% | B2B travel tech platform connecting hotels airlines travel buyers | +6.34% | Diversified Consumer Services | ₹1,660.0 | 12d | 14d | up | **32.4** |
+| 15 | [NESTLEIND](https://www.tradingview.com/chart/?symbol=NSE:NESTLEIND) | 11d | -0.9% | FMCG foods beverages packaged consumer staples manufacturer distributor | -0.01% | FMCG | ₹1,284.0 | 62d | 13d | dn | **31.5** |
+| 16 | [AUBANK](https://www.tradingview.com/chart/?symbol=NSE:AUBANK) | 0d | +0.0% | Retail banking, microfinance, underserved urban population | +1.45% | Banking and Finance | ₹963.8 | 51d | 19d | up | **30.9** |
+| 17 | [KFINTECH](https://www.tradingview.com/chart/?symbol=NSE:KFINTECH) | 2d | -0.2% | Registrar transfer agent technology capital markets India | -0.25% | Banking and Finance | ₹989.0 | 28d | 8d | up | **29.0** |
+| 18 | [CHOLAFIN](https://www.tradingview.com/chart/?symbol=NSE:CHOLAFIN) | 44d | +12.3% | Vehicle finance and home loans NBFC | +1.70% | Banking and Finance | ₹1,735.0 | 59d | 5d | dn | **22.9** |
+| 19 | [ENRIN](https://www.tradingview.com/chart/?symbol=NSE:ENRIN) | 26d | +12.1% | Power generation transmission equipment solutions energy sector | +0.70% | Utilities | ₹3,320.0 | 24d | 5d | dn | **17.6** |
 
 ---
 
@@ -34,28 +35,29 @@
 
 | Symbol | EMA Tight | Duration | Vol Trend | BB Intens | RS Strength | RS Gap | RS Slope |
 |--------|-----------|----------|-----------|-----------|-------------|--------|---------|
-| [TATACAP](https://www.tradingview.com/chart/?symbol=NSE:TATACAP) | 1584.7 | 100.0 | 4.5 | 82.0 | 0.48 | 0.0118 | 0.0005 |
-| [JINDALPHOT](https://www.tradingview.com/chart/?symbol=NSE:JINDALPHOT) | 319.7 | 66.7 | 33.0 | 99.0 | 1.07 | 0.0253 | 0.0019 |
-| [SUPRAJIT](https://www.tradingview.com/chart/?symbol=NSE:SUPRAJIT) | 480.4 | 90.0 | 2.2 | 89.9 | 0.99 | 0.0236 | 0.0013 |
-| [M&M](https://www.tradingview.com/chart/?symbol=NSE:M&M) | 127.7 | 50.0 | 16.1 | 84.2 | 1.26 | 0.0271 | 0.0058 |
-| [HDFCAMC](https://www.tradingview.com/chart/?symbol=NSE:HDFCAMC) | 261.5 | 53.3 | 9.3 | 97.3 | 0.93 | 0.0201 | 0.0043 |
-| [TBOTEK](https://www.tradingview.com/chart/?symbol=NSE:TBOTEK) | 259.2 | 21.7 | 18.1 | 89.5 | 1.33 | 0.0298 | 0.0047 |
-| [STAR](https://www.tradingview.com/chart/?symbol=NSE:STAR) | 214.1 | 55.0 | 21.5 | 98.0 | 0.03 | 0.0003 | 0.0005 |
-| [GRASIM](https://www.tradingview.com/chart/?symbol=NSE:GRASIM) | 183.9 | 86.7 | 1.3 | 82.5 | 0.66 | 0.0111 | 0.0071 |
-| [CASTROLIND](https://www.tradingview.com/chart/?symbol=NSE:CASTROLIND) | 263.0 | 100.0 | 0.0 | 93.0 | 0.22 | 0.0052 | 0.0002 |
-| [FIEMIND](https://www.tradingview.com/chart/?symbol=NSE:FIEMIND) | 264.5 | 16.7 | 9.9 | 80.8 | 2.13 | 0.0487 | 0.0061 |
-| [KIMS](https://www.tradingview.com/chart/?symbol=NSE:KIMS) | 273.7 | 93.3 | 2.9 | 63.2 | 1.21 | 0.0297 | 0.0009 |
-| [BECTORFOOD](https://www.tradingview.com/chart/?symbol=NSE:BECTORFOOD) | 409.9 | 55.0 | 14.1 | 76.0 | 0.47 | 0.0116 | 0.0001 |
-| [HBLENGINE](https://www.tradingview.com/chart/?symbol=NSE:HBLENGINE) | 705.9 | 100.0 | 0.0 | 50.0 | 0.42 | 0.0094 | 0.0016 |
-| [IOC](https://www.tradingview.com/chart/?symbol=NSE:IOC) | 309.3 | 50.0 | 6.9 | 83.8 | 1.0 | 0.0248 | 0.0002 |
-| [DELHIVERY](https://www.tradingview.com/chart/?symbol=NSE:DELHIVERY) | 257.0 | 50.0 | 4.2 | 82.3 | 1.3 | 0.0319 | 0.0006 |
-| [NESTLEIND](https://www.tradingview.com/chart/?symbol=NSE:NESTLEIND) | 145.0 | 100.0 | 0.0 | 79.5 | 0.19 | 0.0039 | 0.0010 |
-| [KFINTECH](https://www.tradingview.com/chart/?symbol=NSE:KFINTECH) | 254.0 | 45.0 | 4.4 | 66.0 | 1.73 | 0.0419 | 0.0016 |
-| [AUBANK](https://www.tradingview.com/chart/?symbol=NSE:AUBANK) | 301.3 | 81.7 | 0.0 | 70.0 | 0.07 | 0.0015 | 0.0005 |
+| [TATACAP](https://www.tradingview.com/chart/?symbol=NSE:TATACAP) | 1597.9 | 100.0 | 4.2 | 84.3 | 0.69 | 0.0167 | 0.0006 |
+| [JINDALPHOT](https://www.tradingview.com/chart/?symbol=NSE:JINDALPHOT) | 329.1 | 68.3 | 34.3 | 98.8 | 0.95 | 0.0225 | 0.0017 |
+| [SUPRAJIT](https://www.tradingview.com/chart/?symbol=NSE:SUPRAJIT) | 513.5 | 91.7 | 1.8 | 91.5 | 1.03 | 0.0246 | 0.0014 |
+| [HDFCAMC](https://www.tradingview.com/chart/?symbol=NSE:HDFCAMC) | 252.4 | 55.0 | 10.4 | 98.1 | 1.33 | 0.0290 | 0.0057 |
+| [M&M](https://www.tradingview.com/chart/?symbol=NSE:M&M) | 126.4 | 51.7 | 16.4 | 86.8 | 1.49 | 0.0322 | 0.0068 |
+| [GRASIM](https://www.tradingview.com/chart/?symbol=NSE:GRASIM) | 180.6 | 88.3 | 2.3 | 84.8 | 0.88 | 0.0160 | 0.0080 |
+| [KIMS](https://www.tradingview.com/chart/?symbol=NSE:KIMS) | 260.2 | 95.0 | 2.8 | 64.0 | 1.95 | 0.0474 | 0.0017 |
+| [STAR](https://www.tradingview.com/chart/?symbol=NSE:STAR) | 218.0 | 55.0 | 21.2 | 97.6 | 0.23 | 0.0051 | 0.0008 |
+| [CASTROLIND](https://www.tradingview.com/chart/?symbol=NSE:CASTROLIND) | 261.3 | 100.0 | 0.0 | 93.5 | 0.36 | 0.0089 | 0.0003 |
+| [BECTORFOOD](https://www.tradingview.com/chart/?symbol=NSE:BECTORFOOD) | 409.5 | 56.7 | 14.0 | 79.2 | 0.63 | 0.0157 | 0.0001 |
+| [FIEMIND](https://www.tradingview.com/chart/?symbol=NSE:FIEMIND) | 290.3 | 18.3 | 11.2 | 82.0 | 2.44 | 0.0558 | 0.0070 |
+| [DELHIVERY](https://www.tradingview.com/chart/?symbol=NSE:DELHIVERY) | 248.5 | 50.0 | 11.5 | 85.1 | 1.25 | 0.0309 | 0.0006 |
+| [IOC](https://www.tradingview.com/chart/?symbol=NSE:IOC) | 303.6 | 51.7 | 8.2 | 87.2 | 1.03 | 0.0255 | 0.0003 |
+| [TBOTEK](https://www.tradingview.com/chart/?symbol=NSE:TBOTEK) | 256.8 | 20.0 | 0.0 | 77.5 | 3.38 | 0.0775 | 0.0092 |
+| [NESTLEIND](https://www.tradingview.com/chart/?symbol=NSE:NESTLEIND) | 140.8 | 100.0 | 0.0 | 81.9 | 0.04 | 0.0005 | 0.0008 |
+| [AUBANK](https://www.tradingview.com/chart/?symbol=NSE:AUBANK) | 306.3 | 85.0 | 0.4 | 72.5 | 0.42 | 0.0098 | 0.0010 |
+| [KFINTECH](https://www.tradingview.com/chart/?symbol=NSE:KFINTECH) | 250.3 | 46.7 | 6.1 | 69.8 | 1.5 | 0.0365 | 0.0013 |
+| [CHOLAFIN](https://www.tradingview.com/chart/?symbol=NSE:CHOLAFIN) | 211.1 | 98.3 | 0.8 | 37.5 | 0.13 | 0.0018 | 0.0018 |
+| [ENRIN](https://www.tradingview.com/chart/?symbol=NSE:ENRIN) | 281.7 | 40.0 | 3.9 | 37.5 | 1.25 | 0.0303 | 0.0013 |
 
 _Gates: EMA spread < 1.5xATR50 + < 3% EMA200 (>=10 bars) + BB(34,2.5) inside KC(34,1.5) (>=5 bars, width bottom 20%) + weekly RS vs NiftyMidSml400 above EMA9 + 4-week slope positive_
 
-_Generated 2026-12-30 15:48:19 IST_
+_Generated 2026-12-31 15:47:01 IST_
 ---
 
 *⚠️ Disclaimer: I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.*
