@@ -55,10 +55,10 @@
 | [WELCORP](https://in.tradingview.com/chart/?symbol=NSE:WELCORP)<br><sub>↑CMF0d</sub> | Large-diameter pipes, steel products, infrastructure sector | 1w | BELOW | 1w | +2.9% | -0.98% | 2348.00 | 1w | 20%  |
 | [AEQUS](https://in.tradingview.com/chart/?symbol=NSE:AEQUS)<br><sub>↓CMF0d</sub> | Aerospace precision components, defense, civil aviation OEMs | 1w | BELOW | 1w | +1.4% | -0.04% | 238.70 | 10w | 20%  |
 | [LALPATHLAB](https://in.tradingview.com/chart/?symbol=NSE:LALPATHLAB)<br><sub>↓CMF26d</sub> | Diagnostic lab tests pathology healthcare consumer services | 1w | BELOW | 1w | +2.1% | +0.51% | 1982.00 | 6w | 20%  |
-| [WESTLIFE](https://in.tradingview.com/chart/?symbol=NSE:WESTLIFE)<br><sub>↓CMF26d</sub> | McDonald's franchise operator West South India QSR | 1w | BELOW | 1w | +4.2% | +3.42% | 596.10 | 4w | 20%  |
+| [WESTLIFE](https://in.tradingview.com/chart/?symbol=NSE:WESTLIFE)<br><sub>↓CMF26d · DEL76%</sub> | McDonald's franchise operator West South India QSR | 1w | BELOW | 1w | +4.2% | +3.42% | 596.10 | 4w | 20%  |
 | [CLEANMAX](https://in.tradingview.com/chart/?symbol=NSE:CLEANMAX)<br><sub>↓CMF1d</sub> | Commercial Industrial rooftop solar power solutions provider | 1w | BELOW | 1w | +2.6% | -0.54% | 1289.00 | 18w | 20%  |
 | [SPECTRUM](https://in.tradingview.com/chart/?symbol=NSE:SPECTRUM)<br><sub>↑CMF7d</sub> | Electrical components injection moulding automotive OEM ODM manufacturer | 1w | BELOW | 1w | +13.1% | +4.24% | 3905.00 | — | 20%  |
-| [SALSTEEL](https://in.tradingview.com/chart/?symbol=NSE:SALSTEEL)<br><sub>↓CMF18d · DEL53%(T-1)</sub> | Sponge iron and ferroalloys manufacturer for domestic steel mills | 1w | BELOW | 1w | +4.2% | +8.61% | 89.05 | 2w | 5% 🟥 |
+| [SALSTEEL](https://in.tradingview.com/chart/?symbol=NSE:SALSTEEL)<br><sub>↓CMF18d</sub> | Sponge iron and ferroalloys manufacturer for domestic steel mills | 1w | BELOW | 1w | +4.2% | +8.61% | 89.05 | 2w | 5% 🟥 |
 | [RSL](https://in.tradingview.com/chart/?symbol=NSE:RSL)<br><sub>↓CMF30d</sub> | Stainless steel bars billets rods domestic international markets | 1w | BELOW | 1w | +6.6% | +1.19% | 165.95 | 3w | 20%  |
 
 ```

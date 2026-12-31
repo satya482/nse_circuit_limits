@@ -27,7 +27,7 @@
 |--------|:----:|-------|--------|------:|:--:|-------:|-----:|-------:|:--:|:---:|:--:|--------:|--------:|:-------:|
 | [TALBROAUTO](https://in.tradingview.com/chart/?symbol=NSE:TALBROAUTO)<br><sub>↑CMF6d</sub> | ✓ SAFE | Gaskets forgings chassis systems for Indian automobile manufacturers | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 71 | ↑62 | ↓1.018 | 92% | 96% ↑ | ✅7/8 | 🔵0.18x | ↑7d | +12.8% | +0.11% | 20%  |
 | [HARSHA](https://in.tradingview.com/chart/?symbol=NSE:HARSHA)<br><sub>↑CMF6d</sub> | ✓ SAFE | Precision bearing cages manufacturer exports automotive industrial | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 69 | ↑64 | ↑1.058 | 98% | 69% ↑ | ✅8/8 | 🔵0.34x | ↑11d | +25.3% | +3.67% | 20%  |
-| [BELRISE](https://in.tradingview.com/chart/?symbol=NSE:BELRISE)<br><sub>↑CMF7d · DEL51%(T-1)</sub> | ✓ SAFE | Automotive sheet metal casting polymer suspension components manufacturer | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 64 | ↑66 | ↑1.021 | 96% | 78% ↑ | ✅8/8 | 🔵0.58x | ↑12d | +18.9% | +1.34% | 20%  |
+| [BELRISE](https://in.tradingview.com/chart/?symbol=NSE:BELRISE)<br><sub>↑CMF7d</sub> | ✓ SAFE | Automotive sheet metal casting polymer suspension components manufacturer | 🏆 ZLEMA25 touch · RS holds · vol dry-up · EMA20 ↑ | 64 | ↑66 | ↑1.021 | 96% | 78% ↑ | ✅8/8 | 🔵0.58x | ↑12d | +18.9% | +1.34% | 20%  |
 
 ```
 ###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:TALBROAUTO,NSE:HARSHA,NSE:BELRISE
@@ -70,7 +70,7 @@
 | Symbol | Trap | Label | Signal | Score | RS | C/AvgC | 52W% | AbvLow | S2 | Vol | ZL | ZL Chg% | Day Chg | Circuit |
 |--------|:----:|-------|--------|------:|:--:|-------:|-----:|-------:|:--:|:---:|:--:|--------:|--------:|:-------:|
 | [RPEL](https://in.tradingview.com/chart/?symbol=NSE:RPEL)<br><sub>↑CMF5d</sub> | ✓ SAFE | Silica ramming mass manufacturer for induction furnaces | 🔵 Bounce EMA50 · RS holds | 86 | ↑94 | ↑1.023 | 94% | 258% ↑ | ✅8/8 | 🔵0.33x | ↑1d | +2.2% | +2.17% | 20% 🟦 |
-| [SALSTEEL](https://in.tradingview.com/chart/?symbol=NSE:SALSTEEL)<br><sub>↓CMF18d · DEL53%(T-1)</sub> | ✓ SAFE | Sponge iron and ferroalloys manufacturer for domestic steel mills | 🔵 Bounce EMA50 · RS holds | 81 | 🔄86 | ↑1.025 | 89% | 156% ↑ | ✅8/8 | 🔵0.28x | ↑1d | +8.6% | +8.61% | 5% 🟥 |
+| [SALSTEEL](https://in.tradingview.com/chart/?symbol=NSE:SALSTEEL)<br><sub>↓CMF18d</sub> | ✓ SAFE | Sponge iron and ferroalloys manufacturer for domestic steel mills | 🔵 Bounce EMA50 · RS holds | 81 | 🔄86 | ↑1.025 | 89% | 156% ↑ | ✅8/8 | 🔵0.28x | ↑1d | +8.6% | +8.61% | 5% 🟥 |
 | [QPOWER](https://in.tradingview.com/chart/?symbol=NSE:QPOWER)<br><sub>↑CMF6d</sub> | ✓ SAFE | High-voltage electrical equipment and power quality systems manufacturer | 🔵 Bounce EMA50 · RS holds | 77 | 🔄88 | ↑1.005 | 97% | 186% ↑ | ✅8/8 | 0.78x | ↑1d | +2.8% | +2.84% | 10% 🟩 |
 | [UNITEDPOLY](https://in.tradingview.com/chart/?symbol=NSE:UNITEDPOLY)<br><sub>↑CMF1d</sub> | ✓ SAFE | Cotton yarn and grey fabric manufacturer, apparel supply | 🔵 Bounce EMA50 · RS holds | 77 | 🔄94 | ↑1.037 | 100% | 178% ↑ | ✅8/8 | 1.10x | ↑1d | +11.7% | +11.74% | 20%  |
 | [KDDL](https://in.tradingview.com/chart/?symbol=NSE:KDDL)<br><sub>↓CMF10d</sub> | ✓ SAFE | Luxury watch dials, hands, precision components manufacturing | 🔵 Bounce EMA50 · RS holds | 76 | 🔄87 | ↑1.028 | 93% | 125% ↑ | ✅8/8 | 0.72x | ↑1d | +6.2% | +6.18% | 20%  |

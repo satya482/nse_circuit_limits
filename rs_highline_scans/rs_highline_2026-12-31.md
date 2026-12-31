@@ -25,7 +25,7 @@
 
 | Symbol | Name | Close | 1D% | RS-High | Above% | RS | ZL | ZL-days | ZL+% | Sqz | ATR% | Early | Liq |
 |--------|------|------:|----:|--------:|-------:|:--:|:--:|--------:|-----:|:---:|-----:|------:|-----|
-| [KEI](https://in.tradingview.com/chart/?symbol=NSE:KEI) [20%]<br><sub>↓CMF30d · DEL63%(T-1)</sub> | Electrical wires cables manufacturer power distribution infrastructure | 3690.00 | +5.13% | 3610.40 | +2.20% | 🔄 | ↑1d | 1d | +5.1% | — | 3.8% | 54 | ↗212Cr · 768Cr |
+| [KEI](https://in.tradingview.com/chart/?symbol=NSE:KEI) [20%]<br><sub>↓CMF30d</sub> | Electrical wires cables manufacturer power distribution infrastructure | 3690.00 | +5.13% | 3610.40 | +2.20% | 🔄 | ↑1d | 1d | +5.1% | — | 3.8% | 54 | ↗212Cr · 768Cr |
 | [HSCL](https://in.tradingview.com/chart/?symbol=NSE:HSCL) [20%]<br><sub>↓CMF2d</sub> | Coal pitch and advanced carbon materials for industrial applications | 570.00 | +6.54% | 567.75 | +0.40% | 🔄 | ↑1d | 1d | +6.5% | — | 4.4% | 54 | ↘131Cr · 130Cr |
 | [CGCL](https://in.tradingview.com/chart/?symbol=NSE:CGCL) [20%]<br><sub>↑CMF5d</sub> | NBFC lending MSMEs affordable housing construction finance | 248.00 | +15.17% | 231.63 | +7.07% | 🔄 | ↑1d | 1d | +15.2% | — | 7.4% | 49 | ↗642Cr · 354Cr |
 
