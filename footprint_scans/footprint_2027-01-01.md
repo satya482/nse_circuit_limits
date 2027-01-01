@@ -1,0 +1,92 @@
+> ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
+## Institutional Footprint Scan - 2027-01-01
+
+| Symbol | Reason / Delivery | ICS | Rating | Stage | Regime | Rank | Action | RS | CMF20 | Vol | Turnover | Sector | Structure |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| [JPOLYINVST](https://in.tradingview.com/chart/?symbol=NSE:JPOLYINVST) | CMF positive, RS leader | 82 | BUILDING | NONE | NEUTRAL | B | WAIT | 96 UP | 0.35 | 13.7x | 8.3Cr | Finance (30) | R11 |
+| [NITINSPIN](https://in.tradingview.com/chart/?symbol=NSE:NITINSPIN) | CMF positive, RS leader | 82 | BUILDING | BUILDING | NEUTRAL | B | WAIT | 90 FLAT | 0.06 | 1.9x | 15.6Cr | Process Industries (35) | RECLAIM R9 |
+| [BLISSGVS](https://in.tradingview.com/chart/?symbol=NSE:BLISSGVS) | Delivery P93, CMF positive | 80 | BUILDING | BREAKOUT | NEUTRAL | B | WAIT | 77 UP | 0.41 | 3.5x | 37.4Cr | Health Technology (32) |  |
+| [ZOTA](https://in.tradingview.com/chart/?symbol=NSE:ZOTA) | CMF positive | 80 | BUILDING | NONE | NEUTRAL | B | WAIT | 78 UP | 0.34 | 2.8x | 19.2Cr | Health Technology (32) | R3 |
+| [GRANDOAK](https://in.tradingview.com/chart/?symbol=NSE:GRANDOAK) | Delivery P100, 4D high delivery, CMF positive, RS leader · DEL100% ▆▆▇▅▆▄▁▁▁▃▂▃▄▅▅▆████ P100 Z+1.6 4D | 78 | BUILDING | SEED | NEUTRAL | B | WAIT | 99 UP | 0.97 | 0.0x | 0.0Cr | Finance (30) | ABS R7 |
+| [EIMCOELECO](https://in.tradingview.com/chart/?symbol=NSE:EIMCOELECO) | CMF positive, RS leader | 72 | BUILDING | NONE | NEUTRAL | B | WAIT | 96 FLAT | 0.11 | 1.8x | 9.7Cr | Producer Manufacturing (32) | R9 |
+| [FORCEMOT](https://in.tradingview.com/chart/?symbol=NSE:FORCEMOT) | CMF positive, RS leader | 72 | BUILDING | NONE | NEUTRAL | B | WAIT | 99 FLAT | 0.25 | 1.6x | 594.0Cr | Consumer Durables (30) | R19 |
+| [LUXIND](https://in.tradingview.com/chart/?symbol=NSE:LUXIND) | CMF positive | 72 | BUILDING | NONE | NEUTRAL | B | WAIT | 80 FLAT | 0.09 | 2.2x | 7.7Cr | Consumer Non-Durables (30) | R4 |
+| [MEESHO](https://in.tradingview.com/chart/?symbol=NSE:MEESHO) | CMF positive, RS leader | 72 | BUILDING | NONE | NEUTRAL | B | WAIT | 94 FLAT | 0.23 | 2.7x | 904.0Cr | Retail Trade (36) | R8 |
+| [RKFORGE](https://in.tradingview.com/chart/?symbol=NSE:RKFORGE) | CMF positive, RS leader | 72 | BUILDING | NONE | NEUTRAL | B | WAIT | 98 FLAT | 0.25 | 1.5x | 124.4Cr | Producer Manufacturing (32) | R14 |
+| [SSWL](https://in.tradingview.com/chart/?symbol=NSE:SSWL) | CMF positive, RS leader | 72 | BUILDING | NONE | NEUTRAL | B | WAIT | 94 FLAT | 0.17 | 4.9x | 167.1Cr | Producer Manufacturing (32) |  |
+| [TIMETECHNO](https://in.tradingview.com/chart/?symbol=NSE:TIMETECHNO) | CMF positive, RS leader | 72 | BUILDING | NONE | NEUTRAL | B | WAIT | 92 FLAT | 0.08 | 1.7x | 105.8Cr | Process Industries (35) |  |
+| [ICIL](https://in.tradingview.com/chart/?symbol=NSE:ICIL) | RS leader | 71 | BUILDING | NONE | NEUTRAL | B | WAIT | 100 FLAT | -0.10 | 1.7x | 54.9Cr | Process Industries (35) | RECLAIM R7 |
+| [MBAPL](https://in.tradingview.com/chart/?symbol=NSE:MBAPL) | CMF positive, RS leader | 70 | BUILDING | NONE | NEUTRAL | B | WAIT | 94 FLAT | 0.05 | 3.7x | 64.5Cr | Process Industries (35) | R4 |
+| [GNA](https://in.tradingview.com/chart/?symbol=NSE:GNA) | CMF positive | 69 | WATCH | NONE | NEUTRAL | C | WAIT | 53 UP | 0.30 | 28.1x | 168.0Cr | Producer Manufacturing (32) | RECLAIM |
+| [KARAMTARA](https://in.tradingview.com/chart/?symbol=NSE:KARAMTARA) | CMF positive | 69 | WATCH | NONE | NEUTRAL | C | WAIT | 72 FLAT | 0.02 | 3.9x | 56.2Cr | Electronic Technology (24) | RECLAIM |
+| [GLENMARK](https://in.tradingview.com/chart/?symbol=NSE:GLENMARK) | CMF positive, RS leader | 68 | WATCH | NONE | NEUTRAL | C | WAIT | 99 FLAT | 0.32 | 0.4x | 135.1Cr | Health Technology (32) | R17 |
+| [NINSYS](https://in.tradingview.com/chart/?symbol=NSE:NINSYS) | CMF positive, RS leader | 68 | WATCH | NONE | NEUTRAL | C | WAIT | 99 FLAT | 0.48 | 1.4x | 2.3Cr | Technology Services (37) | R14 |
+| [TBZ](https://in.tradingview.com/chart/?symbol=NSE:TBZ) | CMF positive, RS leader | 68 | WATCH | NONE | NEUTRAL | C | WAIT | 100 FLAT | 0.48 | 0.2x | 58.6Cr | Consumer Durables (30) | R15 |
+| [APOLLOTYRE](https://in.tradingview.com/chart/?symbol=NSE:APOLLOTYRE) | Delivery P100, CMF positive · DEL84% ▃▅▄▃▁▃▄▅▄▅▅▅▅▅▅▃▆▅▄█ P100 Z+3.5 | 67 | WATCH | SEED | NEUTRAL | C | WAIT | 68 UP | 0.29 | 1.3x | 60.9Cr | Consumer Durables (30) | R4 |
+| [SHREEJISPG](https://in.tradingview.com/chart/?symbol=NSE:SHREEJISPG) | Delivery P97, 2D high delivery · DEL63% ▁▃▄▄▃▂▂▄▃▃▂▂▁▁▁▂▃▃█▅ P97 Z+2.2 2D | 67 | WATCH | SEED | NEUTRAL | C | WAIT | 28 FLAT | -0.10 | 2.9x | 277.2Cr | Transportation (17) | RECLAIM R7 |
+| [URBANCO](https://in.tradingview.com/chart/?symbol=NSE:URBANCO) | CMF positive, RS leader | 67 | WATCH | NONE | NEUTRAL | C | WAIT | 99 FLAT | 0.15 | 1.6x | 328.8Cr | Technology Services (37) | R4 |
+| [INDIGOPNTS](https://in.tradingview.com/chart/?symbol=NSE:INDIGOPNTS) | Delivery P100, CMF positive · DEL88% ▁▂▂▅▂▂▃▁▃▃▄▃▂▄▄▂▂▄▅█ P100 Z+4.1 | 66 | WATCH | SEED | NEUTRAL | C | WAIT | 70 UP | 0.09 | 0.4x | 12.2Cr | Process Industries (35) |  |
+| [JINDALPHOT](https://in.tradingview.com/chart/?symbol=NSE:JINDALPHOT) | Delivery P90 | 66 | WATCH | BREAKOUT | NEUTRAL | C | WAIT | 75 FLAT | -0.15 | 4.5x | 0.9Cr | Finance (30) | RECLAIM |
+| [KALAMANDIR](https://in.tradingview.com/chart/?symbol=NSE:KALAMANDIR) | CMF positive, RS leader | 66 | WATCH | NONE | NEUTRAL | C | WAIT | 97 FLAT | 0.27 | 9.4x | 401.8Cr | Retail Trade (36) | RECLAIM |
+| [PPLPHARMA](https://in.tradingview.com/chart/?symbol=NSE:PPLPHARMA) | CMF positive, RS leader | 66 | WATCH | NONE | NEUTRAL | C | WAIT | 97 FLAT | 0.37 | 1.2x | 135.5Cr | Health Technology (32) | R11 |
+| [GUJTHEM](https://in.tradingview.com/chart/?symbol=NSE:GUJTHEM) | Delivery P97, CMF positive | 65 | WATCH | SEED | NEUTRAL | C | WAIT | 29 UP | 0.17 | 12.2x | 34.2Cr | Health Technology (32) | RECLAIM |
+| [MCX](https://in.tradingview.com/chart/?symbol=NSE:MCX) | CMF positive, RS leader | 65 | WATCH | NONE | NEUTRAL | C | WAIT | 93 FLAT | 0.08 | 1.2x | 956.5Cr | Finance (30) | RECLAIM R8 |
+| [RAMBHAJO](https://in.tradingview.com/chart/?symbol=NSE:RAMBHAJO) | Delivery P100, 3D high delivery, CMF positive, RS leader · DEL83% ▁▃▃▃▁▁▂▂▅▃▂▂▃▃▄▆▃▆▇█ P100 Z+3.1 3D | 65 | WATCH | SEED | NEUTRAL | C | WAIT | 100 FLAT | 0.12 | 0.2x | 3.8Cr | Consumer Durables (30) | R11 |
+| [AFFLE](https://in.tradingview.com/chart/?symbol=NSE:AFFLE) | CMF positive | 64 | WATCH | NONE | NEUTRAL | C | WAIT | 87 FLAT | 0.43 | 7.5x | 527.1Cr | Technology Services (37) | R3 |
+| [ASKAUTOLTD](https://in.tradingview.com/chart/?symbol=NSE:ASKAUTOLTD) | CMF positive | 64 | WATCH | NONE | NEUTRAL | C | WAIT | 85 FLAT | 0.07 | 1.8x | 22.4Cr | Producer Manufacturing (32) |  |
+| [EICHERMOT](https://in.tradingview.com/chart/?symbol=NSE:EICHERMOT) | CMF positive | 64 | WATCH | NONE | NEUTRAL | C | WAIT | 89 FLAT | 0.28 | 3.8x | 1062.7Cr | Consumer Durables (30) | R13 |
+| [ERIS](https://in.tradingview.com/chart/?symbol=NSE:ERIS) | Delivery P100, CMF positive · DEL89% ▆▃▅▃▄▇▆▁▂▃▃▃▄▁▁▁▄▃▁█ P100 Z+2.7 | 64 | WATCH | SEED | NEUTRAL | C | WAIT | 84 FLAT | 0.19 | 5.0x | 34.5Cr | Health Technology (32) |  |
+| [GREAVESCOT](https://in.tradingview.com/chart/?symbol=NSE:GREAVESCOT) | CMF positive, RS leader | 64 | WATCH | NONE | NEUTRAL | C | WAIT | 100 FLAT | 0.13 | 0.3x | 30.2Cr | Producer Manufacturing (32) | R6 |
+| [KABRAEXTRU](https://in.tradingview.com/chart/?symbol=NSE:KABRAEXTRU) | CMF positive, RS leader | 64 | WATCH | NONE | NEUTRAL | C | WAIT | 100 FLAT | 0.35 | 0.6x | 17.8Cr | Producer Manufacturing (32) | R10 |
+| [MEDANTA](https://in.tradingview.com/chart/?symbol=NSE:MEDANTA) | CMF positive, RS leader | 64 | WATCH | NONE | NEUTRAL | C | WAIT | 92 FLAT | 0.11 | 0.4x | 25.4Cr | Health Services (28) | R12 |
+| [SJS](https://in.tradingview.com/chart/?symbol=NSE:SJS) | CMF positive | 64 | WATCH | NONE | NEUTRAL | C | WAIT | 87 FLAT | 0.32 | 2.4x | 41.4Cr | Producer Manufacturing (32) | R5 |
+| [SOLARA](https://in.tradingview.com/chart/?symbol=NSE:SOLARA) | CMF positive | 64 | WATCH | NONE | NEUTRAL | C | WAIT | 89 UP | 0.42 | 2.0x | 60.8Cr | Health Technology (32) | R3 |
+| [BEML](https://in.tradingview.com/chart/?symbol=NSE:BEML) | RS leader | 62 | WATCH | NONE | NEUTRAL | C | WAIT | 95 FLAT | -0.16 | 1.9x | 358.6Cr | Producer Manufacturing (32) | R7 |
+| [JUBLPHARMA](https://in.tradingview.com/chart/?symbol=NSE:JUBLPHARMA) | CMF positive, RS leader | 62 | WATCH | NONE | NEUTRAL | C | WAIT | 90 UP | 0.27 | 0.2x | 7.6Cr | Health Technology (32) | R11 |
+| [JYOTIRES](https://in.tradingview.com/chart/?symbol=NSE:JYOTIRES) | Delivery P98 | 62 | WATCH | SEED | NEUTRAL | C | WAIT | 71 FLAT | -0.19 | 6.2x | 7.7Cr | Process Industries (35) | RECLAIM |
+| [MOTILALOFS](https://in.tradingview.com/chart/?symbol=NSE:MOTILALOFS) | CMF positive, RS leader | 62 | WATCH | NONE | NEUTRAL | C | WAIT | 97 FLAT | 0.26 | 1.0x | 183.5Cr | Finance (30) | R15 |
+| [NDRAUTO](https://in.tradingview.com/chart/?symbol=NSE:NDRAUTO) | Delivery P96, CMF positive | 62 | WATCH | SEED | NEUTRAL | C | WAIT | 86 FLAT | 0.14 | 1.1x | 1.7Cr | Producer Manufacturing (32) | R5 |
+| [POLYMED](https://in.tradingview.com/chart/?symbol=NSE:POLYMED) | CMF positive, RS leader | 62 | WATCH | NONE | NEUTRAL | C | WAIT | 96 FLAT | 0.27 | 0.5x | 28.5Cr | Health Technology (32) | R8 |
+| [SYMBIOTEC](https://in.tradingview.com/chart/?symbol=NSE:SYMBIOTEC) | CMF positive, RS leader | 62 | WATCH | NONE | NEUTRAL | C | WAIT | 98 FLAT | 0.13 | 0.8x | 67.3Cr | Health Technology (32) | R7 |
+| [TALBROAUTO](https://in.tradingview.com/chart/?symbol=NSE:TALBROAUTO) | CMF positive, RS leader | 62 | WATCH | NONE | NEUTRAL | C | WAIT | 94 FLAT | 0.49 | 0.3x | 12.2Cr | Producer Manufacturing (32) | R3 |
+| [LLOYDSENT](https://in.tradingview.com/chart/?symbol=NSE:LLOYDSENT) | Delivery P100 · DEL83% ▆▂▅▃▄▃▂▃▃▁▅▂▄▃▃▄▃▃▅█ P100 Z+3.3 | 61 | WATCH | SEED | NEUTRAL | C | WAIT | 7 UP | -0.15 | 5.0x | 47.8Cr | Distribution Services (32) | RECLAIM |
+| [AEGISLOG](https://in.tradingview.com/chart/?symbol=NSE:AEGISLOG) | CMF positive, RS leader | 60 | WATCH | NONE | NEUTRAL | C | WAIT | 91 UP | 0.29 | 0.6x | 88.3Cr | Distribution Services (32) | R9 |
+| [CHEMPLASTS](https://in.tradingview.com/chart/?symbol=NSE:CHEMPLASTS) | 2D high delivery, RS leader · DEL53% ▂▁▂▁▂▂▄▆▅▄▇▄▇▅▅▆▆▆██ P72 Z+0.6 2D | 60 | WATCH | NONE | NEUTRAL | C | WAIT | 100 FLAT | -0.02 | 0.2x | 12.4Cr | Process Industries (35) | ABS R8 |
+| [TRENT](https://in.tradingview.com/chart/?symbol=NSE:TRENT) | Delivery P92, CMF positive | 60 | WATCH | NONE | NEUTRAL | C | WAIT | 88 FLAT | 0.24 | 1.3x | 400.5Cr | Retail Trade (36) |  |
+| [BLS](https://in.tradingview.com/chart/?symbol=NSE:BLS) | CMF positive, RS leader · DEL45% ▇█▇██▇▇▁▂▂▃▃▄▃▃▅▆▃▅▇ P66 Z+0.5 | 59 | WATCH | NONE | NEUTRAL | C | WAIT | 90 UP | 0.29 | 0.4x | 91.7Cr | Technology Services (37) | R9 |
+| [DLINKINDIA](https://in.tradingview.com/chart/?symbol=NSE:DLINKINDIA) | CMF positive | 59 | WATCH | NONE | NEUTRAL | C | WAIT | 64 UP | 0.08 | 13.8x | 36.0Cr | Electronic Technology (24) | RECLAIM |
+| [RBA](https://in.tradingview.com/chart/?symbol=NSE:RBA) | No standout factor · DEL78% ▁▅▂▄▂▃▂▂▂▃▃▄▇▄▄▅▅▄▃█ P89 Z+1.3 | 59 | WATCH | SEED | NEUTRAL | C | WAIT | 57 UP | -0.06 | 2.3x | 66.6Cr | Consumer Services (35) | RECLAIM |
+| [SENORES](https://in.tradingview.com/chart/?symbol=NSE:SENORES) | No standout factor | 59 | WATCH | NONE | NEUTRAL | C | WAIT | 61 UP | -0.02 | 3.3x | 57.1Cr | Health Technology (32) | RECLAIM |
+| [SUDEEPPHRM](https://in.tradingview.com/chart/?symbol=NSE:SUDEEPPHRM) | CMF positive, RS leader | 59 | WATCH | NONE | NEUTRAL | C | WAIT | 99 FLAT | 0.13 | 0.6x | 31.2Cr | Health Technology (32) | R5 |
+| [UEL](https://in.tradingview.com/chart/?symbol=NSE:UEL) | CMF positive | 59 | WATCH | NONE | NEUTRAL | C | WAIT | 58 UP | 0.37 | 13.1x | 2.4Cr | Utilities (29) | RECLAIM |
+| [AARTIDRUGS](https://in.tradingview.com/chart/?symbol=NSE:AARTIDRUGS) | CMF positive, RS leader | 58 | WATCH | NONE | NEUTRAL | C | WAIT | 95 FLAT | 0.06 | 0.4x | 10.3Cr | Health Technology (32) | R5 |
+| [AARTIPHARM](https://in.tradingview.com/chart/?symbol=NSE:AARTIPHARM) | CMF positive, RS leader | 58 | WATCH | NONE | NEUTRAL | C | WAIT | 97 FLAT | 0.14 | 0.5x | 32.9Cr | Health Technology (32) | R6 |
+| [AMAGI](https://in.tradingview.com/chart/?symbol=NSE:AMAGI) | CMF positive | 58 | WATCH | NONE | NEUTRAL | C | WAIT | 72 UP | 0.16 | 0.4x | 12.1Cr | Technology Services (37) | R6 |
+| [EXIDEIND](https://in.tradingview.com/chart/?symbol=NSE:EXIDEIND) | Delivery P96, CMF positive | 58 | WATCH | SEED | NEUTRAL | C | WAIT | 81 FLAT | 0.24 | 0.7x | 45.4Cr | Producer Manufacturing (32) | R4 |
+| [INDOCO](https://in.tradingview.com/chart/?symbol=NSE:INDOCO) | CMF positive | 58 | WATCH | NONE | NEUTRAL | C | WAIT | 82 UP | 0.15 | 0.3x | 10.4Cr | Health Technology (32) | R4 |
+| [MANKIND](https://in.tradingview.com/chart/?symbol=NSE:MANKIND) | CMF positive, RS leader | 58 | WATCH | NONE | NEUTRAL | C | WAIT | 90 FLAT | 0.25 | 0.4x | 42.1Cr | Health Technology (32) | R18 |
+| [MINDACORP](https://in.tradingview.com/chart/?symbol=NSE:MINDACORP) | CMF positive, RS leader | 58 | WATCH | NONE | NEUTRAL | C | WAIT | 93 FLAT | 0.06 | 0.5x | 30.9Cr | Producer Manufacturing (32) | R10 |
+| [NITTAGELA](https://in.tradingview.com/chart/?symbol=NSE:NITTAGELA) | No standout factor | 58 | WATCH | NONE | NEUTRAL | C | WAIT | 76 UP | -0.16 | 3.4x | 0.9Cr | Consumer Non-Durables (30) | RECLAIM |
+| [SAILIFE](https://in.tradingview.com/chart/?symbol=NSE:SAILIFE) | CMF positive, RS leader | 58 | WATCH | NONE | NEUTRAL | C | WAIT | 99 FLAT | 0.18 | 0.5x | 106.4Cr | Commercial Services (36) | R15 |
+| [SUNTECK](https://in.tradingview.com/chart/?symbol=NSE:SUNTECK) | CMF positive, RS leader | 58 | WATCH | NONE | NEUTRAL | C | WAIT | 96 FLAT | 0.37 | 0.6x | 6.7Cr | Finance (30) | R13 |
+| [THELEELA](https://in.tradingview.com/chart/?symbol=NSE:THELEELA) | CMF positive, RS leader | 58 | WATCH | NONE | NEUTRAL | C | WAIT | 95 FLAT | 0.17 | 0.2x | 8.1Cr | Consumer Services (35) | R10 |
+| [VADILALIND](https://in.tradingview.com/chart/?symbol=NSE:VADILALIND) | CMF positive | 58 | WATCH | NONE | NEUTRAL | C | WAIT | 84 UP | 0.42 | 0.6x | 7.6Cr | Consumer Non-Durables (30) | R7 |
+| [BAJEL](https://in.tradingview.com/chart/?symbol=NSE:BAJEL) | CMF positive | 57 | WATCH | NONE | NEUTRAL | C | WAIT | 27 UP | 0.22 | 405.3x | 881.0Cr | Industrial Services (28) | RECLAIM |
+| [BODALCHEM](https://in.tradingview.com/chart/?symbol=NSE:BODALCHEM) | CMF positive | 57 | WATCH | NONE | NEUTRAL | C | WAIT | 21 UP | 0.08 | 1.5x | 3.6Cr | Process Industries (35) | RECLAIM |
+| [ENDURANCE](https://in.tradingview.com/chart/?symbol=NSE:ENDURANCE) | CMF positive, RS leader | 57 | WATCH | NONE | NEUTRAL | C | WAIT | 95 FLAT | 0.04 | 0.3x | 31.4Cr | Producer Manufacturing (32) | R9 |
+| [ENGINERSIN](https://in.tradingview.com/chart/?symbol=NSE:ENGINERSIN) | CMF positive, RS leader | 57 | WATCH | NONE | NEUTRAL | C | WAIT | 94 FLAT | 0.03 | 0.5x | 87.5Cr | Industrial Services (28) | R10 |
+| [PWL](https://in.tradingview.com/chart/?symbol=NSE:PWL) | Delivery P90, CMF positive | 57 | WATCH | SEED | NEUTRAL | C | WAIT | 81 FLAT | 0.08 | 0.6x | 66.9Cr | Commercial Services (36) | R6 |
+| [STARCEMENT](https://in.tradingview.com/chart/?symbol=NSE:STARCEMENT) | CMF positive | 57 | WATCH | NONE | NEUTRAL | C | WAIT | 53 UP | 0.36 | 305.7x | 668.9Cr | Non-Energy Minerals (30) | RECLAIM |
+| [HARSHA](https://in.tradingview.com/chart/?symbol=NSE:HARSHA) | CMF positive, RS leader | 56 | WATCH | NONE | NEUTRAL | C | WAIT | 91 UP | 0.12 | 0.3x | 29.2Cr | Producer Manufacturing (32) | R6 |
+| [HONASA](https://in.tradingview.com/chart/?symbol=NSE:HONASA) | CMF positive, RS leader | 56 | WATCH | NONE | NEUTRAL | C | WAIT | 96 FLAT | 0.30 | 0.8x | 114.4Cr | Retail Trade (36) | R11 |
+| [IVALUE](https://in.tradingview.com/chart/?symbol=NSE:IVALUE) | CMF positive, RS leader | 56 | WATCH | NONE | NEUTRAL | C | WAIT | 99 FLAT | 0.21 | 0.5x | 116.1Cr | Technology Services (37) | R10 |
+| [PRIVISCL](https://in.tradingview.com/chart/?symbol=NSE:PRIVISCL) | CMF positive | 56 | WATCH | NONE | NEUTRAL | C | WAIT | 89 FLAT | 0.35 | 0.3x | 18.5Cr | Process Industries (35) | R17 |
+| [SASKEN](https://in.tradingview.com/chart/?symbol=NSE:SASKEN) | CMF positive, RS leader | 56 | WATCH | NONE | NEUTRAL | C | WAIT | 96 FLAT | 0.07 | 1.1x | 10.5Cr | Technology Services (37) | R8 |
+| [ASHIKAG](https://in.tradingview.com/chart/?symbol=NSE:ASHIKAG) | No standout factor | 55 | WATCH | NONE | NEUTRAL | C | WAIT | 71 FLAT | -0.13 | 3.1x | 8.6Cr | Miscellaneous (22) | RECLAIM R4 |
+| [DEEPAKNTR](https://in.tradingview.com/chart/?symbol=NSE:DEEPAKNTR) | CMF positive | 55 | WATCH | NONE | NEUTRAL | C | WAIT | 72 UP | 0.11 | 0.7x | 18.3Cr | Process Industries (35) | R6 |
+| [EMUDHRA](https://in.tradingview.com/chart/?symbol=NSE:EMUDHRA) | CMF positive, RS leader | 55 | WATCH | NONE | NEUTRAL | C | WAIT | 98 UP | 0.35 | 0.7x | 29.5Cr | Technology Services (37) |  |
+| [MONARCH](https://in.tradingview.com/chart/?symbol=NSE:MONARCH) | Delivery P93 | 55 | WATCH | SEED | NEUTRAL | C | WAIT | 39 UP | -0.14 | 2.3x | 6.9Cr | Finance (30) | RECLAIM |
+| [RENTOMOJO](https://in.tradingview.com/chart/?symbol=NSE:RENTOMOJO) | CMF positive | 55 | WATCH | SEED | NEUTRAL | C | WAIT | 87 FLAT | 0.06 | 1.1x | 71.1Cr | Finance (30) | R3 |
+---
+
+*⚠️ Disclaimer: I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.*
