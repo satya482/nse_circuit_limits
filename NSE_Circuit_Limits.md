@@ -2,7 +2,7 @@
 
 # NSE Circuit Limit Dashboard
 
-_Last updated: 2026-12-31 19:37:36_
+_Last updated: 2027-01-01 19:33:28_
 
 Changes in your TradingView watchlist:
 
