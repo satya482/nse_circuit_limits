@@ -1,0 +1,40 @@
+name: Chartink MBM Abv 10MA
+on:
+  schedule:
+    - cron: '30 10 * * 1-5' # 4 PM IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: chartink-abv10ma
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install requests beautifulsoup4 pytest
+      - run: python -m pytest tests/test_chartink_abv10ma.py -q
+      - name: Update history and show copyable values
+        run: |
+          python chartink_abv10ma.py
+          {
+            echo '### MBM 2.0 magnitude · Abv 10MA'
+            echo '```text'
+            cat chartink/abv10ma.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Publish changes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add chartink/abv10ma.txt
+          git diff --cached --quiet && exit 0
+          git commit --no-verify -m 'Update Chartink MBM Abv 10MA history'
+          git pull --rebase origin main
+          git push origin HEAD:main

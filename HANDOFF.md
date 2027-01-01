@@ -2,6 +2,14 @@
 
 # Repo Handoff
 
+2027-01-01 — Chartink MBM 2.0 (magnitude)
+
+- GitHub Actions runs chartink_abv10ma.py weekdays at 16:00 IST or manually.
+  It reads dashboard 433568's public widget data behind the browser CSV,
+  replaces overlapping dates and retains older dates in chartink/abv10ma.txt.
+  Copy YYMM:DDpppp lines from the job summary (pppp is hundredths of a percent).
+  Use --csv PATH for offline import. Live historical percentages can change.
+
 Updated 2026-12-30 by Codex, circuit revision workflow repair:
 
 - GitHub Actions now installs only requests, beautifulsoup4 and python-dateutil;
