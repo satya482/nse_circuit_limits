@@ -1,8 +1,8 @@
 {
-  "discovered_at": "2026-12-31T10:05:12.447927+00:00",
+  "discovered_at": "2027-01-01T10:05:12.088995+00:00",
   "groups_updated": "2026-12-28",
-  "price_date": "2026-12-31",
-  "eligible": 1482,
+  "price_date": "2027-01-01",
+  "eligible": 1486,
   "ready": 346,
   "pending": [
     {
@@ -316,6 +316,11 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
+      "symbol": "APEX",
+      "name": "Apex Frozen Foods Ltd.",
+      "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
       "symbol": "APLAPOLLO",
       "name": "APL Apollo Tubes Limited",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -436,9 +441,9 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
-      "symbol": "ASTEC",
-      "name": "Astec Lifesciences Limited",
-      "reason": "No suitable peer group (minimum 3 members)"
+      "symbol": "ASTAR",
+      "name": "Asian Star Co. Ltd.",
+      "reason": "Awaiting weekly group assignment"
     },
     {
       "symbol": "ASTERDM",
@@ -1361,6 +1366,11 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
+      "symbol": "DVL",
+      "name": "Dhunseri Ventures Limited",
+      "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
       "symbol": "DYCL",
       "name": "Dynamic Cables Ltd.",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -1784,6 +1794,11 @@
       "symbol": "GIPCL",
       "name": "Gujarat Industries Power Co. Ltd.",
       "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
+      "symbol": "GKSL",
+      "name": "Gujarat Kidney & Super Speciality Ltd.",
+      "reason": "Awaiting weekly group assignment"
     },
     {
       "symbol": "GLAND",
@@ -2423,11 +2438,6 @@
     {
       "symbol": "IPL",
       "name": "India Pesticides Ltd.",
-      "reason": "No suitable peer group (minimum 3 members)"
-    },
-    {
-      "symbol": "IRISDOREME",
-      "name": "Iris Clothings Ltd.",
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
@@ -3076,11 +3086,6 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
-      "symbol": "MANAKSTEEL",
-      "name": "Manaksia Steels Ltd",
-      "reason": "No suitable peer group (minimum 3 members)"
-    },
-    {
       "symbol": "MANGLMCEM",
       "name": "Mangalam Cement Ltd",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -3128,11 +3133,6 @@
     {
       "symbol": "MASTEK",
       "name": "Mastek Limited",
-      "reason": "No suitable peer group (minimum 3 members)"
-    },
-    {
-      "symbol": "MASTERTR",
-      "name": "Master Trust Limited",
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
@@ -4401,6 +4401,11 @@
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
+      "symbol": "SCPL",
+      "name": "Sheetal Cool Products Ltd.",
+      "reason": "Awaiting company description"
+    },
+    {
       "symbol": "SDE",
       "name": "Sagar Defence Engineering Limited",
       "reason": "Awaiting company description"
@@ -4458,6 +4463,11 @@
     {
       "symbol": "SGMART",
       "name": "SG Mart Ltd",
+      "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
+      "symbol": "SGRL",
+      "name": "Shree Ganesh Remedies Ltd.",
       "reason": "No suitable peer group (minimum 3 members)"
     },
     {
@@ -5031,6 +5041,11 @@
       "reason": "Stale price history"
     },
     {
+      "symbol": "TCC",
+      "name": "TCC Concept Ltd",
+      "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
       "symbol": "TCI",
       "name": "Transport Corporation of India Limited",
       "reason": "No suitable peer group (minimum 3 members)"
@@ -5514,6 +5529,11 @@
       "symbol": "VMM",
       "name": "Vishal Mega Mart Ltd.",
       "reason": "No suitable peer group (minimum 3 members)"
+    },
+    {
+      "symbol": "VOGL",
+      "name": "Vedanta Oil and Gas Limited",
+      "reason": "Awaiting weekly group assignment"
     },
     {
       "symbol": "VOLTAMP",
@@ -6150,7 +6170,7 @@
       }
     ]
   },
-  "descriptions_updated": "2026-12-01",
+  "descriptions_updated": "2027-01-01",
   "description_failures": [
     "ATOMBERG",
     "BAGMANE.RR",
@@ -6187,10 +6207,10 @@
       "pct": 11.764705882352942
     },
     "group_0028": {
-      "above": 9,
+      "above": 8,
       "evaluated": 17,
       "unavailable": 0,
-      "pct": 52.94117647058823
+      "pct": 47.05882352941177
     },
     "group_0027": {
       "above": 9,
@@ -6205,10 +6225,10 @@
       "pct": 12.5
     },
     "group_0037": {
-      "above": 2,
+      "above": 3,
       "evaluated": 13,
       "unavailable": 2,
-      "pct": 15.384615384615385
+      "pct": 23.076923076923077
     },
     "group_0094": {
       "above": 5,
@@ -6223,10 +6243,10 @@
       "pct": 30.76923076923077
     },
     "group_0001": {
-      "above": 1,
+      "above": 2,
       "evaluated": 10,
       "unavailable": 0,
-      "pct": 10.0
+      "pct": 20.0
     },
     "group_0008": {
       "above": 3,
@@ -6241,10 +6261,10 @@
       "pct": null
     },
     "group_0026": {
-      "above": 3,
+      "above": 2,
       "evaluated": 8,
       "unavailable": 0,
-      "pct": 37.5
+      "pct": 25.0
     },
     "group_0004": {
       "above": 3,
@@ -6259,10 +6279,10 @@
       "pct": 42.857142857142854
     },
     "group_0069": {
-      "above": 3,
+      "above": 4,
       "evaluated": 7,
       "unavailable": 0,
-      "pct": 42.857142857142854
+      "pct": 57.142857142857146
     },
     "group_0024": {
       "above": 0,
@@ -6283,10 +6303,10 @@
       "pct": 33.333333333333336
     },
     "group_0023": {
-      "above": 1,
+      "above": 0,
       "evaluated": 5,
       "unavailable": 0,
-      "pct": 20.0
+      "pct": 0.0
     },
     "group_0087": {
       "above": 4,
@@ -6331,10 +6351,10 @@
       "pct": 75.0
     },
     "group_0033": {
-      "above": 1,
+      "above": 0,
       "evaluated": 4,
       "unavailable": 0,
-      "pct": 25.0
+      "pct": 0.0
     },
     "group_0104": {
       "above": 2,
@@ -6403,10 +6423,10 @@
       "pct": 50.0
     },
     "group_0011": {
-      "above": 1,
+      "above": 2,
       "evaluated": 3,
       "unavailable": 0,
-      "pct": 33.333333333333336
+      "pct": 66.66666666666667
     },
     "group_0016": {
       "above": 2,
@@ -6439,16 +6459,16 @@
       "pct": 0.0
     },
     "group_0127": {
-      "above": 0,
+      "above": 1,
       "evaluated": 3,
       "unavailable": 0,
-      "pct": 0.0
+      "pct": 33.333333333333336
     },
     "group_0056": {
-      "above": 1,
+      "above": 2,
       "evaluated": 2,
       "unavailable": 1,
-      "pct": 50.0
+      "pct": 100.0
     },
     "group_0160": {
       "above": 0,
@@ -6457,16 +6477,16 @@
       "pct": 0.0
     },
     "group_0054": {
-      "above": 1,
-      "evaluated": 3,
-      "unavailable": 0,
-      "pct": 33.333333333333336
-    },
-    "group_0066": {
       "above": 0,
       "evaluated": 3,
       "unavailable": 0,
       "pct": 0.0
+    },
+    "group_0066": {
+      "above": 1,
+      "evaluated": 3,
+      "unavailable": 0,
+      "pct": 33.333333333333336
     },
     "group_0073": {
       "above": 1,
