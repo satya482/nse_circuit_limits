@@ -1,6 +1,6 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
-## RS Leadership — 2026-12-31
-*Generated 2026-12-31 15:48 IST*
+## RS Leadership — 2027-01-01
+*Generated 2027-01-01 15:47 IST*
 
 ### Scan definition
 | Filter | Value |
@@ -18,22 +18,27 @@
 
 ---
 
-**5 signals — RS leadership combined cross today**
+**10 signals — RS leadership combined cross today**
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:ENDURANCE,NSE:SHRIPISTON,NSE:CGCL,NSE:KEI,NSE:VEDPOWER
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:KARAMTARA,NSE:BLUESTONE,NSE:HONASA,NSE:FIVESTAR,NSE:SYMBIOTEC,NSE:SUDEEPPHRM,NSE:ICIL,NSE:ITCHOTELS,NSE:RKFORGE,NSE:ANGELONE
 ```
 
 | Symbol | Name | Close | 1D% | RelPerf% | PerfEMA | Score | RS | ZL | Sqz | Liq |
 |--------|------|------:|----:|---------:|--------:|------:|:--:|:--:|:---:|-----|
-| [ENDURANCE](https://in.tradingview.com/chart/?symbol=NSE:ENDURANCE) [20%]<br><sub>↑CMF2d</sub> | Aluminium castings, suspension, braking systems for automobiles | 3135.00 | +1.79% | +9.84% | 7.26 | 5/5 | ↑ | ↑ | — | ↘51Cr · 55Cr |
-| [SHRIPISTON](https://in.tradingview.com/chart/?symbol=NSE:SHRIPISTON) [20%]<br><sub>↑CMF21d</sub> | Piston rings, pistons, valves for auto engines | 4777.10 | +1.00% | +8.80% | 6.38 | 5/5 | ↑ | ↑ | — | ↘40Cr · 26Cr |
-| [CGCL](https://in.tradingview.com/chart/?symbol=NSE:CGCL) [20%]<br><sub>↑CMF5d</sub> | NBFC lending MSMEs affordable housing construction finance | 248.00 | +15.17% | +3.37% | -4.96 | 5/5 | 🔄 | ↑ | — | ↗642Cr · 354Cr |
-| [KEI](https://in.tradingview.com/chart/?symbol=NSE:KEI) [20%]<br><sub>↓CMF30d · DEL63%(T-1)</sub> | Electrical wires cables manufacturer power distribution infrastructure | 3690.00 | +5.13% | +1.35% | -2.21 | 5/5 | 🔄 | ↑ | — | ↗212Cr · 768Cr |
-| [VEDPOWER](https://in.tradingview.com/chart/?symbol=NSE:VEDPOWER) [20%]<br><sub>↓CMF22d</sub> | Thermal power generation and supply to industries utilities | 33.48 | +3.08% | +0.31% | -3.07 | 5/5 | ↑ | ↑ | — | ↗71Cr · 46Cr |
+| [KARAMTARA](https://in.tradingview.com/chart/?symbol=NSE:KARAMTARA) [20%]<br><sub>↑CMF22d</sub> | Solar mounting structures and trackers manufacturer renewable energy | 386.25 | +10.04% | +10.48% | 3.35 | 5/5 | 🔄 | ↑ | — | →14Cr · 56Cr |
+| [BLUESTONE](https://in.tradingview.com/chart/?symbol=NSE:BLUESTONE) [20%]<br><sub>↑CMF13d</sub> | Design jewellery retail omnichannel diamonds gold platinu | 790.55 | +1.34% | +9.00% | 8.45 | 5/5 | ↑ | ↑ | — | →29Cr · 31Cr |
+| [HONASA](https://in.tradingview.com/chart/?symbol=NSE:HONASA) [20%]<br><sub>↑CMF30d</sub> | Direct-to-consumer beauty brands targeting millennial Indian consumers | 607.50 | +4.56% | +8.17% | 8.16 | 5/5 | ↑ | ↑ | — | ↘114Cr · 114Cr |
+| [FIVESTAR](https://in.tradingview.com/chart/?symbol=NSE:FIVESTAR) [20%]<br><sub>↓CMF30d</sub> | Secured business loans for micro-entrepreneurs and self-employed individuals | 361.00 | +4.34% | +7.06% | 1.01 | 5/5 | ↑ | ↑ | — | ↗43Cr · 23Cr |
+| [SYMBIOTEC](https://in.tradingview.com/chart/?symbol=NSE:SYMBIOTEC) [20%]<br><sub>↑CMF5d</sub> | Corticosteroid APIs, steroids, global pharma supply | 1817.00 | +4.13% | +6.31% | 6.15 | 5/5 | ↑ | ↑ | — | ↘75Cr · 67Cr |
+| [SUDEEPPHRM](https://in.tradingview.com/chart/?symbol=NSE:SUDEEPPHRM) [10% 🟩]<br><sub>↑CMF30d</sub> | Calcium phosphates excipients pharma food nutrition | 1599.90 | +3.22% | +5.21% | 2.67 | 5/5 | ↑ | ↑ | ● | ↘45Cr · 31Cr |
+| [ICIL](https://in.tradingview.com/chart/?symbol=NSE:ICIL) [20%]<br><sub>↓CMF2d</sub> | Bed linen manufacturer, spinning to finished products, global export | 725.00 | +5.54% | +5.15% | 2.33 | 5/5 | ↑ | ↑ | ● | ↘23Cr · 55Cr |
+| [ITCHOTELS](https://in.tradingview.com/chart/?symbol=NSE:ITCHOTELS) [20%]<br><sub>↑CMF2d</sub> | Luxury hotels, resorts, hospitality management across India | 203.35 | +1.07% | +5.06% | 1.98 | 5/5 | ↑ | ↑ | ● | ↘78Cr · 62Cr |
+| [RKFORGE](https://in.tradingview.com/chart/?symbol=NSE:RKFORGE) [20%]<br><sub>↑CMF13d</sub> | Precision forged parts for auto, railway, industrial | 939.20 | +2.66% | +4.71% | 3.91 | 5/5 | ↑ | ↑ | — | ↘68Cr · 124Cr |
+| [ANGELONE](https://in.tradingview.com/chart/?symbol=NSE:ANGELONE) [20%]<br><sub>↑CMF3d</sub> | Digital brokerage platform, stock commodity currency trading | 394.60 | +1.86% | +0.99% | -0.45 | 5/5 | ↑ | ↑ | ● | ↘222Cr · 153Cr |
 
 ```
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:ENDURANCE,NSE:SHRIPISTON,NSE:CGCL,NSE:KEI,NSE:VEDPOWER
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WATCHLIST,NSE:KARAMTARA,NSE:BLUESTONE,NSE:HONASA,NSE:FIVESTAR,NSE:SYMBIOTEC,NSE:SUDEEPPHRM,NSE:ICIL,NSE:ITCHOTELS,NSE:RKFORGE,NSE:ANGELONE
 ```
 
 ---
