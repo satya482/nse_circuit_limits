@@ -10,9 +10,21 @@ from pathlib import Path
 import requests
 from bs4 import BeautifulSoup
 
+from disclaimer import SEBI_MD_HEADER, SEBI_MD_FOOTER
+
 URL = "https://chartink.com/dashboard/433568"
 OUTPUT = Path("chartink/abv10ma.txt")
 IST = timezone(timedelta(hours=5, minutes=30))
+
+
+def markdown(result):
+    return (
+        SEBI_MD_HEADER
+        + "\n# MBM 2.0 (magnitude) - Abv 10MA\n\n"
+        + "Use the copy button to copy all months. `312575` means the 31st at 25.75%.\n\n"
+        + f"```\n{result}```\n"
+        + SEBI_MD_FOOTER
+    )
 
 
 def live_rows():
@@ -82,4 +94,5 @@ if __name__ == "__main__":
     result = merge(history, csv_rows(args.csv) if args.csv else live_rows())
     OUTPUT.parent.mkdir(exist_ok=True)
     OUTPUT.write_text(result, encoding="ascii", newline="\n")
+    OUTPUT.with_suffix(".md").write_text(markdown(result), encoding="utf-8", newline="\n")
     print(result, end="")

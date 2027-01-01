@@ -33,7 +33,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add chartink/abv10ma.txt
+          git add chartink/abv10ma.txt chartink/abv10ma.md
           git diff --cached --quiet && exit 0
           git commit --no-verify -m 'Update Chartink MBM Abv 10MA history'
           git pull --rebase origin main

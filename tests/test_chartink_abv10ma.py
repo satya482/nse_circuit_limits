@@ -2,7 +2,14 @@ from datetime import date
 
 import pytest
 
-from chartink_abv10ma import csv_rows, merge
+from chartink_abv10ma import csv_rows, markdown, merge
+
+
+def test_copy_block():
+    result = "2701:012398\n2612:312575,301635\n"
+    before, block, after = markdown(result).split("```")
+    assert block == "\n" + result
+    assert "SEBI registered" in before and "SEBI registered" in after
 
 
 def test_export(tmp_path):
