@@ -1,203 +1,216 @@
 > ⚠️ **Disclaimer:** I am not a SEBI registered investment advisor. All content is for educational and informational purposes only and does not constitute investment advice. Please consult a SEBI registered investment advisor before making any investment decisions. Investments in securities market are subject to market risks, read all related documents carefully before investing.
 
-# Weekly RS EMA21 + WT1 Uptrend — 2026-12-31
+# Weekly RS EMA21 + WT1 Uptrend — 2027-01-01
 
-Price data: 2026-12-31. Current developing week included; signals can change before the week closes. NSE common equities; price > Rs50; market cap Rs1,000 crore to Rs5 lakh crore. Weekly RS = stock close / NIFTY MIDSML 400 close x 1000; EMA21 uses adjust=False. Weekly WT1 uses HLC3, EMA10 channel and EMA21 smoothing, matching the existing WaveTrend calculator. Both latest weekly values must be strictly greater than their previous weekly values. Minimum 22 weekly bars; all available history up to 1500 daily bars. Flat slopes do not qualify. No daily EMA200, 52-week-high, float, liquidity, WT1 zero-line or WT2 gate. No manual-list bypass. All qualifiers are shown.
+Price data: 2027-01-01. Current developing week included; signals can change before the week closes. NSE common equities; price > Rs50; market cap Rs1,000 crore to Rs5 lakh crore. Weekly RS = stock close / NIFTY MIDSML 400 close x 1000; EMA21 uses adjust=False. Weekly WT1 uses HLC3, EMA10 channel and EMA21 smoothing, matching the existing WaveTrend calculator. Both latest weekly values must be strictly greater than their previous weekly values. Minimum 22 weekly bars; all available history up to 1500 daily bars. Flat slopes do not qualify. No daily EMA200, 52-week-high, float, liquidity, WT1 zero-line or WT2 gate. No manual-list bypass. All qualifiers are shown.
 
-Universe: 1435 | Evaluated: 575 | Qualified: 180 | Excluded: 860
+Universe: 1440 | Evaluated: 581 | Qualified: 193 | Excluded: 859
 
 [Weekly chart dashboard](../dashboard/weekly_rs_wt.html)
 
 ## TradingView watchlist
 
 ```text
-###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WEEKLY RS21 WT1 UP,NSE:360ONE,NSE:ABB,NSE:ABBOTINDIA,NSE:ACI,NSE:AEGISLOG,NSE:AEGISVOPAK,NSE:AEQUS,NSE:AEROFLEX,NSE:AETHER,NSE:AFFLE,NSE:AGARWALEYE,NSE:AJAXENGG,NSE:AKUMS,NSE:ALKEM,NSE:AMAGI,NSE:ANANDRATHI,NSE:ANTHEM,NSE:APLLTD,NSE:APOLLOHOSP,NSE:ARFIN,NSE:ARVIND,NSE:ARVSMART,NSE:ASTERDM,NSE:ASTRAMICRO,NSE:AVALON,NSE:BALRAMCHIN,NSE:BANKBARODA,NSE:BBL,NSE:BELRISE,NSE:BHEL,NSE:BIOCON,NSE:BLS,NSE:BLUESTONE,NSE:CARRARO,NSE:CEMPRO,NSE:CENTUM,NSE:CHALET,NSE:CHEMPLASTS,NSE:CIPLA,NSE:CLEANMAX,NSE:COHANCE,NSE:COROMANDEL,NSE:CPPLUS,NSE:CRAFTSMAN,NSE:DATAPATTNS,NSE:DELHIVERY,NSE:DODLA,NSE:EICHERMOT,NSE:EMAMILTD,NSE:EMUDHRA,NSE:ENDURANCE,NSE:ENGINERSIN,NSE:ENRIN,NSE:ETERNAL,NSE:EXIDEIND,NSE:FAZE3Q,NSE:FIEMIND,NSE:FINEORG,NSE:FORTIS,NSE:FRACTAL,NSE:GABRIEL,NSE:GALAPREC,NSE:GHCL,NSE:GLAXO,NSE:GLENMARK,NSE:GOKEX,NSE:GRANDOAK,NSE:GRASIM,NSE:GREAVESCOT,NSE:GROWW,NSE:GSPCROP,NSE:HARSHA,NSE:HAWKINCOOK,NSE:HDFCAMC,NSE:HINDPETRO,NSE:HLEGLAS,NSE:HONASA,NSE:ICICIAMC,NSE:ICICIGI,NSE:IDEAFORGE,NSE:INDOCO,NSE:INDUSINDBK,NSE:INGERRAND,NSE:INOXINDIA,NSE:IOC,NSE:ITC,NSE:ITCHOTELS,NSE:IVALUE,NSE:JNPR,NSE:JSWCEMENT,NSE:JSWHL,NSE:JUBLINGREA,NSE:JUBLPHARMA,NSE:JUNIPER,NSE:JYOTICNC,NSE:KFINTECH,NSE:KIMS,NSE:KITEX,NSE:KPRMILL,NSE:KRSNAA,NSE:KSHINTL,NSE:LINCOLN,NSE:LODHA,NSE:LUMAXIND,NSE:LUMAXTECH,NSE:LUPIN,NSE:M&M,NSE:MANIPALHOS,NSE:MANKIND,NSE:MARICO,NSE:MAXHEALTH,NSE:MEESHO,NSE:METROPOLIS,NSE:MGL,NSE:MINDACORP,NSE:MOTILALOFS,NSE:MRF,NSE:MTARTECH,NSE:NATCOPHARM,NSE:NELCAST,NSE:NEPHROPLUS,NSE:NEULANDLAB,NSE:NGLFINE,NSE:NHPC,NSE:NRAIL,NSE:NRBBEARING,NSE:NYKAA,NSE:PARAS,NSE:PGIL,NSE:PHOENIXLTD,NSE:PIDILITIND,NSE:PNGSREVA,NSE:POLYMED,NSE:POONAWALLA,NSE:POWERGRID,NSE:PRIVISCL,NSE:PROTEAN,NSE:PWL,NSE:QUADFUTURE,NSE:QUICKHEAL,NSE:RELIGARE,NSE:RKFORGE,NSE:RUBICON,NSE:SAFARI,NSE:SAILIFE,NSE:SASKEN,NSE:SEDEMAC,NSE:SETL,NSE:SHAILY,NSE:SHARDAMOTR,NSE:SHILPAMED,NSE:SHOPERSTOP,NSE:SIEMENS,NSE:SJS,NSE:SOLARA,NSE:SOLARINDS,NSE:SONACOMS,NSE:SUDARSCHEM,NSE:SUNTECK,NSE:SWARAJ,NSE:SYNGENE,NSE:TATACAP,NSE:TBOTEK,NSE:TCPLPACK,NSE:TENNIND,NSE:TIMETECHNO,NSE:TIMKEN,NSE:TINNARUBR,NSE:TORNTPHARM,NSE:TRENT,NSE:UNOMINDA,NSE:URBANCO,NSE:VADILALIND,NSE:VENUSPIPES,NSE:VSSL,NSE:WAKEFIT,NSE:WELCORP,NSE:XPROINDIA,NSE:YASHO,NSE:ZYDUSLIFE
+###INDICES,NSE:NIFTYSMLCAP250,NSE:NIFTYMIDSML400,###COMMODITIES,MCX:GOLDM1!,MCX:SILVERM1!,MCX:COPPER1!,MCX:ALUMINIUM1!,###WEEKLY RS21 WT1 UP,NSE:360ONE,NSE:ABB,NSE:ABBOTINDIA,NSE:ABCAPITAL,NSE:ACI,NSE:AEGISLOG,NSE:AEGISVOPAK,NSE:AEQUS,NSE:AEROFLEX,NSE:AETHER,NSE:AFFLE,NSE:AGARWALEYE,NSE:AJAXENGG,NSE:AKUMS,NSE:ALKEM,NSE:AMAGI,NSE:ANANDRATHI,NSE:ANGELONE,NSE:ANTHEM,NSE:APLLTD,NSE:APOLLOHOSP,NSE:ARFIN,NSE:ARVIND,NSE:ARVSMART,NSE:ASTERDM,NSE:ASTRAMICRO,NSE:AVALON,NSE:BALRAMCHIN,NSE:BANKBARODA,NSE:BBL,NSE:BELRISE,NSE:BEML,NSE:BIOCON,NSE:BLS,NSE:BLUESTONE,NSE:BSE,NSE:CARRARO,NSE:CENTUM,NSE:CHALET,NSE:CHEMPLASTS,NSE:CIPLA,NSE:CLEANMAX,NSE:CMPDI,NSE:COHANCE,NSE:COROMANDEL,NSE:CPPLUS,NSE:CRAFTSMAN,NSE:DATAPATTNS,NSE:DEEPAKNTR,NSE:DIAMONDYD,NSE:DODLA,NSE:EICHERMOT,NSE:EMAMILTD,NSE:EMUDHRA,NSE:ENDURANCE,NSE:ENGINERSIN,NSE:ENRIN,NSE:ETERNAL,NSE:EXIDEIND,NSE:FAZE3Q,NSE:FIEMIND,NSE:FINEORG,NSE:FORTIS,NSE:FRACTAL,NSE:GABRIEL,NSE:GALAPREC,NSE:GHCL,NSE:GLAXO,NSE:GLENMARK,NSE:GOKEX,NSE:GRANDOAK,NSE:GRASIM,NSE:GREAVESCOT,NSE:GROWW,NSE:GSPCROP,NSE:HARSHA,NSE:HAWKINCOOK,NSE:HDFCAMC,NSE:HINDPETRO,NSE:HINDUNILVR,NSE:HLEGLAS,NSE:HONASA,NSE:ICICIAMC,NSE:ICICIGI,NSE:INDOCO,NSE:INDUSINDBK,NSE:INGERRAND,NSE:INOXINDIA,NSE:IOC,NSE:ITC,NSE:ITCHOTELS,NSE:IVALUE,NSE:JSWCEMENT,NSE:JSWHL,NSE:JUBLINGREA,NSE:JUBLPHARMA,NSE:JUNIPER,NSE:JYOTICNC,NSE:KFINTECH,NSE:KIMS,NSE:KITEX,NSE:KPRMILL,NSE:KRSNAA,NSE:KSHINTL,NSE:LINCOLN,NSE:LODHA,NSE:LUMAXIND,NSE:LUMAXTECH,NSE:LUPIN,NSE:M&M,NSE:MANIPALHOS,NSE:MANKIND,NSE:MARICO,NSE:MAXHEALTH,NSE:MEESHO,NSE:METROPOLIS,NSE:MINDACORP,NSE:MOTILALOFS,NSE:MRF,NSE:MTARTECH,NSE:NATCOPHARM,NSE:NELCAST,NSE:NEPHROPLUS,NSE:NEULANDLAB,NSE:NGLFINE,NSE:NHPC,NSE:NRAIL,NSE:NRBBEARING,NSE:NYKAA,NSE:ORKLAINDIA,NSE:PGIL,NSE:PHOENIXLTD,NSE:PIDILITIND,NSE:PNGSREVA,NSE:POLYMED,NSE:POONAWALLA,NSE:POWERGRID,NSE:PPLPHARMA,NSE:PRIVISCL,NSE:PROTEAN,NSE:PWL,NSE:QPOWER,NSE:QUADFUTURE,NSE:QUICKHEAL,NSE:RBLBANK,NSE:RELIGARE,NSE:RKFORGE,NSE:RSL,NSE:RUBICON,NSE:SAATVIKGL,NSE:SAFARI,NSE:SAILIFE,NSE:SASKEN,NSE:SCPL,NSE:SEDEMAC,NSE:SENORES,NSE:SETL,NSE:SHAILY,NSE:SHARDAMOTR,NSE:SHILPAMED,NSE:SHOPERSTOP,NSE:SIEMENS,NSE:SJS,NSE:SOLARA,NSE:SOLARINDS,NSE:SONACOMS,NSE:SSWL,NSE:SUDARSCHEM,NSE:SUDEEPPHRM,NSE:SUNTECK,NSE:SWARAJ,NSE:SYNGENE,NSE:TATACAP,NSE:TBOTEK,NSE:TCPLPACK,NSE:TENNIND,NSE:TIMETECHNO,NSE:TIMKEN,NSE:TINNARUBR,NSE:TITAN,NSE:TORNTPHARM,NSE:TRENT,NSE:UDS,NSE:UNOMINDA,NSE:URBANCO,NSE:VADILALIND,NSE:VENUSPIPES,NSE:VSSL,NSE:WAKEFIT,NSE:XPROINDIA,NSE:YASHO,NSE:ZENSARTECH,NSE:ZYDUSLIFE
 ```
 
 ## All qualifying stocks
 
 | Symbol | Close | Week % | RS EMA21 | Previous | RS slope | WT1 | Previous WT1 | WT1 slope | Weeks |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [NSE:360ONE](https://in.tradingview.com/chart/?symbol=NSE:360ONE&interval=W) | 1292.30 | +4.77 | 56.3518 | 55.7086 | +0.6432 | 34.6903 | 31.3695 | +3.3208 | 316 |
-| [NSE:ABB](https://in.tradingview.com/chart/?symbol=NSE:ABB&interval=W) | 7588.00 | +0.17 | 345.0246 | 342.6626 | +2.3620 | 25.7171 | 21.9705 | +3.7466 | 316 |
-| [NSE:ABBOTINDIA](https://in.tradingview.com/chart/?symbol=NSE:ABBOTINDIA&interval=W) | 27290.00 | +1.19 | 1295.0654 | 1291.9901 | +3.0754 | 14.6828 | 12.5416 | +2.1412 | 316 |
-| [NSE:ACI](https://in.tradingview.com/chart/?symbol=NSE:ACI&interval=W) | 555.00 | -1.07 | 24.3720 | 24.1129 | +0.2591 | 1.9082 | -5.0195 | +6.9277 | 215 |
-| [NSE:AEGISLOG](https://in.tradingview.com/chart/?symbol=NSE:AEGISLOG&interval=W) | 1660.00 | +5.53 | 64.2108 | 62.5672 | +1.6436 | 41.7134 | 34.4052 | +7.3082 | 316 |
-| [NSE:AEGISVOPAK](https://in.tradingview.com/chart/?symbol=NSE:AEGISVOPAK&interval=W) | 311.95 | -2.44 | 13.7420 | 13.6007 | +0.1413 | 39.1089 | 36.9854 | +2.1235 | 83 |
-| [NSE:AEQUS](https://in.tradingview.com/chart/?symbol=NSE:AEQUS&interval=W) | 238.70 | +1.37 | 11.2130 | 11.1747 | +0.0384 | 2.4077 | 0.2034 | +2.2043 | 56 |
-| [NSE:AEROFLEX](https://in.tradingview.com/chart/?symbol=NSE:AEROFLEX&interval=W) | 501.00 | -5.92 | 23.5594 | 23.4813 | +0.0781 | 15.1307 | 14.3631 | +0.7676 | 175 |
-| [NSE:AETHER](https://in.tradingview.com/chart/?symbol=NSE:AETHER&interval=W) | 2108.00 | +0.86 | 83.6197 | 81.7405 | +1.8792 | 66.8982 | 63.9951 | +2.9031 | 240 |
-| [NSE:AFFLE](https://in.tradingview.com/chart/?symbol=NSE:AFFLE&interval=W) | 1544.50 | +1.75 | 73.9864 | 73.8815 | +0.1049 | 2.9145 | 2.5219 | +0.3926 | 316 |
-| [NSE:AGARWALEYE](https://in.tradingview.com/chart/?symbol=NSE:AGARWALEYE&interval=W) | 585.00 | +0.52 | 25.6507 | 25.3737 | +0.2770 | 51.5090 | 49.5059 | +2.0031 | 100 |
-| [NSE:AJAXENGG](https://in.tradingview.com/chart/?symbol=NSE:AJAXENGG&interval=W) | 760.00 | +0.93 | 29.5719 | 28.8368 | +0.7351 | 58.6503 | 50.8822 | +7.7682 | 98 |
-| [NSE:AKUMS](https://in.tradingview.com/chart/?symbol=NSE:AKUMS&interval=W) | 901.05 | -5.46 | 37.9904 | 37.4119 | +0.5785 | 59.9915 | 59.3301 | +0.6614 | 126 |
-| [NSE:ALKEM](https://in.tradingview.com/chart/?symbol=NSE:ALKEM&interval=W) | 5292.00 | -0.38 | 253.9798 | 253.6679 | +0.3119 | -6.2596 | -11.7194 | +5.4598 | 316 |
-| [NSE:AMAGI](https://in.tradingview.com/chart/?symbol=NSE:AMAGI&interval=W) | 605.00 | +5.03 | 26.9044 | 26.6556 | +0.2488 | 15.4397 | 4.6596 | +10.7801 | 50 |
-| [NSE:ANANDRATHI](https://in.tradingview.com/chart/?symbol=NSE:ANANDRATHI&interval=W) | 2477.10 | -0.01 | 114.5932 | 114.0181 | +0.5751 | 39.1864 | 37.2455 | +1.9409 | 264 |
-| [NSE:ANTHEM](https://in.tradingview.com/chart/?symbol=NSE:ANTHEM&interval=W) | 1070.90 | +0.41 | 45.3666 | 44.7006 | +0.6660 | 59.1740 | 57.7737 | +1.4003 | 76 |
-| [NSE:APLLTD](https://in.tradingview.com/chart/?symbol=NSE:APLLTD&interval=W) | 1148.00 | -1.96 | 46.3571 | 45.4155 | +0.9416 | 58.0103 | 56.6249 | +1.3855 | 316 |
-| [NSE:APOLLOHOSP](https://in.tradingview.com/chart/?symbol=NSE:APOLLOHOSP&interval=W) | 9600.00 | +1.17 | 429.3948 | 425.6950 | +3.6998 | 39.6620 | 37.9590 | +1.7030 | 316 |
-| [NSE:ARFIN](https://in.tradingview.com/chart/?symbol=NSE:ARFIN&interval=W) | 118.80 | +1.76 | 4.8973 | 4.8099 | +0.0874 | 60.1243 | 59.6051 | +0.5191 | 76 |
-| [NSE:ARVIND](https://in.tradingview.com/chart/?symbol=NSE:ARVIND&interval=W) | 555.60 | +2.32 | 25.1859 | 25.0052 | +0.1807 | 21.7135 | 18.9374 | +2.7761 | 316 |
-| [NSE:ARVSMART](https://in.tradingview.com/chart/?symbol=NSE:ARVSMART&interval=W) | 648.00 | -0.15 | 30.3037 | 30.1859 | +0.1178 | 31.1098 | 31.0515 | +0.0583 | 316 |
-| [NSE:ASTERDM](https://in.tradingview.com/chart/?symbol=NSE:ASTERDM&interval=W) | 855.55 | -2.22 | 37.5009 | 37.0945 | +0.4064 | 32.1042 | 27.0972 | +5.0070 | 316 |
-| [NSE:ASTRAMICRO](https://in.tradingview.com/chart/?symbol=NSE:ASTRAMICRO&interval=W) | 1870.80 | -1.43 | 81.2911 | 80.3314 | +0.9597 | 41.0325 | 35.0773 | +5.9552 | 316 |
-| [NSE:AVALON](https://in.tradingview.com/chart/?symbol=NSE:AVALON&interval=W) | 2095.00 | -12.01 | 97.6385 | 97.2243 | +0.4142 | 24.7254 | 23.4947 | +1.2307 | 194 |
-| [NSE:BALRAMCHIN](https://in.tradingview.com/chart/?symbol=NSE:BALRAMCHIN&interval=W) | 688.95 | +7.15 | 31.3551 | 31.1436 | +0.2116 | 22.4509 | 21.0081 | +1.4428 | 316 |
-| [NSE:BANKBARODA](https://in.tradingview.com/chart/?symbol=NSE:BANKBARODA&interval=W) | 289.60 | -1.35 | 12.9814 | 12.8725 | +0.1088 | 33.8309 | 33.0124 | +0.8184 | 316 |
-| [NSE:BBL](https://in.tradingview.com/chart/?symbol=NSE:BBL&interval=W) | 2841.70 | +0.84 | 121.6041 | 119.9588 | +1.6453 | 22.5498 | 11.5031 | +11.0467 | 316 |
-| [NSE:BELRISE](https://in.tradingview.com/chart/?symbol=NSE:BELRISE&interval=W) | 280.70 | -4.03 | 11.5781 | 11.3722 | +0.2059 | 40.3866 | 31.6734 | +8.7132 | 84 |
-| [NSE:BHEL](https://in.tradingview.com/chart/?symbol=NSE:BHEL&interval=W) | 442.40 | -1.97 | 20.4414 | 20.3362 | +0.1052 | 42.2740 | 41.9172 | +0.3568 | 316 |
-| [NSE:BIOCON](https://in.tradingview.com/chart/?symbol=NSE:BIOCON&interval=W) | 430.00 | +2.09 | 18.8917 | 18.6918 | +0.1999 | 15.9848 | 8.6025 | +7.3823 | 316 |
-| [NSE:BLS](https://in.tradingview.com/chart/?symbol=NSE:BLS&interval=W) | 278.00 | -0.05 | 11.8519 | 11.6865 | +0.1654 | 16.9244 | 8.3883 | +8.5361 | 316 |
-| [NSE:BLUESTONE](https://in.tradingview.com/chart/?symbol=NSE:BLUESTONE&interval=W) | 780.10 | +0.59 | 35.1660 | 34.8927 | +0.2733 | 6.0199 | -0.6212 | +6.6411 | 72 |
-| [NSE:CARRARO](https://in.tradingview.com/chart/?symbol=NSE:CARRARO&interval=W) | 627.00 | -1.72 | 26.5285 | 26.1352 | +0.3933 | 11.1827 | 4.5990 | +6.5837 | 105 |
-| [NSE:CEMPRO](https://in.tradingview.com/chart/?symbol=NSE:CEMPRO&interval=W) | 1369.90 | -0.95 | 61.8983 | 61.4328 | +0.4655 | 26.1988 | 25.8133 | +0.3854 | 316 |
-| [NSE:CENTUM](https://in.tradingview.com/chart/?symbol=NSE:CENTUM&interval=W) | 5079.90 | -4.74 | 208.2105 | 204.3521 | +3.8584 | 63.1202 | 60.5613 | +2.5589 | 316 |
-| [NSE:CHALET](https://in.tradingview.com/chart/?symbol=NSE:CHALET&interval=W) | 955.00 | +3.19 | 41.7586 | 41.2949 | +0.4638 | 40.1761 | 33.5382 | +6.6379 | 316 |
-| [NSE:CHEMPLASTS](https://in.tradingview.com/chart/?symbol=NSE:CHEMPLASTS&interval=W) | 344.35 | -0.99 | 12.3843 | 11.9498 | +0.4345 | 55.1010 | 53.0294 | +2.0716 | 280 |
-| [NSE:CIPLA](https://in.tradingview.com/chart/?symbol=NSE:CIPLA&interval=W) | 1504.00 | -1.83 | 69.4597 | 69.0988 | +0.3609 | 37.2400 | 36.1320 | +1.1080 | 316 |
-| [NSE:CLEANMAX](https://in.tradingview.com/chart/?symbol=NSE:CLEANMAX&interval=W) | 1289.00 | +2.63 | 61.1532 | 61.0062 | +0.1470 | 7.4979 | 4.8246 | +2.6733 | 44 |
-| [NSE:COHANCE](https://in.tradingview.com/chart/?symbol=NSE:COHANCE&interval=W) | 598.00 | -0.33 | 24.0349 | 23.5332 | +0.5017 | 72.8486 | 70.7092 | +2.1394 | 316 |
-| [NSE:COROMANDEL](https://in.tradingview.com/chart/?symbol=NSE:COROMANDEL&interval=W) | 1985.40 | -4.55 | 94.1106 | 93.8761 | +0.2345 | 12.6697 | 10.8557 | +1.8140 | 316 |
-| [NSE:CPPLUS](https://in.tradingview.com/chart/?symbol=NSE:CPPLUS&interval=W) | 4595.90 | +4.57 | 192.1729 | 189.0621 | +3.1108 | 65.1571 | 62.0312 | +3.1258 | 74 |
-| [NSE:CRAFTSMAN](https://in.tradingview.com/chart/?symbol=NSE:CRAFTSMAN&interval=W) | 14070.00 | +5.42 | 559.3823 | 546.9648 | +12.4175 | 73.7899 | 71.6641 | +2.1258 | 302 |
-| [NSE:DATAPATTNS](https://in.tradingview.com/chart/?symbol=NSE:DATAPATTNS&interval=W) | 5051.00 | -3.12 | 214.9600 | 211.9169 | +3.0431 | 34.9953 | 30.5999 | +4.3954 | 263 |
-| [NSE:DELHIVERY](https://in.tradingview.com/chart/?symbol=NSE:DELHIVERY&interval=W) | 462.60 | +1.00 | 21.5268 | 21.4320 | +0.0948 | 10.9169 | 8.9898 | +1.9271 | 241 |
-| [NSE:DODLA](https://in.tradingview.com/chart/?symbol=NSE:DODLA&interval=W) | 1103.50 | +1.13 | 50.5819 | 50.2789 | +0.3029 | -3.2232 | -12.7598 | +9.5366 | 288 |
-| [NSE:EICHERMOT](https://in.tradingview.com/chart/?symbol=NSE:EICHERMOT&interval=W) | 8505.00 | +1.81 | 378.8883 | 375.4577 | +3.4307 | 40.8957 | 38.7418 | +2.1539 | 316 |
-| [NSE:EMAMILTD](https://in.tradingview.com/chart/?symbol=NSE:EMAMILTD&interval=W) | 441.50 | +10.94 | 19.4739 | 19.2764 | +0.1975 | 12.8064 | 2.8700 | +9.9364 | 316 |
-| [NSE:EMUDHRA](https://in.tradingview.com/chart/?symbol=NSE:EMUDHRA&interval=W) | 619.65 | +6.95 | 23.9235 | 23.3055 | +0.6181 | 15.6693 | 10.1534 | +5.5159 | 240 |
-| [NSE:ENDURANCE](https://in.tradingview.com/chart/?symbol=NSE:ENDURANCE&interval=W) | 3135.00 | +9.04 | 129.4770 | 127.1941 | +2.2829 | 28.9563 | 20.2379 | +8.7183 | 316 |
-| [NSE:ENGINERSIN](https://in.tradingview.com/chart/?symbol=NSE:ENGINERSIN&interval=W) | 340.40 | +2.28 | 13.9690 | 13.7122 | +0.2568 | 55.6495 | 51.0121 | +4.6374 | 316 |
-| [NSE:ENRIN](https://in.tradingview.com/chart/?symbol=NSE:ENRIN&interval=W) | 3320.00 | -0.75 | 154.8141 | 154.1661 | +0.6480 | 9.3953 | 7.6985 | +1.6968 | 81 |
-| [NSE:ETERNAL](https://in.tradingview.com/chart/?symbol=NSE:ETERNAL&interval=W) | 416.15 | +2.30 | 17.1694 | 16.8646 | +0.3048 | 71.5528 | 71.2208 | +0.3320 | 285 |
-| [NSE:EXIDEIND](https://in.tradingview.com/chart/?symbol=NSE:EXIDEIND&interval=W) | 409.80 | +0.18 | 19.0852 | 19.0028 | +0.0824 | 2.5991 | -2.2230 | +4.8221 | 316 |
-| [NSE:FAZE3Q](https://in.tradingview.com/chart/?symbol=NSE:FAZE3Q&interval=W) | 656.90 | -2.16 | 26.7882 | 26.2757 | +0.5126 | 31.2574 | 29.1338 | +2.1237 | 216 |
-| [NSE:FIEMIND](https://in.tradingview.com/chart/?symbol=NSE:FIEMIND&interval=W) | 2148.00 | +5.27 | 99.0013 | 98.4659 | +0.5354 | 4.4856 | -0.5082 | +4.9938 | 316 |
-| [NSE:FINEORG](https://in.tradingview.com/chart/?symbol=NSE:FINEORG&interval=W) | 6993.00 | -1.96 | 277.8963 | 271.7122 | +6.1842 | 81.3330 | 78.4919 | +2.8411 | 316 |
-| [NSE:FORTIS](https://in.tradingview.com/chart/?symbol=NSE:FORTIS&interval=W) | 908.05 | -0.05 | 41.4451 | 41.1780 | +0.2670 | 1.6512 | -5.1331 | +6.7844 | 316 |
-| [NSE:FRACTAL](https://in.tradingview.com/chart/?symbol=NSE:FRACTAL&interval=W) | 848.00 | +3.91 | 39.4430 | 39.2675 | +0.1755 | 12.1696 | 9.1215 | +3.0481 | 46 |
-| [NSE:GABRIEL](https://in.tradingview.com/chart/?symbol=NSE:GABRIEL&interval=W) | 1538.00 | +8.73 | 68.5530 | 67.9363 | +0.6167 | 43.1391 | 43.1132 | +0.0260 | 316 |
-| [NSE:GALAPREC](https://in.tradingview.com/chart/?symbol=NSE:GALAPREC&interval=W) | 1346.00 | -4.67 | 56.1959 | 55.2762 | +0.9196 | 60.3544 | 56.4309 | +3.9235 | 121 |
-| [NSE:GHCL](https://in.tradingview.com/chart/?symbol=NSE:GHCL&interval=W) | 441.10 | -4.04 | 21.0301 | 20.9901 | +0.0400 | 6.2782 | 4.6611 | +1.6171 | 316 |
-| [NSE:GLAXO](https://in.tradingview.com/chart/?symbol=NSE:GLAXO&interval=W) | 2892.80 | +5.69 | 130.9162 | 129.9538 | +0.9624 | 26.4286 | 23.1851 | +3.2435 | 316 |
-| [NSE:GLENMARK](https://in.tradingview.com/chart/?symbol=NSE:GLENMARK&interval=W) | 3355.00 | +1.97 | 130.9075 | 127.6988 | +3.2087 | 66.6998 | 64.9924 | +1.7074 | 316 |
-| [NSE:GOKEX](https://in.tradingview.com/chart/?symbol=NSE:GOKEX&interval=W) | 940.10 | +0.44 | 38.3837 | 37.6548 | +0.7289 | 30.6613 | 26.4432 | +4.2180 | 316 |
-| [NSE:GRANDOAK](https://in.tradingview.com/chart/?symbol=NSE:GRANDOAK&interval=W) | 58.61 | -18.52 | 1.9526 | 1.8632 | +0.0895 | 6.4527 | -6.2028 | +12.6555 | 37 |
-| [NSE:GRASIM](https://in.tradingview.com/chart/?symbol=NSE:GRASIM&interval=W) | 3130.60 | +0.21 | 149.3525 | 149.0784 | +0.2740 | 11.1054 | 9.2267 | +1.8787 | 316 |
-| [NSE:GREAVESCOT](https://in.tradingview.com/chart/?symbol=NSE:GREAVESCOT&interval=W) | 364.80 | -1.94 | 13.2024 | 12.7504 | +0.4521 | 60.4693 | 60.3588 | +0.1105 | 316 |
-| [NSE:GROWW](https://in.tradingview.com/chart/?symbol=NSE:GROWW&interval=W) | 247.50 | +3.12 | 10.4634 | 10.3074 | +0.1561 | 48.6993 | 46.8677 | +1.8316 | 60 |
-| [NSE:GSPCROP](https://in.tradingview.com/chart/?symbol=NSE:GSPCROP&interval=W) | 526.00 | -2.77 | 23.5091 | 23.3046 | +0.2045 | 18.7578 | 13.9846 | +4.7731 | 41 |
-| [NSE:HARSHA](https://in.tradingview.com/chart/?symbol=NSE:HARSHA&interval=W) | 530.00 | +2.91 | 21.6776 | 21.2705 | +0.4071 | 40.4438 | 26.4311 | +14.0127 | 223 |
-| [NSE:HAWKINCOOK](https://in.tradingview.com/chart/?symbol=NSE:HAWKINCOOK&interval=W) | 8528.00 | +2.33 | 394.7048 | 392.7440 | +1.9608 | 16.0977 | 9.6251 | +6.4726 | 37 |
-| [NSE:HDFCAMC](https://in.tradingview.com/chart/?symbol=NSE:HDFCAMC&interval=W) | 2678.00 | +1.94 | 124.3785 | 123.8059 | +0.5726 | 12.3415 | 10.6910 | +1.6505 | 316 |
-| [NSE:HINDPETRO](https://in.tradingview.com/chart/?symbol=NSE:HINDPETRO&interval=W) | 394.80 | +0.46 | 18.2660 | 18.1746 | +0.0914 | 14.8438 | 10.8105 | +4.0334 | 316 |
-| [NSE:HLEGLAS](https://in.tradingview.com/chart/?symbol=NSE:HLEGLAS&interval=W) | 510.90 | -1.37 | 20.7415 | 20.3336 | +0.4079 | 42.1908 | 38.1194 | +4.0714 | 306 |
-| [NSE:HONASA](https://in.tradingview.com/chart/?symbol=NSE:HONASA&interval=W) | 581.00 | +1.10 | 24.1127 | 23.7014 | +0.4114 | 58.5067 | 56.7061 | +1.8006 | 165 |
-| [NSE:ICICIAMC](https://in.tradingview.com/chart/?symbol=NSE:ICICIAMC&interval=W) | 2962.00 | +0.06 | 143.6885 | 143.6672 | +0.0213 | -23.3201 | -28.6734 | +5.3533 | 55 |
-| [NSE:ICICIGI](https://in.tradingview.com/chart/?symbol=NSE:ICICIGI&interval=W) | 1735.00 | +4.02 | 80.6425 | 80.2776 | +0.3648 | 8.9424 | 3.2434 | +5.6990 | 316 |
-| [NSE:IDEAFORGE](https://in.tradingview.com/chart/?symbol=NSE:IDEAFORGE&interval=W) | 822.00 | -8.78 | 37.7952 | 37.5812 | +0.2140 | 19.4984 | 19.0421 | +0.4563 | 93 |
-| [NSE:INDOCO](https://in.tradingview.com/chart/?symbol=NSE:INDOCO&interval=W) | 259.00 | +4.02 | 11.4700 | 11.3587 | +0.1113 | 19.1142 | 8.8635 | +10.2507 | 316 |
-| [NSE:INDUSINDBK](https://in.tradingview.com/chart/?symbol=NSE:INDUSINDBK&interval=W) | 1005.50 | -0.54 | 45.8502 | 45.5502 | +0.3000 | 21.3134 | 16.5837 | +4.7297 | 316 |
-| [NSE:INGERRAND](https://in.tradingview.com/chart/?symbol=NSE:INGERRAND&interval=W) | 4200.00 | +4.69 | 197.8673 | 197.2494 | +0.6180 | -9.8376 | -17.5168 | +7.6792 | 316 |
-| [NSE:INOXINDIA](https://in.tradingview.com/chart/?symbol=NSE:INOXINDIA&interval=W) | 2650.00 | -2.07 | 105.4054 | 103.0716 | +2.3338 | 59.2321 | 56.5381 | +2.6941 | 159 |
-| [NSE:IOC](https://in.tradingview.com/chart/?symbol=NSE:IOC&interval=W) | 146.63 | +0.09 | 6.8513 | 6.8241 | +0.0272 | 11.5688 | 8.6337 | +2.9351 | 316 |
-| [NSE:ITC](https://in.tradingview.com/chart/?symbol=NSE:ITC&interval=W) | 296.10 | +0.07 | 13.9122 | 13.8648 | +0.0473 | 18.2484 | 17.6152 | +0.6332 | 316 |
-| [NSE:ITCHOTELS](https://in.tradingview.com/chart/?symbol=NSE:ITCHOTELS&interval=W) | 201.20 | +2.49 | 8.6985 | 8.5908 | +0.1076 | 47.5438 | 46.7057 | +0.8381 | 101 |
-| [NSE:IVALUE](https://in.tradingview.com/chart/?symbol=NSE:IVALUE&interval=W) | 337.50 | +10.58 | 12.4408 | 12.0452 | +0.3956 | 26.1117 | 18.1078 | +8.0039 | 67 |
-| [NSE:JNPR](https://in.tradingview.com/chart/?symbol=NSE:JNPR&interval=W) | 254.90 | +1.03 | 12.0743 | 12.0434 | +0.0309 | -2.1680 | -5.5373 | +3.3692 | 22 |
-| [NSE:JSWCEMENT](https://in.tradingview.com/chart/?symbol=NSE:JSWCEMENT&interval=W) | 127.50 | +3.68 | 5.9606 | 5.9372 | +0.0234 | 5.7490 | 2.6539 | +3.0951 | 73 |
-| [NSE:JSWHL](https://in.tradingview.com/chart/?symbol=NSE:JSWHL&interval=W) | 12600.00 | -6.67 | 562.1042 | 557.1006 | +5.0037 | -12.4260 | -26.1485 | +13.7225 | 316 |
-| [NSE:JUBLINGREA](https://in.tradingview.com/chart/?symbol=NSE:JUBLINGREA&interval=W) | 625.00 | -5.32 | 30.0589 | 30.0283 | +0.0305 | -21.8892 | -30.2723 | +8.3831 | 303 |
-| [NSE:JUBLPHARMA](https://in.tradingview.com/chart/?symbol=NSE:JUBLPHARMA&interval=W) | 1144.00 | -2.60 | 49.1746 | 48.5342 | +0.6404 | 38.0854 | 33.8531 | +4.2323 | 316 |
-| [NSE:JUNIPER](https://in.tradingview.com/chart/?symbol=NSE:JUNIPER&interval=W) | 210.50 | -2.95 | 9.9995 | 9.9768 | +0.0227 | 2.1370 | -1.7085 | +3.8455 | 149 |
-| [NSE:JYOTICNC](https://in.tradingview.com/chart/?symbol=NSE:JYOTICNC&interval=W) | 1226.30 | +5.49 | 50.2428 | 49.3094 | +0.9334 | 54.9588 | 52.6798 | +2.2790 | 155 |
-| [NSE:KFINTECH](https://in.tradingview.com/chart/?symbol=NSE:KFINTECH&interval=W) | 989.00 | +2.38 | 45.2509 | 44.9712 | +0.2797 | 27.2990 | 25.6095 | +1.6895 | 210 |
-| [NSE:KIMS](https://in.tradingview.com/chart/?symbol=NSE:KIMS&interval=W) | 789.00 | +5.88 | 36.4454 | 36.2568 | +0.1886 | 8.3436 | 2.3696 | +5.9740 | 288 |
-| [NSE:KITEX](https://in.tradingview.com/chart/?symbol=NSE:KITEX&interval=W) | 175.59 | +4.99 | 7.1651 | 7.0285 | +0.1366 | 21.4564 | 18.0256 | +3.4308 | 316 |
-| [NSE:KPRMILL](https://in.tradingview.com/chart/?symbol=NSE:KPRMILL&interval=W) | 1238.00 | +0.96 | 55.9808 | 55.5643 | +0.4165 | 45.5320 | 45.1826 | +0.3495 | 316 |
-| [NSE:KRSNAA](https://in.tradingview.com/chart/?symbol=NSE:KRSNAA&interval=W) | 548.00 | -2.82 | 26.1256 | 26.0758 | +0.0498 | -12.6387 | -19.9174 | +7.2786 | 281 |
-| [NSE:KSHINTL](https://in.tradingview.com/chart/?symbol=NSE:KSHINTL&interval=W) | 1134.00 | -2.49 | 48.6637 | 48.0208 | +0.6429 | 50.2715 | 47.4278 | +2.8437 | 54 |
-| [NSE:LINCOLN](https://in.tradingview.com/chart/?symbol=NSE:LINCOLN&interval=W) | 637.00 | -2.75 | 27.4775 | 27.1305 | +0.3470 | -12.3179 | -24.8788 | +12.5609 | 316 |
-| [NSE:LODHA](https://in.tradingview.com/chart/?symbol=NSE:LODHA&interval=W) | 1255.00 | +5.73 | 56.1411 | 55.6580 | +0.4830 | 27.4557 | 25.4807 | +1.9750 | 298 |
-| [NSE:LUMAXIND](https://in.tradingview.com/chart/?symbol=NSE:LUMAXIND&interval=W) | 6062.00 | +6.16 | 268.1503 | 265.5146 | +2.6357 | 8.3403 | -6.4017 | +14.7419 | 316 |
-| [NSE:LUMAXTECH](https://in.tradingview.com/chart/?symbol=NSE:LUMAXTECH&interval=W) | 2877.50 | +11.44 | 106.3771 | 103.0351 | +3.3419 | 62.2677 | 56.9355 | +5.3322 | 316 |
-| [NSE:LUPIN](https://in.tradingview.com/chart/?symbol=NSE:LUPIN&interval=W) | 2109.00 | -0.58 | 101.9128 | 101.8580 | +0.0548 | 0.4019 | -0.5870 | +0.9889 | 316 |
-| [NSE:M&M](https://in.tradingview.com/chart/?symbol=NSE:M&M&interval=W) | 3457.80 | +0.02 | 158.4161 | 157.4588 | +0.9573 | 22.3565 | 21.2992 | +1.0573 | 316 |
-| [NSE:MANIPALHOS](https://in.tradingview.com/chart/?symbol=NSE:MANIPALHOS&interval=W) | 802.00 | +0.28 | 34.8389 | 34.4265 | +0.4124 | 45.8901 | 43.1670 | +2.7231 | 22 |
-| [NSE:MANKIND](https://in.tradingview.com/chart/?symbol=NSE:MANKIND&interval=W) | 2849.80 | +0.91 | 125.1489 | 123.8187 | +1.3302 | 45.7079 | 44.3782 | +1.3297 | 191 |
-| [NSE:MARICO](https://in.tradingview.com/chart/?symbol=NSE:MARICO&interval=W) | 939.15 | -1.49 | 42.4706 | 42.1551 | +0.3156 | 38.8349 | 38.6911 | +0.1438 | 316 |
-| [NSE:MAXHEALTH](https://in.tradingview.com/chart/?symbol=NSE:MAXHEALTH&interval=W) | 1110.70 | +0.97 | 49.7257 | 49.3022 | +0.4235 | 15.2269 | 11.8542 | +3.3728 | 316 |
-| [NSE:MEESHO](https://in.tradingview.com/chart/?symbol=NSE:MEESHO&interval=W) | 281.75 | +6.12 | 11.5716 | 11.3599 | +0.2117 | 68.8946 | 68.5661 | +0.3285 | 56 |
-| [NSE:METROPOLIS](https://in.tradingview.com/chart/?symbol=NSE:METROPOLIS&interval=W) | 669.80 | +6.32 | 28.2328 | 27.8020 | +0.4308 | 51.3522 | 46.2768 | +5.0755 | 316 |
-| [NSE:MGL](https://in.tradingview.com/chart/?symbol=NSE:MGL&interval=W) | 1112.00 | -0.54 | 52.9685 | 52.8630 | +0.1055 | 1.5448 | -0.5518 | +2.0966 | 316 |
-| [NSE:MINDACORP](https://in.tradingview.com/chart/?symbol=NSE:MINDACORP&interval=W) | 816.45 | -0.31 | 34.6187 | 34.1141 | +0.5047 | 42.5637 | 38.4767 | +4.0871 | 316 |
-| [NSE:MOTILALOFS](https://in.tradingview.com/chart/?symbol=NSE:MOTILALOFS&interval=W) | 1347.80 | +3.92 | 54.7393 | 53.6653 | +1.0740 | 62.4226 | 61.8310 | +0.5916 | 316 |
-| [NSE:MRF](https://in.tradingview.com/chart/?symbol=NSE:MRF&interval=W) | 134800.00 | +3.36 | 6220.7720 | 6187.9557 | +32.8163 | 9.5563 | 2.2384 | +7.3180 | 316 |
-| [NSE:MTARTECH](https://in.tradingview.com/chart/?symbol=NSE:MTARTECH&interval=W) | 7190.00 | -2.71 | 325.4691 | 323.0851 | +2.3840 | 11.2876 | 8.2596 | +3.0280 | 93 |
-| [NSE:NATCOPHARM](https://in.tradingview.com/chart/?symbol=NSE:NATCOPHARM&interval=W) | 870.40 | +0.86 | 40.9202 | 40.7836 | +0.1366 | -0.9193 | -7.7772 | +6.8578 | 316 |
-| [NSE:NELCAST](https://in.tradingview.com/chart/?symbol=NSE:NELCAST&interval=W) | 213.90 | +3.11 | 7.6534 | 7.3796 | +0.2738 | 56.7631 | 55.2381 | +1.5250 | 316 |
-| [NSE:NEPHROPLUS](https://in.tradingview.com/chart/?symbol=NSE:NEPHROPLUS&interval=W) | 692.00 | +0.32 | 32.0236 | 31.8640 | +0.1596 | 24.1982 | 21.1848 | +3.0134 | 55 |
-| [NSE:NEULANDLAB](https://in.tradingview.com/chart/?symbol=NSE:NEULANDLAB&interval=W) | 23095.00 | -2.57 | 1024.5496 | 1014.8030 | +9.7466 | 38.1676 | 34.8367 | +3.3309 | 316 |
-| [NSE:NGLFINE](https://in.tradingview.com/chart/?symbol=NSE:NGLFINE&interval=W) | 3200.00 | +3.83 | 139.4755 | 137.8766 | +1.5989 | 24.6555 | 14.9226 | +9.7329 | 235 |
-| [NSE:NHPC](https://in.tradingview.com/chart/?symbol=NSE:NHPC&interval=W) | 77.28 | +0.97 | 3.6963 | 3.6904 | +0.0058 | 0.2509 | -2.1832 | +2.4341 | 316 |
-| [NSE:NRAIL](https://in.tradingview.com/chart/?symbol=NSE:NRAIL&interval=W) | 731.90 | +0.40 | 30.4086 | 29.8937 | +0.5149 | 42.2134 | 34.9401 | +7.2734 | 316 |
-| [NSE:NRBBEARING](https://in.tradingview.com/chart/?symbol=NSE:NRBBEARING&interval=W) | 527.00 | +2.93 | 22.7359 | 22.4492 | +0.2867 | 30.0063 | 26.8078 | +3.1985 | 316 |
-| [NSE:NYKAA](https://in.tradingview.com/chart/?symbol=NSE:NYKAA&interval=W) | 384.00 | +2.25 | 16.8796 | 16.7020 | +0.1776 | 64.5747 | 64.3725 | +0.2022 | 269 |
-| [NSE:PARAS](https://in.tradingview.com/chart/?symbol=NSE:PARAS&interval=W) | 1483.00 | -5.91 | 65.0134 | 64.3100 | +0.7035 | 45.7243 | 45.4155 | +0.3087 | 275 |
-| [NSE:PGIL](https://in.tradingview.com/chart/?symbol=NSE:PGIL&interval=W) | 1665.00 | -3.92 | 75.7869 | 75.2766 | +0.5103 | 18.0870 | 13.8375 | +4.2495 | 316 |
-| [NSE:PHOENIXLTD](https://in.tradingview.com/chart/?symbol=NSE:PHOENIXLTD&interval=W) | 2401.00 | +4.40 | 102.1053 | 100.6512 | +1.4542 | 55.7526 | 52.9717 | +2.7809 | 316 |
-| [NSE:PIDILITIND](https://in.tradingview.com/chart/?symbol=NSE:PIDILITIND&interval=W) | 1580.00 | -0.13 | 75.4822 | 75.3544 | +0.1278 | 18.2529 | 17.9916 | +0.2614 | 316 |
-| [NSE:PNGSREVA](https://in.tradingview.com/chart/?symbol=NSE:PNGSREVA&interval=W) | 542.00 | +4.23 | 25.9480 | 25.9096 | +0.0384 | 11.2434 | 10.5461 | +0.6972 | 44 |
-| [NSE:POLYMED](https://in.tradingview.com/chart/?symbol=NSE:POLYMED&interval=W) | 1932.00 | -1.93 | 81.2759 | 80.0173 | +1.2586 | 26.1421 | 17.1892 | +8.9529 | 316 |
-| [NSE:POONAWALLA](https://in.tradingview.com/chart/?symbol=NSE:POONAWALLA&interval=W) | 523.00 | -1.53 | 23.4384 | 23.2414 | +0.1970 | 42.2093 | 41.1058 | +1.1035 | 316 |
-| [NSE:POWERGRID](https://in.tradingview.com/chart/?symbol=NSE:POWERGRID&interval=W) | 271.50 | +1.88 | 12.9191 | 12.8920 | +0.0271 | -0.3464 | -7.3576 | +7.0112 | 316 |
-| [NSE:PRIVISCL](https://in.tradingview.com/chart/?symbol=NSE:PRIVISCL&interval=W) | 4123.00 | +0.32 | 175.9912 | 173.5597 | +2.4315 | 50.0136 | 45.7230 | +4.2906 | 316 |
-| [NSE:PROTEAN](https://in.tradingview.com/chart/?symbol=NSE:PROTEAN&interval=W) | 690.00 | -2.61 | 31.4987 | 31.2964 | +0.2023 | 34.3109 | 34.0671 | +0.2438 | 100 |
-| [NSE:PWL](https://in.tradingview.com/chart/?symbol=NSE:PWL&interval=W) | 141.10 | -1.40 | 6.4477 | 6.4070 | +0.0407 | 50.1483 | 49.3808 | +0.7675 | 59 |
-| [NSE:QUADFUTURE](https://in.tradingview.com/chart/?symbol=NSE:QUADFUTURE&interval=W) | 461.00 | +0.88 | 20.6833 | 20.5119 | +0.1713 | 18.0548 | 13.2362 | +4.8185 | 103 |
-| [NSE:QUICKHEAL](https://in.tradingview.com/chart/?symbol=NSE:QUICKHEAL&interval=W) | 217.46 | -11.48 | 8.8581 | 8.6875 | +0.1707 | 40.1249 | 39.3800 | +0.7449 | 316 |
-| [NSE:RELIGARE](https://in.tradingview.com/chart/?symbol=NSE:RELIGARE&interval=W) | 230.10 | -0.17 | 11.1213 | 11.1156 | +0.0058 | -10.0319 | -17.7475 | +7.7156 | 316 |
-| [NSE:RKFORGE](https://in.tradingview.com/chart/?symbol=NSE:RKFORGE&interval=W) | 914.90 | +4.32 | 36.5917 | 35.8060 | +0.7857 | 62.4419 | 60.9162 | +1.5257 | 316 |
-| [NSE:RUBICON](https://in.tradingview.com/chart/?symbol=NSE:RUBICON&interval=W) | 2110.00 | +0.58 | 85.1530 | 83.4173 | +1.7356 | 60.3216 | 60.1741 | +0.1475 | 64 |
-| [NSE:SAFARI](https://in.tradingview.com/chart/?symbol=NSE:SAFARI&interval=W) | 1602.00 | -4.70 | 72.9209 | 72.4301 | +0.4908 | 4.7945 | 0.9651 | +3.8294 | 316 |
-| [NSE:SAILIFE](https://in.tradingview.com/chart/?symbol=NSE:SAILIFE&interval=W) | 2183.90 | -2.89 | 84.2993 | 82.1193 | +2.1800 | 74.4427 | 73.6549 | +0.7878 | 107 |
-| [NSE:SASKEN](https://in.tradingview.com/chart/?symbol=NSE:SASKEN&interval=W) | 2224.80 | +2.53 | 92.5144 | 90.9572 | +1.5572 | 35.4191 | 31.4942 | +3.9250 | 316 |
-| [NSE:SEDEMAC](https://in.tradingview.com/chart/?symbol=NSE:SEDEMAC&interval=W) | 3730.00 | +2.29 | 154.8472 | 152.2106 | +2.6366 | 64.5893 | 62.3622 | +2.2271 | 43 |
-| [NSE:SETL](https://in.tradingview.com/chart/?symbol=NSE:SETL&interval=W) | 502.95 | -10.08 | 19.0668 | 18.5301 | +0.5368 | 62.1961 | 59.5778 | +2.6183 | 103 |
-| [NSE:SHAILY](https://in.tradingview.com/chart/?symbol=NSE:SHAILY&interval=W) | 3772.50 | -2.52 | 159.5271 | 157.1520 | +2.3751 | 61.6143 | 59.2289 | +2.3853 | 248 |
-| [NSE:SHARDAMOTR](https://in.tradingview.com/chart/?symbol=NSE:SHARDAMOTR&interval=W) | 1113.40 | -1.02 | 47.6152 | 46.9676 | +0.6477 | 49.5042 | 47.9226 | +1.5816 | 316 |
-| [NSE:SHILPAMED](https://in.tradingview.com/chart/?symbol=NSE:SHILPAMED&interval=W) | 943.00 | -1.57 | 42.5926 | 42.2706 | +0.3221 | 32.8170 | 32.5195 | +0.2975 | 316 |
-| [NSE:SHOPERSTOP](https://in.tradingview.com/chart/?symbol=NSE:SHOPERSTOP&interval=W) | 433.00 | +5.74 | 18.7142 | 18.4820 | +0.2322 | 29.3043 | 21.5646 | +7.7397 | 316 |
-| [NSE:SIEMENS](https://in.tradingview.com/chart/?symbol=NSE:SIEMENS&interval=W) | 3791.30 | +1.97 | 177.6181 | 176.9608 | +0.6573 | 11.9349 | 8.2159 | +3.7190 | 316 |
-| [NSE:SJS](https://in.tradingview.com/chart/?symbol=NSE:SJS&interval=W) | 2233.00 | +2.97 | 103.6048 | 103.1168 | +0.4880 | 6.9246 | 0.3476 | +6.5771 | 268 |
-| [NSE:SOLARA](https://in.tradingview.com/chart/?symbol=NSE:SOLARA&interval=W) | 735.90 | -3.37 | 32.1313 | 31.7693 | +0.3621 | 37.3749 | 34.0227 | +3.3522 | 316 |
-| [NSE:SOLARINDS](https://in.tradingview.com/chart/?symbol=NSE:SOLARINDS&interval=W) | 20220.00 | +4.28 | 930.0404 | 924.8104 | +5.2300 | 23.5081 | 21.8472 | +1.6609 | 316 |
-| [NSE:SONACOMS](https://in.tradingview.com/chart/?symbol=NSE:SONACOMS&interval=W) | 1026.50 | +5.63 | 42.0102 | 41.2242 | +0.7860 | 69.5800 | 68.9359 | +0.6440 | 289 |
-| [NSE:SUDARSCHEM](https://in.tradingview.com/chart/?symbol=NSE:SUDARSCHEM&interval=W) | 1138.00 | -2.65 | 53.6837 | 53.5234 | +0.1603 | 15.0927 | 13.6227 | +1.4699 | 316 |
-| [NSE:SUNTECK](https://in.tradingview.com/chart/?symbol=NSE:SUNTECK&interval=W) | 356.50 | +1.87 | 15.3750 | 15.1806 | +0.1945 | 26.7336 | 21.1976 | +5.5359 | 316 |
-| [NSE:SWARAJ](https://in.tradingview.com/chart/?symbol=NSE:SWARAJ&interval=W) | 424.10 | +2.22 | 18.0027 | 17.7426 | +0.2601 | 50.7696 | 50.4509 | +0.3187 | 78 |
-| [NSE:SYNGENE](https://in.tradingview.com/chart/?symbol=NSE:SYNGENE&interval=W) | 442.95 | -1.14 | 20.5616 | 20.4658 | +0.0958 | 17.0363 | 15.7161 | +1.3202 | 316 |
-| [NSE:TATACAP](https://in.tradingview.com/chart/?symbol=NSE:TATACAP&interval=W) | 342.50 | +1.39 | 16.4394 | 16.4194 | +0.0200 | -2.9143 | -4.9711 | +2.0568 | 64 |
-| [NSE:TBOTEK](https://in.tradingview.com/chart/?symbol=NSE:TBOTEK&interval=W) | 1660.00 | +12.39 | 74.8377 | 74.2567 | +0.5809 | -9.9871 | -17.9263 | +7.9392 | 138 |
-| [NSE:TCPLPACK](https://in.tradingview.com/chart/?symbol=NSE:TCPLPACK&interval=W) | 4812.00 | -0.68 | 201.4499 | 198.2170 | +3.2330 | 55.4380 | 50.5245 | +4.9135 | 316 |
-| [NSE:TENNIND](https://in.tradingview.com/chart/?symbol=NSE:TENNIND&interval=W) | 522.60 | +12.95 | 23.6435 | 23.4689 | +0.1746 | -22.1140 | -33.9502 | +11.8362 | 59 |
-| [NSE:TIMETECHNO](https://in.tradingview.com/chart/?symbol=NSE:TIMETECHNO&interval=W) | 205.00 | -0.00 | 9.2152 | 9.1408 | +0.0744 | 22.2325 | 18.3567 | +3.8758 | 316 |
-| [NSE:TIMKEN](https://in.tradingview.com/chart/?symbol=NSE:TIMKEN&interval=W) | 3180.10 | +0.92 | 149.9299 | 149.4732 | +0.4568 | -2.0423 | -13.9321 | +11.8898 | 316 |
-| [NSE:TINNARUBR](https://in.tradingview.com/chart/?symbol=NSE:TINNARUBR&interval=W) | 995.90 | +4.72 | 44.6120 | 44.2348 | +0.3771 | 9.8685 | 3.9110 | +5.9575 | 90 |
-| [NSE:TORNTPHARM](https://in.tradingview.com/chart/?symbol=NSE:TORNTPHARM&interval=W) | 5136.50 | +0.55 | 235.1393 | 233.6987 | +1.4405 | 40.1988 | 38.1162 | +2.0826 | 316 |
-| [NSE:TRENT](https://in.tradingview.com/chart/?symbol=NSE:TRENT&interval=W) | 3370.00 | +4.85 | 151.3023 | 150.0602 | +1.2421 | 27.4471 | 24.1788 | +3.2683 | 316 |
-| [NSE:UNOMINDA](https://in.tradingview.com/chart/?symbol=NSE:UNOMINDA&interval=W) | 1420.00 | +6.23 | 62.0289 | 61.3330 | +0.6958 | 34.6868 | 33.5201 | +1.1667 | 316 |
-| [NSE:URBANCO](https://in.tradingview.com/chart/?symbol=NSE:URBANCO&interval=W) | 203.70 | +1.55 | 8.3162 | 8.1582 | +0.1580 | 59.6291 | 58.6197 | +1.0094 | 68 |
-| [NSE:VADILALIND](https://in.tradingview.com/chart/?symbol=NSE:VADILALIND&interval=W) | 8160.00 | +3.96 | 345.8949 | 340.8410 | +5.0539 | 36.4991 | 25.6070 | +10.8921 | 316 |
-| [NSE:VENUSPIPES](https://in.tradingview.com/chart/?symbol=NSE:VENUSPIPES&interval=W) | 1807.90 | +0.38 | 85.3849 | 85.1401 | +0.2448 | 1.4758 | -1.1074 | +2.5832 | 241 |
-| [NSE:VSSL](https://in.tradingview.com/chart/?symbol=NSE:VSSL&interval=W) | 419.80 | -1.67 | 17.9042 | 17.6551 | +0.2491 | 54.1920 | 51.1360 | +3.0560 | 316 |
-| [NSE:WAKEFIT](https://in.tradingview.com/chart/?symbol=NSE:WAKEFIT&interval=W) | 143.65 | -2.83 | 6.7707 | 6.7499 | +0.0208 | 20.4110 | 17.9146 | +2.4964 | 55 |
-| [NSE:WELCORP](https://in.tradingview.com/chart/?symbol=NSE:WELCORP&interval=W) | 2348.00 | +2.85 | 107.3404 | 106.6673 | +0.6732 | 15.0013 | 14.8736 | +0.1277 | 316 |
-| [NSE:XPROINDIA](https://in.tradingview.com/chart/?symbol=NSE:XPROINDIA&interval=W) | 1249.90 | -8.30 | 57.7399 | 57.4415 | +0.2984 | 19.7673 | 15.9724 | +3.7949 | 316 |
-| [NSE:YASHO](https://in.tradingview.com/chart/?symbol=NSE:YASHO&interval=W) | 3540.00 | -5.45 | 169.8333 | 169.6184 | +0.2149 | 1.2046 | 0.6836 | +0.5210 | 176 |
-| [NSE:ZYDUSLIFE](https://in.tradingview.com/chart/?symbol=NSE:ZYDUSLIFE&interval=W) | 1296.00 | -1.44 | 57.6979 | 57.1714 | +0.5265 | 66.0908 | 65.5960 | +0.4948 | 316 |
+| [NSE:360ONE](https://in.tradingview.com/chart/?symbol=NSE:360ONE&interval=W) | 1291.00 | +4.66 | 56.3437 | 55.7086 | +0.6351 | 34.6646 | 31.3695 | +3.2951 | 316 |
+| [NSE:ABB](https://in.tradingview.com/chart/?symbol=NSE:ABB&interval=W) | 7495.00 | -1.06 | 344.6005 | 342.6626 | +1.9378 | 25.2676 | 21.9705 | +3.2971 | 316 |
+| [NSE:ABBOTINDIA](https://in.tradingview.com/chart/?symbol=NSE:ABBOTINDIA&interval=W) | 27370.00 | +1.48 | 1295.3697 | 1291.9901 | +3.3797 | 15.5556 | 12.5416 | +3.0140 | 316 |
+| [NSE:ABCAPITAL](https://in.tradingview.com/chart/?symbol=NSE:ABCAPITAL&interval=W) | 412.20 | +2.03 | 19.2087 | 19.1278 | +0.0809 | 21.8213 | 21.6930 | +0.1283 | 316 |
+| [NSE:ACI](https://in.tradingview.com/chart/?symbol=NSE:ACI&interval=W) | 544.10 | -3.01 | 24.3229 | 24.1129 | +0.2100 | 1.5438 | -5.0195 | +6.5632 | 215 |
+| [NSE:AEGISLOG](https://in.tradingview.com/chart/?symbol=NSE:AEGISLOG&interval=W) | 1666.00 | +5.91 | 64.2344 | 62.5672 | +1.6671 | 41.9270 | 34.4052 | +7.5218 | 316 |
+| [NSE:AEGISVOPAK](https://in.tradingview.com/chart/?symbol=NSE:AEGISVOPAK&interval=W) | 315.00 | -1.49 | 13.7549 | 13.6007 | +0.1542 | 39.3269 | 36.9854 | +2.3416 | 83 |
+| [NSE:AEQUS](https://in.tradingview.com/chart/?symbol=NSE:AEQUS&interval=W) | 232.60 | -1.22 | 11.1857 | 11.1747 | +0.0110 | 1.0074 | 0.2034 | +0.8040 | 56 |
+| [NSE:AEROFLEX](https://in.tradingview.com/chart/?symbol=NSE:AEROFLEX&interval=W) | 508.45 | -4.52 | 23.5913 | 23.4813 | +0.1100 | 15.8772 | 14.3631 | +1.5142 | 175 |
+| [NSE:AETHER](https://in.tradingview.com/chart/?symbol=NSE:AETHER&interval=W) | 2139.90 | +2.39 | 83.7568 | 81.7405 | +2.0163 | 67.1290 | 63.9951 | +3.1339 | 240 |
+| [NSE:AFFLE](https://in.tradingview.com/chart/?symbol=NSE:AFFLE&interval=W) | 1679.00 | +10.61 | 74.5775 | 73.8815 | +0.6960 | 8.8037 | 2.5219 | +6.2817 | 316 |
+| [NSE:AGARWALEYE](https://in.tradingview.com/chart/?symbol=NSE:AGARWALEYE&interval=W) | 588.40 | +1.10 | 25.6647 | 25.3737 | +0.2910 | 51.6621 | 49.5059 | +2.1562 | 100 |
+| [NSE:AJAXENGG](https://in.tradingview.com/chart/?symbol=NSE:AJAXENGG&interval=W) | 771.10 | +2.40 | 29.6195 | 28.8368 | +0.7827 | 59.2637 | 50.8822 | +8.3815 | 98 |
+| [NSE:AKUMS](https://in.tradingview.com/chart/?symbol=NSE:AKUMS&interval=W) | 888.55 | -6.77 | 37.9336 | 37.4119 | +0.5217 | 59.7475 | 59.3301 | +0.4174 | 126 |
+| [NSE:ALKEM](https://in.tradingview.com/chart/?symbol=NSE:ALKEM&interval=W) | 5300.00 | -0.23 | 254.0056 | 253.6679 | +0.3378 | -6.1070 | -11.7194 | +5.6124 | 316 |
+| [NSE:AMAGI](https://in.tradingview.com/chart/?symbol=NSE:AMAGI&interval=W) | 608.00 | +5.56 | 26.9166 | 26.6556 | +0.2610 | 15.9658 | 4.6596 | +11.3063 | 50 |
+| [NSE:ANANDRATHI](https://in.tradingview.com/chart/?symbol=NSE:ANANDRATHI&interval=W) | 2464.20 | -0.53 | 114.5318 | 114.0181 | +0.5137 | 38.9972 | 37.2455 | +1.7517 | 264 |
+| [NSE:ANGELONE](https://in.tradingview.com/chart/?symbol=NSE:ANGELONE&interval=W) | 394.60 | +5.09 | 16.5209 | 16.2567 | +0.2642 | 43.8102 | 43.3713 | +0.4389 | 316 |
+| [NSE:ANTHEM](https://in.tradingview.com/chart/?symbol=NSE:ANTHEM&interval=W) | 1038.40 | -2.63 | 45.2212 | 44.7006 | +0.5206 | 58.1657 | 57.7737 | +0.3920 | 76 |
+| [NSE:APLLTD](https://in.tradingview.com/chart/?symbol=NSE:APLLTD&interval=W) | 1182.30 | +0.96 | 46.5065 | 45.4155 | +1.0909 | 58.4554 | 56.6249 | +1.8306 | 316 |
+| [NSE:APOLLOHOSP](https://in.tradingview.com/chart/?symbol=NSE:APOLLOHOSP&interval=W) | 9619.50 | +1.38 | 429.4637 | 425.6950 | +3.7687 | 39.7960 | 37.9590 | +1.8370 | 316 |
+| [NSE:ARFIN](https://in.tradingview.com/chart/?symbol=NSE:ARFIN&interval=W) | 119.50 | +2.36 | 4.9002 | 4.8099 | +0.0903 | 60.4861 | 59.6051 | +0.8809 | 76 |
+| [NSE:ARVIND](https://in.tradingview.com/chart/?symbol=NSE:ARVIND&interval=W) | 550.90 | +1.45 | 25.1642 | 25.0052 | +0.1589 | 21.2922 | 18.9374 | +2.3548 | 316 |
+| [NSE:ARVSMART](https://in.tradingview.com/chart/?symbol=NSE:ARVSMART&interval=W) | 660.00 | +1.69 | 30.3555 | 30.1859 | +0.1696 | 31.9149 | 31.0515 | +0.8635 | 316 |
+| [NSE:ASTERDM](https://in.tradingview.com/chart/?symbol=NSE:ASTERDM&interval=W) | 844.90 | -3.44 | 37.4523 | 37.0945 | +0.3578 | 31.6351 | 27.0972 | +4.5380 | 316 |
+| [NSE:ASTRAMICRO](https://in.tradingview.com/chart/?symbol=NSE:ASTRAMICRO&interval=W) | 1864.00 | -1.79 | 81.2578 | 80.3314 | +0.9263 | 40.9356 | 35.0773 | +5.8582 | 316 |
+| [NSE:AVALON](https://in.tradingview.com/chart/?symbol=NSE:AVALON&interval=W) | 2100.00 | -11.80 | 97.6568 | 97.2243 | +0.4325 | 24.3988 | 23.4947 | +0.9041 | 194 |
+| [NSE:BALRAMCHIN](https://in.tradingview.com/chart/?symbol=NSE:BALRAMCHIN&interval=W) | 680.90 | +5.89 | 31.3184 | 31.1436 | +0.1748 | 22.0441 | 21.0081 | +1.0360 | 316 |
+| [NSE:BANKBARODA](https://in.tradingview.com/chart/?symbol=NSE:BANKBARODA&interval=W) | 288.55 | -1.70 | 12.9762 | 12.8725 | +0.1037 | 33.7222 | 33.0124 | +0.7098 | 316 |
+| [NSE:BBL](https://in.tradingview.com/chart/?symbol=NSE:BBL&interval=W) | 2835.00 | +0.60 | 121.5694 | 119.9588 | +1.6106 | 22.4940 | 11.5031 | +10.9909 | 316 |
+| [NSE:BELRISE](https://in.tradingview.com/chart/?symbol=NSE:BELRISE&interval=W) | 277.90 | -4.99 | 11.5653 | 11.3722 | +0.1930 | 40.2139 | 31.6734 | +8.5405 | 84 |
+| [NSE:BEML](https://in.tradingview.com/chart/?symbol=NSE:BEML&interval=W) | 2520.00 | +5.88 | 103.3812 | 101.4815 | +1.8997 | 67.5142 | 66.6376 | +0.8766 | 316 |
+| [NSE:BIOCON](https://in.tradingview.com/chart/?symbol=NSE:BIOCON&interval=W) | 429.00 | +1.85 | 18.8865 | 18.6918 | +0.1947 | 15.9340 | 8.6025 | +7.3316 | 316 |
+| [NSE:BLS](https://in.tradingview.com/chart/?symbol=NSE:BLS&interval=W) | 270.80 | -2.64 | 11.8196 | 11.6865 | +0.1331 | 16.3672 | 8.3883 | +7.9790 | 316 |
+| [NSE:BLUESTONE](https://in.tradingview.com/chart/?symbol=NSE:BLUESTONE&interval=W) | 790.55 | +1.94 | 35.2107 | 34.8927 | +0.3181 | 6.9153 | -0.6212 | +7.5365 | 72 |
+| [NSE:BSE](https://in.tradingview.com/chart/?symbol=NSE:BSE&interval=W) | 4173.90 | -1.70 | 182.8000 | 180.8103 | +1.9897 | 41.2316 | 41.0532 | +0.1784 | 316 |
+| [NSE:CARRARO](https://in.tradingview.com/chart/?symbol=NSE:CARRARO&interval=W) | 622.00 | -2.51 | 26.5053 | 26.1352 | +0.3701 | 11.0511 | 4.5990 | +6.4521 | 105 |
+| [NSE:CENTUM](https://in.tradingview.com/chart/?symbol=NSE:CENTUM&interval=W) | 5155.00 | -3.33 | 208.5330 | 204.3521 | +4.1809 | 63.3651 | 60.5613 | +2.8037 | 316 |
+| [NSE:CHALET](https://in.tradingview.com/chart/?symbol=NSE:CHALET&interval=W) | 942.25 | +1.81 | 41.7006 | 41.2949 | +0.4058 | 39.7702 | 33.5382 | +6.2320 | 316 |
+| [NSE:CHEMPLASTS](https://in.tradingview.com/chart/?symbol=NSE:CHEMPLASTS&interval=W) | 345.00 | -0.81 | 12.3866 | 11.9498 | +0.4368 | 55.1192 | 53.0294 | +2.0898 | 280 |
+| [NSE:CIPLA](https://in.tradingview.com/chart/?symbol=NSE:CIPLA&interval=W) | 1486.00 | -3.00 | 69.3775 | 69.0988 | +0.2787 | 36.6321 | 36.1320 | +0.5001 | 316 |
+| [NSE:CLEANMAX](https://in.tradingview.com/chart/?symbol=NSE:CLEANMAX&interval=W) | 1304.50 | +3.86 | 61.2193 | 61.0062 | +0.2131 | 8.5259 | 4.8246 | +3.7013 | 44 |
+| [NSE:CMPDI](https://in.tradingview.com/chart/?symbol=NSE:CMPDI&interval=W) | 206.98 | -4.18 | 9.9601 | 9.9509 | +0.0091 | -6.0798 | -9.5105 | +3.4307 | 40 |
+| [NSE:COHANCE](https://in.tradingview.com/chart/?symbol=NSE:COHANCE&interval=W) | 590.05 | -1.66 | 23.9988 | 23.5332 | +0.4656 | 72.6276 | 70.7092 | +1.9184 | 316 |
+| [NSE:COROMANDEL](https://in.tradingview.com/chart/?symbol=NSE:COROMANDEL&interval=W) | 1957.00 | -5.91 | 93.9817 | 93.8761 | +0.1056 | 12.1305 | 10.8557 | +1.2748 | 316 |
+| [NSE:CPPLUS](https://in.tradingview.com/chart/?symbol=NSE:CPPLUS&interval=W) | 4481.00 | +1.96 | 191.6574 | 189.0621 | +2.5953 | 64.5273 | 62.0312 | +2.4961 | 74 |
+| [NSE:CRAFTSMAN](https://in.tradingview.com/chart/?symbol=NSE:CRAFTSMAN&interval=W) | 13790.00 | +3.32 | 558.1209 | 546.9648 | +11.1561 | 73.4443 | 71.6641 | +1.7803 | 302 |
+| [NSE:DATAPATTNS](https://in.tradingview.com/chart/?symbol=NSE:DATAPATTNS&interval=W) | 5065.00 | -2.85 | 215.0127 | 211.9169 | +3.0958 | 35.0454 | 30.5999 | +4.4455 | 263 |
+| [NSE:DEEPAKNTR](https://in.tradingview.com/chart/?symbol=NSE:DEEPAKNTR&interval=W) | 1621.60 | +3.00 | 77.2376 | 77.0864 | +0.1512 | -4.1999 | -6.1005 | +1.9007 | 316 |
+| [NSE:DIAMONDYD](https://in.tradingview.com/chart/?symbol=NSE:DIAMONDYD&interval=W) | 1150.00 | +6.88 | 51.6807 | 51.2641 | +0.4167 | -11.9482 | -27.0527 | +15.1046 | 316 |
+| [NSE:DODLA](https://in.tradingview.com/chart/?symbol=NSE:DODLA&interval=W) | 1100.00 | +0.81 | 50.5644 | 50.2789 | +0.2855 | -3.3575 | -12.7598 | +9.4023 | 288 |
+| [NSE:EICHERMOT](https://in.tradingview.com/chart/?symbol=NSE:EICHERMOT&interval=W) | 8885.00 | +6.36 | 380.5507 | 375.4577 | +5.0931 | 43.4444 | 38.7418 | +4.7026 | 316 |
+| [NSE:EMAMILTD](https://in.tradingview.com/chart/?symbol=NSE:EMAMILTD&interval=W) | 450.20 | +13.13 | 19.5115 | 19.2764 | +0.2352 | 13.8737 | 2.8700 | +11.0037 | 316 |
+| [NSE:EMUDHRA](https://in.tradingview.com/chart/?symbol=NSE:EMUDHRA&interval=W) | 650.40 | +12.25 | 24.0582 | 23.3055 | +0.7527 | 16.1288 | 10.1534 | +5.9753 | 240 |
+| [NSE:ENDURANCE](https://in.tradingview.com/chart/?symbol=NSE:ENDURANCE&interval=W) | 3151.90 | +9.63 | 129.5460 | 127.1941 | +2.3519 | 29.0653 | 20.2379 | +8.8274 | 316 |
+| [NSE:ENGINERSIN](https://in.tradingview.com/chart/?symbol=NSE:ENGINERSIN&interval=W) | 341.00 | +2.46 | 13.9711 | 13.7122 | +0.2589 | 55.6849 | 51.0121 | +4.6728 | 316 |
+| [NSE:ENRIN](https://in.tradingview.com/chart/?symbol=NSE:ENRIN&interval=W) | 3326.70 | -0.55 | 154.8377 | 154.1661 | +0.6716 | 9.4634 | 7.6985 | +1.7649 | 81 |
+| [NSE:ETERNAL](https://in.tradingview.com/chart/?symbol=NSE:ETERNAL&interval=W) | 417.00 | +2.51 | 17.1724 | 16.8646 | +0.3078 | 71.7342 | 71.2208 | +0.5134 | 285 |
+| [NSE:EXIDEIND](https://in.tradingview.com/chart/?symbol=NSE:EXIDEIND&interval=W) | 407.80 | -0.31 | 19.0756 | 19.0028 | +0.0728 | 2.3806 | -2.2230 | +4.6036 | 316 |
+| [NSE:FAZE3Q](https://in.tradingview.com/chart/?symbol=NSE:FAZE3Q&interval=W) | 672.00 | +0.09 | 26.8537 | 26.2757 | +0.5781 | 31.5689 | 29.1338 | +2.4352 | 216 |
+| [NSE:FIEMIND](https://in.tradingview.com/chart/?symbol=NSE:FIEMIND&interval=W) | 2143.00 | +5.02 | 98.9754 | 98.4659 | +0.5095 | 4.6074 | -0.5082 | +5.1157 | 316 |
+| [NSE:FINEORG](https://in.tradingview.com/chart/?symbol=NSE:FINEORG&interval=W) | 7250.00 | +1.64 | 279.0184 | 271.7122 | +7.3063 | 81.8340 | 78.4919 | +3.3421 | 316 |
+| [NSE:FORTIS](https://in.tradingview.com/chart/?symbol=NSE:FORTIS&interval=W) | 911.50 | +0.33 | 41.4587 | 41.1780 | +0.2806 | 1.7483 | -5.1331 | +6.8814 | 316 |
+| [NSE:FRACTAL](https://in.tradingview.com/chart/?symbol=NSE:FRACTAL&interval=W) | 835.50 | +2.38 | 39.3863 | 39.2675 | +0.1188 | 11.5064 | 9.1215 | +2.3849 | 46 |
+| [NSE:GABRIEL](https://in.tradingview.com/chart/?symbol=NSE:GABRIEL&interval=W) | 1545.00 | +9.23 | 68.5812 | 67.9363 | +0.6449 | 43.5550 | 43.1132 | +0.4418 | 316 |
+| [NSE:GALAPREC](https://in.tradingview.com/chart/?symbol=NSE:GALAPREC&interval=W) | 1363.80 | -3.41 | 56.2720 | 55.2762 | +0.9958 | 60.5734 | 56.4309 | +4.1425 | 121 |
+| [NSE:GHCL](https://in.tradingview.com/chart/?symbol=NSE:GHCL&interval=W) | 439.00 | -4.49 | 21.0200 | 20.9901 | +0.0299 | 6.0885 | 4.6611 | +1.4274 | 316 |
+| [NSE:GLAXO](https://in.tradingview.com/chart/?symbol=NSE:GLAXO&interval=W) | 2884.90 | +5.40 | 130.8761 | 129.9538 | +0.9223 | 26.3187 | 23.1851 | +3.1336 | 316 |
+| [NSE:GLENMARK](https://in.tradingview.com/chart/?symbol=NSE:GLENMARK&interval=W) | 3368.90 | +2.40 | 130.9629 | 127.6988 | +3.2641 | 66.7852 | 64.9924 | +1.7928 | 316 |
+| [NSE:GOKEX](https://in.tradingview.com/chart/?symbol=NSE:GOKEX&interval=W) | 938.45 | +0.26 | 38.3747 | 37.6548 | +0.7199 | 30.7115 | 26.4432 | +4.2683 | 316 |
+| [NSE:GRANDOAK](https://in.tradingview.com/chart/?symbol=NSE:GRANDOAK&interval=W) | 55.68 | -22.59 | 1.9396 | 1.8632 | +0.0764 | 5.7958 | -6.2028 | +11.9985 | 37 |
+| [NSE:GRASIM](https://in.tradingview.com/chart/?symbol=NSE:GRASIM&interval=W) | 3123.90 | -0.01 | 149.3173 | 149.0784 | +0.2388 | 10.8710 | 9.2267 | +1.6443 | 316 |
+| [NSE:GREAVESCOT](https://in.tradingview.com/chart/?symbol=NSE:GREAVESCOT&interval=W) | 362.25 | -2.62 | 13.1905 | 12.7504 | +0.4401 | 60.4036 | 60.3588 | +0.0448 | 316 |
+| [NSE:GROWW](https://in.tradingview.com/chart/?symbol=NSE:GROWW&interval=W) | 248.40 | +3.50 | 10.4670 | 10.3074 | +0.1596 | 49.0469 | 46.8677 | +2.1792 | 60 |
+| [NSE:GSPCROP](https://in.tradingview.com/chart/?symbol=NSE:GSPCROP&interval=W) | 526.00 | -2.77 | 23.5082 | 23.3046 | +0.2036 | 18.7578 | 13.9846 | +4.7731 | 41 |
+| [NSE:HARSHA](https://in.tradingview.com/chart/?symbol=NSE:HARSHA&interval=W) | 539.80 | +4.82 | 21.7199 | 21.2705 | +0.4494 | 40.7674 | 26.4311 | +14.3363 | 223 |
+| [NSE:HAWKINCOOK](https://in.tradingview.com/chart/?symbol=NSE:HAWKINCOOK&interval=W) | 8586.00 | +3.02 | 394.9456 | 392.7440 | +2.2015 | 16.7341 | 9.6251 | +7.1090 | 37 |
+| [NSE:HDFCAMC](https://in.tradingview.com/chart/?symbol=NSE:HDFCAMC&interval=W) | 2677.90 | +1.94 | 124.3732 | 123.8059 | +0.5673 | 12.3399 | 10.6910 | +1.6489 | 316 |
+| [NSE:HINDPETRO](https://in.tradingview.com/chart/?symbol=NSE:HINDPETRO&interval=W) | 386.50 | -1.65 | 18.2286 | 18.1746 | +0.0541 | 13.5831 | 10.8105 | +2.7726 | 316 |
+| [NSE:HINDUNILVR](https://in.tradingview.com/chart/?symbol=NSE:HINDUNILVR&interval=W) | 2134.90 | +0.70 | 99.8588 | 99.4770 | +0.3818 | 7.6759 | 5.6086 | +2.0673 | 316 |
+| [NSE:HLEGLAS](https://in.tradingview.com/chart/?symbol=NSE:HLEGLAS&interval=W) | 506.30 | -2.26 | 20.7203 | 20.3336 | +0.3867 | 42.0373 | 38.1194 | +3.9178 | 306 |
+| [NSE:HONASA](https://in.tradingview.com/chart/?symbol=NSE:HONASA&interval=W) | 607.50 | +5.71 | 24.2287 | 23.7014 | +0.5273 | 60.1809 | 56.7061 | +3.4748 | 165 |
+| [NSE:ICICIAMC](https://in.tradingview.com/chart/?symbol=NSE:ICICIAMC&interval=W) | 2974.40 | +0.48 | 143.7380 | 143.6672 | +0.0708 | -22.9719 | -28.6734 | +5.7015 | 55 |
+| [NSE:ICICIGI](https://in.tradingview.com/chart/?symbol=NSE:ICICIGI&interval=W) | 1721.40 | +3.20 | 80.5793 | 80.2776 | +0.3017 | 8.4452 | 3.2434 | +5.2018 | 316 |
+| [NSE:INDOCO](https://in.tradingview.com/chart/?symbol=NSE:INDOCO&interval=W) | 264.80 | +6.35 | 11.4951 | 11.3587 | +0.1364 | 20.6567 | 8.8635 | +11.7932 | 316 |
+| [NSE:INDUSINDBK](https://in.tradingview.com/chart/?symbol=NSE:INDUSINDBK&interval=W) | 1009.60 | -0.14 | 45.8665 | 45.5502 | +0.3163 | 21.5366 | 16.5837 | +4.9530 | 316 |
+| [NSE:INGERRAND](https://in.tradingview.com/chart/?symbol=NSE:INGERRAND&interval=W) | 4193.80 | +4.53 | 197.8324 | 197.2494 | +0.5831 | -9.8968 | -17.5168 | +7.6200 | 316 |
+| [NSE:INOXINDIA](https://in.tradingview.com/chart/?symbol=NSE:INOXINDIA&interval=W) | 2572.40 | -4.94 | 105.0581 | 103.0716 | +1.9865 | 58.6882 | 56.5381 | +2.1502 | 159 |
+| [NSE:IOC](https://in.tradingview.com/chart/?symbol=NSE:IOC&interval=W) | 144.76 | -1.19 | 6.8428 | 6.8241 | +0.0187 | 10.5858 | 8.6337 | +1.9520 | 316 |
+| [NSE:ITC](https://in.tradingview.com/chart/?symbol=NSE:ITC&interval=W) | 297.65 | +0.59 | 13.9185 | 13.8648 | +0.0536 | 18.4635 | 17.6152 | +0.8483 | 316 |
+| [NSE:ITCHOTELS](https://in.tradingview.com/chart/?symbol=NSE:ITCHOTELS&interval=W) | 203.35 | +3.58 | 8.7076 | 8.5908 | +0.1168 | 48.0067 | 46.7057 | +1.3010 | 101 |
+| [NSE:IVALUE](https://in.tradingview.com/chart/?symbol=NSE:IVALUE&interval=W) | 354.00 | +15.99 | 12.5130 | 12.0452 | +0.4678 | 27.0927 | 18.1078 | +8.9849 | 67 |
+| [NSE:JSWCEMENT](https://in.tradingview.com/chart/?symbol=NSE:JSWCEMENT&interval=W) | 124.35 | +1.12 | 5.9465 | 5.9372 | +0.0092 | 3.9839 | 2.6539 | +1.3300 | 73 |
+| [NSE:JSWHL](https://in.tradingview.com/chart/?symbol=NSE:JSWHL&interval=W) | 12295.00 | -8.93 | 560.7351 | 557.1006 | +3.6346 | -12.9639 | -26.1485 | +13.1845 | 316 |
+| [NSE:JUBLINGREA](https://in.tradingview.com/chart/?symbol=NSE:JUBLINGREA&interval=W) | 630.00 | -4.56 | 30.0798 | 30.0283 | +0.0515 | -21.6396 | -30.2723 | +8.6326 | 303 |
+| [NSE:JUBLPHARMA](https://in.tradingview.com/chart/?symbol=NSE:JUBLPHARMA&interval=W) | 1162.00 | -1.07 | 49.2520 | 48.5342 | +0.7178 | 38.3915 | 33.8531 | +4.5384 | 316 |
+| [NSE:JUNIPER](https://in.tradingview.com/chart/?symbol=NSE:JUNIPER&interval=W) | 213.29 | -1.66 | 10.0115 | 9.9768 | +0.0347 | 2.7045 | -1.7085 | +4.4129 | 149 |
+| [NSE:JYOTICNC](https://in.tradingview.com/chart/?symbol=NSE:JYOTICNC&interval=W) | 1210.30 | +4.11 | 50.1699 | 49.3094 | +0.8606 | 54.6949 | 52.6798 | +2.0151 | 155 |
+| [NSE:KFINTECH](https://in.tradingview.com/chart/?symbol=NSE:KFINTECH&interval=W) | 999.00 | +3.42 | 45.2933 | 44.9712 | +0.3221 | 27.6638 | 25.6095 | +2.0543 | 210 |
+| [NSE:KIMS](https://in.tradingview.com/chart/?symbol=NSE:KIMS&interval=W) | 780.00 | +4.67 | 36.4043 | 36.2568 | +0.1475 | 7.6403 | 2.3696 | +5.2707 | 288 |
+| [NSE:KITEX](https://in.tradingview.com/chart/?symbol=NSE:KITEX&interval=W) | 174.25 | +4.19 | 7.1589 | 7.0285 | +0.1303 | 21.3832 | 18.0256 | +3.3576 | 316 |
+| [NSE:KPRMILL](https://in.tradingview.com/chart/?symbol=NSE:KPRMILL&interval=W) | 1249.00 | +1.86 | 56.0271 | 55.5643 | +0.4628 | 46.1635 | 45.1826 | +0.9809 | 316 |
+| [NSE:KRSNAA](https://in.tradingview.com/chart/?symbol=NSE:KRSNAA&interval=W) | 569.00 | +0.90 | 26.2173 | 26.0758 | +0.1415 | -11.1455 | -19.9174 | +8.7719 | 281 |
+| [NSE:KSHINTL](https://in.tradingview.com/chart/?symbol=NSE:KSHINTL&interval=W) | 1145.10 | -1.54 | 48.7106 | 48.0208 | +0.6899 | 50.5185 | 47.4278 | +3.0907 | 54 |
+| [NSE:LINCOLN](https://in.tradingview.com/chart/?symbol=NSE:LINCOLN&interval=W) | 634.00 | -3.21 | 27.4631 | 27.1305 | +0.3326 | -12.4016 | -24.8788 | +12.4772 | 316 |
+| [NSE:LODHA](https://in.tradingview.com/chart/?symbol=NSE:LODHA&interval=W) | 1250.20 | +5.32 | 56.1176 | 55.6580 | +0.4596 | 27.3247 | 25.4807 | +1.8440 | 298 |
+| [NSE:LUMAXIND](https://in.tradingview.com/chart/?symbol=NSE:LUMAXIND&interval=W) | 6022.50 | +5.47 | 267.9651 | 265.5146 | +2.4505 | 8.1235 | -6.4017 | +14.5251 | 316 |
+| [NSE:LUMAXTECH](https://in.tradingview.com/chart/?symbol=NSE:LUMAXTECH&interval=W) | 2875.00 | +11.35 | 106.3609 | 103.0351 | +3.3257 | 62.3553 | 56.9355 | +5.4198 | 316 |
+| [NSE:LUPIN](https://in.tradingview.com/chart/?symbol=NSE:LUPIN&interval=W) | 2118.00 | -0.16 | 101.9488 | 101.8580 | +0.0907 | 0.6278 | -0.5870 | +1.2148 | 316 |
+| [NSE:M&M](https://in.tradingview.com/chart/?symbol=NSE:M&M&interval=W) | 3461.00 | +0.12 | 158.4240 | 157.4588 | +0.9652 | 22.5358 | 21.2992 | +1.2367 | 316 |
+| [NSE:MANIPALHOS](https://in.tradingview.com/chart/?symbol=NSE:MANIPALHOS&interval=W) | 799.50 | -0.04 | 34.8264 | 34.4265 | +0.4000 | 45.8155 | 43.1670 | +2.6485 | 22 |
+| [NSE:MANKIND](https://in.tradingview.com/chart/?symbol=NSE:MANKIND&interval=W) | 2839.40 | +0.55 | 125.0979 | 123.8187 | +1.2792 | 45.6048 | 44.3782 | +1.2267 | 191 |
+| [NSE:MARICO](https://in.tradingview.com/chart/?symbol=NSE:MARICO&interval=W) | 948.00 | -0.57 | 42.5080 | 42.1551 | +0.3530 | 39.1138 | 38.6911 | +0.4227 | 316 |
+| [NSE:MAXHEALTH](https://in.tradingview.com/chart/?symbol=NSE:MAXHEALTH&interval=W) | 1105.40 | +0.49 | 49.7003 | 49.3022 | +0.3981 | 15.1176 | 11.8542 | +3.2635 | 316 |
+| [NSE:MEESHO](https://in.tradingview.com/chart/?symbol=NSE:MEESHO&interval=W) | 288.40 | +8.63 | 11.6005 | 11.3599 | +0.2405 | 70.1833 | 68.5661 | +1.6172 | 56 |
+| [NSE:METROPOLIS](https://in.tradingview.com/chart/?symbol=NSE:METROPOLIS&interval=W) | 663.45 | +5.31 | 28.2035 | 27.8020 | +0.4016 | 51.1210 | 46.2768 | +4.8442 | 316 |
+| [NSE:MINDACORP](https://in.tradingview.com/chart/?symbol=NSE:MINDACORP&interval=W) | 793.30 | -3.14 | 34.5151 | 34.1141 | +0.4010 | 41.9559 | 38.4767 | +3.4792 | 316 |
+| [NSE:MOTILALOFS](https://in.tradingview.com/chart/?symbol=NSE:MOTILALOFS&interval=W) | 1389.00 | +7.09 | 54.9188 | 53.6653 | +1.2535 | 63.4591 | 61.8310 | +1.6281 | 316 |
+| [NSE:MRF](https://in.tradingview.com/chart/?symbol=NSE:MRF&interval=W) | 134700.00 | +3.28 | 6220.0891 | 6187.9557 | +32.1334 | 9.6899 | 2.2384 | +7.4515 | 316 |
+| [NSE:MTARTECH](https://in.tradingview.com/chart/?symbol=NSE:MTARTECH&interval=W) | 7087.50 | -4.09 | 325.0037 | 323.0851 | +1.9186 | 10.9780 | 8.2596 | +2.7183 | 93 |
+| [NSE:NATCOPHARM](https://in.tradingview.com/chart/?symbol=NSE:NATCOPHARM&interval=W) | 881.00 | +2.09 | 40.9654 | 40.7836 | +0.1819 | 0.4510 | -7.7772 | +8.2282 | 316 |
+| [NSE:NELCAST](https://in.tradingview.com/chart/?symbol=NSE:NELCAST&interval=W) | 216.51 | +4.37 | 7.6646 | 7.3796 | +0.2850 | 57.0806 | 55.2381 | +1.8425 | 316 |
+| [NSE:NEPHROPLUS](https://in.tradingview.com/chart/?symbol=NSE:NEPHROPLUS&interval=W) | 684.95 | -0.70 | 31.9912 | 31.8640 | +0.1272 | 23.7464 | 21.1848 | +2.5616 | 55 |
+| [NSE:NEULANDLAB](https://in.tradingview.com/chart/?symbol=NSE:NEULANDLAB&interval=W) | 23350.00 | -1.50 | 1025.6340 | 1014.8030 | +10.8310 | 38.4704 | 34.8367 | +3.6338 | 316 |
+| [NSE:NGLFINE](https://in.tradingview.com/chart/?symbol=NSE:NGLFINE&interval=W) | 3305.00 | +7.24 | 139.9333 | 137.8766 | +2.0567 | 25.4792 | 14.9226 | +10.5565 | 235 |
+| [NSE:NHPC](https://in.tradingview.com/chart/?symbol=NSE:NHPC&interval=W) | 76.73 | +0.25 | 3.6937 | 3.6904 | +0.0033 | -0.6194 | -2.1832 | +1.5638 | 316 |
+| [NSE:NRAIL](https://in.tradingview.com/chart/?symbol=NSE:NRAIL&interval=W) | 732.00 | +0.42 | 30.4077 | 29.8937 | +0.5140 | 42.2158 | 34.9401 | +7.2758 | 316 |
+| [NSE:NRBBEARING](https://in.tradingview.com/chart/?symbol=NSE:NRBBEARING&interval=W) | 533.20 | +4.14 | 22.7623 | 22.4492 | +0.3131 | 30.6906 | 26.8078 | +3.8828 | 316 |
+| [NSE:NYKAA](https://in.tradingview.com/chart/?symbol=NSE:NYKAA&interval=W) | 387.40 | +3.16 | 16.8939 | 16.7020 | +0.1919 | 65.1286 | 64.3725 | +0.7561 | 269 |
+| [NSE:ORKLAINDIA](https://in.tradingview.com/chart/?symbol=NSE:ORKLAINDIA&interval=W) | 558.80 | +1.25 | 26.9906 | 26.9760 | +0.0146 | -22.4610 | -24.6513 | +2.1904 | 61 |
+| [NSE:PGIL](https://in.tradingview.com/chart/?symbol=NSE:PGIL&interval=W) | 1707.40 | -1.48 | 75.9711 | 75.2766 | +0.6945 | 18.4649 | 13.8375 | +4.6274 | 316 |
+| [NSE:PHOENIXLTD](https://in.tradingview.com/chart/?symbol=NSE:PHOENIXLTD&interval=W) | 2396.90 | +4.23 | 102.0829 | 100.6512 | +1.4318 | 55.7112 | 52.9717 | +2.7394 | 316 |
+| [NSE:PIDILITIND](https://in.tradingview.com/chart/?symbol=NSE:PIDILITIND&interval=W) | 1582.80 | +0.05 | 75.4918 | 75.3544 | +0.1374 | 18.3813 | 17.9916 | +0.3897 | 316 |
+| [NSE:PNGSREVA](https://in.tradingview.com/chart/?symbol=NSE:PNGSREVA&interval=W) | 553.80 | +6.50 | 25.9991 | 25.9096 | +0.0895 | 11.7675 | 10.5461 | +1.2214 | 44 |
+| [NSE:POLYMED](https://in.tradingview.com/chart/?symbol=NSE:POLYMED&interval=W) | 2006.00 | +1.82 | 81.5991 | 80.0173 | +1.5818 | 26.8735 | 17.1892 | +9.6843 | 316 |
+| [NSE:POONAWALLA](https://in.tradingview.com/chart/?symbol=NSE:POONAWALLA&interval=W) | 528.00 | -0.58 | 23.4595 | 23.2414 | +0.2182 | 42.5209 | 41.1058 | +1.4151 | 316 |
+| [NSE:POWERGRID](https://in.tradingview.com/chart/?symbol=NSE:POWERGRID&interval=W) | 272.65 | +2.31 | 12.9237 | 12.8920 | +0.0317 | 0.0243 | -7.3576 | +7.3819 | 316 |
+| [NSE:PPLPHARMA](https://in.tradingview.com/chart/?symbol=NSE:PPLPHARMA&interval=W) | 275.55 | +1.68 | 11.2144 | 10.9976 | +0.2167 | 62.7280 | 62.4337 | +0.2943 | 220 |
+| [NSE:PRIVISCL](https://in.tradingview.com/chart/?symbol=NSE:PRIVISCL&interval=W) | 4050.00 | -1.46 | 175.6615 | 173.5597 | +2.1018 | 49.6142 | 45.7230 | +3.8912 | 316 |
+| [NSE:PROTEAN](https://in.tradingview.com/chart/?symbol=NSE:PROTEAN&interval=W) | 693.00 | -2.19 | 31.5108 | 31.2964 | +0.2143 | 34.4399 | 34.0671 | +0.3728 | 100 |
+| [NSE:PWL](https://in.tradingview.com/chart/?symbol=NSE:PWL&interval=W) | 143.50 | +0.28 | 6.4581 | 6.4070 | +0.0511 | 50.7658 | 49.3808 | +1.3850 | 59 |
+| [NSE:QPOWER](https://in.tradingview.com/chart/?symbol=NSE:QPOWER&interval=W) | 1743.00 | +3.09 | 72.9323 | 71.7610 | +1.1713 | 58.7727 | 58.5242 | +0.2485 | 93 |
+| [NSE:QUADFUTURE](https://in.tradingview.com/chart/?symbol=NSE:QUADFUTURE&interval=W) | 460.55 | +0.78 | 20.6805 | 20.5119 | +0.1685 | 18.0309 | 13.2362 | +4.7947 | 103 |
+| [NSE:QUICKHEAL](https://in.tradingview.com/chart/?symbol=NSE:QUICKHEAL&interval=W) | 220.40 | -10.29 | 8.8707 | 8.6875 | +0.1833 | 39.8474 | 39.3800 | +0.4673 | 316 |
+| [NSE:RBLBANK](https://in.tradingview.com/chart/?symbol=NSE:RBLBANK&interval=W) | 411.50 | -1.08 | 18.9947 | 18.8958 | +0.0989 | 38.1570 | 37.8560 | +0.3010 | 316 |
+| [NSE:RELIGARE](https://in.tradingview.com/chart/?symbol=NSE:RELIGARE&interval=W) | 233.99 | +1.51 | 11.1381 | 11.1156 | +0.0225 | -8.9927 | -17.7475 | +8.7547 | 316 |
+| [NSE:RKFORGE](https://in.tradingview.com/chart/?symbol=NSE:RKFORGE&interval=W) | 939.20 | +7.09 | 36.6973 | 35.8060 | +0.8913 | 63.3064 | 60.9162 | +2.3901 | 316 |
+| [NSE:RSL](https://in.tradingview.com/chart/?symbol=NSE:RSL&interval=W) | 167.45 | +7.55 | 7.8167 | 7.7852 | +0.0315 | -3.1041 | -3.1850 | +0.0809 | 42 |
+| [NSE:RUBICON](https://in.tradingview.com/chart/?symbol=NSE:RUBICON&interval=W) | 2146.00 | +2.30 | 85.3081 | 83.4173 | +1.8908 | 60.5944 | 60.1741 | +0.4203 | 64 |
+| [NSE:SAATVIKGL](https://in.tradingview.com/chart/?symbol=NSE:SAATVIKGL&interval=W) | 399.00 | +2.31 | 19.3248 | 19.3196 | +0.0052 | -15.9618 | -17.4381 | +1.4763 | 67 |
+| [NSE:SAFARI](https://in.tradingview.com/chart/?symbol=NSE:SAFARI&interval=W) | 1669.00 | -0.71 | 73.2139 | 72.4301 | +0.7838 | 5.5739 | 0.9651 | +4.6088 | 316 |
+| [NSE:SAILIFE](https://in.tradingview.com/chart/?symbol=NSE:SAILIFE&interval=W) | 2120.00 | -5.74 | 84.0133 | 82.1193 | +1.8940 | 73.9008 | 73.6549 | +0.2458 | 107 |
+| [NSE:SASKEN](https://in.tradingview.com/chart/?symbol=NSE:SASKEN&interval=W) | 2257.00 | +4.01 | 92.6526 | 90.9572 | +1.6954 | 36.3246 | 31.4942 | +4.8305 | 316 |
+| [NSE:SCPL](https://in.tradingview.com/chart/?symbol=NSE:SCPL&interval=W) | 1018.00 | +25.12 | 33.1160 | 31.4839 | +1.6321 | 69.3687 | 61.3292 | +8.0395 | 215 |
+| [NSE:SEDEMAC](https://in.tradingview.com/chart/?symbol=NSE:SEDEMAC&interval=W) | 3670.10 | +0.65 | 154.5761 | 152.2106 | +2.3655 | 64.2105 | 62.3622 | +1.8483 | 43 |
+| [NSE:SENORES](https://in.tradingview.com/chart/?symbol=NSE:SENORES&interval=W) | 1260.00 | +10.45 | 58.7527 | 58.5091 | +0.2437 | -21.0652 | -25.3816 | +4.3164 | 105 |
+| [NSE:SETL](https://in.tradingview.com/chart/?symbol=NSE:SETL&interval=W) | 528.05 | -5.59 | 19.1768 | 18.5301 | +0.6467 | 62.2403 | 59.5778 | +2.6625 | 103 |
+| [NSE:SHAILY](https://in.tradingview.com/chart/?symbol=NSE:SHAILY&interval=W) | 3783.40 | -2.24 | 159.5685 | 157.1520 | +2.4164 | 61.6717 | 59.2289 | +2.4428 | 248 |
+| [NSE:SHARDAMOTR](https://in.tradingview.com/chart/?symbol=NSE:SHARDAMOTR&interval=W) | 1136.90 | +1.07 | 47.7170 | 46.9676 | +0.7494 | 49.8588 | 47.9226 | +1.9363 | 316 |
+| [NSE:SHILPAMED](https://in.tradingview.com/chart/?symbol=NSE:SHILPAMED&interval=W) | 937.00 | -2.19 | 42.5645 | 42.2706 | +0.2939 | 32.5933 | 32.5195 | +0.0737 | 316 |
+| [NSE:SHOPERSTOP](https://in.tradingview.com/chart/?symbol=NSE:SHOPERSTOP&interval=W) | 434.10 | +6.01 | 18.7183 | 18.4820 | +0.2363 | 30.0217 | 21.5646 | +8.4571 | 316 |
+| [NSE:SIEMENS](https://in.tradingview.com/chart/?symbol=NSE:SIEMENS&interval=W) | 3735.00 | +0.46 | 177.3628 | 176.9608 | +0.4020 | 10.9562 | 8.2159 | +2.7403 | 316 |
+| [NSE:SJS](https://in.tradingview.com/chart/?symbol=NSE:SJS&interval=W) | 2320.00 | +6.98 | 103.9849 | 103.1168 | +0.8681 | 10.5292 | 0.3476 | +10.1816 | 268 |
+| [NSE:SOLARA](https://in.tradingview.com/chart/?symbol=NSE:SOLARA&interval=W) | 796.00 | +4.52 | 32.3953 | 31.7693 | +0.6261 | 39.5693 | 34.0227 | +5.5466 | 316 |
+| [NSE:SOLARINDS](https://in.tradingview.com/chart/?symbol=NSE:SOLARINDS&interval=W) | 20350.00 | +4.95 | 930.5781 | 924.8104 | +5.7677 | 24.8635 | 21.8472 | +3.0163 | 316 |
+| [NSE:SONACOMS](https://in.tradingview.com/chart/?symbol=NSE:SONACOMS&interval=W) | 1024.50 | +5.43 | 41.9995 | 41.2242 | +0.7753 | 69.7196 | 68.9359 | +0.7837 | 289 |
+| [NSE:SSWL](https://in.tradingview.com/chart/?symbol=NSE:SSWL&interval=W) | 514.00 | +7.98 | 20.8506 | 20.4395 | +0.4111 | 50.8430 | 50.3779 | +0.4651 | 316 |
+| [NSE:SUDARSCHEM](https://in.tradingview.com/chart/?symbol=NSE:SUDARSCHEM&interval=W) | 1125.00 | -3.76 | 53.6243 | 53.5234 | +0.1009 | 14.3312 | 13.6227 | +0.7085 | 316 |
+| [NSE:SUDEEPPHRM](https://in.tradingview.com/chart/?symbol=NSE:SUDEEPPHRM&interval=W) | 1599.90 | +7.38 | 60.1645 | 58.4114 | +1.7531 | 66.1665 | 65.7908 | +0.3757 | 58 |
+| [NSE:SUNTECK](https://in.tradingview.com/chart/?symbol=NSE:SUNTECK&interval=W) | 365.50 | +4.44 | 15.4141 | 15.1806 | +0.2336 | 27.7370 | 21.1976 | +6.5394 | 316 |
+| [NSE:SWARAJ](https://in.tradingview.com/chart/?symbol=NSE:SWARAJ&interval=W) | 430.00 | +3.64 | 18.0280 | 17.7426 | +0.2854 | 51.0613 | 50.4509 | +0.6104 | 78 |
+| [NSE:SYNGENE](https://in.tradingview.com/chart/?symbol=NSE:SYNGENE&interval=W) | 446.35 | -0.38 | 20.5758 | 20.4658 | +0.1100 | 17.3144 | 15.7161 | +1.5983 | 316 |
+| [NSE:TATACAP](https://in.tradingview.com/chart/?symbol=NSE:TATACAP&interval=W) | 342.00 | +1.24 | 16.4366 | 16.4194 | +0.0172 | -3.0486 | -4.9711 | +1.9226 | 64 |
+| [NSE:TBOTEK](https://in.tradingview.com/chart/?symbol=NSE:TBOTEK&interval=W) | 1646.40 | +11.47 | 74.7746 | 74.2567 | +0.5179 | -10.3709 | -17.9263 | +7.5554 | 138 |
+| [NSE:TCPLPACK](https://in.tradingview.com/chart/?symbol=NSE:TCPLPACK&interval=W) | 4875.00 | +0.62 | 201.7194 | 198.2170 | +3.5025 | 55.7480 | 50.5245 | +5.2236 | 316 |
+| [NSE:TENNIND](https://in.tradingview.com/chart/?symbol=NSE:TENNIND&interval=W) | 516.00 | +11.52 | 23.6134 | 23.4689 | +0.1445 | -22.4834 | -33.9502 | +11.4669 | 59 |
+| [NSE:TIMETECHNO](https://in.tradingview.com/chart/?symbol=NSE:TIMETECHNO&interval=W) | 213.50 | +4.14 | 9.2523 | 9.1408 | +0.1116 | 23.3288 | 18.3567 | +4.9721 | 316 |
+| [NSE:TIMKEN](https://in.tradingview.com/chart/?symbol=NSE:TIMKEN&interval=W) | 3253.00 | +3.24 | 150.2461 | 149.4732 | +0.7729 | -0.9684 | -13.9321 | +12.9636 | 316 |
+| [NSE:TINNARUBR](https://in.tradingview.com/chart/?symbol=NSE:TINNARUBR&interval=W) | 966.00 | +1.58 | 44.4782 | 44.2348 | +0.2434 | 8.9531 | 3.9110 | +5.0421 | 90 |
+| [NSE:TITAN](https://in.tradingview.com/chart/?symbol=NSE:TITAN&interval=W) | 4745.40 | -0.94 | 225.6546 | 225.1750 | +0.4796 | 13.0113 | 12.6450 | +0.3662 | 316 |
+| [NSE:TORNTPHARM](https://in.tradingview.com/chart/?symbol=NSE:TORNTPHARM&interval=W) | 5108.00 | -0.01 | 235.0042 | 233.6987 | +1.3055 | 39.9601 | 38.1162 | +1.8439 | 316 |
+| [NSE:TRENT](https://in.tradingview.com/chart/?symbol=NSE:TRENT&interval=W) | 3428.00 | +6.65 | 151.5524 | 150.0602 | +1.4921 | 28.7388 | 24.1788 | +4.5600 | 316 |
+| [NSE:UDS](https://in.tradingview.com/chart/?symbol=NSE:UDS&interval=W) | 227.99 | +5.36 | 10.2043 | 10.1175 | +0.0868 | 45.4118 | 41.9883 | +3.4235 | 170 |
+| [NSE:UNOMINDA](https://in.tradingview.com/chart/?symbol=NSE:UNOMINDA&interval=W) | 1410.30 | +5.51 | 61.9835 | 61.3330 | +0.6505 | 34.5088 | 33.5201 | +0.9887 | 316 |
+| [NSE:URBANCO](https://in.tradingview.com/chart/?symbol=NSE:URBANCO&interval=W) | 212.19 | +5.78 | 8.3534 | 8.1582 | +0.1951 | 60.8972 | 58.6197 | +2.2775 | 68 |
+| [NSE:VADILALIND](https://in.tradingview.com/chart/?symbol=NSE:VADILALIND&interval=W) | 8266.00 | +5.31 | 346.3482 | 340.8410 | +5.5073 | 37.0366 | 25.6070 | +11.4296 | 316 |
+| [NSE:VENUSPIPES](https://in.tradingview.com/chart/?symbol=NSE:VENUSPIPES&interval=W) | 1793.10 | -0.44 | 85.3163 | 85.1401 | +0.1762 | 1.1520 | -1.1074 | +2.2594 | 241 |
+| [NSE:VSSL](https://in.tradingview.com/chart/?symbol=NSE:VSSL&interval=W) | 413.00 | -3.27 | 17.8734 | 17.6551 | +0.2183 | 53.7556 | 51.1360 | +2.6196 | 316 |
+| [NSE:WAKEFIT](https://in.tradingview.com/chart/?symbol=NSE:WAKEFIT&interval=W) | 149.95 | +1.43 | 6.7983 | 6.7499 | +0.0484 | 22.5004 | 17.9146 | +4.5858 | 55 |
+| [NSE:XPROINDIA](https://in.tradingview.com/chart/?symbol=NSE:XPROINDIA&interval=W) | 1245.00 | -8.66 | 57.7160 | 57.4415 | +0.2745 | 19.5790 | 15.9724 | +3.6065 | 316 |
+| [NSE:YASHO](https://in.tradingview.com/chart/?symbol=NSE:YASHO&interval=W) | 3596.00 | -3.95 | 170.0742 | 169.6184 | +0.4558 | 1.9804 | 0.6836 | +1.2968 | 176 |
+| [NSE:ZENSARTECH](https://in.tradingview.com/chart/?symbol=NSE:ZENSARTECH&interval=W) | 562.00 | +2.55 | 25.5122 | 25.3342 | +0.1780 | 26.1037 | 26.0094 | +0.0943 | 316 |
+| [NSE:ZYDUSLIFE](https://in.tradingview.com/chart/?symbol=NSE:ZYDUSLIFE&interval=W) | 1303.90 | -0.84 | 57.7305 | 57.1714 | +0.5591 | 66.2939 | 65.5960 | +0.6979 | 316 |
 
 ## Excluded data
 
@@ -263,7 +276,7 @@ Universe: 1435 | Evaluated: 575 | Qualified: 180 | Excluded: 860
 - ASIANENE: missing sessions or benchmark history mismatch
 - ASIANHOTNR: missing sessions or benchmark history mismatch
 - ASKAUTOLTD: missing sessions or benchmark history mismatch
-- ASTEC: missing sessions or benchmark history mismatch
+- ASTAR: missing sessions or benchmark history mismatch
 - ASTRAL: missing sessions or benchmark history mismatch
 - ASTRAZEN: missing sessions or benchmark history mismatch
 - ATGL: missing sessions or benchmark history mismatch
@@ -317,7 +330,6 @@ Universe: 1435 | Evaluated: 575 | Qualified: 180 | Excluded: 860
 - BIL: missing sessions or benchmark history mismatch
 - BIRET.RR: missing OHLC history
 - BIRLACORPN: missing sessions or benchmark history mismatch
-- BLACKBUCK: missing sessions or benchmark history mismatch
 - BLEL: insufficient history: need 22 weekly bars
 - BLISSGVS: missing latest benchmark session
 - BLSE: missing sessions or benchmark history mismatch
@@ -334,6 +346,7 @@ Universe: 1435 | Evaluated: 575 | Qualified: 180 | Excluded: 860
 - BOSCH_HCIL: missing OHLC history
 - BPLPHARMA: insufficient history: need 22 weekly bars
 - BRIGADE: missing sessions or benchmark history mismatch
+- BRIGHOTEL: missing sessions or benchmark history mismatch
 - BSOFT: missing sessions or benchmark history mismatch
 - BUILDPRO: missing sessions or benchmark history mismatch
 - CAMLINFINE: missing sessions or benchmark history mismatch
@@ -395,7 +408,6 @@ Universe: 1435 | Evaluated: 575 | Qualified: 180 | Excluded: 860
 - DHANUKA: missing sessions or benchmark history mismatch
 - DHOOTTRANS: insufficient history: need 22 weekly bars
 - DIACABS: missing sessions or benchmark history mismatch
-- DIAMONDYD: missing sessions or benchmark history mismatch
 - DIVGIITTS: missing sessions or benchmark history mismatch
 - DLINKINDIA: missing sessions or benchmark history mismatch
 - DOLATALGO: missing sessions or benchmark history mismatch
@@ -404,6 +416,7 @@ Universe: 1435 | Evaluated: 575 | Qualified: 180 | Excluded: 860
 - DPABHUSHAN: missing latest benchmark session
 - DPEL: missing OHLC history
 - DREDGECORP: missing sessions or benchmark history mismatch
+- DVL: missing sessions or benchmark history mismatch
 - DYCL: missing sessions or benchmark history mismatch
 - E2E: missing sessions or benchmark history mismatch
 - EBGNG: missing sessions or benchmark history mismatch
@@ -522,7 +535,6 @@ Universe: 1435 | Evaluated: 575 | Qualified: 180 | Excluded: 860
 - HGINFRA: missing sessions or benchmark history mismatch
 - HGS: missing sessions or benchmark history mismatch
 - HINDCOPPER: missing sessions or benchmark history mismatch
-- HINDUNILVR: missing sessions or benchmark history mismatch
 - HIRECT: missing sessions or benchmark history mismatch
 - HITECH: missing sessions or benchmark history mismatch
 - HNDFDS: missing sessions or benchmark history mismatch
@@ -575,7 +587,6 @@ Universe: 1435 | Evaluated: 575 | Qualified: 180 | Excluded: 860
 - IPL: missing sessions or benchmark history mismatch
 - IRCON: missing sessions or benchmark history mismatch
 - IRCTC: missing sessions or benchmark history mismatch
-- IRISDOREME: missing sessions or benchmark history mismatch
 - ISGEC: missing sessions or benchmark history mismatch
 - ITI: missing sessions or benchmark history mismatch
 - IXIGO: missing sessions or benchmark history mismatch
@@ -660,6 +671,7 @@ Universe: 1435 | Evaluated: 575 | Qualified: 180 | Excluded: 860
 - LGBBROSLTD: missing sessions or benchmark history mismatch
 - LGHL: missing latest benchmark session
 - LINDEINDIA: missing sessions or benchmark history mismatch
+- LLOYDSENT: missing sessions or benchmark history mismatch
 - LLOYDSME: missing sessions or benchmark history mismatch
 - LTF: missing sessions or benchmark history mismatch
 - LUMINO: insufficient history: need 22 weekly bars
@@ -679,7 +691,6 @@ Universe: 1435 | Evaluated: 575 | Qualified: 180 | Excluded: 860
 - MARATHON: missing sessions or benchmark history mismatch
 - MASFIN: missing sessions or benchmark history mismatch
 - MASTEK: missing sessions or benchmark history mismatch
-- MASTERTR: missing sessions or benchmark history mismatch
 - MATRIMONY: missing sessions or benchmark history mismatch
 - MAXESTATES: missing sessions or benchmark history mismatch
 - MAYURUNIQ: missing sessions or benchmark history mismatch
@@ -765,6 +776,7 @@ Universe: 1435 | Evaluated: 575 | Qualified: 180 | Excluded: 860
 - PAGEIND: missing sessions or benchmark history mismatch
 - PANACEABIO: missing sessions or benchmark history mismatch
 - PANAMAPET: missing sessions or benchmark history mismatch
+- PANORAMA: insufficient history: need 22 weekly bars
 - PARACABLES: missing sessions or benchmark history mismatch
 - PARASHLTH: insufficient history: need 22 weekly bars
 - PARKHOTELS: missing sessions or benchmark history mismatch
@@ -826,6 +838,7 @@ Universe: 1435 | Evaluated: 575 | Qualified: 180 | Excluded: 860
 - REDTAPE: missing sessions or benchmark history mismatch
 - REFEX: missing sessions or benchmark history mismatch
 - RELAXO: missing sessions or benchmark history mismatch
+- RELINFRA: missing OHLC history
 - RELTD: missing sessions or benchmark history mismatch
 - RENTOMOJO: insufficient history: need 22 weekly bars
 - REPCOHOME: missing sessions or benchmark history mismatch
@@ -877,6 +890,7 @@ Universe: 1435 | Evaluated: 575 | Qualified: 180 | Excluded: 860
 - SESHAPAPER: missing sessions or benchmark history mismatch
 - SFCTECH: insufficient history: need 22 weekly bars
 - SFL: missing sessions or benchmark history mismatch
+- SGRL: insufficient history: need 22 weekly bars
 - SHAKTIPUMP: missing sessions or benchmark history mismatch
 - SHALBY: missing sessions or benchmark history mismatch
 - SHANTIGOLD: missing sessions or benchmark history mismatch
@@ -996,7 +1010,6 @@ Universe: 1435 | Evaluated: 575 | Qualified: 180 | Excluded: 860
 - TVSSCS: missing sessions or benchmark history mismatch
 - TVSSRICHAK: missing sessions or benchmark history mismatch
 - UBL: missing sessions or benchmark history mismatch
-- UDS: missing sessions or benchmark history mismatch
 - UEL: missing sessions or benchmark history mismatch
 - UFBL: missing sessions or benchmark history mismatch
 - UFLEX: missing sessions or benchmark history mismatch
@@ -1023,7 +1036,6 @@ Universe: 1435 | Evaluated: 575 | Qualified: 180 | Excluded: 860
 - VESUVIUS: missing sessions or benchmark history mismatch
 - VGUARD: missing sessions or benchmark history mismatch
 - VHL: missing sessions or benchmark history mismatch
-- VHLTD: missing OHLC history
 - VIDHIING: missing sessions or benchmark history mismatch
 - VIDYAWIRES: missing sessions or benchmark history mismatch
 - VIKRAMSOLR: missing sessions or benchmark history mismatch
